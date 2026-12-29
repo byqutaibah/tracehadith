@@ -1,0 +1,838 @@
+---
+import type {
+  NarratorCrossIndexEntry,
+  NormalizedHadithBundle,
+} from '../lib/hadiths';
+import { getGradeMeta } from '../lib/hadiths';
+import {
+  CLASSICAL_ROUTE_STATUS_ORDER,
+  ICMA_ROUTE_ROLE_ORDER,
+  countRouteStatuses,
+  describeUncounted,
+  formatArabicCountedRoutes,
+  formatArabicUncountedRoutes,
+  getClassicalRouteStatus,
+  getClassicalStatusMeta,
+  getIcmaRoleMeta,
+  getIcmaRouteRole,
+  getLensLabels,
+  getRouteStatus,
+  getRouteStatusMeta,
+  uncountedVerbNegationAr,
+} from '../lib/routeStatus';
+import { buildTreeLayout, type TreeEdge, type TreeLayoutResult, type TreeNode } from '../lib/treeLayout';
+import type { NarratorReliabilityGrade } from '../types/hadith';
+import MobileChainStepper from './MobileChainStepper.astro';
+
+export interface Props {
+  hadith: NormalizedHadithBundle;
+  layout?: TreeLayoutResult;
+  crossIndex?: Record<string, NarratorCrossIndexEntry>;
+  lang: 'en' | 'ar';
+}
+
+const { hadith, lang } = Astro.props;
+const isRtl = lang === 'ar';
+
+const statusCounts = countRouteStatuses(hadith.routes);
+const hasUncounted = statusCounts.uncounted > 0 && statusCounts.counted > 0;
+const fullLayout = buildTreeLayout(hadith, { lang });
+const layout = hasUncounted
+  ? buildTreeLayout(hadith, { lang, scope: 'counted' })
+  : fullLayout;
+const lensLabels = getLensLabels(lang);
+const classicalLegendItems = CLASSICAL_ROUTE_STATUS_ORDER.map((s) =>
+  getClassicalStatusMeta(s, lang),
+);
+const icmaLegendItems = ICMA_ROUTE_ROLE_ORDER.map((r) => getIcmaRoleMeta(r, lang));
+const hasMultipleIcmaRoles =
+  Object.values(statusCounts.icma).filter((count) => count > 0).length > 1;
+const uncountedWord = describeUncounted(statusCounts, lang);
+
+const uncountedText = {
+  show: isRtl
+    ? `إظهار ${formatArabicUncountedRoutes(statusCounts, 'acc')}`
+    : `Show ${statusCounts.uncounted} ${uncountedWord} ${statusCounts.uncounted === 1 ? 'route' : 'routes'}`,
+  hide: isRtl ? 'إخفاء هذه الطرق' : `Hide ${uncountedWord} routes`,
+  noteHidden: isRtl
+    ? `المعروض هنا ${formatArabicCountedRoutes(statusCounts.counted)} فقط. وثمة ${formatArabicUncountedRoutes(statusCounts, 'nom')} عند النقاد، ${uncountedVerbNegationAr(statusCounts.uncounted)} في الاحتجاج المستقل.`
+    : `Showing the ${statusCounts.counted} standalone valid routes. ${statusCounts.uncounted} more are ${uncountedWord} and are not counted as standalone proof.`,
+  noteShown: isRtl
+    ? `المعروض جميع الطرق (${statusCounts.total}). والخطوط المنقطة طرق ${uncountedWord}، وليست حجة مستقلة.`
+    : `Showing all ${statusCounts.total} routes. Dotted lines are ${uncountedWord} routes and are not standalone proof.`,
+};
+
+const GRADE_ORDER: NarratorReliabilityGrade[] = [
+  'prophet',
+  'companion',
+  'thiqah',
+  'saduq',
+  'maqbul',
+  'weak',
+  'matruk',
+  'accused_fabricator',
+  'collector',
+  'unknown',
+];
+
+const presentGrades = new Set<NarratorReliabilityGrade>();
+for (const node of fullLayout.nodes) {
+  presentGrades.add((node.narrator.grade ?? 'unknown') as NarratorReliabilityGrade);
+}
+
+const legendGrades = GRADE_ORDER.filter((g) => presentGrades.has(g)).map((g) =>
+  getGradeMeta(g, lang),
+);
+
+const gradeShortLabels: Record<string, string> = {};
+for (const g of GRADE_ORDER) {
+  gradeShortLabels[g] = getGradeMeta(g, lang).shortLabel;
+}
+
+const hasConcealedEdge = fullLayout.edges.some((edge) => edge.isTadlis);
+const hasBrokenEdge = fullLayout.edges.some((edge) => edge.isBroken);
+const hasCommonLink = Boolean(layout.commonLinkId);
+const hasPartialCommonLink = layout.partialCommonLinks.length > 0;
+
+const prophetNode = layout.nodes.find((n) => n.narrator.grade === 'prophet');
+const initialFocusNodeId =
+  layout.commonLinkFocusBox.nodeId || prophetNode?.id || layout.nodes[0]?.id || '';
+
+const biosUrl = `/data/hadiths/${hadith.slug}-narrators.json`;
+
+function getDeathLabel(
+  deathAh: number | null | undefined,
+  grade: NarratorReliabilityGrade,
+): string {
+  if (typeof deathAh === 'number' && Number.isFinite(deathAh)) {
+    return isRtl ? `ت ${deathAh} هـ` : `d. ${deathAh} AH`;
+  }
+  if (grade === 'prophet') {
+    return isRtl ? 'ت 11 هـ' : 'd. 11 AH';
+  }
+  return isRtl ? 'غير موثّق' : 'Unrecorded';
+}
+
+function getRoleTag(role: string): string {
+  if (role === 'common_link') {
+    return isRtl ? 'المدار' : 'CL';
+  }
+  if (role === 'partial_common_link') {
+    return isRtl ? 'مدار فرعي' : 'PCL';
+  }
+  return '';
+}
+
+/** [x0, y0, c1x, c1y, c2x, c2y, x, y] numeric cubic bezier segments for zero-allocation Canvas drawing. */
+type CubicSeg = [number, number, number, number, number, number, number, number];
+
+function parseCubicPath(d: string): {
+  segs: CubicSeg[];
+  bbox: [number, number, number, number];
+} {
+  const segs: CubicSeg[] = [];
+  let minX = Number.POSITIVE_INFINITY;
+  let minY = Number.POSITIVE_INFINITY;
+  let maxX = Number.NEGATIVE_INFINITY;
+  let maxY = Number.NEGATIVE_INFINITY;
+  const expand = (x: number, y: number): void => {
+    if (x < minX) minX = x;
+    if (x > maxX) maxX = x;
+    if (y < minY) minY = y;
+    if (y > maxY) maxY = y;
+  };
+
+  const tokens = d.match(/[MC]|-?\d+(?:\.\d+)?/g) ?? [];
+  let idx = 0;
+  let curX = 0;
+  let curY = 0;
+  let cmd = '';
+
+  while (idx < tokens.length) {
+    const t = tokens[idx];
+    if (t === 'M' || t === 'C') {
+      cmd = t;
+      idx += 1;
+      continue;
+    }
+    if (cmd === 'M' && idx + 1 < tokens.length) {
+      curX = Number(tokens[idx]);
+      curY = Number(tokens[idx + 1]);
+      expand(curX, curY);
+      idx += 2;
+      cmd = '';
+    } else if (cmd === 'C' && idx + 5 < tokens.length) {
+      const c1x = Number(tokens[idx]);
+      const c1y = Number(tokens[idx + 1]);
+      const c2x = Number(tokens[idx + 2]);
+      const c2y = Number(tokens[idx + 3]);
+      const x = Number(tokens[idx + 4]);
+      const y = Number(tokens[idx + 5]);
+      segs.push([curX, curY, c1x, c1y, c2x, c2y, x, y]);
+      expand(curX, curY);
+      expand(c1x, c1y);
+      expand(c2x, c2y);
+      expand(x, y);
+      curX = x;
+      curY = y;
+      idx += 6;
+    } else {
+      idx += 1;
+    }
+  }
+
+  if (!Number.isFinite(minX)) {
+    return { segs, bbox: [0, 0, 0, 0] };
+  }
+  return {
+    segs,
+    bbox: [
+      Math.round(minX * 10) / 10,
+      Math.round(minY * 10) / 10,
+      Math.round(maxX * 10) / 10,
+      Math.round(maxY * 10) / 10,
+    ],
+  };
+}
+
+function serializeEdgeGeom(edge: TreeEdge) {
+  const parsed = parseCubicPath(edge.path);
+  return {
+    s: parsed.segs,
+    b: parsed.bbox,
+    x1: Math.round(edge.x1 * 10) / 10,
+    y1: Math.round(edge.y1 * 10) / 10,
+    x2: Math.round(edge.x2 * 10) / 10,
+    y2: Math.round(edge.y2 * 10) / 10,
+    mx: Math.round(edge.mx * 10) / 10,
+    my: Math.round(edge.my * 10) / 10,
+    gx: Math.round(edge.gapX * 10) / 10,
+    gy: Math.round(edge.gapY * 10) / 10,
+  };
+}
+
+function serializeNodeBase(node: TreeNode) {
+  const grade = (node.narrator.grade ?? 'unknown') as NarratorReliabilityGrade;
+  return {
+    id: node.id,
+    w: node.width,
+    h: node.height,
+    lines: isRtl ? node.arLines.slice(0, 2) : node.enLines.slice(0, 2),
+    nameEn: node.narrator.name_en,
+    nameAr: node.narrator.name_ar,
+    grade,
+    role: node.role,
+    roleTag: getRoleTag(node.role),
+    death: getDeathLabel(node.narrator.death_ah, grade),
+    routeCount: node.routeIds.length,
+    isProphet: grade === 'prophet',
+    isCl: node.role === 'common_link',
+    isPcl: node.role === 'partial_common_link',
+    isUncounted: node.status !== 'counted',
+    status: node.status,
+    classicalStatus: node.classicalStatus,
+    icmaRole: node.icmaRole,
+    routeIds: node.routeIds,
+  };
+}
+
+const nodeLabels: Record<string, [string, string]> = {};
+for (const node of fullLayout.nodes) {
+  const n = node.narrator;
+  nodeLabels[node.id] = [isRtl ? n.name_ar : n.name_en, n.grade ?? 'unknown'];
+}
+
+const routeMetaSlim: Record<
+  string,
+  {
+    id: string;
+    collection: string;
+    chain: string[];
+    status?: string;
+    classicalStatus: string;
+    icmaRole: string;
+    verdict?: { title: string; summary: string; critics: string; note: string };
+  }
+> = {};
+const routeIds: string[] = [];
+for (const route of hadith.routes) {
+  const rid = route.route_id;
+  routeIds.push(rid);
+  const norm = fullLayout.normalizedRoutes[rid];
+  const classicalStatus = getClassicalRouteStatus(route);
+  const icmaRole = getIcmaRouteRole(route);
+  const status = getRouteStatus(route);
+  routeMetaSlim[rid] = {
+    id: rid,
+    collection: isRtl ? route.collection_ar : route.collection_en,
+    chain: norm ? norm.chain : route.chain,
+    classicalStatus,
+    icmaRole,
+    ...(status === 'counted'
+      ? {}
+      : {
+          status,
+          verdict: {
+            title: getRouteStatusMeta(status, lang).label,
+            summary: (isRtl ? route.grade?.summary_ar : route.grade?.summary_en) ?? '',
+            critics: ((isRtl ? route.grade?.scholars_ar : route.grade?.scholars_en) ?? []).join(
+              isRtl ? '، ' : ', ',
+            ),
+            note: (isRtl ? route.distinctive_note_ar : route.distinctive_note_en) ?? '',
+          },
+        }),
+  };
+}
+
+const nodeDefs = fullLayout.nodes.map((node) => serializeNodeBase(node));
+const edgeDefs = fullLayout.edges.map((edge) => {
+  const statusMeta = getRouteStatusMeta(edge.status, lang);
+  return {
+    id: edge.id,
+    from: edge.from,
+    to: edge.to,
+    termLabel: edge.termLabel || '',
+    isTadlis: edge.isTadlis,
+    isBroken: edge.isBroken,
+    isUncounted: edge.status !== 'counted',
+    status: edge.status,
+    statusLabel: edge.status === 'counted' ? '' : `${statusMeta.mark} ${statusMeta.tag}`,
+    classicalStatus: edge.classicalStatus,
+    icmaRole: edge.icmaRole,
+    routeIds: edge.routeIds,
+  };
+});
+
+function buildViewGraphPayload(targetLayout: TreeLayoutResult) {
+  const nodePos: Record<string, [number, number]> = {};
+  for (const n of targetLayout.nodes) {
+    nodePos[n.id] = [Math.round(n.x * 10) / 10, Math.round(n.y * 10) / 10];
+  }
+  const edgeGeom: Record<string, ReturnType<typeof serializeEdgeGeom>> = {};
+  for (const e of targetLayout.edges) {
+    edgeGeom[e.id] = serializeEdgeGeom(e);
+  }
+  return {
+    width: targetLayout.width,
+    height: targetLayout.height,
+    commonLinkFocusBox: targetLayout.commonLinkFocusBox,
+    routeFocusBoxes: targetLayout.routeFocusBoxes,
+    parentsById: targetLayout.parentsById,
+    childrenById: targetLayout.childrenById,
+    peerOrderByTier: targetLayout.peerOrderByTier,
+    nodePos,
+    edgeGeom,
+  };
+}
+
+const countedView = buildViewGraphPayload(layout);
+const fullView = hasUncounted ? buildViewGraphPayload(fullLayout) : null;
+
+const graphPayload = {
+  hadithSlug: hadith.slug,
+  lang,
+  isRtl,
+  isSingleStrand: layout.isSingleStrand,
+  biosUrl,
+  initialFocusNodeId,
+  commonLinkId: layout.commonLinkId,
+  gradeShortLabels,
+  nodeLabels,
+  routeIds,
+  routeMeta: routeMetaSlim,
+  nodeDefs,
+  edgeDefs,
+  countedView,
+  fullView,
+  gapLabel: isRtl ? 'انقطاع' : 'Gap',
+  canvasLabel: isRtl
+    ? `شجرة أسانيد حديث ${hadith.title_ar} (رسم تفاعلي بدقة عالية)`
+    : `Interactive transmission chain canvas for ${hadith.title_en} (${fullLayout.nodes.length} narrators, ${statusCounts.total} routes)`,
+  i18n: {
+    uncounted: uncountedText,
+    classicalLensLabel: lensLabels.classical,
+    icmaLensLabel: lensLabels.icma,
+    statusTags: {
+      rejected: getRouteStatusMeta('rejected', lang).tag,
+      corroborative_only: getRouteStatusMeta('corroborative_only', lang).tag,
+      needs_verification: getRouteStatusMeta('needs_verification', lang).tag,
+    },
+    classicalTags: Object.fromEntries(
+      classicalLegendItems.map((item) => [item.status, `${item.mark} ${item.label}`]),
+    ),
+    classicalTooltips: Object.fromEntries(
+      classicalLegendItems.map((item) => [item.status, item.tooltip]),
+    ),
+    icmaTags: Object.fromEntries(
+      icmaLegendItems.map((item) => [item.role, `${item.mark} ${item.label}`]),
+    ),
+    icmaTooltips: Object.fromEntries(
+      icmaLegendItems.map((item) => [item.role, item.tooltip]),
+    ),
+    criticsLabel: isRtl ? 'النقاد:' : 'Critics:',
+    allRoutesLabel: isRtl ? 'جميع الطرق' : 'All Routes',
+    countedRoutesLabel: isRtl ? 'الطرق المعتبرة' : 'Standalone Valid Routes',
+    onlyUncountedNote: isRtl
+      ? 'لا يرد هذا الراوي في هذه الدراسة إلا في طرق لا يُحتجّ بها منفردةً (صالحة للاعتبار أو قيد التحقيق أو ساقطة).'
+      : 'In this folio this narrator appears only in routes without standalone validity (corroborative only, needs verification, or rejected).',
+    routePrefix: isRtl ? 'الطريق' : 'Route',
+    narratorPrefix: isRtl ? 'الراوي' : 'Narrator',
+    edgePrefix: isRtl ? 'حلقة السند' : 'Link',
+    deathLabel: isRtl ? 'سنة الوفاة' : 'Death Year',
+    deathUnknown: isRtl ? 'غير موثّق' : 'Unrecorded',
+    regionLabel: isRtl ? 'البلد' : 'Region',
+    regionUnknown: isRtl ? 'غير محدد' : 'Not recorded',
+    layerLabel: isRtl ? 'الطبقة' : 'Generation Layer',
+    layerPrefix: isRtl ? 'الطبقة' : 'Layer',
+    roleLabel: isRtl ? 'الدور في الشجرة' : 'Graph Role',
+    roleNames: {
+      common_link: isRtl ? 'المدار' : 'Common Link (المدار)',
+      partial_common_link: isRtl
+        ? 'مدار فرعي'
+        : 'Partial Common Link (مدار فرعي)',
+      origin: isRtl ? 'الأصل أو الصحابي' : 'Prophetic Origin or Companion',
+      collector: isRtl ? 'المصنِّف الحديثي' : 'Canonical Compiler',
+      transmitter: isRtl ? 'راوٍ في السند' : 'Chain Transmitter',
+    },
+    tadlisWarningTitle: isRtl
+      ? 'فحص التدليس وصيغ الأداء'
+      : 'Concealed Transmission Check (تدليس)',
+    tadlisNarratorNote: isRtl
+      ? 'موصوف بالتدليس في كتب الرجال؛ يُفحص تصريحه بالسماع في كل طريق.'
+      : 'Noted in classical biographical works for concealed transmission (تدليس); explicit audition phrasing is audited per route.',
+    tadlisEdgeNote: isRtl
+      ? 'ورد هذا الإسناد بصيغة غير صريحة بالسماع («عن») عن راوٍ موصوف بالتدليس، وتُرجَّح حاله بالمقارنة مع سائر الطرق.'
+      : 'This transmission link uses non-explicit phrasing («عن») by a narrator noted for concealed transmission (تدليس); check parallel routes for explicit audition.',
+    verdictSection: isRtl
+      ? 'الحكم النقدي والترجمة'
+      : 'Classical Ruling and Biography',
+    classicalRulingLabel: isRtl ? 'خلاصة الحكم:' : 'Classical Verdict:',
+    sourceLabel: isRtl ? 'المصدر:' : 'Primary Source:',
+    teachersHeading: isRtl ? 'شيوخه في هذه الشجرة' : 'Teachers in This Tree',
+    studentsHeading: isRtl ? 'تلاميذه في هذه الشجرة' : 'Students in This Tree',
+    routesHeading: isRtl ? 'الطرق المارة بهذا الراوي' : 'Routes Through This Narrator',
+    crossLinksHeading: isRtl
+      ? 'أحاديث أخرى في الأطلس'
+      : 'Transmitted Hadiths in Atlas',
+    routeCountUnit: isRtl ? 'طرق' : 'routes',
+    routeCountSingle: isRtl ? 'طريق' : 'route',
+    noItems: isRtl ? 'لا يوجد في هذه العينة' : 'None in this sample',
+    loadingBio: isRtl ? 'جارٍ تحميل الترجمة...' : 'Loading biography...',
+    bioLoadError: isRtl
+      ? 'تعذّر تحميل تفاصيل الترجمة الآن.'
+      : 'Unable to load full biography right now.',
+    retryLabel: isRtl ? 'إعادة المحاولة' : 'Retry',
+    enterFullscreen: isRtl ? 'ملء الشاشة' : 'Fullscreen',
+    exitFullscreen: isRtl ? 'الخروج من ملء الشاشة' : 'Close Fullscreen',
+    hintEmbedded: isRtl
+      ? 'اسحب للتحريك · Ctrl + العجلة للتكبير · 0 لعرض الشجرة كاملة · Esc للمسح'
+      : 'Drag to pan · Ctrl + Scroll to zoom · 0 to fit · Esc to clear',
+    hintFullscreen: isRtl
+      ? 'اسحب للتحريك · العجلة للتكبير · 0 لعرض الشجرة كاملة · Esc للخروج'
+      : 'Drag to pan · Scroll to zoom · 0 to fit · Esc to exit',
+    wheelHint: isRtl
+      ? 'اضغط Ctrl أو Cmd مع العجلة للتكبير (أو افتح وضع ملء الشاشة)'
+      : 'Hold Ctrl or Cmd + Scroll to zoom (or open Fullscreen)',
+    narratorDPrefix: isRtl ? 'ت ' : 'd. ',
+    narratorDSuffix: isRtl ? ' هـ' : ' AH',
+  },
+};
+
+const safeJson = JSON.stringify(graphPayload).replace(/</g, '\\u003c');
+---
+
+<section
+  id="chain-atlas"
+  class={`atlas-section atlas-canvas-mode${layout.isSingleStrand ? ' is-single-strand' : ''}`}
+  data-bios-url={biosUrl}
+  data-route-view={hasUncounted ? 'counted' : 'all'}
+  data-pagefind-ignore="all"
+  data-md-ignore
+  aria-label={isRtl ? 'أطلس الأسانيد التفاعلي' : 'Interactive Transmission Chain Atlas'}
+>
+  <!-- Compact icon sprite kept solely for legend & MobileChainStepper (10 symbols, zero tree DOM nodes) -->
+  <svg
+    class="th-icon-sprite"
+    aria-hidden="true"
+    focusable="false"
+    width="0"
+    height="0"
+  >
+    <defs>
+      <symbol id="th-ico-prophet" viewBox="0 0 12 12">
+        <path
+          d="M6 0.6l1.35 1.9 2.27-0.52-0.18 2.32 1.96 1.26-1.96 1.26 0.18 2.32-2.27-0.52L6 11.4l-1.35-1.9-2.27 0.52 0.18-2.32L0.6 6l1.96-1.26-0.18-2.32 2.27 0.52z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="th-ico-companion" viewBox="0 0 12 12">
+        <polygon points="6,1 11,6 6,11 1,6" fill="currentColor" />
+      </symbol>
+      <symbol id="th-ico-thiqah" viewBox="0 0 12 12">
+        <circle cx="6" cy="6" r="4.6" fill="currentColor" />
+      </symbol>
+      <symbol id="th-ico-saduq" viewBox="0 0 12 12">
+        <circle cx="6" cy="6" r="4.4" fill="none" stroke="currentColor" stroke-width="1.3" />
+        <path d="M6 1.6a4.4 4.4 0 0 1 0 8.8z" fill="currentColor" />
+      </symbol>
+      <symbol id="th-ico-maqbul" viewBox="0 0 12 12">
+        <circle cx="6" cy="6" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5" />
+      </symbol>
+      <symbol id="th-ico-weak" viewBox="0 0 12 12">
+        <polygon points="6,1.6 10.6,10 1.4,10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="th-ico-matruk" viewBox="0 0 12 12">
+        <rect x="1.8" y="1.8" width="8.4" height="8.4" rx="1" fill="none" stroke="currentColor" stroke-width="1.35" />
+        <line x1="2.2" y1="9.8" x2="9.8" y2="2.2" stroke="currentColor" stroke-width="1.4" />
+      </symbol>
+      <symbol id="th-ico-accused_fabricator" viewBox="0 0 12 12">
+        <polygon points="3.9,1 8.1,1 11,3.9 11,8.1 8.1,11 3.9,11 1,8.1 1,3.9" fill="currentColor" />
+        <path d="M4 4l4 4M8 4l-4 4" stroke="var(--paper-card)" stroke-width="1.4" stroke-linecap="round" />
+      </symbol>
+      <symbol id="th-ico-unknown" viewBox="0 0 12 12">
+        <rect x="1.6" y="1.6" width="8.8" height="8.8" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.3" />
+        <path
+          d="M4.55 4.45a1.55 1.55 0 0 1 2.9 0.7c0 1.05-1.45 1.2-1.45 2.15"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.25"
+          stroke-linecap="round"
+        />
+        <circle cx="6" cy="8.9" r="0.7" fill="currentColor" />
+      </symbol>
+      <symbol id="th-ico-collector" viewBox="0 0 12 12">
+        <path
+          d="M1.4 2.7c1.6 0 3.2 0.35 4.6 1.2 1.4-0.85 3-1.2 4.6-1.2v6.9c-1.6 0-3.2 0.35-4.6 1.1-1.4-0.75-3-1.1-4.6-1.1z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.2"
+          stroke-linejoin="round"
+        />
+        <line x1="6" y1="3.9" x2="6" y2="10.7" stroke="currentColor" stroke-width="1.15" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="atlas-section-head">
+    <h2>
+      {isRtl ? 'أطلس الأسانيد التفاعلي' : 'Interactive Transmission Chain Atlas'}
+    </h2>
+    <p>
+      {isRtl
+        ? 'مرّر أو انقر على أي راوٍ لتتبع طرق السند صعودا وهبوطا وفتح ترجمته من كتب علم الرجال. اسحب للتحريك، واضغط Ctrl أو Cmd مع العجلة للتكبير في العرض المضمّن (أو العجلة مباشرة في ملء الشاشة)، واضغط C للتركيز على المدار، أو 0 لعرض الشجرة كاملة.'
+        : 'Hover or click any narrator to trace upstream and downstream chains and open classical biographies. Drag to pan, hold Ctrl or Cmd + scroll to zoom (or plain scroll in Fullscreen), press C to focus the Common Link, or 0 to fit the full tree.'}
+    </p>
+  </div>
+
+  <MobileChainStepper hadith={hadith} layout={fullLayout} lang={lang} />
+
+  <div
+    id="atlas-canvas-shell"
+    class={`atlas-canvas-shell${layout.isSingleStrand ? ' is-single-strand' : ''}`}
+  >
+    <div class="atlas-frame">
+      <div
+        class="atlas-toolbar"
+        role="toolbar"
+        aria-label={isRtl ? 'أدوات التحكم في الشجرة' : 'Chain tree controls'}
+      >
+        <div class="atlas-toolbar-cluster" role="group" aria-label={isRtl ? 'تصفية الطرق واتجاه التتبع' : 'Route filter and trace direction'}>
+          <button
+            type="button"
+            id="atlas-all-routes-btn"
+            class="atlas-btn is-active"
+            data-all-routes
+            aria-pressed="true"
+          >
+            {hasUncounted
+              ? isRtl ? 'الطرق المعتبرة' : 'Counted Routes'
+              : isRtl ? 'جميع الطرق' : 'All Routes'}
+          </button>
+
+          <span class="atlas-toolbar-sep" aria-hidden="true"></span>
+
+          <span class="atlas-toolbar-label">
+            {isRtl ? 'التتبع:' : 'Trace:'}
+          </span>
+          <button
+            type="button"
+            class="atlas-btn"
+            data-trace-mode="upstream"
+            aria-pressed="false"
+          >
+            {isRtl ? 'إلى الأصل' : 'Upstream'}
+          </button>
+          <button
+            type="button"
+            class="atlas-btn"
+            data-trace-mode="downstream"
+            aria-pressed="false"
+          >
+            {isRtl ? 'إلى المصنِّف' : 'Downstream'}
+          </button>
+          <button
+            type="button"
+            class="atlas-btn is-active"
+            data-trace-mode="both"
+            aria-pressed="true"
+          >
+            {isRtl ? 'كلاهما' : 'Both'}
+          </button>
+
+          {(hasCommonLink || Boolean(layout.commonLinkFocusBox.nodeId)) && (
+            <button
+              type="button"
+              id="atlas-focus-cl"
+              class="atlas-btn"
+              data-focus-cl
+            >
+              {hasCommonLink
+                ? isRtl
+                  ? 'التركيز على المدار'
+                  : 'Focus Common Link'
+                : isRtl
+                  ? 'التركيز على الأصل'
+                  : 'Focus Origin'}
+            </button>
+          )}
+
+          <div id="atlas-selection-pill" class="atlas-selection-pill" hidden>
+            <span id="atlas-selection-label" class="atlas-selection-text"></span>
+            <button type="button" id="atlas-clear-btn" class="atlas-btn atlas-btn-compact">
+              {isRtl ? 'مسح' : 'Clear'}
+            </button>
+          </div>
+        </div>
+
+        <div class="atlas-toolbar-cluster" role="group" aria-label={isRtl ? 'أدوات التكبير والعرض' : 'Zoom and viewport controls'}>
+          <button
+            type="button"
+            id="atlas-zoom-out"
+            class="atlas-btn atlas-btn-icon"
+            aria-label={isRtl ? 'تصغير الشجرة' : 'Zoom out'}
+          >
+            -
+          </button>
+          <span
+            id="atlas-zoom-readout"
+            class="atlas-zoom-readout"
+            data-zoom-readout
+          >
+            100%
+          </span>
+          <button
+            type="button"
+            id="atlas-zoom-in"
+            class="atlas-btn atlas-btn-icon"
+            aria-label={isRtl ? 'تكبير الشجرة' : 'Zoom in'}
+          >
+            +
+          </button>
+          <button
+            type="button"
+            id="atlas-fit-btn"
+            class="atlas-btn"
+            data-fit-tree
+          >
+            {isRtl ? 'عرض الشجرة كاملة' : 'Fit Full Tree'}
+          </button>
+          <button
+            type="button"
+            id="atlas-fullscreen-btn"
+            class="atlas-btn atlas-fullscreen-toggle"
+            data-toggle-fullscreen
+            aria-pressed="false"
+          >
+            {isRtl ? 'ملء الشاشة' : 'Fullscreen'}
+          </button>
+        </div>
+      </div>
+
+      {hasUncounted && (
+        <div class="atlas-uncounted-bar" data-uncounted-bar>
+          <p class="atlas-uncounted-note" data-uncounted-note>{uncountedText.noteHidden}</p>
+          <button
+            type="button"
+            class="atlas-btn"
+            data-toggle-uncounted
+            aria-pressed="false"
+          >
+            {uncountedText.show}
+          </button>
+        </div>
+      )}
+      {hasUncounted && (
+        <div id="atlas-verdict-banner" class="atlas-verdict-banner" role="note" hidden>
+          <div class="dual-lens-badge-row atlas-verdict-badges">
+            <span class="lens-badge-slot" data-verdict-classical hidden></span>
+            <span class="lens-badge-slot" data-verdict-icma hidden></span>
+          </div>
+          <p class="atlas-verdict-title"></p>
+          <p class="atlas-verdict-summary"></p>
+          <p class="atlas-verdict-critics"></p>
+          <details class="atlas-verdict-details">
+            <summary>{isRtl ? 'أقوال النقاد والتوثيق' : "The critics' words and sources"}</summary>
+            <p class="atlas-verdict-note"></p>
+          </details>
+        </div>
+      )}
+
+      <div
+        id="atlas-viewport"
+        class="atlas-viewport"
+        role="region"
+        aria-label={isRtl ? 'مساحة رسم شجرة الإسناد' : 'Transmission chain diagram canvas'}
+      >
+        <div id="atlas-live-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+        <canvas
+          id="atlas-canvas"
+          class="atlas-canvas"
+          tabindex="0"
+          role="img"
+          aria-label={graphPayload.canvasLabel}
+        ></canvas>
+        <div id="atlas-wheel-hint" class="atlas-wheel-hint" aria-hidden="true">
+          {graphPayload.i18n.wheelHint}
+        </div>
+        <div id="atlas-canvas-hint" class="atlas-canvas-hint" aria-hidden="true">
+          {graphPayload.i18n.hintEmbedded}
+        </div>
+      </div>
+
+      <div class="atlas-legend" aria-label={isRtl ? 'دليل درجات الرواة والرموز' : 'Narrator grade and symbol legend'}>
+        {legendGrades.map((meta) => (
+          <span class="atlas-legend-item" data-grade={meta.grade}>
+            <svg
+              class="atlas-legend-icon"
+              width="12"
+              height="12"
+              viewBox="0 0 12 12"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <use href={`#th-ico-${meta.grade}`} width="12" height="12" />
+            </svg>
+            <span>{meta.shortLabel}</span>
+          </span>
+        ))}
+        {hasCommonLink && (
+          <span class="atlas-legend-item">
+            <span class="legend-role-chip is-cl">
+              {isRtl ? 'المدار' : 'CL'}
+            </span>
+            <span>{isRtl ? 'المدار' : 'Common Link'}</span>
+          </span>
+        )}
+        {hasPartialCommonLink && (
+          <span class="atlas-legend-item">
+            <span class="legend-role-chip is-pcl">
+              {isRtl ? 'مدار فرعي' : 'PCL'}
+            </span>
+            <span>{isRtl ? 'مدار فرعي' : 'Partial Common Link'}</span>
+          </span>
+        )}
+        {hasConcealedEdge && (
+          <span class="atlas-legend-item">
+            <svg width="24" height="10" aria-hidden="true">
+              <line
+                x1="0"
+                y1="5"
+                x2="24"
+                y2="5"
+                stroke="var(--edge-tadlis)"
+                stroke-width="1.8"
+                stroke-dasharray="4 3"
+              />
+            </svg>
+            <span>{isRtl ? 'فحص التدليس وصيغ الأداء' : 'Concealed (تدليس)'}</span>
+          </span>
+        )}
+        {hasBrokenEdge && (
+          <span class="atlas-legend-item">
+            <span class="legend-gap-chip">//</span>
+            <span>{isRtl ? 'انقطاع في السند' : 'Broken link (Gap)'}</span>
+          </span>
+        )}
+
+        {(hasUncounted || hasMultipleIcmaRoles) && (
+          <div class="atlas-dual-legend" aria-label={isRtl ? 'مفتاح المنهجين للطرق' : 'Dual-lens route key'}>
+            <div class="atlas-dual-legend-group">
+              <span class="atlas-dual-legend-title">{lensLabels.classical}</span>
+              {classicalLegendItems.map((item) => (
+                <span
+                  class="classical-status-badge"
+                  data-classical-status={item.status}
+                  title={item.tooltip}
+                >
+                  {`${item.mark} ${item.label}`}
+                </span>
+              ))}
+            </div>
+            <div class="atlas-dual-legend-group">
+              <span class="atlas-dual-legend-title">{lensLabels.icma}</span>
+              {icmaLegendItems.map((item) => (
+                <span
+                  class="icma-role-badge"
+                  data-icma-role={item.role}
+                  title={item.tooltip}
+                >
+                  {`${item.mark} ${item.label}`}
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <details class="atlas-legend-details">
+          <summary>{isRtl ? 'دليل الرموز والمنهجين' : 'Symbol and dual-lens key'}</summary>
+          <p class="atlas-legend-note">
+            {isRtl
+              ? 'يُعبَّر عن درجة كل راوٍ بثلاث إشارات متزامنة: الشريط الجانبي الملوّن، والرمز الهندسي الموحّد، ووصف الدرجة المختصر. يشير الإطار المزدوج القرميدي إلى المدار، والإطار المتقطع إلى المدار الفرعي، والخط المتقطع مع المعين «عن» إلى موضع فحص التدليس وصيغ الأداء، والعلامة // إلى انقطاع صريح في السند.'
+              : 'Every narrator card encodes reliability across three channels: a muted reliability rail, a geometric icon shape, and a one-word grade label. A double terracotta frame marks the Common Link (CL), a dashed outer border marks a Partial Common Link (PCL), a dashed amber line with a diamond عن marks concealed transmission (التدليس), and // marks an explicit chain gap.'}
+            {hasUncounted && (isRtl
+              ? ' والخط المنقّط طريق لا يُحتجّ به منفردا (صالح للاعتبار أو قيد التحقيق أو ساقط)، ويُعرض عند الطلب. وتبقى درجة كل راوٍ على حالها، فقد يرد الثقة في إسناد فيه وهم.'
+              : ' A dotted line is a route without standalone validity (corroborative only, needs verification, or rejected), shown on request. Each narrator keeps his own badge, because a trustworthy man can be named in a mistaken chain.')}
+          </p>
+          <p class="atlas-legend-note">{lensLabels.nonConflationNote}</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="atlas-drawer-backdrop" class="narrator-drawer-backdrop" aria-hidden="true" data-md-ignore></div>
+<aside
+  id="atlas-narrator-drawer"
+  class="narrator-drawer"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="drawer-narrator-name"
+  aria-hidden="true"
+  data-pagefind-ignore="all"
+  data-md-ignore
+>
+  <div class="drawer-grab-handle" aria-hidden="true"></div>
+  <div class="drawer-header">
+    <div>
+      <p class="drawer-kicker">
+        {isRtl ? 'ترجمة الراوي (علم الرجال)' : 'Narrator Biography (علم الرجال)'}
+      </p>
+      <h3 id="drawer-narrator-name" class="drawer-title"></h3>
+      <p id="drawer-narrator-sub" class="drawer-subtitle-ar"></p>
+    </div>
+    <button
+      type="button"
+      id="drawer-close-btn"
+      class="drawer-close"
+      aria-label={isRtl ? 'إغلاق الترجمة' : 'Close biography'}
+    >
+      ×
+    </button>
+  </div>
+  <div id="drawer-body" class="drawer-body"></div>
+</aside>
+
+<script type="application/json" id="atlas-graph-data" set:html={safeJson} />
+<script>
+  import '../scripts/chain-atlas';
+</script>

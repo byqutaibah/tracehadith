@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": [
+    "/_astro/*",
+    "/pagefind/*",
+    "/og/*",
+    "/downloads/*",
+    "/fonts/*",
+    "/visual-kit/*",
+    "/favicon.svg",
+    "/robots.txt",
+    "/llms.txt",
+    "/sitemap.xml",
+    "/_search-index.json"
+  ]
+}

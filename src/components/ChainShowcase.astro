@@ -1,0 +1,782 @@
+---
+import { getChainPreviewSlides, type PreviewNode } from '../lib/chainPreview';
+
+export interface Props {
+  lang: 'en' | 'ar';
+}
+
+const { lang } = Astro.props;
+const isRtl = lang === 'ar';
+const slides = getChainPreviewSlides(lang);
+
+function formatArabicPreviewRoutes(count: number): string {
+  if (count === 1) return 'طريق واحد في المعاينة';
+  if (count === 2) return 'طريقان في المعاينة';
+  const mod100 = count % 100;
+  if (mod100 >= 3 && mod100 <= 10) return `${count} طرق في المعاينة`;
+  return `${count} طريقا في المعاينة`;
+}
+
+function getNodeAriaLabel(node: PreviewNode): string {
+  const routesWord = isRtl
+    ? formatArabicPreviewRoutes(node.routeCount)
+    : `${node.routeCount} ${node.routeCount === 1 ? 'preview route' : 'preview routes'}`;
+  return `${node.label}, ${node.roleLabel}, ${routesWord}`;
+}
+
+function getEdgeDash(edge: {
+  classicalStatus: string;
+  isTadlis: boolean;
+  isBroken: boolean;
+}): string | undefined {
+  if (edge.classicalStatus === 'rejected') return '6 5';
+  if (edge.isBroken) return '4 6';
+  if (edge.isTadlis) return '9 4';
+  if (edge.classicalStatus === 'corroborative_only') return '10 4';
+  return undefined;
+}
+---
+
+<section
+  class="chain-showcase"
+  data-chain-showcase
+  data-lang={lang}
+  data-dir={isRtl ? 'rtl' : 'ltr'}
+  aria-roledescription="carousel"
+  aria-label={isRtl ? 'نماذج تفاعلية لأشكال الأسانيد' : 'Interactive Hadith chain pattern showcase'}
+>
+  <div class="showcase-frame">
+    <div class="showcase-grid">
+      <div class="showcase-stage" data-showcase-stage>
+        <div class="showcase-stage-head">
+          <span class="showcase-slide-counter" data-showcase-counter dir="ltr">
+            1 / {slides.length}
+          </span>
+        </div>
+
+        <div class="showcase-svg-wrap">
+          <button
+            type="button"
+            class="showcase-arrow showcase-arrow--prev"
+            data-showcase-prev
+            aria-label={isRtl ? 'النموذج السابق' : 'Previous pattern'}
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d={isRtl ? 'M9 18l6-6-6-6' : 'M15 18l-6-6 6-6'} />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="showcase-arrow showcase-arrow--next"
+            data-showcase-next
+            aria-label={isRtl ? 'النموذج التالي' : 'Next pattern'}
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d={isRtl ? 'M15 18l-6-6 6-6' : 'M9 18l6-6-6-6'} />
+            </svg>
+          </button>
+        {slides.map((slide, idx) => (
+          <div
+            class:list={['showcase-svg-panel', { 'is-active': idx === 0 }]}
+            data-showcase-slide-stage={idx}
+            role="tabpanel"
+            id={`showcase-panel-${idx}`}
+            aria-labelledby={`showcase-tab-${idx}`}
+            hidden={idx !== 0}
+          >
+            <svg
+              class="showcase-svg"
+              viewBox={slide.viewBox}
+              preserveAspectRatio="xMidYMid meet"
+              role="img"
+              aria-label={isRtl ? `مخطط إسناد مصغّر لحديث ${slide.title}` : `Mini chain diagram for ${slide.title}`}
+            >
+              <g class="showcase-edges">
+                {slide.edges.map((edge) => {
+                  const dash = getEdgeDash(edge);
+                  return (
+                    <path
+                      d={edge.path}
+                      class:list={[
+                        'showcase-edge',
+                        `showcase-edge--${edge.classicalStatus}`,
+                        { 'is-tadlis': edge.isTadlis, 'is-broken': edge.isBroken },
+                      ]}
+                      data-edge-id={edge.id}
+                      data-from={edge.from}
+                      data-to={edge.to}
+                      stroke-dasharray={dash}
+                    />
+                  );
+                })}
+              </g>
+
+              <g class="showcase-nodes">
+                {slide.nodes.map((node) => {
+                  const lineCount = Math.min(2, node.lines.length);
+                  const lineHeight = isRtl ? 22 : 19;
+                  const firstLineY =
+                    lineCount === 2
+                      ? node.cy - lineHeight / 2 + (isRtl ? 4 : 5)
+                      : node.cy + (isRtl ? 5 : 5);
+                  return (
+                    <g
+                      class:list={[
+                        'showcase-node',
+                        `showcase-node--${node.role}`,
+                        `showcase-node--grade-${node.grade}`,
+                        { 'is-rejected-only': node.classicalStatus === 'rejected' },
+                      ]}
+                      data-node-id={node.id}
+                      data-node-label={node.label}
+                      data-node-role={node.roleLabel}
+                      data-node-routes={String(node.routeCount)}
+                      data-connected-nodes={node.connectedNodeIds.join('|')}
+                      data-connected-edges={node.connectedEdgeIds.join('|')}
+                      tabindex="0"
+                      role="button"
+                      aria-label={getNodeAriaLabel(node)}
+                    >
+                      <rect
+                        x={node.x}
+                        y={node.y}
+                        width={node.width}
+                        height={node.height}
+                        rx="7"
+                        ry="7"
+                        class="showcase-node-box"
+                      />
+                      <text
+                        x={node.cx}
+                        y={firstLineY}
+                        text-anchor="middle"
+                        class="showcase-node-text"
+                      >
+                        {node.lines.slice(0, 2).map((line, lineIdx) => (
+                          <tspan
+                            x={node.cx}
+                            dy={lineIdx === 0 ? 0 : lineHeight}
+                          >
+                            {line}
+                          </tspan>
+                        ))}
+                      </text>
+                    </g>
+                  );
+                })}
+              </g>
+            </svg>
+          </div>
+        ))}
+        </div>
+
+        <div
+          class="showcase-tooltip"
+          data-showcase-tooltip
+          role="tooltip"
+          hidden
+        >
+          <p class="showcase-tooltip-name" data-tooltip-name></p>
+          <p class="showcase-tooltip-meta">
+            <span class="showcase-tooltip-role" data-tooltip-role></span>
+            <span class="showcase-tooltip-dot" aria-hidden="true">·</span>
+            <span class="showcase-tooltip-routes" data-tooltip-routes></span>
+          </p>
+        </div>
+
+        <p class="showcase-legend" aria-hidden="true">
+          <span class="showcase-legend-item">
+            <span class="showcase-legend-swatch showcase-legend-swatch--solid"></span>
+            <span>{isRtl ? 'مستقل' : 'Standalone'}</span>
+          </span>
+          <span class="showcase-legend-item">
+            <span class="showcase-legend-swatch showcase-legend-swatch--corrob"></span>
+            <span>{isRtl ? 'شاهد أو متابعة' : 'Corroborative'}</span>
+          </span>
+          <span class="showcase-legend-item">
+            <span class="showcase-legend-swatch showcase-legend-swatch--rejected"></span>
+            <span>{isRtl ? 'ساقط' : 'Rejected'}</span>
+          </span>
+          <span class="showcase-legend-item">
+            <span class="showcase-legend-swatch showcase-legend-swatch--cl"></span>
+            <span>{isRtl ? 'مدار الحديث' : 'Common Link'}</span>
+          </span>
+        </p>
+      </div>
+
+      <div class="showcase-story">
+        {slides.map((slide, idx) => (
+          <article
+            class:list={['showcase-story-slide', { 'is-active': idx === 0 }]}
+            data-showcase-story={idx}
+            aria-hidden={idx === 0 ? 'false' : 'true'}
+          >
+            <div class="showcase-story-main">
+              <div class="showcase-story-meta">
+                <span class="showcase-folio-pill" dir="ltr">{slide.folioCode}</span>
+                <span class="showcase-pattern-kicker">
+                  {isRtl ? 'نمط الإسناد' : 'Chain Pattern'}
+                </span>
+              </div>
+
+              <h2 class="showcase-story-title">{slide.title}</h2>
+              <p class="showcase-story-caption">{slide.caption}</p>
+            </div>
+
+            <div class="showcase-story-aside">
+              <p class="showcase-story-stats">{slide.stats}</p>
+              <p class="showcase-hint">
+                {isRtl
+                  ? 'مرّر المؤشر أو انقر على أي راوٍ لعرض شيوخه وتلاميذه.'
+                  : 'Hover, tap, or focus any node to highlight its links.'}
+              </p>
+
+              <div class="showcase-cta-wrap">
+                <a
+                  href={slide.href}
+                  class="showcase-cta"
+                  tabindex={idx === 0 ? undefined : -1}
+                >
+                  {isRtl ? `تصفح الدراسة ${slide.folioCode} ←` : `Explore ${slide.folioCode} →`}
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+
+    <div
+      class="showcase-tabs"
+      role="tablist"
+      aria-label={isRtl ? 'اختر نموذج الإسناد' : 'Select chain pattern slide'}
+    >
+      {slides.map((slide, idx) => (
+        <button
+          type="button"
+          class:list={['showcase-tab', { 'is-active': idx === 0 }]}
+          role="tab"
+          id={`showcase-tab-${idx}`}
+          aria-controls={`showcase-panel-${idx}`}
+          aria-selected={idx === 0 ? 'true' : 'false'}
+          data-showcase-tab={idx}
+        >
+          <span class="showcase-tab-code" dir="ltr">{slide.folioCode}</span>
+          <span class="showcase-tab-label">{slide.tabLabel}</span>
+          <span class="showcase-tab-progress" aria-hidden="true"></span>
+        </button>
+      ))}
+    </div>
+  </div>
+</section>
+
+<script>
+  const INTERVAL_MS = 5000;
+
+  document.querySelectorAll<HTMLElement>('[data-chain-showcase]').forEach((root) => {
+    const isAr = root.dataset.lang === 'ar';
+    const isRtl = root.dataset.dir === 'rtl';
+    const stage = root.querySelector<HTMLElement>('[data-showcase-stage]');
+    const stagePanels = Array.from(root.querySelectorAll<HTMLElement>('[data-showcase-slide-stage]'));
+    const stories = Array.from(root.querySelectorAll<HTMLElement>('[data-showcase-story]'));
+    const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-showcase-tab]'));
+    const prevBtn = root.querySelector<HTMLButtonElement>('[data-showcase-prev]');
+    const nextBtn = root.querySelector<HTMLButtonElement>('[data-showcase-next]');
+    const counterEl = root.querySelector<HTMLElement>('[data-showcase-counter]');
+    const tooltip = root.querySelector<HTMLElement>('[data-showcase-tooltip]');
+    const tooltipName = root.querySelector<HTMLElement>('[data-tooltip-name]');
+    const tooltipRole = root.querySelector<HTMLElement>('[data-tooltip-role]');
+    const tooltipRoutes = root.querySelector<HTMLElement>('[data-tooltip-routes]');
+
+    const count = stagePanels.length;
+    if (count === 0) return;
+
+    let currentIdx = 0;
+    let activeNode: SVGGElement | null = null;
+    let isHovered = false;
+    let isKeyboardFocused = false;
+    let hadKeyboardNav = false;
+    let isVisible = true;
+    let timerId: number | null = null;
+    let timerStartedAt = 0;
+    let remainingMs = INTERVAL_MS;
+    let transitionTimers: number[] = [];
+
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) {
+      root.classList.add('is-autoplay-stopped');
+    }
+
+    const syncStoryState = () => {
+      stories.forEach((story, i) => {
+        const active = i === currentIdx;
+        story.classList.toggle('is-active', active);
+        story.setAttribute('aria-hidden', active ? 'false' : 'true');
+        const cta = story.querySelector<HTMLAnchorElement>('.showcase-cta');
+        if (cta) {
+          if (active) cta.removeAttribute('tabindex');
+          else cta.setAttribute('tabindex', '-1');
+        }
+      });
+    };
+
+    const cleanupTransitions = () => {
+      for (const id of transitionTimers) {
+        window.clearTimeout(id);
+      }
+      transitionTimers = [];
+      stagePanels.forEach((panel, i) => {
+        panel.classList.remove('is-entering', 'is-exiting');
+        panel.removeAttribute('data-dir');
+        const active = i === currentIdx;
+        panel.hidden = !active;
+        panel.classList.toggle('is-active', active);
+      });
+      stories.forEach((story) => {
+        story.classList.remove('is-entering', 'is-exiting');
+        story.removeAttribute('data-dir');
+      });
+      syncStoryState();
+    };
+
+    const canAutoAdvance = () =>
+      !prefersReduced && !isHovered && !isKeyboardFocused && !activeNode && isVisible && !document.hidden;
+
+    const restartProgressAnimation = () => {
+      const activeTab = tabs[currentIdx];
+      const bar = activeTab?.querySelector<HTMLElement>('.showcase-tab-progress');
+      if (!bar) return;
+      bar.style.animation = 'none';
+      void bar.offsetWidth;
+      bar.style.animation = '';
+    };
+
+    const pauseAuto = () => {
+      if (timerId !== null) {
+        window.clearTimeout(timerId);
+        timerId = null;
+        const elapsed = Date.now() - timerStartedAt;
+        remainingMs = Math.max(0, remainingMs - elapsed);
+      }
+      if (!prefersReduced) {
+        root.classList.add('is-progress-paused');
+      }
+    };
+
+    const matchesFocusVisible = (el: Element): boolean => {
+      try {
+        return el.matches(':focus-visible');
+      } catch {
+        return false;
+      }
+    };
+
+    const startOrResumeAuto = (reset = false) => {
+      if (prefersReduced) return;
+      if (!reset && timerId !== null && canAutoAdvance()) {
+        root.classList.remove('is-progress-paused');
+        return;
+      }
+      if (timerId !== null) {
+        window.clearTimeout(timerId);
+        timerId = null;
+      }
+      if (reset) {
+        remainingMs = INTERVAL_MS;
+        root.classList.remove('is-progress-running', 'is-progress-paused');
+        restartProgressAnimation();
+        root.classList.add('is-progress-running');
+      }
+      if (!canAutoAdvance()) {
+        root.classList.add('is-progress-paused');
+        return;
+      }
+      if (!root.classList.contains('is-progress-running')) {
+        restartProgressAnimation();
+        root.classList.add('is-progress-running');
+      }
+      root.classList.remove('is-progress-paused');
+      const delay = remainingMs > 0 ? remainingMs : INTERVAL_MS;
+      remainingMs = delay;
+      timerStartedAt = Date.now();
+      timerId = window.setTimeout(() => {
+        timerId = null;
+        goTo((currentIdx + 1) % count, 'next');
+      }, delay);
+    };
+
+    const clearHighlight = () => {
+      activeNode = null;
+      stagePanels.forEach((panel) => {
+        panel.classList.remove('has-active-node');
+        panel.querySelectorAll('.is-connected, .is-selected').forEach((el) => {
+          el.classList.remove('is-connected', 'is-selected');
+        });
+      });
+      if (tooltip) {
+        tooltip.hidden = true;
+      }
+      startOrResumeAuto(false);
+    };
+
+    const positionTooltip = (node: SVGGElement) => {
+      if (!tooltip || !stage) return;
+      const stageRect = stage.getBoundingClientRect();
+      const nodeRect = node.getBoundingClientRect();
+      const innerW = stage.clientWidth;
+      const innerH = stage.clientHeight;
+      const originX = stageRect.left + stage.clientLeft;
+      const originY = stageRect.top + stage.clientTop;
+      const marginX = innerW >= 640 ? 56 : 42;
+      const marginY = 10;
+      const gap = 8;
+
+      tooltip.hidden = false;
+      const tipRect = tooltip.getBoundingClientRect();
+      const tipWidth = tipRect.width || tooltip.offsetWidth || 180;
+      const tipHeight = tipRect.height || tooltip.offsetHeight || 56;
+
+      let left = nodeRect.left - originX + nodeRect.width / 2 - tipWidth / 2;
+      const maxLeft = Math.max(marginX, innerW - tipWidth - marginX);
+      left = Math.max(marginX, Math.min(maxLeft, left));
+
+      let top = nodeRect.top - originY - tipHeight - gap;
+      if (top < marginY) {
+        top = nodeRect.bottom - originY + gap;
+      }
+      const maxTop = Math.max(marginY, innerH - tipHeight - marginY);
+      top = Math.max(marginY, Math.min(maxTop, top));
+
+      tooltip.style.left = `${Math.round(left)}px`;
+      tooltip.style.top = `${Math.round(top)}px`;
+    };
+
+    const highlightNode = (node: SVGGElement) => {
+      const panel = stagePanels[currentIdx];
+      if (!panel) return;
+      if (activeNode === node) return;
+
+      panel.classList.add('has-active-node');
+      panel.querySelectorAll('.is-connected, .is-selected').forEach((el) => {
+        el.classList.remove('is-connected', 'is-selected');
+      });
+
+      activeNode = node;
+      node.classList.add('is-selected', 'is-connected');
+
+      const connectedNodes = new Set((node.dataset.connectedNodes || '').split('|').filter(Boolean));
+      const connectedEdges = new Set((node.dataset.connectedEdges || '').split('|').filter(Boolean));
+
+      panel.querySelectorAll<SVGGElement>('[data-node-id]').forEach((candidate) => {
+        if (connectedNodes.has(candidate.dataset.nodeId || '')) {
+          candidate.classList.add('is-connected');
+        }
+      });
+
+      panel.querySelectorAll<SVGPathElement>('[data-edge-id]').forEach((edge) => {
+        if (connectedEdges.has(edge.dataset.edgeId || '')) {
+          edge.classList.add('is-connected');
+        }
+      });
+
+      if (tooltipName) tooltipName.textContent = node.dataset.nodeLabel || '';
+      if (tooltipRole) tooltipRole.textContent = node.dataset.nodeRole || '';
+      if (tooltipRoutes) {
+        const rc = Number(node.dataset.nodeRoutes || '0');
+        if (isAr) {
+          const mod100 = rc % 100;
+          tooltipRoutes.textContent =
+            rc === 1
+              ? 'طريق واحد في المعاينة'
+              : rc === 2
+                ? 'طريقان في المعاينة'
+                : mod100 >= 3 && mod100 <= 10
+                  ? `${rc} طرق في المعاينة`
+                  : `${rc} طريقا في المعاينة`;
+        } else {
+          tooltipRoutes.textContent = `${rc} ${rc === 1 ? 'route' : 'routes'} shown`;
+        }
+      }
+
+      positionTooltip(node);
+      pauseAuto();
+    };
+
+    const goTo = (nextIdx: number, explicitDir?: 'next' | 'prev') => {
+      const targetIdx = (nextIdx + count) % count;
+
+      // Always dismiss active narrator highlight and tooltip immediately
+      activeNode = null;
+      stagePanels.forEach((panel) => {
+        panel.classList.remove('has-active-node');
+        panel.querySelectorAll('.is-connected, .is-selected').forEach((el) => {
+          el.classList.remove('is-connected', 'is-selected');
+        });
+      });
+      if (tooltip) {
+        tooltip.hidden = true;
+      }
+
+      if (targetIdx === currentIdx) {
+        startOrResumeAuto(true);
+        return;
+      }
+
+      const prevIdx = currentIdx;
+      const dir: 'next' | 'prev' = explicitDir ?? (targetIdx > prevIdx ? 'next' : 'prev');
+
+      // Cancel any in-flight transitions before starting the new one (rapid-click safe)
+      cleanupTransitions();
+      currentIdx = targetIdx;
+
+      const outPanel = stagePanels[prevIdx];
+      const inPanel = stagePanels[targetIdx];
+      const outStory = stories[prevIdx];
+      const inStory = stories[targetIdx];
+
+      tabs.forEach((tab, i) => {
+        const active = i === currentIdx;
+        tab.classList.toggle('is-active', active);
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      if (counterEl) {
+        counterEl.textContent = `${currentIdx + 1} / ${count}`;
+      }
+
+      if (prefersReduced) {
+        cleanupTransitions();
+        startOrResumeAuto(true);
+        return;
+      }
+
+      // Trigger synchronized directional glide + crossfade
+      if (outPanel) {
+        outPanel.hidden = false;
+        outPanel.classList.remove('is-active', 'is-entering');
+        outPanel.setAttribute('data-dir', dir);
+        void outPanel.offsetWidth;
+        outPanel.classList.add('is-exiting');
+      }
+      if (inPanel) {
+        inPanel.hidden = false;
+        inPanel.classList.add('is-active');
+        inPanel.setAttribute('data-dir', dir);
+        void inPanel.offsetWidth;
+        inPanel.classList.add('is-entering');
+      }
+
+      if (outStory) {
+        outStory.classList.remove('is-active', 'is-entering');
+        outStory.setAttribute('aria-hidden', 'true');
+        const outCta = outStory.querySelector<HTMLAnchorElement>('.showcase-cta');
+        outCta?.setAttribute('tabindex', '-1');
+        outStory.setAttribute('data-dir', dir);
+        void outStory.offsetWidth;
+        outStory.classList.add('is-exiting');
+      }
+      if (inStory) {
+        inStory.classList.add('is-active');
+        inStory.setAttribute('aria-hidden', 'false');
+        const inCta = inStory.querySelector<HTMLAnchorElement>('.showcase-cta');
+        inCta?.removeAttribute('tabindex');
+        inStory.setAttribute('data-dir', dir);
+        void inStory.offsetWidth;
+        inStory.classList.add('is-entering');
+      }
+
+      const finishEl = (
+        el: HTMLElement | undefined,
+        isExiting: boolean,
+        hideOnExit: boolean,
+        fallbackMs: number,
+      ) => {
+        if (!el) return;
+        let done = false;
+        const complete = () => {
+          if (done) return;
+          done = true;
+          el.classList.remove('is-entering', 'is-exiting');
+          el.removeAttribute('data-dir');
+          if (hideOnExit && isExiting && el !== stagePanels[currentIdx]) {
+            el.hidden = true;
+          }
+        };
+        const onEnd = (ev: AnimationEvent) => {
+          if (ev.target === el) {
+            el.removeEventListener('animationend', onEnd);
+            complete();
+          }
+        };
+        el.addEventListener('animationend', onEnd);
+        const tid = window.setTimeout(() => {
+          el.removeEventListener('animationend', onEnd);
+          complete();
+        }, fallbackMs);
+        transitionTimers.push(tid);
+      };
+
+      finishEl(outPanel, true, true, 430);
+      finishEl(inPanel, false, true, 430);
+      finishEl(outStory, true, false, 390);
+      finishEl(inStory, false, false, 390);
+
+      startOrResumeAuto(true);
+    };
+
+    // Node interaction handlers
+    stagePanels.forEach((panel) => {
+      const nodes = panel.querySelectorAll<SVGGElement>('[data-node-id]');
+      nodes.forEach((node) => {
+        node.addEventListener('pointerenter', (ev) => {
+          if (ev.pointerType === 'mouse') highlightNode(node);
+        });
+        node.addEventListener('focus', () => highlightNode(node));
+        node.addEventListener('blur', () => {
+          if (!isHovered) clearHighlight();
+        });
+        node.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          if (activeNode === node && ev.detail > 0) {
+            clearHighlight();
+          } else {
+            highlightNode(node);
+          }
+        });
+        node.addEventListener('keydown', (ev) => {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault();
+            if (activeNode === node) clearHighlight();
+            else highlightNode(node);
+          } else if (ev.key === 'Escape') {
+            clearHighlight();
+          }
+        });
+      });
+    });
+
+    stage?.addEventListener('click', (ev) => {
+      const target = ev.target as HTMLElement | null;
+      if (target && !target.closest('[data-node-id]') && !target.closest('[data-showcase-prev]') && !target.closest('[data-showcase-next]')) {
+        clearHighlight();
+      }
+    });
+
+    stage?.addEventListener('pointerleave', () => {
+      clearHighlight();
+    });
+
+    root.addEventListener('mouseenter', () => {
+      isHovered = true;
+      pauseAuto();
+    });
+
+    root.addEventListener('mouseleave', () => {
+      isHovered = false;
+      startOrResumeAuto(false);
+    });
+
+    document.addEventListener(
+      'pointerdown',
+      () => {
+        hadKeyboardNav = false;
+      },
+      { capture: true, passive: true },
+    );
+
+    document.addEventListener(
+      'keydown',
+      (ev) => {
+        if (
+          ev.key === 'Tab' ||
+          ev.key === 'ArrowLeft' ||
+          ev.key === 'ArrowRight' ||
+          ev.key === 'ArrowUp' ||
+          ev.key === 'ArrowDown' ||
+          ev.key === 'Enter' ||
+          ev.key === ' ' ||
+          ev.key === 'Home' ||
+          ev.key === 'End'
+        ) {
+          hadKeyboardNav = true;
+        }
+      },
+      { capture: true },
+    );
+
+    root.addEventListener('focusin', (ev) => {
+      const target = ev.target as HTMLElement | null;
+      if (!target) return;
+      const keyboardFocus = hadKeyboardNav && matchesFocusVisible(target);
+      if (keyboardFocus) {
+        isKeyboardFocused = true;
+        pauseAuto();
+      } else if (isKeyboardFocused) {
+        isKeyboardFocused = false;
+        startOrResumeAuto(false);
+      }
+    });
+
+    root.addEventListener('focusout', (ev) => {
+      const related = ev.relatedTarget as Node | null;
+      if (!related || !root.contains(related)) {
+        isKeyboardFocused = false;
+        startOrResumeAuto(false);
+      }
+    });
+
+    prevBtn?.addEventListener('click', (ev) => {
+      if (ev.detail > 0) isKeyboardFocused = false;
+      goTo(currentIdx - 1, 'prev');
+    });
+    nextBtn?.addEventListener('click', (ev) => {
+      if (ev.detail > 0) isKeyboardFocused = false;
+      goTo(currentIdx + 1, 'next');
+    });
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', (ev) => {
+        if (ev.detail > 0) isKeyboardFocused = false;
+        const idx = Number(tab.dataset.showcaseTab || '0');
+        goTo(idx, idx > currentIdx ? 'next' : 'prev');
+      });
+    });
+
+    root.addEventListener('keydown', (ev) => {
+      const target = ev.target as HTMLElement | null;
+      if (target && target.closest('[data-node-id]')) {
+        if (ev.key === 'Escape') {
+          clearHighlight();
+        }
+        return;
+      }
+      if (ev.key === 'ArrowLeft') {
+        ev.preventDefault();
+        goTo(isRtl ? currentIdx + 1 : currentIdx - 1, isRtl ? 'next' : 'prev');
+      } else if (ev.key === 'ArrowRight') {
+        ev.preventDefault();
+        goTo(isRtl ? currentIdx - 1 : currentIdx + 1, isRtl ? 'prev' : 'next');
+      }
+    });
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) pauseAuto();
+      else startOrResumeAuto(false);
+    });
+
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          const entry = entries[0];
+          isVisible = Boolean(entry && entry.isIntersecting);
+          if (isVisible) startOrResumeAuto(false);
+          else pauseAuto();
+        },
+        { threshold: 0.05 },
+      );
+      io.observe(root);
+    }
+
+    startOrResumeAuto(true);
+  });
+</script>

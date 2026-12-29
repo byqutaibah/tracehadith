@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AtlasIndex from '../../components/AtlasIndex.astro';
+import { SITE_NAME_AR } from '../../config/site';
+import { buildSiteJsonLd } from '../../lib/seo';
+
+const description =
+  'أطلس مرجعي مجاني ثنائي اللغة لتتبع أسانيد الحديث النبوي وتراجم الرواة (علم الرجال) عبر علوم الحديث الأصيلة ومنهج تحليل الإسناد والمتن.';
+const jsonLd = buildSiteJsonLd('ar', description);
+---
+
+<BaseLayout
+  lang="ar"
+  title={SITE_NAME_AR}
+  description={description}
+  canonicalPath="/ar/"
+  altPath="/"
+  ogImage="/og/default-ar.png"
+  jsonLd={jsonLd}
+>
+  <AtlasIndex lang="ar" />
+</BaseLayout>

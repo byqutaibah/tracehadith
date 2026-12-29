@@ -1,0 +1,445 @@
+# Routes Evidence: `inna-allaha-tayyib`
+
+Primary pages captured from Turath (app.turath.io). Independent re-verification is tracked in `04-verification-log.md`.
+
+## R1: Sahih Muslim #1015 (65) ('Abd al-Baqi 2/703)
+- **Collection:** Sahih Muslim (صحيح مسلم)
+- **Turath Book ID:** `1727`
+- **Page ID:** `2279`
+- **Turath URL:** https://app.turath.io/book/1727?page=2279
+- **Verbatim Arabic Chain:** وحدثني أبو كريب محمد بن العلاء. حدثنا أبو أسامة. حدثنا فضيل بن مرزوق. حدثني عدي بن ثابت عن أبي حازم، عن أبي هريرة؛ قال: قال رسول الله ﷺ:
+- **Verbatim Arabic Matn:** أيها الناس! إن الله طيب لا يقبل إلا طيبا. وإن الله أمر المؤمنين بما أمر به المرسلين. فقال: ﴿يَـٰٓأَيُّهَا ٱلرُّسُلُ كُلُوا۟ مِنَ ٱلطَّيِّبَـٰتِ وَٱعْمَلُوا۟ صَـٰلِحًا ۖ إِنِّى بِمَا تَعْمَلُونَ عَلِيمٌ﴾ وقال: ﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُلُوا۟ مِن طَيِّبَـٰتِ مَا رَزَقْنَـٰكُمْ﴾. ثم ذكر الرجل يطيل السفر. أشعث أغبر. يمد يديه إلى السماء. يا رب! يا رب! ومطعمه حرام، ومشربه حرام، وملبسه حرام، وغذي بالحرام. فأنى يستجاب لذلك؟
+- **Transmission Terms (`صيغ الأداء`):** حدثني / حدثنا / حدثنا / حدثني / عن / عن / قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_ABU_HURAYRAH` > `NAR_ABU_HAZIM_ASHJAI` > `NAR_ADI_THABIT` > `NAR_FUDAYL_MARZUQ` > `NAR_ABU_USAMAH` > `NAR_ABU_KURAYB` > `COL_MUSLIM`
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_ABU_KURAYB` (`حدثني`): Muslim from Abu Kurayb Muhammad ibn al-'Ala', on the page above.
+  - `NAR_ABU_KURAYB` <- `NAR_ABU_USAMAH` (`حدثنا`): Abu Kurayb Muhammad ibn al-'Ala' from Abu Usamah Hammad ibn Usamah, on the page above.
+  - `NAR_ABU_USAMAH` <- `NAR_FUDAYL_MARZUQ` (`حدثنا`): Abu Usamah Hammad ibn Usamah from Fudayl ibn Marzuq, on the page above. Confirmed by al-Mizzi (3722, page_id 12194).
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`حدثني`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above. Confirmed by al-Mizzi (3722, page_ids 12194 and 10098).
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above. Confirmed by al-Mizzi (3722, page_ids 10098 and 5580).
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above. Confirmed by al-Mizzi (3722, page_id 5580, "وأبي هريرة (ع) وقاعده خمس سنين").
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The Turath text prints "وحدثني أو كريب"; the missing letter in "أبو" is a digitization slip, since the full name follows (محمد بن العلاء).
+  - Fudayl states direct hearing from 'Adi ("حدثني عدي بن ثابت"). R4 ("حدثنا") and R7 ("أخبرني") agree, so "عن" at this link in the other routes is supported by explicit hearing.
+  - The editor's note says of "ثم ذكر الرجل": "هذه الجملة من كلام الراوي. والضمير فيه للنبي ﷺ".
+
+## R2: Musnad Ahmad #8348 (al-Risalah 14/89 to 90)
+- **Collection:** Musnad Ahmad (مسند أحمد)
+- **Turath Book ID:** `25794`
+- **Page ID:** `6724`, `6725`
+- **Turath URL:** https://app.turath.io/book/25794?page=6724 , https://app.turath.io/book/25794?page=6725
+- **Verbatim Arabic Chain:** حدثنا أبو النضر، حدثنا الفضيل بن مرزوق، عن عدي بن ثابت، عن أبي حازم، [ج 14 ص 90] عن أبي هريرة، قال: قال رسول الله ﷺ:
+- **Verbatim Arabic Matn:** أيها الناس، إن الله طيب لا يقبل إلا طيبا، وإن الله أمر المؤمنين بما أمر به المرسلين، فقال: ﴿يَـٰٓأَيُّهَا ٱلرُّسُلُ كُلُوا۟ مِنَ ٱلطَّيِّبَـٰتِ وَٱعْمَلُوا۟ صَـٰلِحًا ۖ إِنِّى بِمَا تَعْمَلُونَ عَلِيمٌ﴾، وقال: ﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُلُوا۟ مِن طَيِّبَـٰتِ مَا رَزَقْنَـٰكُمْ﴾، ثم ذكر الرجل يطيل السفر أشعث أغبر، ثم يمد يده إلى السماء: يا رب، يا رب، ومطعمه حرام، ومشربه حرام، وملبسه حرام، وغذي بالحرام، فأنى يستجاب لذلك
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_ABU_HURAYRAH` > `NAR_ABU_HAZIM_ASHJAI` > `NAR_ADI_THABIT` > `NAR_FUDAYL_MARZUQ` > `NAR_HASHIM_QASIM` > `COL_AHMAD`
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_HASHIM_QASIM` (`حدثنا`): Ahmad from Abu al-Nadr Hashim ibn al-Qasim, on the pages above.
+  - `NAR_HASHIM_QASIM` <- `NAR_FUDAYL_MARZUQ` (`حدثنا`): Abu al-Nadr Hashim ibn al-Qasim from Fudayl ibn Marzuq, on the pages above.
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the pages above. Confirmed by al-Mizzi (3722, page_ids 12194 and 10098).
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the pages above. Confirmed by al-Mizzi (3722, page_ids 10098 and 5580).
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the pages above. Confirmed by al-Mizzi (3722, page_id 5580, "وأبي هريرة (ع) وقاعده خمس سنين").
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the pages above.
+- **Notes:**
+  - The chain starts on page_id 6724 and continues on page_id 6725.
+  - Editors' grading (page_id 6725): "إسناده حسن، فضيل بن مرزوق (وإن روى له مسلم) صدوق حسن الحديث، وباقي رجاله ثقات رجال الشيخين. أبو النضر: هو هاشم بن القاسم، وأبو حازم: هو سلمان الأشجعي". This settles both identities on the page (the edition sets the aside between dashes; parentheses are used here).
+  - Abu al-Nadr is not named among the students of Fudayl on *Tahdhib al-Kamal* page_ids 12194 and 12195; the direct "حدثنا" here and in R9 is the evidence for the link.
+  - Manuscript variants in the editors' notes: one copy (ظ3) has "الطيب" for "طيبا", and the printed copy (م) alone has "يديه".
+  - The edition's reference for the second verse is "البقرة: ٥٧". The words addressed to the believers are 2:172, so this is an editors' slip (2:57 addresses the Children of Israel and lacks "يا أيها الذين آمنوا").
+  - The editors say "ثم ذكر" is the narrator's wording, "وهو أبو هريرة كما جاء مبينا في رواية البخاري في رفع اليدين" (see R5). Their takhrij counts Abu Nu'aym and Abu Usamah as the two others from Fudayl.
+
+## R3: Jami' al-Tirmidhi #2989 (Shakir 5/220)
+- **Collection:** Jami' al-Tirmidhi (سنن الترمذي)
+- **Turath Book ID:** `1435`
+- **Page ID:** `5082`
+- **Turath URL:** https://app.turath.io/book/1435?page=5082
+- **Verbatim Arabic Chain:** حدثنا عبد بن حميد قال: حدثنا أبو نعيم قال: حدثنا فضيل بن مرزوق، عن عدي بن ثابت، عن أبي حازم، عن أبي هريرة، قال: قال رسول الله ﷺ:
+- **Verbatim Arabic Matn:** يا أيها الناس، إن الله طيب ولا يقبل إلا طيبا وإن الله أمر المؤمنين بما أمر به المرسلين، فقال: ﴿يَـٰٓأَيُّهَا ٱلرُّسُلُ كُلُوا۟ مِنَ ٱلطَّيِّبَـٰتِ وَٱعْمَلُوا۟ صَـٰلِحًا ۖ إِنِّى بِمَا تَعْمَلُونَ عَلِيمٌ﴾، وقال: ﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُلُوا۟ مِن طَيِّبَـٰتِ مَا رَزَقْنَـٰكُمْ﴾ قال: وذكر الرجل يطيل السفر أشعث أغبر يمد يده إلى السماء يا رب، يا رب ومطعمه حرام، ومشربه حرام، وملبسه حرام، وغذي بالحرام، فأنى يستجاب لذلك
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_ABU_HURAYRAH` > `NAR_ABU_HAZIM_ASHJAI` > `NAR_ADI_THABIT` > `NAR_FUDAYL_MARZUQ` > `NAR_ABU_NUAYM` > `NAR_ABD_HUMAYD` > `COL_TIRMIDHI`
+- **Edge-by-Edge Proof:**
+  - `COL_TIRMIDHI` <- `NAR_ABD_HUMAYD` (`حدثنا`): al-Tirmidhi from 'Abd ibn Humayd, on the page above.
+  - `NAR_ABD_HUMAYD` <- `NAR_ABU_NUAYM` (`حدثنا`): 'Abd ibn Humayd from Abu Nu'aym al-Fadl ibn Dukayn, on the page above.
+  - `NAR_ABU_NUAYM` <- `NAR_FUDAYL_MARZUQ` (`حدثنا`): Abu Nu'aym al-Fadl ibn Dukayn from Fudayl ibn Marzuq, on the page above. Confirmed by al-Mizzi (3722, page_id 12194).
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above. Confirmed by al-Mizzi (3722, page_ids 12194 and 10098).
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above. Confirmed by al-Mizzi (3722, page_ids 10098 and 5580).
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above. Confirmed by al-Mizzi (3722, page_id 5580, "وأبي هريرة (ع) وقاعده خمس سنين").
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Al-Tirmidhi: "هذا حديث حسن غريب، وإنما نعرفه من حديث فضيل بن مرزوق وأبو حازم هو: الأشجعي اسمه: سلمان مولى عزة الأشجعية". This names the only source of the Hadith and settles the identity of Abu Hazim.
+  - Wording: "ولا يقبل" with the conjunction, and "وذكر الرجل" for "ثم ذكر الرجل".
+
+## R4: Sunan al-Darimi #2759 (Husayn Asad 3/1786)
+- **Collection:** Sunan al-Darimi (مسند الدارمي)
+- **Turath Book ID:** `21795`
+- **Page ID:** `3818`
+- **Turath URL:** https://app.turath.io/book/21795?page=3818
+- **Verbatim Arabic Chain:** أخبرنا أبو نعيم، حدثنا الفضيل بن مرزوق، حدثنا عدي بن ثابت، عن أبي حازم، عن أبي هريرة، قال: قال رسول الله ﷺ:
+- **Verbatim Arabic Matn:** يا أيها الناس إن الله طيب لا يقبل إلا الطيب، إن الله أمر المؤمنين بما أمر به المرسلين، قال: ﴿يَـٰٓأَيُّهَا ٱلرُّسُلُ كُلُوا۟ مِنَ ٱلطَّيِّبَـٰتِ وَٱعْمَلُوا۟ صَـٰلِحًا ۖ إِنِّى بِمَا تَعْمَلُونَ عَلِيمٌ﴾ وقال: ﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُلُوا۟ مِن طَيِّبَـٰتِ مَا رَزَقْنَـٰكُمْ وَٱشْكُرُوا۟ لِلَّهِ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ﴾ قال: ثم ذكر الرجل يطيل السفر أشعث أغبر يمد يديه إلى السماء: يا رب يا رب ومطعمه حرام، وملبسه حرام، ومشربه حرام، وغذي بالحرام، فأنى يستجاب لذلك؟
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / عن / عن / قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_ABU_HURAYRAH` > `NAR_ABU_HAZIM_ASHJAI` > `NAR_ADI_THABIT` > `NAR_FUDAYL_MARZUQ` > `NAR_ABU_NUAYM` > `COL_DARIMI`
+- **Edge-by-Edge Proof:**
+  - `COL_DARIMI` <- `NAR_ABU_NUAYM` (`أخبرنا`): al-Darimi from Abu Nu'aym al-Fadl ibn Dukayn, on the page above.
+  - `NAR_ABU_NUAYM` <- `NAR_FUDAYL_MARZUQ` (`حدثنا`): Abu Nu'aym al-Fadl ibn Dukayn from Fudayl ibn Marzuq, on the page above. Confirmed by al-Mizzi (3722, page_id 12194).
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`حدثنا`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above. Confirmed by al-Mizzi (3722, page_ids 12194 and 10098).
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above. Confirmed by al-Mizzi (3722, page_ids 10098 and 5580).
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above. Confirmed by al-Mizzi (3722, page_id 5580, "وأبي هريرة (ع) وقاعده خمس سنين").
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Wording: "إلا الطيب" for "إلا طيبا", 2:172 quoted to its end, and clothing placed before drink.
+  - Editor's note on the page: "إسناده صحيح على شرط مسلم".
+
+## R5: al-Bukhari, Raf' al-Yadayn #91 (1/65)
+- **Collection:** Raf' al-Yadayn fi al-Salah by al-Bukhari (قرة العينين برفع اليدين في الصلاة), not his Sahih
+- **Turath Book ID:** `1613`
+- **Page ID:** `88`
+- **Turath URL:** https://app.turath.io/book/1613?page=88
+- **Verbatim Arabic Chain:** حدثنا أبو نعيم، حدثنا الفضيل بن مرزوق، عن عدي بن ثابت، عن أبي حازم، عن أبي هريرة، قال: ذكر النبي ﷺ
+- **Verbatim Arabic Matn:** الرجل يطيل السفر أشعث أغبر يمد يديه إلى الله عز وجل: يا رب يا رب، مطعمه حرام، ومشربه حرام، وملبسه حرام، وغذي بالحرام فأنى يستجاب لذلك
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / ذكر (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_ABU_HURAYRAH` > `NAR_ABU_HAZIM_ASHJAI` > `NAR_ADI_THABIT` > `NAR_FUDAYL_MARZUQ` > `NAR_ABU_NUAYM` > `COL_BUKHARI_RAF`
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI_RAF` <- `NAR_ABU_NUAYM` (`حدثنا`): al-Bukhari from Abu Nu'aym al-Fadl ibn Dukayn, on the page above.
+  - `NAR_ABU_NUAYM` <- `NAR_FUDAYL_MARZUQ` (`حدثنا`): Abu Nu'aym al-Fadl ibn Dukayn from Fudayl ibn Marzuq, on the page above. Confirmed by al-Mizzi (3722, page_id 12194).
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above. Confirmed by al-Mizzi (3722, page_ids 12194 and 10098).
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above. Confirmed by al-Mizzi (3722, page_ids 10098 and 5580).
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above. Confirmed by al-Mizzi (3722, page_id 5580, "وأبي هريرة (ع) وقاعده خمس سنين").
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`ذكر`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Abridged: only the traveller. There is no "إن الله طيب" opening and no verse, because the book's subject is raising the hands.
+  - The wording "ذكر النبي ﷺ الرجل" makes Abu Hurayrah the speaker of the linking phrase, as the editors of Musnad Ahmad point out (R2).
+  - Numbered 94 in the edition cited by the editors of Musnad Ahmad.
+
+## R6: Musannaf 'Abd al-Razzaq #9120 (al-Ta'sil 5/242)
+- **Collection:** Musannaf 'Abd al-Razzaq (المصنف)
+- **Turath Book ID:** `84`
+- **Page ID:** `2431`
+- **Turath URL:** https://app.turath.io/book/84?page=2431
+- **Verbatim Arabic Chain:** عبد الرزاق، عن الثوري، عن فضيل بن مرزوق، عن عدي بن ثابت، عن أبي حازم، عن أبي هريرة قال: قال رسول الله ﷺ:
+- **Verbatim Arabic Matn:** إن الله طيب لا يقبل إلا طيبا أمر المؤمنين بما أمر به المرسلين، فقال: ﴿يَـٰٓأَيُّهَا ٱلرُّسُلُ كُلُوا۟ مِنَ ٱلطَّيِّبَـٰتِ وَٱعْمَلُوا۟ صَـٰلِحًا﴾ ثم قال: ﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُلُوا۟ مِن طَيِّبَـٰتِ مَا رَزَقْنَـٰكُمْ﴾ قال: ثم ذكر رجلا يطيل السفر، أشعث أغبر يمد يده إلى السماء، يقول: يا رب، يا رب، وطعامه حرام، وملبسه حرام، وغدا في الحرام أنى يستجيب له
+- **Transmission Terms (`صيغ الأداء`):** عن / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_ABU_HURAYRAH` > `NAR_ABU_HAZIM_ASHJAI` > `NAR_ADI_THABIT` > `NAR_FUDAYL_MARZUQ` > `NAR_SUFYAN_THAWRI` > `COL_MUSANNAF_AR`
+- **Edge-by-Edge Proof:**
+  - `COL_MUSANNAF_AR` <- `NAR_SUFYAN_THAWRI` (`عن`): 'Abd al-Razzaq from Sufyan al-Thawri, on the page above.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_FUDAYL_MARZUQ` (`عن`): Sufyan al-Thawri from Fudayl ibn Marzuq, on the page above. Confirmed by al-Mizzi (3722, page_id 12194).
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above. Confirmed by al-Mizzi (3722, page_ids 12194 and 10098).
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above. Confirmed by al-Mizzi (3722, page_ids 10098 and 5580).
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above. Confirmed by al-Mizzi (3722, page_id 5580, "وأبي هريرة (ع) وقاعده خمس سنين").
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The most divergent wording among R1 to R10: no "أيها الناس", "رجلا" indefinite, "وطعامه" for "ومطعمه", the drink is absent, "وغدا في الحرام" for "وغذي بالحرام", and "أنى يستجيب له" for "فأنى يستجاب لذلك". "وغدا" may be a copyist's misreading of "وغذي"; the page has no editorial remark on it.
+  - Every link is "عن" here, including al-Thawri from Fudayl. Al-Mizzi lists Sufyan al-Thawri among Fudayl's students (*Tahdhib al-Kamal*, 3722, page_id 12194).
+  - Al-Thawri also vouched for him: "سألت سفيان الثوري عنه فقال: ثقة" (3722, page_id 12195).
+
+## R7: Ibn al-Mubarak, al-Zuhd #456 (al-A'zami 1/154 to 155)
+- **Collection:** al-Zuhd wa al-Raqa'iq by Ibn al-Mubarak (الزهد والرقائق)
+- **Turath Book ID:** `13028`
+- **Page ID:** `474`
+- **Turath URL:** https://app.turath.io/book/13028?page=474
+- **Verbatim Arabic Chain:** أخبركم أبو عمر بن حيويه، وأبو بكر الوراق قالا: أخبرنا يحيى قال: حدثنا الحسين قال: أخبرنا ابن المبارك قال: أخبرنا الفضيل بن مرزوق قال: أخبرني عدي بن ثابت، عن أبي حازم، عن أبي هريرة قال: قال رسول الله ﷺ:
+- **Verbatim Arabic Matn:** إن الله تعالى أمر المؤمنين بما أمر به المرسلين، فقال: ﴿يَـٰٓأَيُّهَا ٱلرُّسُلُ كُلُوا۟ مِنَ ٱلطَّيِّبَـٰتِ وَٱعْمَلُوا۟ صَـٰلِحًا﴾، وقال ﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُلُوا۟ مِن طَيِّبَـٰتِ مَا رَزَقْنَـٰكُمْ﴾، قال: وذكر الرجل يطيل السفر، أشعث، أغبر، يمد يده إلى السماء يا رب، يا رب، ومطعمه حرام، وملبسه حرام، فأنى يستجاب لذلك؟
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أخبرني / عن / عن / قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_ABU_HURAYRAH` > `NAR_ABU_HAZIM_ASHJAI` > `NAR_ADI_THABIT` > `NAR_FUDAYL_MARZUQ` > `COL_IBN_MUBARAK_ZUHD`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MUBARAK_ZUHD` <- `NAR_FUDAYL_MARZUQ` (`أخبرنا`): Ibn al-Mubarak from Fudayl ibn Marzuq, on the page above.
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`أخبرني`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above. Confirmed by al-Mizzi (3722, page_ids 12194 and 10098).
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above. Confirmed by al-Mizzi (3722, page_ids 10098 and 5580).
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above. Confirmed by al-Mizzi (3722, page_id 5580, "وأبي هريرة (ع) وقاعده خمس سنين").
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The opening "إن الله طيب لا يقبل إلا طيبا" is absent, as are the drink and "وغذي بالحرام".
+  - The names before Ibn al-Mubarak (Abu 'Umar ibn Hayuwayh and Abu Bakr al-Warraq, from Yahya, from al-Husayn) transmit the book. They are not route narrators and carry no IDs here.
+  - Ibn al-Mubarak is not named in the students of Fudayl on *Tahdhib al-Kamal* page_ids 12194 and 12195; this page itself is the evidence, with "أخبرنا".
+  - The printed page marker for 1/155 falls inside the matn and is dropped above.
+
+## R8: Musnad Ibn al-Ja'd #2009 (1/296)
+- **Collection:** Musnad Ibn al-Ja'd, compiled by Abu al-Qasim al-Baghawi (مسند ابن الجعد)
+- **Turath Book ID:** `4407`
+- **Page ID:** `1828`, `1827`
+- **Turath URL:** https://app.turath.io/book/4407?page=1828 , https://app.turath.io/book/4407?page=1827
+- **Verbatim Arabic Chain:** وبه عن عدي بن ثابت، عن أبي حازم، عن أبي هريرة قال: قال رسول الله ﷺ: ["وبه" refers to #2008 on page_id 1827: حدثنا علي، أنا فضيل بن مرزوق، عن عدي بن ثابت]
+- **Verbatim Arabic Matn:** يا أيها الناس، إن الله عز وجل طيب لا يقبل إلا طيبا، وإن الله عز وجل أمر المؤمنين بما أمر به المرسلين، وقال: ﴿يَـٰٓأَيُّهَا ٱلرُّسُلُ كُلُوا۟ مِنَ ٱلطَّيِّبَـٰتِ وَٱعْمَلُوا۟ صَـٰلِحًا﴾ وقال: ﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُلُوا۟ مِن طَيِّبَـٰتِ مَا رَزَقْنَـٰكُمْ﴾ ثم ذكر الرجل يطيل السفر يمد يديه إلى السماء، يا رب يا رب أشعث أغبر، مطعمه حرام، ومشربه حرام، وملبسه حرام، وغذي بالحرام، فأنى يستجاب لذلك
+- **Transmission Terms (`صيغ الأداء`):** قال (book transmission) / حدثنا / أنا (أخبرنا) / عن / عن / عن / قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_ABU_HURAYRAH` > `NAR_ABU_HAZIM_ASHJAI` > `NAR_ADI_THABIT` > `NAR_FUDAYL_MARZUQ` > `NAR_ALI_JAD` > `NAR_ABDULLAH_MUHAMMAD_BAGHAWI` > `COL_IBN_JAD`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_JAD` <- `NAR_ABDULLAH_MUHAMMAD_BAGHAWI` (`قال (book transmission)`): Musnad Ibn al-Ja'd from Abu al-Qasim al-Baghawi, opening chain of the book, page_id 2.
+  - `NAR_ABDULLAH_MUHAMMAD_BAGHAWI` <- `NAR_ALI_JAD` (`حدثنا`): Abu al-Qasim al-Baghawi from 'Ali ibn al-Ja'd, on the pages above.
+  - `NAR_ALI_JAD` <- `NAR_FUDAYL_MARZUQ` (`أنا (أخبرنا)`): 'Ali ibn al-Ja'd from Fudayl ibn Marzuq, on the pages above. Confirmed by al-Mizzi (3722, page_id 12194).
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the pages above. Confirmed by al-Mizzi (3722, page_ids 12194 and 10098).
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the pages above. Confirmed by al-Mizzi (3722, page_ids 10098 and 5580).
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the pages above. Confirmed by al-Mizzi (3722, page_id 5580, "وأبي هريرة (ع) وقاعده خمس سنين").
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the pages above.
+- **Notes:**
+  - The speaker of "حدثنا علي" is Abu al-Qasim al-Baghawi. The opening chain of the book (page_id 2) reads: "أخبرنا أبو القاسم عبد الله بن محمد بن عبد العزيز البغوي قال: أخبرنا علي بن الجعد بن عبيد الجوهري".
+  - Do not confuse this text with #2008, another Hadith with the same upper chain to 'Adi but from al-Bara' ibn 'Azib, about al-Hasan.
+  - Wording: "أشعث أغبر" comes after "يا رب يا رب".
+
+## R9: Musnad al-Harith ibn Abi Usamah #1223 (2/401)
+- **Collection:** Musnad al-Harith ibn Abi Usamah (مسند الحارث بن أبي أسامة)
+- **Turath Book ID:** `30158`
+- **Page ID:** `905`
+- **Turath URL:** https://app.turath.io/book/30158?page=905
+- **Verbatim Arabic Chain:** حدثنا الحارث، ثنا أبو النضر، ثنا الفضيل بن مرزوق، عن عدي بن ثابت، عن أبي حازم، عن أبي هريرة، قال: قال رسول الله ﷺ:
+- **Verbatim Arabic Matn:** أيها الناس! إن الله طيب لا يقبل إلا طيبا، وإن الله أمر المؤمنين بما أمر به المرسلين، فقال: ﴿يَـٰٓأَيُّهَا ٱلرُّسُلُ كُلُوا۟ مِنَ ٱلطَّيِّبَـٰتِ وَٱعْمَلُوا۟ صَـٰلِحًا ۖ إِنِّى بِمَا تَعْمَلُونَ عَلِيمٌ﴾ وقال: ﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُلُوا۟ مِن طَيِّبَـٰتِ مَا رَزَقْنَـٰكُمْ﴾، ثم ذكر الرجل يطيل السفر أشعث أغبر ثم يمد يده إلى السماء، فيقول: يا رب يا رب، ومطعمه حرام، ومشربه حرام، وملبسه حرام، وغذي بالحرام، فأنى يستجاب له
+- **Transmission Terms (`صيغ الأداء`):** ثنا (حدثنا) / ثنا (حدثنا) / عن / عن / عن / قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_ABU_HURAYRAH` > `NAR_ABU_HAZIM_ASHJAI` > `NAR_ADI_THABIT` > `NAR_FUDAYL_MARZUQ` > `NAR_HASHIM_QASIM` > `COL_HARITH`
+- **Edge-by-Edge Proof:**
+  - `COL_HARITH` <- `NAR_HASHIM_QASIM` (`ثنا (حدثنا)`): al-Harith ibn Abi Usamah from Abu al-Nadr Hashim ibn al-Qasim, on the page above.
+  - `NAR_HASHIM_QASIM` <- `NAR_FUDAYL_MARZUQ` (`ثنا (حدثنا)`): Abu al-Nadr Hashim ibn al-Qasim from Fudayl ibn Marzuq, on the page above.
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above. Confirmed by al-Mizzi (3722, page_ids 12194 and 10098).
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above. Confirmed by al-Mizzi (3722, page_ids 10098 and 5580).
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above. Confirmed by al-Mizzi (3722, page_id 5580, "وأبي هريرة (ع) وقاعده خمس سنين").
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - "حدثنا الحارث" is said by the transmitter of the book; al-Harith himself is the collector.
+  - Same teacher as Ahmad (R2), and the text agrees almost word for word, including "ثم يمد يده". Differences: "فيقول" and "يستجاب له".
+  - Editor's note: "أخرجه أبو نعيم في المستخرج برقم ٢٢٧٢، والبيهقي في شعب الإيمان برقم ٥٧٣٨ من طريق المصنف بهذا الإسناد". These two later books depend on this route; their pages were not opened here.
+
+## R10: Musnad al-Bazzar #9742 (17/144)
+- **Collection:** Musnad al-Bazzar (البحر الزخار)
+- **Turath Book ID:** `12981`
+- **Page ID:** `9252`
+- **Turath URL:** https://app.turath.io/book/12981?page=9252
+- **Verbatim Arabic Chain:** حدثنا عمرو بن علي، حدثنا أبو أحمد، حدثنا فضيل يعني ابن مرزوق، عن عدي بن ثابت، عن أبي حازم، عن أبي هريرة رضي الله عنه، أن النبي ﷺ قال:
+- **Verbatim Arabic Matn:** إن الله طيب لا يقبل إلا طيبا وإن الله تبارك وتعالى أمر المؤمنين بما أمر به المرسلين فقال ﴿يَـٰٓأَيُّهَا ٱلرُّسُلُ كُلُوا۟ مِنَ ٱلطَّيِّبَـٰتِ وَٱعْمَلُوا۟ صَـٰلِحًا﴾ وقال ﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَنفِقُوا۟ مِن طَيِّبَـٰتِ مَا كَسَبْتُمْ﴾.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن / أن النبي ﷺ قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_ABU_HURAYRAH` > `NAR_ABU_HAZIM_ASHJAI` > `NAR_ADI_THABIT` > `NAR_FUDAYL_MARZUQ` > `NAR_ABU_AHMAD_ZUBAYRI` > `NAR_AMR_ALI_FALLAS` > `COL_BAZZAR`
+- **Edge-by-Edge Proof:**
+  - `COL_BAZZAR` <- `NAR_AMR_ALI_FALLAS` (`حدثنا`): al-Bazzar from 'Amr ibn 'Ali al-Fallas, on the page above.
+  - `NAR_AMR_ALI_FALLAS` <- `NAR_ABU_AHMAD_ZUBAYRI` (`حدثنا`): 'Amr ibn 'Ali al-Fallas from Abu Ahmad al-Zubayri, on the page above.
+  - `NAR_ABU_AHMAD_ZUBAYRI` <- `NAR_FUDAYL_MARZUQ` (`حدثنا`): Abu Ahmad al-Zubayri from Fudayl ibn Marzuq, on the page above. Confirmed by al-Mizzi (3722, page_ids 12195 and 13571).
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above. Confirmed by al-Mizzi (3722, page_ids 12194 and 10098).
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above. Confirmed by al-Mizzi (3722, page_ids 10098 and 5580).
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above. Confirmed by al-Mizzi (3722, page_id 5580, "وأبي هريرة (ع) وقاعده خمس سنين").
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`أن النبي ﷺ قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Al-Bazzar: "وهذا الحديث لا نعلم رواه عن عدي إلا فضيل بن مرزوق".
+  - The second verse is 2:267 (spending from lawful earnings), where R1 to R4 and R6 to R9 have 2:172 (eating what is lawful). The first clause of 2:267 fits the subject of charity, but it is alone among R1 to R10. The traveller section is absent.
+  - **Identity of "أبو أحمد": resolved as Abu Ahmad al-Zubayri, Muhammad ibn 'Abdullah ibn al-Zubayr ibn 'Umar ibn Dirham al-Kufi.** The page has only the kunyah. Evidence: (1) al-Mizzi lists "وأبو أحمد الزبيري" among the students of Fudayl ibn Marzuq (*Tahdhib al-Kamal* 23/307, 3722, page_id 12195), and he is the only Abu Ahmad there; (2) al-Mizzi lists "وفضيل بن مرزوق" among the teachers in al-Zubayri's own entry (25/476 to 477, 3722, page_ids 13570 and 13571); (3) al-Bazzar elsewhere gives the full name with the same student: "حدثنا عمرو بن علي، وأحمد بن سنان القطان، قالا: نا أبو أحمد الزبيري" (#1981, 5/351, 12981, page_id 2386). Teacher, student, period and city agree.
+  - **Identity of "عمرو بن علي":** al-Fallas, Abu Hafs 'Amr ibn 'Ali ibn Bahr ibn Kaniz al-Bahili al-Basri (*Tahdhib al-Kamal* 22/162, 3722, page_id 11416).
+
+## R11: Ibn Abi al-Dunya, al-Wara' #115 (1/83), through 'Ali ibn al-Ja'd
+- **Collection:** al-Wara' (الورع لابن أبي الدنيا)
+- **Turath Book ID:** `13078`
+- **Page ID:** `121`
+- **Turath URL:** https://app.turath.io/book/13078?page=121
+- **Verbatim Arabic Chain:** حدثنا سعدويه وعلي بن الجعد، عن الفضيل بن مرزوق، عن عدي بن ثابت، عن أبي حازم، عن أبي هريرة قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** إن الله طيب لا يقبل إلا طيبا وإن الله أمر المؤمنين بما أمر به المرسلين، فقال: ﴿يا أيها الرسل كلوا من الطيبات واعملوا صالحا﴾ [المؤمنون: ٥١] وقال: ﴿يا أيها الذين آمنوا كلوا من طيبات ما رزقناكم﴾ [البقرة: ١٧٢]، ثم ذكر العبد يطيل السفر أشعث أغبر رافعا يديه يا رب يا رب. مطعمه حرام، ومشربه حرام، وملبسه حرام، وغذي بالحرام، فأنى يستجاب لهذا
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_ABI_DUNYA_WARA` <- `NAR_ALI_JAD` (`حدثنا`): Ibn Abi al-Dunya, al-Wara' from 'Ali ibn al-Ja'd, on the page above.
+  - `NAR_ALI_JAD` <- `NAR_FUDAYL_MARZUQ` (`عن`): 'Ali ibn al-Ja'd from Fudayl ibn Marzuq, on the page above.
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above.
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above.
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال رسول الله`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Joint entry: one text for both teachers. The page does not say whose wording it is.
+  - It says 'the servant' (العبد) where Muslim and most routes say 'the man' (الرجل).
+  - Islah al-Mal 5 (13187, page_id 6: https://app.turath.io/book/13187?page=6) gives the same two teachers, naming the second سعيد بن سليمان, but its chain ends 'عن أبي هريرة: إن الله طيب' with no 'قال رسول الله ﷺ'. The wording is the same Hadith, so this is a missing phrase on that page and not a separate route.
+
+## R12: Ibn Abi al-Dunya, al-Wara' #115 (1/83), through Sa'dawayh
+- **Collection:** al-Wara' (الورع لابن أبي الدنيا)
+- **Turath Book ID:** `13078`
+- **Page ID:** `121`
+- **Turath URL:** https://app.turath.io/book/13078?page=121
+- **Verbatim Arabic Chain:** حدثنا سعدويه وعلي بن الجعد، عن الفضيل بن مرزوق، عن عدي بن ثابت، عن أبي حازم، عن أبي هريرة قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** إن الله طيب لا يقبل إلا طيبا وإن الله أمر المؤمنين بما أمر به المرسلين، فقال: ﴿يا أيها الرسل كلوا من الطيبات واعملوا صالحا﴾ [المؤمنون: ٥١] وقال: ﴿يا أيها الذين آمنوا كلوا من طيبات ما رزقناكم﴾ [البقرة: ١٧٢]، ثم ذكر العبد يطيل السفر أشعث أغبر رافعا يديه يا رب يا رب. مطعمه حرام، ومشربه حرام، وملبسه حرام، وغذي بالحرام، فأنى يستجاب لهذا
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_ABI_DUNYA_WARA` <- `NAR_SAID_SULAYMAN` (`حدثنا`): Ibn Abi al-Dunya, al-Wara' from Sa'id ibn Sulayman al-Dabbi (Sa'dawayh), on the page above.
+  - `NAR_SAID_SULAYMAN` <- `NAR_FUDAYL_MARZUQ` (`عن`): Sa'id ibn Sulayman al-Dabbi (Sa'dawayh) from Fudayl ibn Marzuq, on the page above.
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above.
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above.
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال رسول الله`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same entry as R11.
+  - سعدويه is Sa'id ibn Sulayman: Ibn Abi al-Dunya names him so in Islah al-Mal 5 (13187, page_id 6), and the editor's note at Abu 'Awanah 3461 (18144, page_id 4370) says 'الضبي، أبو عثمان الواسطي، نزيل بغداد، البزاز، لقبه سعدويه'.
+
+## R13: Mustakhraj Abi 'Awanah #3460 (8/437 to 438)
+- **Collection:** Mustakhraj Abi 'Awanah (مستخرج أبي عوانة), Islamic University edition
+- **Turath Book ID:** `18144`
+- **Page ID:** `4369`
+- **Turath URL:** https://app.turath.io/book/18144?page=4369
+- **Verbatim Arabic Chain:** حدثنا الدقيقي محمد بن عبد الملك الواسطي، حدثنا يزيد بن هارون، حدثنا فضيل بن مرزوق، عن عدي بن ثابت، عن أبي حازم، عن أبي هريرة، قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** يا أيها الناس إن الله طيب لا يقبل إلا طيبا، وإن الله أمر المؤمنين بما أمر به المرسلين، فقال: ﴿يا أيها الرسل كلوا من الطيبات واعملوا صالحا﴾ الآية، وقال: ﴿يا أيها الرسل كلوا من الطيبات واعملوا صالحا إني بما تعملون عليم﴾، ثم ذكر، أو قال: ثم ذكروا الرجل يطيل السفر أشعث أغبر يمد يديه إلى السماء يا رب، يا رب، مطعمه حرام! وملبسه حرام! ومشربه حرام! وغذي في حرام، فأنى يستجاب لذلك
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_AWANAH` <- `NAR_MUH_ABD_MALIK_DAQIQI` (`حدثنا`): Abu 'Awanah, al-Mustakhraj from Muhammad ibn 'Abd al-Malik al-Daqiqi, on the page above.
+  - `NAR_MUH_ABD_MALIK_DAQIQI` <- `NAR_YAZID_HARUN` (`حدثنا`): Muhammad ibn 'Abd al-Malik al-Daqiqi from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_FUDAYL_MARZUQ` (`حدثنا`): Yazid ibn Harun from Fudayl ibn Marzuq, on the page above.
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above.
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above.
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال رسول الله`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The page prints 23:51 twice. The editor's footnote labels the second quotation 2:172, but the printed words are 23:51 again. The next entry (R14 and R15) says its narrators differ in having 'من طيبات ما رزقناكم', which suggests that the repetition stood in the author's text of this route. Record as a wording difference; do not correct it.
+  - Doubt in the wording is stated on the page: 'ثم ذكر، أو قال: ثم ذكروا'. The page does not say who doubted.
+
+## R14: Mustakhraj Abi 'Awanah #3461 (8/438), through Yahya ibn Abi Bukayr
+- **Collection:** Mustakhraj Abi 'Awanah (مستخرج أبي عوانة), Islamic University edition
+- **Turath Book ID:** `18144`
+- **Page ID:** `4370`
+- **Turath URL:** https://app.turath.io/book/18144?page=4370
+- **Verbatim Arabic Chain:** حدثنا الصاغاني، حدثنا يحيى بن أبي بكير، وسعيد ابن سليمان، قالا: حدثنا فضيل بن مرزوق بإسناده مثله
+- **Verbatim Arabic Matn:** مثله، إلا أنه قال: من طيبات ما رزقناكم، ثم ذكر الرجل يطيل السفر أشعث أغبر، وقال أيضا- فأنى يستجاب له ذلك (abridged on the page; full text at R13)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا, then the chain of no. 3460 (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_AWANAH` <- `NAR_SAGHANI` (`حدثنا`): Abu 'Awanah, al-Mustakhraj from Muhammad ibn Ishaq al-Saghani, on the page above.
+  - `NAR_SAGHANI` <- `NAR_YAHYA_ABI_BUKAYR` (`حدثنا`): Muhammad ibn Ishaq al-Saghani from Yahya ibn Abi Bukayr, on the page above.
+  - `NAR_YAHYA_ABI_BUKAYR` <- `NAR_FUDAYL_MARZUQ` (`حدثنا`): Yahya ibn Abi Bukayr from Fudayl ibn Marzuq, on the page above.
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, carried by 'بإسناده مثله' on the page above, which refers back to the chain of no. 3460 (page_id 4369).
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, carried by 'بإسناده مثله' on the page above, which refers back to the chain of no. 3460 (page_id 4369).
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, carried by 'بإسناده مثله' on the page above, which refers back to the chain of no. 3460 (page_id 4369).
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال رسول الله`): Abu Hurayrah from Prophet Muhammad ﷺ, carried by 'بإسناده مثله' on the page above, which refers back to the chain of no. 3460 (page_id 4369).
+- **Notes:**
+  - The words above فضيل are not repeated in this entry. For the ICMA text, use only the words printed here.
+  - الصاغاني is named محمد بن إسحاق الصاغاني in the editor's note on the same page.
+  - The editor's note says of the father: 'يحيي بن أبي بكير، واسمه نَسْر'. He is not the Egyptian يحيى بن بكير.
+
+## R15: Mustakhraj Abi 'Awanah #3461 (8/438), through Sa'id ibn Sulayman
+- **Collection:** Mustakhraj Abi 'Awanah (مستخرج أبي عوانة), Islamic University edition
+- **Turath Book ID:** `18144`
+- **Page ID:** `4370`
+- **Turath URL:** https://app.turath.io/book/18144?page=4370
+- **Verbatim Arabic Chain:** حدثنا الصاغاني، حدثنا يحيى بن أبي بكير، وسعيد ابن سليمان، قالا: حدثنا فضيل بن مرزوق بإسناده مثله
+- **Verbatim Arabic Matn:** مثله، إلا أنه قال: من طيبات ما رزقناكم، ثم ذكر الرجل يطيل السفر أشعث أغبر، وقال أيضا- فأنى يستجاب له ذلك (abridged on the page; full text at R13)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا, then the chain of no. 3460 (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_AWANAH` <- `NAR_SAGHANI` (`حدثنا`): Abu 'Awanah, al-Mustakhraj from Muhammad ibn Ishaq al-Saghani, on the page above.
+  - `NAR_SAGHANI` <- `NAR_SAID_SULAYMAN` (`حدثنا`): Muhammad ibn Ishaq al-Saghani from Sa'id ibn Sulayman al-Dabbi (Sa'dawayh), on the page above.
+  - `NAR_SAID_SULAYMAN` <- `NAR_FUDAYL_MARZUQ` (`حدثنا`): Sa'id ibn Sulayman al-Dabbi (Sa'dawayh) from Fudayl ibn Marzuq, on the page above.
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, carried by 'بإسناده مثله' on the page above, which refers back to the chain of no. 3460 (page_id 4369).
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, carried by 'بإسناده مثله' on the page above, which refers back to the chain of no. 3460 (page_id 4369).
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, carried by 'بإسناده مثله' on the page above, which refers back to the chain of no. 3460 (page_id 4369).
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال رسول الله`): Abu Hurayrah from Prophet Muhammad ﷺ, carried by 'بإسناده مثله' on the page above, which refers back to the chain of no. 3460 (page_id 4369).
+- **Notes:**
+  - The words above فضيل are not repeated in this entry. For the ICMA text, use only the words printed here.
+  - الصاغاني is named محمد بن إسحاق الصاغاني in the editor's note on the same page.
+  - The editor's note identifies him as 'الضبي، أبو عثمان الواسطي ... لقبه سعدويه', the same man as in R12.
+
+## R16: Ibn 'Adi, al-Kamil (1/429), through Ibrahim al-Zayyat
+- **Collection:** al-Kamil fi Du'afa' al-Rijal (الكامل في ضعفاء الرجال), entry 100
+- **Turath Book ID:** `12579`
+- **Page ID:** `351`
+- **Turath URL:** https://app.turath.io/book/12579?page=351
+- **Verbatim Arabic Chain:** حدثنا زنجويه بن محمد النيسابوري، حدثنا محمد بن يزيد السلمي، حدثنا إبراهيم بن سليمان، حدثنا سفيان الثوري، عن فضيل بن مرزوق، عن عدي بن ثابت، عن أبي حازم، عن أبي هريرة، قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** إن الله طيب لا يقبل إلا طيبا، فذكر الحديث بطوله (abridged by Ibn 'Adi)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_KAMIL_IBN_ADI` <- `NAR_ZANJAWAYH_MUHAMMAD` (`حدثنا`): Ibn 'Adi, al-Kamil from Zanjawayh ibn Muhammad al-Naysaburi, on the page above.
+  - `NAR_ZANJAWAYH_MUHAMMAD` <- `NAR_MUHAMMAD_YAZID_SULAMI` (`حدثنا`): Zanjawayh ibn Muhammad al-Naysaburi from Muhammad ibn Yazid al-Sulami, on the page above.
+  - `NAR_MUHAMMAD_YAZID_SULAMI` <- `NAR_IBRAHIM_SULAYMAN_ZAYYAT` (`حدثنا`): Muhammad ibn Yazid al-Sulami from Ibrahim ibn Sulayman al-Zayyat, on the page above.
+  - `NAR_IBRAHIM_SULAYMAN_ZAYYAT` <- `NAR_SUFYAN_THAWRI` (`حدثنا`): Ibrahim ibn Sulayman al-Zayyat from Sufyan al-Thawri, on the page above.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_FUDAYL_MARZUQ` (`عن`): Sufyan al-Thawri from Fudayl ibn Marzuq, on the page above.
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above.
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above.
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال رسول الله`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Ibn 'Adi on the same page: 'ليس بالقوي', and 'وإبراهيم بن سليمان ثالث القوم عن الثوري، وليس بالمعروف وما أخلق أن يكون هو الذي سرق منهما'. The two he means are 'Abd al-Razzaq and Ibrahim ibn Khalid. This is a suspicion, not a proven charge. On page_id 352 he adds: 'وسائر أحاديث إبراهيم بن سليمان غير منكرة'.
+  - Other critics are milder. Lisan al-Mizan 1/292 (36357, page_id 288): al-Hakim 'شيخ محله الصدق'; al-Khalili 'صدوق ... ويتفرد عن الثوري بأحاديث'; Ibn Sa'd 'كان مرجئا'. Ibn Hajar thinks he and a Kufan of the same name in Ibn Hibban are one man ('أظنهما واحدا').
+  - Zanjawayh: Tarikh al-Islam (12397, page_id 11612), under the year 318: 'زنجويه بن محمد بن الحسن الزاهد. أبو محمد النيسابوري اللباد'.
+  - Muhammad ibn Yazid al-Sulami: identified as محمد بن يزيد بن عبد الله السلمي النيسابوري الفقيه محمش, who died in Safar 259 (Tarikh al-Islam, 12397, page_id 9857), by name, city and period. That entry does not name al-Zayyat among his teachers or Zanjawayh among his students, so the link rests on this page [Needs Primary Verification].
+
+## R17: Ibn 'Adi, al-Kamil (1/429), through Ibrahim ibn Khalid
+- **Collection:** al-Kamil fi Du'afa' al-Rijal (الكامل في ضعفاء الرجال), entry 100
+- **Turath Book ID:** `12579`
+- **Page ID:** `351`
+- **Turath URL:** https://app.turath.io/book/12579?page=351
+- **Verbatim Arabic Chain:** وروى هذا الحديث عن الثوري عبد الرزاق وإبراهيم بن خالد الصنعاني. [...] ثم وجدته من حديث إبراهيم بن خالد الصنعاني عن الثوري. حدثنا الحسين بن موسى بن خلف الرسعيني، حدثنا إسحاق بن زريق الرسعيني عنه
+- **Verbatim Arabic Matn:** Not given. Ibn 'Adi cites it as "هذا الحديث", meaning the text of R16: إن الله طيب لا يقبل إلا طيبا
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن (عنه) / عن, then the chain of R16 (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_KAMIL_IBN_ADI` <- `NAR_HUSAYN_MUSA_RASANI` (`حدثنا`): Ibn 'Adi, al-Kamil from al-Husayn ibn Musa ibn Khalaf al-Ras'ani, on the page above.
+  - `NAR_HUSAYN_MUSA_RASANI` <- `NAR_ISHAQ_ZURAYQ_RASANI` (`حدثنا`): al-Husayn ibn Musa ibn Khalaf al-Ras'ani from Ishaq ibn Zurayq al-Ras'ani, on the page above.
+  - `NAR_ISHAQ_ZURAYQ_RASANI` <- `NAR_IBRAHIM_KHALID` (`عن`): Ishaq ibn Zurayq al-Ras'ani from Ibrahim ibn Khalid al-San'ani, on the page above.
+  - `NAR_IBRAHIM_KHALID` <- `NAR_SUFYAN_THAWRI` (`عن`): Ibrahim ibn Khalid al-San'ani from Sufyan al-Thawri, on the page above.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_FUDAYL_MARZUQ` (`عن`): Sufyan al-Thawri from Fudayl ibn Marzuq, carried by 'هذا الحديث' on the page above, which refers back to R16.
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, carried by 'هذا الحديث' on the page above, which refers back to R16.
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, carried by 'هذا الحديث' on the page above, which refers back to R16.
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, carried by 'هذا الحديث' on the page above, which refers back to R16.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال رسول الله`): Abu Hurayrah from Prophet Muhammad ﷺ, carried by 'هذا الحديث' on the page above, which refers back to R16.
+- **Notes:**
+  - **Who is meant by 'عنه': decided.** The page has two short chains ending in this word.
+  - The second one (this route) means Ibrahim ibn Khalid. It follows directly on 'ثم وجدته من حديث إبراهيم بن خالد الصنعاني عن الثوري'. Al-Daraqutni confirms the link: 'إسحاق بن زريق الرسعني، يروي عن إبراهيم بن خالد الصنعاني، عن الثوري الجامع الكبير' (al-Mu'talif wa al-Mukhtalif 2/1020; 12581, page_id 852). Tawdih al-Mushtabih 4/180 (5812, page_id 1843) says the same.
+  - The first one, 'حدثنا علي بن سعيد بن بشير، حدثنا إسحاق بن أبي إسرائيل عنه، ولم أكن أعلم أنه يروي هذا الحديث إلا من طريق عبد الرزاق عن الثوري', means 'Abd al-Razzaq, although Ibrahim ibn Khalid is the name printed nearest before it. Proof: al-Khila'i has the full chain 'حدثنا إسحاق بن أبي إسرائيل، قال: أخبرنا عبد الرزاق، عن سفيان الثوري، عن فضيل بن مرزوق' (al-Khila'iyyat part 16, no. 47; 30515, page_id 48). The editors of Abu 'Awanah reach the same reading (18144, page_id 4371, note 4). It is therefore a second witness to R6, not a route of Ibrahim ibn Khalid, and has no route ID here.
+  - Spelling: this edition prints 'الرسعيني'. The usual form is الرسعني, from Ra's al-'Ayn. The father's name is زريق here and in al-Daraqutni, and رزيق in some other prints (al-Sam'ani as quoted in 29742, page_id 224, and the Abu 'Awanah editors).
+  - Ishaq died in 259 and 'كان راويا لإبراهيم بن خالد', from al-Sam'ani as quoted in Rijal al-Hakim (29742, page_id 224); al-Sam'ani and Ibn Hibban were not opened directly [Needs Primary Verification].
+  - Al-Husayn ibn Musa: al-Wahidi also has him from Ishaq ibn Zurayq (21821, page_id 1784), so the link is supported. The Abu 'Awanah editors found no praise or criticism of him (18144, page_id 4371, note 4). Leave him ungraded [Needs Primary Verification].
+
+## R18: Ibn Bishran, al-Fawa'id #620 (1/202)
+- **Collection:** al-Juz' al-Awwal wa al-Thani min Fawa'id Ibn Bishran (الجزء الأول والثاني من فوائد ابن بشران)
+- **Turath Book ID:** `9383`
+- **Page ID:** `13`
+- **Turath URL:** https://app.turath.io/book/9383?page=13
+- **Verbatim Arabic Chain:** أخبرنا علي بن محمد المصري، حدثنا سليمان بن شعيب، حدثنا أسد بن موسى، حدثنا الفضيل بن مرزوق، عن عدي بن ثابت، عن أبي حازم، عن أبي هريرة، قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** يأيها الناس إن الله طيب لا يقبل إلا طيبا، وإن الله أمر المؤمنين مما أمر به المرسلين، فقال: يأيها الرسل كلوا من الطيبات، ثم ذكر الرجل يطيل السفر أشعث أغبر يمد يده إلى السماء: يا رب، ومطعمه حرام ومشربه حرام وملبسه حرام وغذي بالحرام فأنى يستجاب له
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_BISHRAN_FAWAID` <- `NAR_ALI_MUHAMMAD_MISRI` (`أخبرنا`): Ibn Bishran, al-Fawa'id from 'Ali ibn Muhammad al-Misri, on the page above.
+  - `NAR_ALI_MUHAMMAD_MISRI` <- `NAR_SULAYMAN_SHUAYB_KAYSANI` (`حدثنا`): 'Ali ibn Muhammad al-Misri from Sulayman ibn Shu'ayb al-Kaysani, on the page above.
+  - `NAR_SULAYMAN_SHUAYB_KAYSANI` <- `NAR_ASAD_MUSA` (`حدثنا`): Sulayman ibn Shu'ayb al-Kaysani from Asad ibn Musa, on the page above.
+  - `NAR_ASAD_MUSA` <- `NAR_FUDAYL_MARZUQ` (`حدثنا`): Asad ibn Musa from Fudayl ibn Marzuq, on the page above.
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`عن`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above.
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above.
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال رسول الله`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Wording: only 23:51 is quoted; 2:172 is absent. 'مما أمر به' where the others have 'بما', 'يده' in the singular, and 'يا رب' once.
+  - 'Ali ibn Muhammad al-Misri: Tarikh Baghdad 12/75 (23764, page_id 5107): 'أبو الحسن الواعظ المعروف بالمصري: وهو بغدادي أقام بمصر مدة طويلة', and it lists سليمان بن شعيب الكيساني among his teachers. Ibn Bishran calls him 'أبو الحسن علي بن محمد المصري' at no. 586 (9383, page_id 5).
+  - Sulayman ibn Shu'ayb: Tarikh al-Islam (35100, page_id 6489) names أسد بن موسى as his teacher and علي بن محمد الواعظ as his student.
+
+## R19: al-Bayhaqi, al-Sunan al-Kubra #6394 (3/482), through Abu Nu'aym
+- **Collection:** al-Sunan al-Kubra (السنن الكبرى), al-'Ilmiyyah edition
+- **Turath Book ID:** `7861`
+- **Page ID:** `7356`
+- **Turath URL:** https://app.turath.io/book/7861?page=7356
+- **Verbatim Arabic Chain:** أخبرنا أبو عبد الله الحافظ، ثنا أبو عبد الله محمد بن يعقوب، ثنا محمد بن عبد الوهاب العبدي، وعلي بن الحسن الهلالي قالا: ثنا أبو نعيم، ثنا فضيل بن مرزوق، [...] حدثني عدي بن ثابت، عن أبي حازم، عن أبي هريرة قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** إن الله طيب لا يقبل إلا الطيب، وإن الله أمر المؤمنين بما أمر به المرسلين " قال: ﴿يا أيها الرسل كلوا من الطيبات واعملوا صالحا إني بما تعملون عليم﴾ [المؤمنون: ٥١]، وقال ﴿يا أيها الذين آمنوا كلوا من طيبات ما رزقناكم﴾ [البقرة: ١٧٢]، ثم ذكر الرجل يطيل السفر أشعث أغبر، يمد يديه إلى السماء يا رب يا رب، ومطعمه حرام، ومشربه حرام، وملبسه حرام، وقد غذي بالحرام، فأنى يستجاب له
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / ثنا / ثنا / حدثني / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_HAKIM` (`أخبرنا`): al-Bayhaqi, al-Sunan al-Kubra from Abu 'Abd Allah al-Hakim al-Naysaburi, on the page above.
+  - `NAR_HAKIM` <- `NAR_IBN_AKHRAM` (`حدثنا`): Abu 'Abd Allah al-Hakim al-Naysaburi from Abu 'Abd Allah Muhammad ibn Ya'qub ibn al-Akhram, on the page above.
+  - `NAR_IBN_AKHRAM` <- `NAR_MUH_ABD_WAHHAB_FARRA` (`حدثنا`): Abu 'Abd Allah Muhammad ibn Ya'qub ibn al-Akhram from Muhammad ibn 'Abd al-Wahhab al-'Abdi al-Farra', on the page above.
+  - `NAR_MUH_ABD_WAHHAB_FARRA` <- `NAR_ABU_NUAYM` (`حدثنا`): Muhammad ibn 'Abd al-Wahhab al-'Abdi al-Farra' from Abu Nu'aym al-Fadl ibn Dukayn, on the page above.
+  - `NAR_IBN_AKHRAM` <- `NAR_ALI_HASAN_HILALI` (`حدثنا`): Abu 'Abd Allah Muhammad ibn Ya'qub ibn al-Akhram from 'Ali ibn al-Hasan al-Hilali, parallel link, on the page above.
+  - `NAR_ALI_HASAN_HILALI` <- `NAR_ABU_NUAYM` (`حدثنا`): 'Ali ibn al-Hasan al-Hilali from Abu Nu'aym al-Fadl ibn Dukayn, parallel link, on the page above.
+  - `NAR_ABU_NUAYM` <- `NAR_FUDAYL_MARZUQ` (`حدثنا`): Abu Nu'aym al-Fadl ibn Dukayn from Fudayl ibn Marzuq, on the page above.
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`حدثني`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above.
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above.
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال رسول الله`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Main chain through Muhammad ibn 'Abd al-Wahhab; 'Ali ibn al-Hasan al-Hilali is a second teacher of the same man in the same route.
+  - The page joins this chain to R20 at فضيل بن مرزوق and gives the rest once. 'حدثني' from Fudayl to 'Adi stands after the R20 chain, so it is certain for R20 and shared by position for R19.
+  - 'أبو عبد الله الحافظ' is al-Hakim, al-Bayhaqi's teacher.
+  - Muhammad ibn Ya'qub is Ibn al-Akhram (d. 344), not Abu al-'Abbas al-Asamm, who has the same name: the kunyah here is أبو عبد الله, and the Siyar (22669, page_id 6807 and 6808) names 'علي بن الحسن الهلالي الدرابجردي' and 'محمد بن عبد الوهاب الفراء' as his teachers and al-Hakim as his student.
+  - Wording: 'إلا الطيب' with the article.
+
+## R20: al-Bayhaqi, al-Sunan al-Kubra #6394 (3/482), through Abu Usamah
+- **Collection:** al-Sunan al-Kubra (السنن الكبرى), al-'Ilmiyyah edition
+- **Turath Book ID:** `7861`
+- **Page ID:** `7356`
+- **Turath URL:** https://app.turath.io/book/7861?page=7356
+- **Verbatim Arabic Chain:** وأخبرنا أبو عبد الله، أنبأ علي بن عيسى، ثنا عبد الله بن محمد بن عبد الرحمن، ثنا أبو كريب، ثنا أبو أسامة، ثنا فضيل بن مرزوق، حدثني عدي بن ثابت، عن أبي حازم، عن أبي هريرة قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** إن الله طيب لا يقبل إلا الطيب، وإن الله أمر المؤمنين بما أمر به المرسلين " قال: ﴿يا أيها الرسل كلوا من الطيبات واعملوا صالحا إني بما تعملون عليم﴾ [المؤمنون: ٥١]، وقال ﴿يا أيها الذين آمنوا كلوا من طيبات ما رزقناكم﴾ [البقرة: ١٧٢]، ثم ذكر الرجل يطيل السفر أشعث أغبر، يمد يديه إلى السماء يا رب يا رب، ومطعمه حرام، ومشربه حرام، وملبسه حرام، وقد غذي بالحرام، فأنى يستجاب له
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أنبأ / ثنا / ثنا / ثنا / ثنا / حدثني / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_HAKIM` (`أخبرنا`): al-Bayhaqi, al-Sunan al-Kubra from Abu 'Abd Allah al-Hakim al-Naysaburi, on the page above.
+  - `NAR_HAKIM` <- `NAR_ALI_ISA_HIRI` (`أنبأ`): Abu 'Abd Allah al-Hakim al-Naysaburi from 'Ali ibn 'Isa al-Hiri, on the page above.
+  - `NAR_ALI_ISA_HIRI` <- `NAR_IBN_SHIRAWAYH` (`حدثنا`): 'Ali ibn 'Isa al-Hiri from 'Abd Allah ibn Muhammad ibn 'Abd al-Rahman ibn Shirawayh, on the page above.
+  - `NAR_IBN_SHIRAWAYH` <- `NAR_ABU_KURAYB` (`حدثنا`): 'Abd Allah ibn Muhammad ibn 'Abd al-Rahman ibn Shirawayh from Abu Kurayb, on the page above.
+  - `NAR_ABU_KURAYB` <- `NAR_ABU_USAMAH` (`حدثنا`): Abu Kurayb from Abu Usamah Hammad ibn Usamah, on the page above.
+  - `NAR_ABU_USAMAH` <- `NAR_FUDAYL_MARZUQ` (`حدثنا`): Abu Usamah Hammad ibn Usamah from Fudayl ibn Marzuq, on the page above.
+  - `NAR_FUDAYL_MARZUQ` <- `NAR_ADI_THABIT` (`حدثني`): Fudayl ibn Marzuq from 'Adi ibn Thabit, on the page above.
+  - `NAR_ADI_THABIT` <- `NAR_ABU_HAZIM_ASHJAI` (`عن`): 'Adi ibn Thabit from Abu Hazim Salman al-Ashja'i, on the page above.
+  - `NAR_ABU_HAZIM_ASHJAI` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Hazim Salman al-Ashja'i from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال رسول الله`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Al-Bayhaqi closes: 'رواه مسلم في الصحيح عن أبي كريب', so this route meets R1 at Abu Kurayb.
+  - The one text is given for both R19 and R20; the page does not say whose wording it is.
+  - 'أبو عبد الله الحافظ' is al-Hakim, al-Bayhaqi's teacher.
+  - 'Abd Allah ibn Muhammad ibn 'Abd al-Rahman is Ibn Shirawayh (d. 305): Rijal al-Hakim (29742, page_id 53 and 54) identifies him by this same pair, 'حدثنا علي بن عيسى بن إبراهيم ثنا عبد الله بن محمد بن عبد الرحمن'. He is not al-Darimi, who is 'Abd Allah ibn 'Abd al-Rahman.
+  - 'Ali ibn 'Isa: al-Rawd al-Basim (14463, page_id 726), 'علي بن عيسى بن إبراهيم بن عبدويه ... أبو الحسن، الوراق ... الحيري', with 'عبد الله بن محمد بن عبد الرحمن النيسابوري' among his teachers. His death year was not looked up [Needs Primary Verification].

@@ -1,0 +1,25 @@
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /pagefind/
+Disallow: /cdn-cgi/
+
+User-agent: OAI-SearchBot
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /pagefind/
+Disallow: /cdn-cgi/
+
+User-agent: PerplexityBot
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /pagefind/
+Disallow: /cdn-cgi/
+
+User-agent: Claude-SearchBot
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /pagefind/
+Disallow: /cdn-cgi/
+
+Sitemap: https://tracehadith.com/sitemap.xml

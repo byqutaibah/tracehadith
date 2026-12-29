@@ -1,0 +1,573 @@
+# Routes Evidence: `ma-nahaytukum-anhu-fajtanibuhu`
+
+Primary pages captured from Turath (app.turath.io). Independent re-verification is tracked in `04-verification-log.md`.
+
+## R1: Sahih al-Bukhari #6858 (al-Bugha 6/2658; standard #7288)
+- **Collection:** Sahih al-Bukhari (صحيح البخاري)
+- **Turath Book ID:** `735`
+- **Page ID:** `10938`
+- **Turath URL:** https://app.turath.io/book/735?page=10938
+- **Verbatim Arabic Chain:** حدثنا إسماعيل: حدثني مالك، عن أبي الزناد، عن الأعرج، عن أبي هريرة، عن النبي ﷺ قال
+- **Verbatim Arabic Matn:** دعوني ما تركتكم، إنما أهلك من كان قبلكم سؤالهم واختلافهم على أنبيائهم، فإذا نهيتكم عن شيء فاجتنبوه، وإذا أمرتكم بأمر فأتوا منه ما استطعتم.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثني / عن / عن / عن / عن (collector first)
+- **Wording Family:** (b), opening "دعوني ما تركتكم". Prohibition first ("فاجتنبوه"), then command ("فأتوا منه").
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_IBN_ABI_UWAYS` (`حدثنا`): al-Bukhari from Isma'il, on the page above. Ibn Hibban #1830 [19] names him in this same chain: "محمد بن إسماعيل البخاري، حدثنا إسماعيل بن أبي أويس، حدثني مالك" (book 537, page_id 2030).
+  - `NAR_IBN_ABI_UWAYS` <- `NAR_MALIK` (`حدثني`): Isma'il ibn Abi Uways from Malik, on the page above.
+  - `NAR_MALIK` <- `NAR_ABU_ZINAD` (`عن`): Malik from Abu al-Zinad, on the page above.
+  - `NAR_ABU_ZINAD` <- `NAR_ARAJ` (`عن`): Abu al-Zinad from al-A'raj, on the page above.
+  - `NAR_ARAJ` <- `COMP_ABU_HURAYRAH` (`عن`): al-A'raj from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`عن`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The Turath print has "سؤالهم واختلافهم" after "أهلك", while the vowelling and the editor's gloss "(بسؤالهم)" point to a reading with the preposition. The text is copied as printed.
+  - The standard number 7288 is confirmed by the editor's note on Ahmad #7501 (book 25794, page_id 6045).
+  - Supporting text, not a separate route: Ibn Hibban #1830 [19] (book 537, page_id 2030) heard it from 'Umar ibn Muhammad al-Hamdani, from al-Bukhari, by this chain. His text begins at "إنما أهلك من كان قبلكم" and lacks the opening "دعوني ما تركتكم".
+
+## R2: Sahih Muslim #1337 (131), through al-Mughirah al-Hizami ('Abd al-Baqi 4/1831)
+- **Collection:** Sahih Muslim (صحيح مسلم)
+- **Turath Book ID:** `1727`
+- **Page ID:** `6049`
+- **Turath URL:** https://app.turath.io/book/1727?page=6049
+- **Verbatim Arabic Chain:** وحدثنا قتيبة بن سعيد. حدثنا المغيرة (يعني الحزامي). ح وحدثنا ابن أبي عمر. حدثنا سفيان. كلاهما عن أبي الزناد، عن الأعرج، عن أبي هريرة.
+- **Verbatim Arabic Matn (short combined text):** كلهم قال: عن النبي ﷺ "ذروني ما تركتم". وفي حديث همام "ما تركتم. فإنما هلك من قبلكم" ثم ذكروا نحو حديث الزهري عن سعيد وأبي سلمة، عن أبي هريرة.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن (collector first)
+- **Wording Family:** (b), opening "ذروني ما تركتم". Muslim gives no full matn for this chain and refers the rest to the Hadith of al-Zuhri, so the order and verbs of the clauses are not stated for this route.
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_QUTAYBAH` (`حدثنا`): Muslim from Qutaybah ibn Sa'id, on the page above.
+  - `NAR_QUTAYBAH` <- `NAR_MUGHIRAH_HIZAMI` (`حدثنا`): Qutaybah from al-Mughirah, named there as al-Hizami, on the page above. The editor's note on Ahmad #7501 gives his lineage: "المغيرة بن عبد الرحمن الحزامي" (book 25794, page_id 6045).
+  - `NAR_MUGHIRAH_HIZAMI` <- `NAR_ABU_ZINAD` (`عن`): covered by "كلاهما عن أبي الزناد", on the page above.
+  - `NAR_ABU_ZINAD` <- `NAR_ARAJ` (`عن`): on the page above.
+  - `NAR_ARAJ` <- `COMP_ABU_HURAYRAH` (`عن`): on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`عن`): on the page above.
+
+## R3: Sahih Muslim #1337 (131), through Sufyan ibn 'Uyaynah ('Abd al-Baqi 4/1831)
+- **Collection:** Sahih Muslim (صحيح مسلم)
+- **Turath Book ID:** `1727`
+- **Page ID:** `6049`
+- **Turath URL:** https://app.turath.io/book/1727?page=6049
+- **Verbatim Arabic Chain:** وحدثنا ابن أبي عمر. حدثنا سفيان. كلاهما عن أبي الزناد، عن الأعرج، عن أبي هريرة.
+- **Verbatim Arabic Matn (short combined text):** كلهم قال: عن النبي ﷺ "ذروني ما تركتم". وفي حديث همام "ما تركتم. فإنما هلك من قبلكم" ثم ذكروا نحو حديث الزهري عن سعيد وأبي سلمة، عن أبي هريرة.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن (collector first)
+- **Wording Family:** (b), opening "ذروني ما تركتم". Muslim gives no full matn for this chain.
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_IBN_ABI_UMAR` (`حدثنا`): Muslim from Ibn Abi 'Umar, on the page above.
+  - `NAR_IBN_ABI_UMAR` <- `NAR_SUFYAN_UYAYNAH` (`حدثنا`): Ibn Abi 'Umar from Sufyan, on the page above. The editor's note on Ahmad #7501 identifies him for this Muslim chain: "من طريق سفيان بن عيينة" (book 25794, page_id 6045).
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_ABU_ZINAD` (`عن`): covered by "كلاهما عن أبي الزناد", on the page above. Al-Humaydi #1158 has direct hearing: "ثنا سفيان، قال: ثنا أبو الزناد" (book 8493, page_id 1260).
+  - `NAR_ABU_ZINAD` <- `NAR_ARAJ` (`عن`): on the page above.
+  - `NAR_ARAJ` <- `COMP_ABU_HURAYRAH` (`عن`): on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`عن`): on the page above.
+- **Notes:**
+  - Supporting text, not a separate route: al-Humaydi #1158 and #1159 (book 8493, page_id 1260, 2/272) joins Sufyan's two chains (Abu al-Zinad from al-A'raj, and Ibn 'Ajlan from his father) under one matn: "ذروني ما تركتكم، فإنما أهلك من كان قبلكم كثرة سؤالهم، واختلافهم على أنبيائهم، ما نهيتكم عنه فانتهوا، وما أمرتكم به فأتوا منه ما استطعتم". The joined text does not show which words belong to which teacher.
+  - Ibn Hibban #3133 [18] (book 537, page_id 3399) has the same pair through al-Fadl ibn al-Hubab and Ibrahim ibn Bashshar, from Sufyan.
+
+## R4: Musnad Ahmad #7501 (al-Risalah 12/468)
+- **Collection:** Musnad Ahmad (مسند أحمد)
+- **Turath Book ID:** `25794`
+- **Page ID:** `6045`
+- **Turath URL:** https://app.turath.io/book/25794?page=6045
+- **Verbatim Arabic Chain:** حدثنا يزيد، أخبرنا محمد، عن أبي الزناد، عن الأعرج، عن أبي هريرة، قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** ذروني ما تركتكم، فإنما هلك الذين من قبلكم بسؤالهم واختلافهم على أنبيائهم، فإذا نهيتكم عن الشيء فاجتنبوه، وإذا أمرتكم بالشيء، فأتوا منه ما استطعتم
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / عن / عن / عن / قال (collector first)
+- **Wording Family:** (b), opening "ذروني ما تركتكم". Prohibition first ("فاجتنبوه"), then command ("فأتوا منه").
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_YAZID_HARUN` (`حدثنا`): Ahmad from Yazid, on the page above. The editor's note on #7497, the same chain, names him: "من طريق يزيد بن هارون، بهذا الإسناد" (page_id 6041).
+  - `NAR_YAZID_HARUN` <- `NAR_IBN_ISHAQ` (`أخبرنا`): Yazid from Muhammad, on the page above. The editor's note on the same page identifies him: "محمد بن إسحاق قد توبع".
+  - `NAR_IBN_ISHAQ` <- `NAR_ABU_ZINAD` (`عن`): on the page above. Ibn Ishaq does not state hearing here.
+  - `NAR_ABU_ZINAD` <- `NAR_ARAJ` (`عن`): on the page above.
+  - `NAR_ARAJ` <- `COMP_ABU_HURAYRAH` (`عن`): on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): on the page above.
+- **Notes:**
+  - Editor's grade on the same page: "حديث صحيح، محمد بن إسحاق قد توبع". The note goes on to page_id 6046 and lists four others from Abu al-Zinad: Sufyan ibn 'Uyaynah, Malik, al-Mughirah al-Hizami and 'Abd al-Rahman ibn Ishaq al-Madani (R3, R1, R2 and R5).
+
+## R5: Musnad Abi Ya'la #6305 (Husayn Asad 11/195)
+- **Collection:** Musnad Abi Ya'la (مسند أبي يعلى)
+- **Turath Book ID:** `12520`
+- **Page ID:** `6332`
+- **Turath URL:** https://app.turath.io/book/12520?page=6332
+- **Verbatim Arabic Chain:** حدثنا وهب، أخبرنا خالد، عن عبد الرحمن، عن أبي الزناد، عن الأعرج، عن أبي هريرة، أن رسول الله ﷺ قال
+- **Verbatim Arabic Matn:** ذروني ما تركتكم، فإنما هلك من كان قبلكم بسؤالهم واختلافهم على أنبيائهم، فما نهيتكم عنه فاجتنبوه، وما أمرتكم به فأتوا منه ما استطعتم
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / عن / عن / عن / عن / أن (collector first)
+- **Wording Family:** (b), opening "ذروني ما تركتكم". Prohibition first ("فما نهيتكم عنه فاجتنبوه"), then command ("فأتوا منه").
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_YALA` <- `NAR_WAHB_BAQIYYAH` (`حدثنا`): Abu Ya'la from Wahb, on the page above. The Hadith just before it, #6304, has the same chain with his full name "وهب بن بقية" (page_id 6331).
+  - `NAR_WAHB_BAQIYYAH` <- `NAR_KHALID_TAHHAN` (`أخبرنا`): Wahb from Khalid, on the page above. Abu Ya'la #674 names this teacher of Wahb as "خالد بن عبد الله" (page_id 652).
+  - `NAR_KHALID_TAHHAN` <- `NAR_ABD_RAHMAN_ISHAQ_MADANI` (`عن`): Khalid from 'Abd al-Rahman, on the page above. The editor's note on Ahmad #7501 names him for this very Hadith: "عبد الرحمن بن إسحاق المدني" (book 25794, page_id 6046). Abu Ya'la #6590 has Wahb, Khalid, then "عبد الرحمن بن إسحاق المديني" (page_id 6613).
+  - `NAR_ABD_RAHMAN_ISHAQ_MADANI` <- `NAR_ABU_ZINAD` (`عن`): on the page above.
+  - `NAR_ABU_ZINAD` <- `NAR_ARAJ` (`عن`): on the page above.
+  - `NAR_ARAJ` <- `COMP_ABU_HURAYRAH` (`عن`): on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`أن`): on the page above.
+- **Notes:**
+  - Editor's grade on the same page: "إسناده حسن".
+
+## R6: Sahih Muslim #1337 (131), through Hammam ibn Munabbih ('Abd al-Baqi 4/1831)
+- **Collection:** Sahih Muslim (صحيح مسلم)
+- **Turath Book ID:** `1727`
+- **Page ID:** `6049`
+- **Turath URL:** https://app.turath.io/book/1727?page=6049
+- **Verbatim Arabic Chain:** وحدثنا محمد بن رافع. حدثنا عبد الرزاق. أخبرنا معمر عن همام بن منبه، عن أبي هريرة.
+- **Verbatim Arabic Matn (short combined text):** كلهم قال: عن النبي ﷺ "ذروني ما تركتم". وفي حديث همام "ما تركتم. فإنما هلك من قبلكم" ثم ذكروا نحو حديث الزهري عن سعيد وأبي سلمة، عن أبي هريرة.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / أخبرنا / عن / عن / عن (collector first)
+- **Wording Family:** (b). Muslim singles out Hammam's wording, vowelled in the passive on the page: "مَا تُرِكْتُمْ". He gives no full matn for this chain.
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_MUH_RAFI` (`حدثنا`): Muslim from Muhammad ibn Rafi', on the page above.
+  - `NAR_MUH_RAFI` <- `NAR_ABD_RAZZAQ` (`حدثنا`): on the page above.
+  - `NAR_ABD_RAZZAQ` <- `NAR_MAMAR_RASHID` (`أخبرنا`): on the page above.
+  - `NAR_MAMAR_RASHID` <- `NAR_HAMMAM_MUNABBIH` (`عن`): on the page above.
+  - `NAR_HAMMAM_MUNABBIH` <- `COMP_ABU_HURAYRAH` (`عن`): on the page above. The head of the collection in Ahmad #8115 has "هذا ما حدثنا به أبو هريرة" (book 25794, page_id 6567).
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`عن`): on the page above.
+- **Notes (full texts of Hammam's version, not separate routes):**
+  - Ahmad #8144 (book 25794, page_id 6582, 13/490), from 'Abd al-Razzaq by the chain at #8115: "ذروني ما تركتكم، فإنما هلك الذين من قبلكم بسؤالهم واختلافهم على أنبيائهم، فإذا نهيتكم عن شيء، فاجتنبوه، وإذا أمرتكم بأمر، فأتمروا ما استطعتم". Here the opening is "تركتكم" and the command verb is "فأتمروا".
+  - Ibn Hibban #844 [2105] (book 537, page_id 995), through Ishaq ibn Ibrahim, and #2227 [21] (page_id 2431), through Ibn Abi al-Sari, both from 'Abd al-Razzaq, have "فأتوا منه ما استطعتم". "فأتمروا" is therefore not shared by all students of 'Abd al-Razzaq.
+  - Musannaf 'Abd al-Razzaq #21446 (book 84, page_id 5181, 10/263) gives the chain with "مثله" only. The text just before it is the mursal report of Tawus (#21445), with "اتركوني ما تركتكم" and "فاعملوا منه ما استطعتم".
+
+## R7: Musnad Ahmad #7367 (al-Risalah 12/325)
+- **Collection:** Musnad Ahmad (مسند أحمد)
+- **Turath Book ID:** `25794`
+- **Page ID:** `5902`
+- **Turath URL:** https://app.turath.io/book/25794?page=5902
+- **Verbatim Arabic Chain:** حدثنا سفيان، حدثنا ابن عجلان، عن أبيه، عن أبي هريرة، قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** ذروني ما تركتكم، فإنما هلك من كان قبلكم بكثرة سؤالهم واختلافهم على أنبيائهم، ما نهيتكم عنه فانتهوا، وما أمرتكم فأتوا منه ما استطعتم
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / قال (collector first)
+- **Wording Family:** (b), opening "ذروني ما تركتكم". Prohibition first with "فانتهوا" (not "فاجتنبوه"), then command ("فأتوا منه").
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_SUFYAN_UYAYNAH` (`حدثنا`): Ahmad from Sufyan, on the page above. The editor's note there names him: "من طريق سفيان بن عيينة، بهذا الإسناد".
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_IBN_AJLAN` (`حدثنا`): on the page above.
+  - `NAR_IBN_AJLAN` <- `NAR_AJLAN` (`عن`): Ibn 'Ajlan from his father, on the page above. Direct hearing is stated in R8.
+  - `NAR_AJLAN` <- `COMP_ABU_HURAYRAH` (`عن`): on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): on the page above.
+- **Notes:**
+  - Editor's grade on the same page: "حديث صحيح، وهذا إسناد جيد".
+  - Al-Humaydi #1159 (book 8493, page_id 1260) adds Ibn 'Ajlan's words: "فحدثت به أبان بن صالح، فكان يعجب بهذه الكلمة: «فأتوا منه ما استطعتم»". Ibn Hibban #3133 [18] (book 537, page_id 3399) has them as "فقال لي: ما أجود هذه الكلمة". Aban ibn Salih is a listener here, not a link in the chain.
+
+## R8: Musnad Ahmad #9523 (al-Risalah 15/320)
+- **Collection:** Musnad Ahmad (مسند أحمد)
+- **Turath Book ID:** `25794`
+- **Page ID:** `7508`
+- **Turath URL:** https://app.turath.io/book/25794?page=7508
+- **Verbatim Arabic Chain:** حدثنا يحيى، عن ابن عجلان، قال: سمعت أبي، يحدث، عن أبي هريرة، قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** ذروني ما تركتكم، فإنما هلك من كان قبلكم بكثرة سؤالهم أنبياءهم، واختلافهم عليهم، وإذا نهيتكم عن شيء فانتهوا، وإذا أمرتكم بأمر فأتوا منه ما استطعتم
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / عن / سمعت / عن / قال (collector first)
+- **Wording Family:** (b), opening "ذروني ما تركتكم". Prohibition first with "فانتهوا", then command ("فأتوا منه").
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_YAHYA_QATTAN` (`حدثنا`): Ahmad from Yahya, on the page above. Two Hadiths earlier, #9521 has "يحيى بن سعيد", and the editor's note says "يحيى بن سعيد: هو القطان" (page_id 7507).
+  - `NAR_YAHYA_QATTAN` <- `NAR_IBN_AJLAN` (`عن`): on the page above.
+  - `NAR_IBN_AJLAN` <- `NAR_AJLAN` (`سمعت`): "سمعت أبي، يحدث", direct hearing, on the page above.
+  - `NAR_AJLAN` <- `COMP_ABU_HURAYRAH` (`عن`): on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): on the page above.
+- **Notes:**
+  - Editor's grade on the same page: "حديث صحيح، وهذا إسناد جيد".
+  - Supporting text, not a separate route: Ahmad #10705 (book 25794, page_id 8151, 16/412), from al-Dahhak ibn Makhlad, from Muhammad ibn 'Ajlan, from his father. It stops at "واختلافهم على أنبيائهم" and has neither the prohibition nor the command clause.
+
+## R9: Sahih Ibn Hibban #845 [Ihsan 2106] (al-Taqasim 2/7)
+- **Collection:** Sahih Ibn Hibban (صحيح ابن حبان: التقاسيم والأنواع)
+- **Turath Book ID:** `537`
+- **Page ID:** `996`
+- **Turath URL:** https://app.turath.io/book/537?page=996
+- **Verbatim Arabic Chain:** أخبرنا عمر بن محمد الهمداني، قال: حدثنا عبد الملك بن شعيب بن الليث بن سعد، قال: حدثني أبي، عن جدي، عن محمد بن عجلان، عن أبيه، عن أبي هريرة، عن رسول الله ﷺ قال
+- **Verbatim Arabic Matn:** ذروني ما تركتكم، فإنما هلك من كان قبلكم بسؤالهم واختلافهم على أنبيائهم، فما أمرتم فأتوا منه ما استطعتم، وما نهيت عنه فانتهوا
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثني / عن / عن / عن / عن / عن (collector first)
+- **Wording Family:** (b), opening "ذروني ما تركتكم". Command first ("فما أمرتم فأتوا منه"), then prohibition with "فانتهوا": the reverse of the order in R7 and R8 from the same Ibn 'Ajlan.
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_HIBBAN` <- `NAR_UMAR_BUJAYRI` (`أخبرنا`): Ibn Hibban from 'Umar ibn Muhammad al-Hamdani, on the page above. Ibn Hibban #56 gives his fuller name: "عمر بن محمد بن بجير الهمداني" (page_id 159).
+  - `NAR_UMAR_BUJAYRI` <- `NAR_ABD_MALIK_SHUAYB` (`حدثنا`): on the page above.
+  - `NAR_ABD_MALIK_SHUAYB` <- `NAR_SHUAYB_LAYTH` (`حدثني`): "حدثني أبي", that is Shu'ayb ibn al-Layth, on the page above.
+  - `NAR_SHUAYB_LAYTH` <- `NAR_LAYTH` (`عن`): "عن جدي", the grandfather of 'Abd al-Malik, al-Layth ibn Sa'd, on the page above.
+  - `NAR_LAYTH` <- `NAR_IBN_AJLAN` (`عن`): on the page above.
+  - `NAR_IBN_AJLAN` <- `NAR_AJLAN` (`عن`): on the page above.
+  - `NAR_AJLAN` <- `COMP_ABU_HURAYRAH` (`عن`): on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`عن`): on the page above.
+- **Notes:**
+  - The print has "فأتوا" vowelled as "فَأَتَوْا", which looks like a printing slip for the imperative.
+  - The same page adds a second chain of Ibn 'Ajlan: "قال ابن عجلان: حدثني زيد بن أسلم، عن أبي صالح السمان، عن أبي هريرة، عن رسول الله ﷺ، وزاد فيه: وما أخبرتكم أنه من عند الله فهو الذي لا شك فيه". It is not part of R9.
+  - Ibn Hibban's comment on this page cites al-Hashr 59:7 and al-Nisa 4:65. They are his citations, not part of the matn, and are not quoted here.
+
+## R10: Sahih Muslim #1337 (130) ('Abd al-Baqi 4/1830)
+- **Collection:** Sahih Muslim (صحيح مسلم)
+- **Turath Book ID:** `1727`
+- **Page ID:** `6047`
+- **Turath URL:** https://app.turath.io/book/1727?page=6047
+- **Verbatim Arabic Chain:** حدثني حرملة بن يحيى التجيبي. أخبرنا ابن وهب. أخبرني يونس عن ابن شهاب. أخبرني أبو سلمة بن عبد الرحمن وسعيد بن المسيب. قالا: كان أبو هريرة يحدث؛ أنه سمع رسول الله ﷺ يقول
+- **Verbatim Arabic Matn:** ما نهيتكم عنه فاجتنبوه. وما أمرتكم به فافعلوا منه ما استطعتم. فإنما أهلك الذين من قبلكم كثرة مسائلهم، واختلافهم على أنبيائهم.
+- **Transmission Terms (`صيغ الأداء`):** حدثني / أخبرنا / أخبرني / عن / أخبرني / كان يحدث / سمع (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_HARMALAH` (`حدثني`): Sahih Muslim from Harmalah ibn Yahya al-Tujibi, on the page above.
+  - `NAR_HARMALAH` <- `NAR_IBN_WAHB` (`أخبرنا`): Harmalah ibn Yahya al-Tujibi from 'Abd Allah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_YUNUS_YAZID` (`أخبرني`): 'Abd Allah ibn Wahb from Yunus ibn Yazid al-Ayli, on the page above.
+  - `NAR_YUNUS_YAZID` <- `NAR_ZUHRI` (`عن`): Yunus ibn Yazid al-Ayli from Ibn Shihab al-Zuhri, on the page above.
+  - `NAR_ZUHRI` <- `NAR_ABU_SALAMAH_ABD_RAHMAN` (`أخبرني`): Ibn Shihab al-Zuhri from Abu Salamah ibn 'Abd al-Rahman, on the page above.
+  - `NAR_ZUHRI` <- `NAR_SAID_MUSAYYIB` (`أخبرني`): Ibn Shihab al-Zuhri from Sa'id ibn al-Musayyib, on the page above.
+  - `NAR_ABU_SALAMAH_ABD_RAHMAN` <- `COMP_ABU_HURAYRAH` (`كان يحدث`): Abu Salamah ibn 'Abd al-Rahman from Abu Hurayrah, on the page above.
+  - `NAR_SAID_MUSAYYIB` <- `COMP_ABU_HURAYRAH` (`كان يحدث`): Sa'id ibn al-Musayyib from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`سمع`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Wording family (a): opens with "ما نهيتكم". Prohibition first ("فاجتنبوه"), then the command ("فافعلوا منه ما استطعتم"), then the reason. No Hajj occasion.
+  - This is the wording al-Nawawi chose, but his text has "فأتوا منه" where Muslim's printed text has "فافعلوا منه". Ibn Rajab's editor records the same difference. Ibn Rajab: "هذا الحديث بهذا اللفظ خرجه مسلم وحده من رواية الزهري عن سعيد بن المسيب وأبي سلمة، كلاهما عن أبي هريرة" (https://app.turath.io/book/10443?page=243).
+  - "فأتوا منه" within the Zuhri route is found in al-Bazzar (R12).
+
+## R11: Sahih Muslim #1337 (130, second chain) ('Abd al-Baqi 4/1830)
+- **Collection:** Sahih Muslim (صحيح مسلم)
+- **Turath Book ID:** `1727`
+- **Page ID:** `6048`
+- **Turath URL:** https://app.turath.io/book/1727?page=6048
+- **Verbatim Arabic Chain:** وحدثني محمد بن أحمد بن أبي خلف. حدثنا أبو سلمة، وهو منصور بن سلمة الخزاعي. أخبرنا ليث عن يزيد بن الهاد، عن ابن شهاب، بهذا الإسناد، مثله سواء.
+- **Verbatim Arabic Matn:** مثله سواء. (Muslim does not repeat the text: he says it is exactly the same as R10.)
+- **Transmission Terms (`صيغ الأداء`):** حدثني / حدثنا / أخبرنا / عن / عن / then "بهذا الإسناد" (terms of R10: أخبرني / كان يحدث / سمع) (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_IBN_ABI_KHALAF` (`حدثني`): Sahih Muslim from Muhammad ibn Ahmad ibn Abi Khalaf, on the page above.
+  - `NAR_IBN_ABI_KHALAF` <- `NAR_MANSUR_SALAMAH` (`حدثنا`): Muhammad ibn Ahmad ibn Abi Khalaf from Abu Salamah Mansur ibn Salamah al-Khuza'i, on the page above.
+  - `NAR_MANSUR_SALAMAH` <- `NAR_LAYTH` (`أخبرنا`): Abu Salamah Mansur ibn Salamah al-Khuza'i from al-Layth ibn Sa'd, on the page above.
+  - `NAR_LAYTH` <- `NAR_YAZID_HAD` (`عن`): al-Layth ibn Sa'd from Yazid ibn 'Abd Allah ibn al-Had, on the page above.
+  - `NAR_YAZID_HAD` <- `NAR_ZUHRI` (`عن`): Yazid ibn 'Abd Allah ibn al-Had from Ibn Shihab al-Zuhri, on the page above.
+  - `NAR_ZUHRI` <- `NAR_ABU_SALAMAH_ABD_RAHMAN` (`بهذا الإسناد`): Ibn Shihab al-Zuhri from Abu Salamah ibn 'Abd al-Rahman, by Muslim's words "بهذا الإسناد", which point back to R10 (https://app.turath.io/book/1727?page=6047).
+  - `NAR_ZUHRI` <- `NAR_SAID_MUSAYYIB` (`بهذا الإسناد`): Ibn Shihab al-Zuhri from Sa'id ibn al-Musayyib, by Muslim's words "بهذا الإسناد", which point back to R10 (https://app.turath.io/book/1727?page=6047).
+  - `NAR_ABU_SALAMAH_ABD_RAHMAN` <- `COMP_ABU_HURAYRAH` (`بهذا الإسناد`): Abu Salamah ibn 'Abd al-Rahman from Abu Hurayrah, by Muslim's words "بهذا الإسناد", which point back to R10 (https://app.turath.io/book/1727?page=6047).
+  - `NAR_SAID_MUSAYYIB` <- `COMP_ABU_HURAYRAH` (`بهذا الإسناد`): Sa'id ibn al-Musayyib from Abu Hurayrah, by Muslim's words "بهذا الإسناد", which point back to R10 (https://app.turath.io/book/1727?page=6047).
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`بهذا الإسناد`): Abu Hurayrah from Prophet Muhammad ﷺ, by Muslim's words "بهذا الإسناد", which point back to R10 (https://app.turath.io/book/1727?page=6047).
+- **Notes:**
+  - Wording family (a), by reference to R10.
+  - Muslim himself names the Abu Salamah near the start of this chain as Mansur ibn Salamah al-Khuza'i. He is not Abu Salamah ibn 'Abd al-Rahman, who stands later in the same chain.
+  - **Supporting text (not a separate route), al-Tabarani, al-Mu'jam al-Awsat #8773** (https://app.turath.io/book/28171?page=9157): وبه: حدثني الليث، عن يزيد بن عبد الله، عن ابن شهاب، عن سعيد بن المسيب، وأبي سلمة، عن أبي هريرة قال: سمعت رسول الله ﷺ يقول: «ما نهيتكم عنه فاجتنبوه، وما أمرتكم به فافعلوا منه ما استطعتم، فإنما أهلك الذين من قبلكم بكثرة مسائلهم، واختلافهم على أنبيائهم».
+  - The word "وبه" was traced back: #8766 to #8773 all open with it, and the last chain written in full is #8765 (https://app.turath.io/book/28171?page=9149): حدثنا مطلب، حدثني عبد الله بن صالح، حدثني الليث. Al-Mutallib is named in full as Mutallib ibn Shu'ayb in #8750 (https://app.turath.io/book/28171?page=9134). So al-Tabarani's chain is Mutallib ibn Shu'ayb, 'Abd Allah ibn Salih, al-Layth, Yazid ibn 'Abd Allah ibn al-Had, al-Zuhri. It gives the full text of the Ibn al-Had route, with "فافعلوا".
+
+## R12: Musnad al-Bazzar #7658 (al-Bahr al-Zakhkhar 14/138)
+- **Collection:** Musnad al-Bazzar, al-Bahr al-Zakhkhar edition (مسند البزار = البحر الزخار)
+- **Turath Book ID:** `12981`
+- **Page ID:** `7558`
+- **Turath URL:** https://app.turath.io/book/12981?page=7558
+- **Verbatim Arabic Chain:** حدثنا محمد بن مسكين، قال: حدثنا عبد الله بن صالح قال: حدثني الليث قال: حدثني يونس، عن ابن شهاب قال: حدثني سعيد، وأبو سلمة أن أبا هريرة كان يحدث أنه سمع رسول الله ﷺ يقول
+- **Verbatim Arabic Matn:** ما نهيتكم عنه فاجتنبوه وما أمرتكم به فأتوا منه ما استطعتم فإنما هلك من كان قبلكم بكثرة مسائلهم واختلافهم على أنبيائهم.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثني / حدثني / عن / حدثني / كان يحدث / سمع (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_BAZZAR` <- `NAR_MUH_MISKIN` (`حدثنا`): Musnad al-Bazzar from Muhammad ibn Miskin al-Yamami, on the page above.
+  - `NAR_MUH_MISKIN` <- `NAR_ABDULLAH_SALIH` (`حدثنا`): Muhammad ibn Miskin al-Yamami from 'Abd Allah ibn Salih, scribe of al-Layth, on the page above.
+  - `NAR_ABDULLAH_SALIH` <- `NAR_LAYTH` (`حدثني`): 'Abd Allah ibn Salih, scribe of al-Layth from al-Layth ibn Sa'd, on the page above.
+  - `NAR_LAYTH` <- `NAR_YUNUS_YAZID` (`حدثني`): al-Layth ibn Sa'd from Yunus ibn Yazid al-Ayli, on the page above.
+  - `NAR_YUNUS_YAZID` <- `NAR_ZUHRI` (`عن`): Yunus ibn Yazid al-Ayli from Ibn Shihab al-Zuhri, on the page above.
+  - `NAR_ZUHRI` <- `NAR_SAID_MUSAYYIB` (`حدثني`): Ibn Shihab al-Zuhri from Sa'id ibn al-Musayyib, on the page above.
+  - `NAR_ZUHRI` <- `NAR_ABU_SALAMAH_ABD_RAHMAN` (`حدثني`): Ibn Shihab al-Zuhri from Abu Salamah ibn 'Abd al-Rahman, on the page above.
+  - `NAR_SAID_MUSAYYIB` <- `COMP_ABU_HURAYRAH` (`أن أبا هريرة كان يحدث`): Sa'id ibn al-Musayyib from Abu Hurayrah, on the page above.
+  - `NAR_ABU_SALAMAH_ABD_RAHMAN` <- `COMP_ABU_HURAYRAH` (`أن أبا هريرة كان يحدث`): Abu Salamah ibn 'Abd al-Rahman from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`سمع`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Wording family (a): opens with "ما نهيتكم". Prohibition first ("فاجتنبوه"), then the command, here with "فأتوا منه", the verb in al-Nawawi's text. No Hajj occasion.
+  - Identity of Muhammad ibn Miskin: Muhammad ibn Miskin ibn Numaylah al-Yamami. Tahdhib al-Kamal lists "أبي صالح عبد الله بن صالح المصري" among his teachers and "أحمد بن عمرو بن عبد الخالق البزار" among his students (https://app.turath.io/book/3722?page=14149; the entry opens on page_id 14148).
+  - Al-Layth has this Hadith from al-Zuhri through two men: Yunus here, and Ibn al-Had in R11.
+  - The registry labels `COL_BAZZAR` "Kashf al-Astar", but this book is al-Bahr al-Zakhkhar.
+  - **Hidden defect, for file 03 (not a route):** 'Abd al-Razzaq, al-Musannaf #21444 (Ta'sil edition 10/262 to 263; https://app.turath.io/book/84?page=5180 and https://app.turath.io/book/84?page=5181): أخبرنا عبد الرزاق، عن معمر، عن الزهري، عن أبي هريرة قال: قال رسول الله ﷺ: "اتركوني ما تركتكم، فإنما هلك من كان قبلكم بكثرة مسائلهم، واختلافهم على أنبيائهم، فما نهيتكم عنه فاجتنبوه، وما أمرتكم به فاعملوا منه ما استطعتم". It drops the two Successors. The editors of Ahmad: "وهذا منقطع، فإن الزهري لم يدرك أبا هريرة" (https://app.turath.io/book/25794?page=5902; they number it 20372). It also opens with "اتركوني", not with the "ما نهيتكم" of R10 and R12.
+  - **Also for file 03:** al-Musannaf #21445 (https://app.turath.io/book/84?page=5181), Ma'mar from Ibn Tawus from his father from the Prophet ﷺ, with nearly the same wording. The editors of Ahmad: "وهذا مرسل" (https://app.turath.io/book/25794?page=5902).
+
+## R13: Sahih Muslim #1337 (131), chain through Abu Mu'awiyah ('Abd al-Baqi 4/1831)
+- **Collection:** Sahih Muslim (صحيح مسلم)
+- **Turath Book ID:** `1727`
+- **Page ID:** `6049`
+- **Turath URL:** https://app.turath.io/book/1727?page=6049
+- **Verbatim Arabic Chain:** حدثنا أبو بكر بن أبي شيبة وأبو كريب. قالا: حدثنا أبو معاوية. ح [...] كلاهما عن الأعمش، عن أبي صالح، عن أبي هريرة. [...] كلهم قال: عن النبي ﷺ
+- **Verbatim Arabic Matn:** "ذروني ما تركتم". وفي حديث همام "ما تركتم. فإنما هلك من قبلكم" ثم ذكروا نحو حديث الزهري عن سعيد وأبي سلمة، عن أبي هريرة.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_IBN_ABI_SHAYBAH` (`حدثنا`): Sahih Muslim from Abu Bakr ibn Abi Shaybah, on the page above.
+  - `COL_MUSLIM` <- `NAR_ABU_KURAYB` (`حدثنا`): Sahih Muslim from Abu Kurayb Muhammad ibn al-'Ala', on the page above.
+  - `NAR_IBN_ABI_SHAYBAH` <- `NAR_ABU_MUAWIYAH` (`حدثنا`): Abu Bakr ibn Abi Shaybah from Abu Mu'awiyah al-Darir, on the page above.
+  - `NAR_ABU_KURAYB` <- `NAR_ABU_MUAWIYAH` (`حدثنا`): Abu Kurayb Muhammad ibn al-'Ala' from Abu Mu'awiyah al-Darir, on the page above.
+  - `NAR_ABU_MUAWIYAH` <- `NAR_AMASH` (`عن`): Abu Mu'awiyah al-Darir from al-A'mash, on the page above.
+  - `NAR_AMASH` <- `NAR_ABU_SALIH` (`عن`): al-A'mash from Abu Salih Dhakwan al-Samman, on the page above.
+  - `NAR_ABU_SALIH` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Salih Dhakwan al-Samman from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`عن`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Wording family (b): "ذروني ما تركتم". The text printed for this whole group of chains is one shared text; Muslim then says "ثم ذكروا نحو حديث الزهري" and does not separate the wording of each chain. The order and verbs of the command and prohibition therefore cannot be read from this page.
+  - The mark [...] stands for the parallel chains printed between these words: the Ibn Numayr chain (R14), then the chains through al-A'raj, Muhammad ibn Ziyad and Hammam.
+  - For the wording of Abu Mu'awiyah's route in full, see R15.
+  - **Supporting text (not a separate route), al-Bazzar #9172** (https://app.turath.io/book/12981?page=8932): وبه قال: قال رسول الله ﷺ اتركوني ما تركتكم فإنما هلك من كان قبلكم بكثرة سؤالهم واختلافهم على. The text ends there in the edition. "وبه" points back to #9170 (https://app.turath.io/book/12981?page=8931): حدثنا يحيى بن داود حدثنا أبو معاوية عن الأعمش عن أبي صالح عن أبي هريرة.
+
+## R14: Sahih Muslim #1337 (131), chain through Ibn Numayr ('Abd al-Baqi 4/1831)
+- **Collection:** Sahih Muslim (صحيح مسلم)
+- **Turath Book ID:** `1727`
+- **Page ID:** `6049`
+- **Turath URL:** https://app.turath.io/book/1727?page=6049
+- **Verbatim Arabic Chain:** وحدثنا ابن نمير. حدثنا أبي. كلاهما عن الأعمش، عن أبي صالح، عن أبي هريرة. [...] كلهم قال: عن النبي ﷺ
+- **Verbatim Arabic Matn:** "ذروني ما تركتم". وفي حديث همام "ما تركتم. فإنما هلك من قبلكم" ثم ذكروا نحو حديث الزهري عن سعيد وأبي سلمة، عن أبي هريرة.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_MUH_NUMAYR` (`حدثنا`): Sahih Muslim from Muhammad ibn 'Abd Allah ibn Numayr, on the page above.
+  - `NAR_MUH_NUMAYR` <- `NAR_ABDULLAH_NUMAYR` (`حدثنا`): Muhammad ibn 'Abd Allah ibn Numayr from 'Abd Allah ibn Numayr, on the page above.
+  - `NAR_ABDULLAH_NUMAYR` <- `NAR_AMASH` (`عن`): 'Abd Allah ibn Numayr from al-A'mash, on the page above.
+  - `NAR_AMASH` <- `NAR_ABU_SALIH` (`عن`): al-A'mash from Abu Salih Dhakwan al-Samman, on the page above.
+  - `NAR_ABU_SALIH` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Salih Dhakwan al-Samman from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`عن`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Wording family (b): "ذروني ما تركتم". The text printed for this whole group of chains is one shared text; Muslim then says "ثم ذكروا نحو حديث الزهري" and does not separate the wording of each chain.
+  - "Ibn Numayr" who says "my father told us" is Muhammad ibn 'Abd Allah ibn Numayr; his father is 'Abd Allah.
+  - **Supporting text (not a separate route), Musnad Ahmad #10429** (https://app.turath.io/book/25794?page=8007), which gives the father's wording in full: حدثنا ابن نمير، حدثنا الأعمش، عن أبي صالح، عن أبي هريرة قال: قال رسول الله ﷺ: "ذروني ما تركتكم، فإنما هلك من كان قبلكم بسؤالهم، واختلافهم على أنبيائهم، فإذا أمرتكم بشيء، فخذوا منه ما استطعتم، وإذا نهيتكم عن شيء، فانتهوا". Here the command comes first ("فخذوا منه"), then the prohibition ("فانتهوا"). The editors identify this Ibn Numayr as 'Abd Allah and link the text to this chain of Muslim.
+
+## R15: Jami' al-Tirmidhi #2679 (Shakir 5/47)
+- **Collection:** Jami' al-Tirmidhi (جامع الترمذي)
+- **Turath Book ID:** `1435`
+- **Page ID:** `4585`
+- **Turath URL:** https://app.turath.io/book/1435?page=4585
+- **Verbatim Arabic Chain:** حدثنا هناد قال: حدثنا أبو معاوية، عن الأعمش، عن أبي صالح، عن أبي هريرة، قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** اتركوني ما تركتكم، فإذا حدثتكم، فخذوا عني، فإنما هلك من كان قبلكم بكثرة سؤالهم واختلافهم على أنبيائهم.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_TIRMIDHI` <- `NAR_HANNAD` (`حدثنا`): Jami' al-Tirmidhi from Hannad ibn al-Sari, on the page above.
+  - `NAR_HANNAD` <- `NAR_ABU_MUAWIYAH` (`حدثنا`): Hannad ibn al-Sari from Abu Mu'awiyah al-Darir, on the page above.
+  - `NAR_ABU_MUAWIYAH` <- `NAR_AMASH` (`عن`): Abu Mu'awiyah al-Darir from al-A'mash, on the page above.
+  - `NAR_AMASH` <- `NAR_ABU_SALIH` (`عن`): al-A'mash from Abu Salih Dhakwan al-Samman, on the page above.
+  - `NAR_ABU_SALIH` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Salih Dhakwan al-Samman from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Wording family (b): "اتركوني ما تركتكم". There is no separate command and prohibition clause. In their place stands "فإذا حدثتكم، فخذوا عني". No Hajj occasion.
+  - Al-Tirmidhi's grade on the same page: "هذا حديث حسن صحيح".
+
+## R16: Sunan Ibn Majah #1 (Hadi 1/49)
+- **Collection:** Sunan Ibn Majah (سنن ابن ماجه)
+- **Turath Book ID:** `1194`
+- **Page ID:** `44`
+- **Turath URL:** https://app.turath.io/book/1194?page=44
+- **Verbatim Arabic Chain:** حدثنا أبو بكر بن أبي شيبة [قال:] حدثنا شريك، عن الأعمش، عن أبي صالح، عن أبي هريرة قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** ما أمرتكم به فخذوه، وما نهيتكم عنه فانتهوا.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MAJAH` <- `NAR_IBN_ABI_SHAYBAH` (`حدثنا`): Sunan Ibn Majah from Abu Bakr ibn Abi Shaybah, on the page above.
+  - `NAR_IBN_ABI_SHAYBAH` <- `NAR_SHARIK_QADI` (`حدثنا`): Abu Bakr ibn Abi Shaybah from Sharik ibn 'Abd Allah the judge, on the page above.
+  - `NAR_SHARIK_QADI` <- `NAR_AMASH` (`عن`): Sharik ibn 'Abd Allah the judge from al-A'mash, on the page above.
+  - `NAR_AMASH` <- `NAR_ABU_SALIH` (`عن`): al-A'mash from Abu Salih Dhakwan al-Samman, on the page above.
+  - `NAR_ABU_SALIH` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Salih Dhakwan al-Samman from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Outside the three wording families: it has neither the "ما نهيتكم" opening nor the "ذروني" opening. It is a short text with the command first ("فخذوه"), then the prohibition ("فانتهوا"). It lacks "ما استطعتم" and the reason about earlier nations.
+  - Of the al-A'mash routes in this group, only Sharik's has this short form. Jarir (R17) and Ibn Numayr (Ahmad #10429, under R14) have the fuller text from the same teacher.
+  - The word in square brackets is an addition the editor took from one manuscript.
+
+## R17: Sunan Ibn Majah #2 (Hadi 1/49)
+- **Collection:** Sunan Ibn Majah (سنن ابن ماجه)
+- **Turath Book ID:** `1194`
+- **Page ID:** `44`
+- **Turath URL:** https://app.turath.io/book/1194?page=44
+- **Verbatim Arabic Chain:** حدثنا محمد بن الصباح [قال:] أخبرنا جرير، عن الأعمش، عن أبي صالح، عن أبي هريرة قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** ذروني ما تركتكم، فإنما هلك من كان قبلكم بسؤالهم واختلافهم على أنبيائهم، فإذا أمرتكم بشيء فخذوا منه ما استطعتم، وإذا نهيتكم عن شيء فانتهوا.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MAJAH` <- `NAR_MUHAMMAD_SABBAH_JARJARAI` (`حدثنا`): Sunan Ibn Majah from Muhammad ibn al-Sabbah al-Jarjara'i, on the page above.
+  - `NAR_MUHAMMAD_SABBAH_JARJARAI` <- `NAR_JARIR_ABD_HAMID` (`أخبرنا`): Muhammad ibn al-Sabbah al-Jarjara'i from Jarir ibn 'Abd al-Hamid al-Dabbi, on the page above.
+  - `NAR_JARIR_ABD_HAMID` <- `NAR_AMASH` (`عن`): Jarir ibn 'Abd al-Hamid al-Dabbi from al-A'mash, on the page above.
+  - `NAR_AMASH` <- `NAR_ABU_SALIH` (`عن`): al-A'mash from Abu Salih Dhakwan al-Samman, on the page above.
+  - `NAR_ABU_SALIH` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Salih Dhakwan al-Samman from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Wording family (b): "ذروني ما تركتكم". Command first ("فخذوا منه"), then the prohibition ("فانتهوا"). It matches Ibn Numayr's text in Ahmad #10429 (under R14). No Hajj occasion.
+  - Identity settled: Tahdhib al-Kamal, in the entry of Jarir ibn 'Abd al-Hamid, lists both men among his students: "ومحمد بن الصباح الجرجرائي (ق)، ومحمد بن الصباح الدولابي" (https://app.turath.io/book/3722?page=2057; the entry opens on page_id 2054). The sign for Ibn Majah (ق) stands only beside al-Jarjara'i. So this is `NAR_MUHAMMAD_SABBAH_JARJARAI`, not the existing `NAR_MUHAMMAD_SABBAH_DULABI`.
+  - The same entry lists "وسليمان الأعمش (ع)" among Jarir's teachers (page_id 2055).
+  - The editor notes that one manuscript has "بما" for "ما" before "استطعتم", and that some prints open with "حدثنا أبو عبد الله قال: ثنا محمد بن الصباح".
+
+## R18: Sahih Ibn Hibban #845, second chain (al-Taqasim wa al-Anwa' 2/7; Ihsan number 2106)
+- **Collection:** Sahih Ibn Hibban (صحيح ابن حبان)
+- **Turath Book ID:** `537`
+- **Page ID:** `996`
+- **Turath URL:** https://app.turath.io/book/537?page=996
+- **Verbatim Arabic Chain:** أخبرنا عمر بن محمد الهمداني، قال: حدثنا عبد الملك بن شعيب بن الليث بن سعد، قال: حدثني أبي، عن جدي، عن محمد بن عجلان [...] قال ابن عجلان: حدثني زيد بن أسلم، عن أبي صالح السمان، عن أبي هريرة، عن رسول الله ﷺ، وزاد فيه
+- **Verbatim Arabic Matn:** وما أخبرتكم أنه من عند الله فهو الذي لا شك فيه. (Only the added sentence is given for this chain. The main text on the page belongs to R9.)
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثني / عن / عن / حدثني / عن / عن / عن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_HIBBAN` <- `NAR_UMAR_BUJAYRI` (`أخبرنا`): Sahih Ibn Hibban from 'Umar ibn Muhammad ibn Bujayr al-Hamdani, on the page above.
+  - `NAR_UMAR_BUJAYRI` <- `NAR_ABD_MALIK_SHUAYB` (`حدثنا`): 'Umar ibn Muhammad ibn Bujayr al-Hamdani from 'Abd al-Malik ibn Shu'ayb ibn al-Layth, on the page above.
+  - `NAR_ABD_MALIK_SHUAYB` <- `NAR_SHUAYB_LAYTH` (`حدثني`): 'Abd al-Malik ibn Shu'ayb ibn al-Layth from Shu'ayb ibn al-Layth, on the page above.
+  - `NAR_SHUAYB_LAYTH` <- `NAR_LAYTH` (`عن`): Shu'ayb ibn al-Layth from al-Layth ibn Sa'd, on the page above.
+  - `NAR_LAYTH` <- `NAR_IBN_AJLAN` (`عن`): al-Layth ibn Sa'd from Muhammad ibn 'Ajlan, on the page above.
+  - `NAR_IBN_AJLAN` <- `NAR_ZAYD_ASLAM` (`حدثني`): Muhammad ibn 'Ajlan from Zayd ibn Aslam, as Ibn 'Ajlan's remark, on the page above.
+  - `NAR_ZAYD_ASLAM` <- `NAR_ABU_SALIH` (`عن`): Zayd ibn Aslam from Abu Salih Dhakwan al-Samman, on the page above.
+  - `NAR_ABU_SALIH` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Salih Dhakwan al-Samman from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`عن`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **This route depends on R9.** Ibn Hibban does not give it a new opening: "قال ابن عجلان" follows straight after the text of R9, so the chain from Ibn Hibban down to Ibn 'Ajlan is read from R9's chain. It is not independent evidence above Ibn 'Ajlan.
+  - Wording family (b) by reference: "وزاد فيه" means Zayd's version has R9's text ("ذروني ما تركتكم", with "فأتوا منه ما استطعتم" and "فانتهوا") plus the added sentence. The added sentence is in no other route of this group.
+  - It is also the only route in this group that reaches Abu Salih without al-A'mash.
+  - Identity of the teacher: "عمر بن محمد الهمداني" here is written "عمر بن محمد بن بجير الهمداني" elsewhere in the same book, for example #56 (https://app.turath.io/book/537?page=159) and #219 (https://app.turath.io/book/537?page=331).
+
+## R19: Sahih Muslim #1337 (412) ('Abd al-Baqi 2/975)
+- **Collection:** Sahih Muslim (صحيح مسلم), Book of Hajj, chapter on the duty of Hajj once in a lifetime
+- **Turath Book ID:** `1727`
+- **Page ID:** `3183`
+- **Turath URL:** https://app.turath.io/book/1727?page=3183
+- **Verbatim Arabic Chain:** وحدثني زهير بن حرب. حدثنا يزيد بن هارون. أخبرنا الربيع بن مسلم القرشي عن محمد بن زياد، عن أبي هريرة. قال: خطبنا رسول الله ﷺ فقال
+- **Verbatim Arabic Matn:** أيها الناس! قد فرض الله عليكم الحج فحجوا. فقال رجل: أكل عام؟ يا رسول الله! فسكت. حتى قالها ثلاثا. فقال رسول الله ﷺ: لو قلت: نعم. لوجبت. ولما استطعتم. ثم قال: ذروني ما تركتكم. فإنما هلك من كان قبلكم بكثرة سؤالهم واختلافهم على أنبيائهم. فإذا أمرتكم بشيء فأتوا منه ما استطعتم. وإذا نهيتكم عن شيء فدعوه.
+- **Transmission Terms (`صيغ الأداء`):** حدثني / حدثنا / أخبرنا / عن / عن / خطبنا (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_ZUHAYR_HARB` (`حدثني`): Sahih Muslim from Zuhayr ibn Harb, on the page above.
+  - `NAR_ZUHAYR_HARB` <- `NAR_YAZID_HARUN` (`حدثنا`): Zuhayr ibn Harb from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_RABI_MUSLIM` (`أخبرنا`): Yazid ibn Harun from al-Rabi' ibn Muslim al-Qurashi, on the page above.
+  - `NAR_RABI_MUSLIM` <- `NAR_MUH_ZIYAD_JUMAHI` (`عن`): al-Rabi' ibn Muslim al-Qurashi from Muhammad ibn Ziyad al-Jumahi, on the page above.
+  - `NAR_MUH_ZIYAD_JUMAHI` <- `COMP_ABU_HURAYRAH` (`عن`): Muhammad ibn Ziyad al-Jumahi from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`خطبنا / قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Wording family:** (c) Hajj occasion, then (b) "ذروني ما تركتكم". Command first ("فأتوا منه ما استطعتم"), prohibition second ("فدعوه").
+- **Support:** Musnad Ahmad #10607 (https://app.turath.io/book/25794?page=8094) has the same text directly from Yazid ibn Harun, with the remark "خطبنا وقال مرة: خطب". Its editors grade the chain sound on Muslim's condition.
+- **Other students of al-Rabi' ibn Muslim:** al-Nadr ibn Shumayl (Ibn Rahuyah #60, https://app.turath.io/book/13159?page=50; al-Daraqutni #2705, https://app.turath.io/book/9771?page=2620, which opens "دعوني ما تركتكم"); Abu 'Amir al-'Aqadi (al-Daraqutni #2706, same page); 'Ubayd Allah ibn Musa (Ibn Khuzaymah #2508, https://app.turath.io/book/121382?page=1196, text completed on page_id 1197); Bishr ibn al-Sari (Ibn Hibban #973 [3704], https://app.turath.io/book/537?page=1140). In Ibn Hibban, Yusuf ibn Sa'd is joined to Muhammad ibn Ziyad, and the prohibition comes first.
+- **Verse in the occasion reports:** Ibn Hibban #973 [3704] and Ibn Khuzaymah #2508 (page_id 1197) add that this verse came down about the question: ﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَسْـَٔلُوا۟ عَنْ أَشْيَآءَ إِن تُبْدَ لَكُمْ تَسُؤْكُمْ﴾ (al-Ma'idah 5:101, opening part; text checked in this session, `fetch_quran(5:101, ar-uthmani-hafs)`, quran.ai). Muslim and al-Nasa'i do not have this addition.
+- **Occasion only:** al-Daraqutni #2707 (https://app.turath.io/book/9771?page=2621), Abu 'Iyad from Abu Hurayrah through al-Hajari, has the Hajj question and the same verse, without the command and prohibition pair. Not a route of this text.
+
+## R20: Sunan al-Nasa'i #2619 (al-Risalah 5/161)
+- **Collection:** Sunan al-Nasa'i (سنن النسائي), Book of the Rites of Hajj, chapter on the duty of Hajj
+- **Turath Book ID:** `1339`
+- **Page ID:** `1918`
+- **Turath URL:** https://app.turath.io/book/1339?page=1918
+- **Verbatim Arabic Chain:** أخبرنا محمد بن عبد الله بن المبارك المخرمي قال: حدثنا أبو هشام - واسمه المغيرة بن سلمة - قال: حدثنا الربيع بن مسلم قال: حدثنا محمد بن زياد عن أبي هريرة قال: خطب رسول الله ﷺ، فقال
+- **Verbatim Arabic Matn:** إن الله عز وجل قد فرض عليكم الحج. فقال رجل: في كل عام؟ فسكت عنه حتى أعاده ثلاثا، فقال: لو قلت: نعم، لوجبت، ولو وجبت، ما قمتم بها، ذروني ما تركتكم، فإنما هلك من كان قبلكم بكثرة سؤالهم، واختلافهم على أنبيائهم، فإذا أمرتكم بالشيء، فخذوا به ما استطعتم، وإذا نهيتكم عن شيء فاجتنبوه.
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / حدثنا / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_MUH_ABDULLAH_MUKHARRAMI` (`أخبرنا`): Sunan al-Nasa'i from Muhammad ibn 'Abd Allah ibn al-Mubarak al-Mukharrimi, on the page above.
+  - `NAR_MUH_ABDULLAH_MUKHARRAMI` <- `NAR_ABU_HISHAM_MAKHZUMI` (`حدثنا`): Muhammad ibn 'Abd Allah ibn al-Mubarak al-Mukharrimi from Abu Hisham al-Mughirah ibn Salamah, on the page above.
+  - `NAR_ABU_HISHAM_MAKHZUMI` <- `NAR_RABI_MUSLIM` (`حدثنا`): Abu Hisham al-Mughirah ibn Salamah from al-Rabi' ibn Muslim al-Qurashi, on the page above.
+  - `NAR_RABI_MUSLIM` <- `NAR_MUH_ZIYAD_JUMAHI` (`حدثنا`): al-Rabi' ibn Muslim al-Qurashi from Muhammad ibn Ziyad al-Jumahi, on the page above.
+  - `NAR_MUH_ZIYAD_JUMAHI` <- `COMP_ABU_HURAYRAH` (`عن`): Muhammad ibn Ziyad al-Jumahi from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Wording family:** (c) Hajj occasion, then (b). Command first ("فخذوا به ما استطعتم"), prohibition second ("فاجتنبوه").
+- **Copy variants (editor's notes, same page):** "بشيء" for "بالشيء", and "منه" for "به".
+- **Explicit hearing:** al-Rabi' says "حدثنا محمد بن زياد" here, where R19 has "عن".
+- **Identity:** the page itself names Abu Hisham as al-Mughirah ibn Salamah, and the editor names Muhammad ibn Ziyad as "الجمحي مولاهم، أبو الحارث المدني". Editor's grade: "إسناده صحيح".
+
+## R21: Sahih Muslim #1337 (131) ('Abd al-Baqi 4/1831), the Shu'bah chain
+- **Collection:** Sahih Muslim (صحيح مسلم), Book of Virtues
+- **Turath Book ID:** `1727`
+- **Page ID:** `6049`
+- **Turath URL:** https://app.turath.io/book/1727?page=6049
+- **Verbatim Arabic Chain:** وحدثناه عبيد الله بن معاذ. حدثنا أبي. حدثنا شعبة عن محمد بن زياد. سمع أبا هريرة. ... كلهم قال: عن النبي ﷺ
+- **Verbatim Arabic Matn:** ذروني ما تركتم. ... ثم ذكروا نحو حديث الزهري عن سعيد وأبي سلمة، عن أبي هريرة.
+- **Transmission Terms (`صيغ الأداء`):** حدثناه / حدثنا أبي / حدثنا / عن / سمع / عن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_UBAYDULLAH_MUADH` (`حدثناه`): Sahih Muslim from 'Ubayd Allah ibn Mu'adh al-'Anbari, on the page above.
+  - `NAR_UBAYDULLAH_MUADH` <- `NAR_MUADH_MUADH` (`حدثنا أبي`): 'Ubayd Allah ibn Mu'adh al-'Anbari from Mu'adh ibn Mu'adh al-'Anbari, on the page above.
+  - `NAR_MUADH_MUADH` <- `NAR_SHUBAH` (`حدثنا`): Mu'adh ibn Mu'adh al-'Anbari from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_MUH_ZIYAD_JUMAHI` (`عن`): Shu'bah ibn al-Hajjaj from Muhammad ibn Ziyad al-Jumahi, on the page above.
+  - `NAR_MUH_ZIYAD_JUMAHI` <- `COMP_ABU_HURAYRAH` (`سمع`): Muhammad ibn Ziyad al-Jumahi from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`عن`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Wording family:** (b). Muslim gives only this short combined text for all the chains of #131 and refers the rest to the Zuhri text (page_id 6047). The full wording of this chain is **not** on the page, so none is supplied in the matn line.
+- **Full text of the Shu'bah route, from other students:** Musnad Ahmad #9887 (https://app.turath.io/book/25794?page=7735), Muhammad ibn Ja'far from Shu'bah: "ذروني ما تركتكم، فإنما هلك أهل الكتاب قبلكم - أو من كان قبلكم - بكثرة اختلافهم على أنبيائهم، وكثرة سؤالهم، فانظروا ما أمرتكم به فاتبعوه ما استطعتم، وما نهيتكم عنه فدعوه أو ذروه". It carries two expressed doubts about wording ("أو").
+- **Second full text:** Ibn Rahuyah #91 (https://app.turath.io/book/13159?page=69), al-Nadr ibn Shumayl from Shu'bah: "فما أمرتكم من شيء فأتوا منه ما استطعتم فإذا نهيتكم عن شيء فدعوه". Both have the command first.
+- **Explicit hearing:** "سمع أبا هريرة" confirms that Muhammad ibn Ziyad heard Abu Hurayrah; Ibn Rahuyah #91 also has "سمعت أبا هريرة".
+
+## R22: Musnad Ahmad #9780 (al-Risalah 15/484 to 485)
+- **Collection:** Musnad Ahmad (مسند أحمد), Musnad of Abu Hurayrah
+- **Turath Book ID:** `25794`
+- **Page ID:** `7672`
+- **Turath URL:** https://app.turath.io/book/25794?page=7672
+- **Verbatim Arabic Chain:** حدثنا وكيع، حدثنا حماد، عن محمد بن زياد، عن أبي هريرة، قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** ذروني ما تركتكم، فإنما هلك من كان قبلكم بسؤالهم، واختلافهم على أنبيائهم، فإذا أمرتكم بأمر فاتبعوه ما استطعتم، وإذا نهيتكم عن شيء فاجتنبوه.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_WAKI_JARRAH` (`حدثنا`): Musnad Ahmad from Waki' ibn al-Jarrah, on the page above.
+  - `NAR_WAKI_JARRAH` <- `NAR_HAMMAD_SALAMAH` (`حدثنا`): Waki' ibn al-Jarrah from Hammad ibn Salamah, on the page above.
+  - `NAR_HAMMAD_SALAMAH` <- `NAR_MUH_ZIYAD_JUMAHI` (`عن`): Hammad ibn Salamah from Muhammad ibn Ziyad al-Jumahi, on the page above.
+  - `NAR_MUH_ZIYAD_JUMAHI` <- `COMP_ABU_HURAYRAH` (`عن`): Muhammad ibn Ziyad al-Jumahi from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Page break:** the chain and most of the matn are on page_id 7672; the text from "أمرتكم بأمر" is on page_id 7673 (https://app.turath.io/book/25794?page=7673).
+- **Wording family:** (b). Command first ("فاتبعوه ما استطعتم"), prohibition second ("فاجتنبوه"). The printed edition (م) and late copies have "أمر" for "شيء" in the last clause.
+- **Identity of "حماد":** Hammad ibn Salamah. Ahmad #9779, just above on the same page, has the same opening in full: "حدثنا وكيع، حدثنا حماد بن سلمة، عن محمد يعني ابن زياد". He is not Hammad ibn Zayd.
+- **Support:** Musnad Ahmad #10028 (https://app.turath.io/book/25794?page=7815), 'Abd al-Rahman from Hammad, from Muhammad, who says "سمعت أبا هريرة", with "فأتوه ما استطعتم" and "فاجتنبوه". Editors' grade on both: sound on Muslim's condition.
+
+## R23: al-Mu'jam al-Awsat #2715 (3/135)
+- **Collection:** al-Mu'jam al-Awsat of al-Tabarani (المعجم الأوسط للطبراني)
+- **Turath Book ID:** `28171`
+- **Page ID:** `2804`
+- **Turath URL:** https://app.turath.io/book/28171?page=2804
+- **Verbatim Arabic Chain:** حدثنا إبراهيم قال: نا علي بن عثمان اللاحقي قال: نا حماد بن سلمة، عن أيوب، وهشام، عن محمد بن سيرين، عن أبي هريرة، عن النبي ﷺ وحماد، عن محمد بن زياد، عن أبي هريرة قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** ذروني ما تركتكم، فإنما أهلك من كان قبلكم اختلافهم على أنبيائهم، فإذا أمرتكم بشيء فأتوه، وإذا نهيتكم عن شيء فاجتنبوه ما استطعتم.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / نا / نا / عن / عن / عن / عن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_TABARANI_AWSAT` <- `NAR_IBRAHIM_TABARANI_SHAYKH` (`حدثنا`): al-Mu'jam al-Awsat from Ibrahim ibn Ahmad ibn 'Umar al-Waki'i, on the page above.
+  - `NAR_IBRAHIM_TABARANI_SHAYKH` <- `NAR_ALI_UTHMAN_LAHIQI` (`نا`): Ibrahim ibn Ahmad ibn 'Umar al-Waki'i from 'Ali ibn 'Uthman al-Lahiqi, on the page above.
+  - `NAR_ALI_UTHMAN_LAHIQI` <- `NAR_HAMMAD_SALAMAH` (`نا`): 'Ali ibn 'Uthman al-Lahiqi from Hammad ibn Salamah, on the page above.
+  - `NAR_HAMMAD_SALAMAH` <- `NAR_AYYUB_SAKHTIYANI` (`عن`): Hammad ibn Salamah from Ayyub al-Sakhtiyani, on the page above.
+  - `NAR_HAMMAD_SALAMAH` <- `NAR_HISHAM_HASSAN` (`عن`): Hammad ibn Salamah from Hisham ibn Hassan, on the page above.
+  - `NAR_AYYUB_SAKHTIYANI` <- `NAR_IBN_SIRIN` (`عن`): Ayyub al-Sakhtiyani from Muhammad ibn Sirin, on the page above.
+  - `NAR_HISHAM_HASSAN` <- `NAR_IBN_SIRIN` (`عن`): Hisham ibn Hassan from Muhammad ibn Sirin, on the page above.
+  - `NAR_IBN_SIRIN` <- `COMP_ABU_HURAYRAH` (`عن`): Muhammad ibn Sirin from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`عن`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Wording family:** (b), without "كثرة سؤالهم". Command first ("فأتوه"), prohibition second. **Inverted clause:** "ما استطعتم" sits on the prohibition, not the command.
+- **al-Haythami** on this text (Majma' al-Zawa'id #722, https://app.turath.io/book/61?page=153): "قلت: هو في الصحيح بعكس هذا. رواه الطبراني في الأوسط، ورجاله ثقات".
+- **Second chain in the same report:** `NAR_HAMMAD_SALAMAH` <- `NAR_MUH_ZIYAD_JUMAHI` (`عن`) <- `COMP_ABU_HURAYRAH` (`عن`). The one text is given for both chains, so the inverted clause cannot be assigned to Ibn Sirin alone. Hammad's text from Muhammad ibn Ziyad in Ahmad #9780 (R22) and #10028 has the usual order.
+- **al-Tabarani's remark (same page):** "لم يروه عن أيوب إلا حماد، ولا رواه عن حماد إلا علي".
+- **Limit of that remark:** al-Harawi, Dhamm al-Kalam #29 (https://app.turath.io/book/1427?page=34), gives the same Ibn Sirin chain from Rawh ibn Aslam as well: "قالا حدثنا حماد بن سلمة عن أيوب وهشام عن محمد عن أبي هريرة". So 'Ali al-Lahiqi has a parallel there. The text on page_id 35 stops before the command and prohibition pair. Rawh ibn Aslam is weak: Taqrib #1960 has "ضعيف" (https://app.turath.io/book/8609?page=137), so his parallel is light support only and does not firmly answer the remark. Details are in `03-icma-and-notes.md`.
+- **Identity of "إبراهيم":** Ibrahim ibn Ahmad ibn 'Umar al-Waki'i. al-Harawi #29 names him in full for this very chain ("حدثنا إبراهيم بن أحمد بن عمر الوكيعي حدثنا علي بن عثمان اللاحقي"); al-Tabarani names the same pair in al-Mu'jam al-Kabir (https://app.turath.io/book/1733?page=18075); and the next report in al-Awsat, #2716 (https://app.turath.io/book/28171?page=2805), is from "إبراهيم بن أحمد", whom al-Tabarani calls al-Waki'i. The ID fixed in the plan is kept.
+- **Identity of "أيوب" and "هشام":** the page gives first names only. Confirmed as Ayyub al-Sakhtiyani and Hisham ibn Hassan: the entry of Ibn Sirin lists "وأيوب السختياني (ع)" (https://app.turath.io/book/3722?page=13441) and "وهشام بن حسان (ع)" (https://app.turath.io/book/3722?page=13442) among his students, and the entry of Hammad ibn Salamah lists both among his teachers (https://app.turath.io/book/3722?page=3477 and https://app.turath.io/book/3722?page=3479).
+
+## R24: Musnad Ahmad #10255 (al-Risalah 16/179)
+- **Collection:** Musnad Ahmad (مسند أحمد), Musnad of Abu Hurayrah
+- **Turath Book ID:** `25794`
+- **Page ID:** `7918`
+- **Turath URL:** https://app.turath.io/book/25794?page=7918
+- **Verbatim Arabic Chain:** حدثنا سريج، قال: حدثنا فليح، عن هلال بن علي، عن عبد الرحمن بن أبي عمرة، عن أبي هريرة قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** ذروني ما تركتكم، فإنما أهلك الذين من قبلكم كثرة سؤالهم، واختلافهم على أنبيائهم، ولكن ما نهيتكم عنه فانتهوا، وما أمرتكم به فأتوا منه ما استطعتم.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_SURAYJ_NUMAN` (`حدثنا`): Musnad Ahmad from Surayj ibn al-Nu'man, on the page above.
+  - `NAR_SURAYJ_NUMAN` <- `NAR_FULAYH` (`حدثنا`): Surayj ibn al-Nu'man from Fulayh ibn Sulayman al-Khuza'i, on the page above.
+  - `NAR_FULAYH` <- `NAR_HILAL_ALI` (`عن`): Fulayh ibn Sulayman al-Khuza'i from Hilal ibn 'Ali, on the page above.
+  - `NAR_HILAL_ALI` <- `NAR_ABD_RAHMAN_ABI_AMRAH` (`عن`): Hilal ibn 'Ali from 'Abd al-Rahman ibn Abi 'Amrah, on the page above.
+  - `NAR_ABD_RAHMAN_ABI_AMRAH` <- `COMP_ABU_HURAYRAH` (`عن`): 'Abd al-Rahman ibn Abi 'Amrah from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Wording family:** (b). Prohibition first ("ولكن ما نهيتكم عنه فانتهوا"), command second ("فأتوا منه ما استطعتم").
+- **Editors' grade (same page):** "حديث صحيح، وهذا إسناد حسن لأجل فليح: وهو ابن سليمان الخزاعي".
+- **Identity of "سريج":** the page gives the first name only. Confirmed as Surayj ibn al-Nu'man, not Surayj ibn Yunus: Ahmad #10251 gives the same chain with his full name, "حدثنا سريج بن النعمان، قال: حدثنا فليح، عن هلال بن علي، عن عبد الرحمن بن أبي عمرة، عن أبي هريرة" (https://app.turath.io/book/25794?page=7916), and his entry in Tahdhib al-Kamal lists Fulayh as teacher and Ahmad as student (https://app.turath.io/book/3722?page=4992).
+
+## R25: Musnad Abi Ya'la #6676 (Husayn Asad 12/28)
+- **Collection:** Musnad Abi Ya'la al-Mawsili (مسند أبي يعلى الموصلي)
+- **Turath Book ID:** `12520`
+- **Page ID:** `6694`
+- **Turath URL:** https://app.turath.io/book/12520?page=6694
+- **Verbatim Arabic Chain:** حدثنا محمد بن عباد المكي، حدثنا حاتم، عن الحارث، عن عمه، عن أبي هريرة قال: قال أبو القاسم ﷺ
+- **Verbatim Arabic Matn:** ذروني ما تركتكم، ولا تسألوني عن شيء فإنما أهلك من كان قبلكم كثرة سؤالهم واختلافهم على أنبيائهم، فما نهيتكم عنه فاجتنبوه، وما أمرتكم به فاتبعوا منه ما استطعتم.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_YALA` <- `NAR_MUH_ABBAD_MAKKI` (`حدثنا`): Musnad Abi Ya'la from Muhammad ibn 'Abbad al-Makki, on the page above.
+  - `NAR_MUH_ABBAD_MAKKI` <- `NAR_HATIM_ISMAIL` (`حدثنا`): Muhammad ibn 'Abbad al-Makki from Hatim ibn Isma'il, on the page above.
+  - `NAR_HATIM_ISMAIL` <- `NAR_HARITH_DHUBAB` (`عن`): Hatim ibn Isma'il from al-Harith ibn 'Abd al-Rahman ibn Abi Dhubab, on the page above.
+  - `NAR_HARITH_DHUBAB` <- `NAR_UNCLE_HARITH_DHUBAB` (`عن`): al-Harith ibn 'Abd al-Rahman ibn Abi Dhubab from the paternal uncle of al-Harith ibn Abi Dhubab, on the page above.
+  - `NAR_UNCLE_HARITH_DHUBAB` <- `COMP_ABU_HURAYRAH` (`عن`): the paternal uncle of al-Harith ibn Abi Dhubab from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Wording family:** (b), with the added "ولا تسألوني عن شيء". Prohibition first ("فاجتنبوه"), command second ("فاتبعوا منه ما استطعتم").
+- **Identity of "الحارث":** Ahmad's editors name him al-Harith ibn 'Abd al-Rahman ibn 'Abd Allah ibn Abi Dhubab for this very report (https://app.turath.io/book/25794?page=5902). Tahdhib al-Kamal (https://app.turath.io/book/3722?page=2332) lists "وعمه (ق)" among his teachers and "وحاتم بن إسماعيل" among his students, which settles both "حاتم" and "الحارث" here.
+- **The uncle's name is disputed:** al-Mizzi: "وعمه (ق)، يقال: اسمه الحارث أيضا"; his editor's note adds 'Iyad ibn 'Abd Allah ibn Abi Dhubab from Ibn Mandah (same page). al-Sannari, second edition of Abu Ya'la (https://app.turath.io/book/181?page=5387): "قد اختلف في اسمه على أقوال، ولم يؤثر توثيقه إلا عن ابن حبان وحده"; he reports that Ibn Hibban names him 'Abd Allah ibn al-Mughirah ibn Abi Dhubab, and that al-Busiri's 'Abd Allah ibn 'Abd al-Rahman ibn al-Harith is a mistake. Keep him unnamed `[Needs Primary Verification]`.
+- **Modern grades differ:** Husayn Asad, "إسناده جيد" (same page); al-Sannari calls the text sound through its other routes and counts the uncle as unknown in reliability ("مجهول الصفة").
+
+## R26: Musnad al-Bazzar #8128 (al-Bahr al-Zakhkhar 14/391)
+- **Collection:** Musnad al-Bazzar, al-Bahr al-Zakhkhar (مسند البزار، البحر الزخار)
+- **Turath Book ID:** `12981`
+- **Page ID:** `7992`
+- **Turath URL:** https://app.turath.io/book/12981?page=7992
+- **Verbatim Arabic Chain:** حدثنا محمد بن معمر، قال: حدثنا أبو عامر، قال: حدثنا كثير بن زيد، عن الوليد بن رباح، عن أبي هريرة، عن النبي ﷺ قال
+- **Verbatim Arabic Matn:** يا أيها الناس اتركوني ما تركتكم إنما هلك من كان قبلكم بكثرة سؤالهم واختلافهم على أنبيائهم ما أمرتكم به فاعملوا منه ما استطعتم وما نهيتكم عنه فانتهوا.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_BAZZAR` <- `NAR_MUH_MAMAR_BAHRANI` (`حدثنا`): Musnad al-Bazzar from Muhammad ibn Ma'mar al-Bahrani, on the page above.
+  - `NAR_MUH_MAMAR_BAHRANI` <- `NAR_ABU_AMIR_AQADI` (`حدثنا`): Muhammad ibn Ma'mar al-Bahrani from Abu 'Amir al-'Aqadi, on the page above.
+  - `NAR_ABU_AMIR_AQADI` <- `NAR_KATHIR_ZAYD` (`حدثنا`): Abu 'Amir al-'Aqadi from Kathir ibn Zayd al-Aslami, on the page above.
+  - `NAR_KATHIR_ZAYD` <- `NAR_WALID_RABAH` (`عن`): Kathir ibn Zayd al-Aslami from al-Walid ibn Rabah al-Dawsi, on the page above.
+  - `NAR_WALID_RABAH` <- `COMP_ABU_HURAYRAH` (`عن`): al-Walid ibn Rabah al-Dawsi from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`عن`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Wording family:** (b), with "اتركوني" and the address "يا أيها الناس". Command first ("فاعملوا منه ما استطعتم"), prohibition second ("فانتهوا"). The Hajj question is not mentioned.
+- **Link confirmed:** Tahdhib al-Kamal (https://app.turath.io/book/3722?page=16561) lists Abu Hurayrah among the teachers of al-Walid ibn Rabah and "كثير بن زيد الأسلمي" first among his students.
+- **A family copy:** al-Bazzar gives a section to "الوليد بن رباح، عن أبي هريرة" beginning at #8108 (https://app.turath.io/book/12981?page=7975), and #8108, #8126 and #8127 have the same chain.
+- **Identity of "أبو عامر":** the page gives only this name. Confirmed as Abu 'Amir al-'Aqadi ('Abd al-Malik ibn 'Amr): his entry in Tahdhib al-Kamal lists "وكثير بن زيد (ت ق)" among his teachers (https://app.turath.io/book/3722?page=9400) and Muhammad ibn Ma'mar al-Bahrani among his students (https://app.turath.io/book/3722?page=9401), and the entry of Kathir lists "وأَبُو عامر العقدي (ت ق)" (https://app.turath.io/book/3722?page=12627).
+
+## R27: al-Mu'jam al-Awsat #6017 (6/135 to 136)
+- **Collection:** al-Mu'jam al-Awsat of al-Tabarani (المعجم الأوسط للطبراني)
+- **Turath Book ID:** `28171`
+- **Page ID:** `6316`
+- **Turath URL:** https://app.turath.io/book/28171?page=6316
+- **Verbatim Arabic Chain:** حدثنا محمد بن الحسين بن مكرم قال: ثنا الحسين بن منصور الترمذي قال: ثنا أبو الجواب قال: ثنا عمار بن رزيق، عن منصور، عن الشعبي، عن وراد، كاتب المغيرة بن شعبة، عن المغيرة قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** ذروني ما تركتكم، فإنما هلك من كان قبلكم بكثرة سؤالهم أنبياءهم، واختلافهم على أنبيائهم، فما أمرتكم به من شيء فأتوا منه ما استطعتم، وما نهيتكم فانتهوا.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / ثنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_TABARANI_AWSAT` <- `NAR_IBN_MUKRAM` (`حدثنا`): al-Mu'jam al-Awsat from Muhammad ibn al-Husayn ibn Mukram, on the page above.
+  - `NAR_IBN_MUKRAM` <- `NAR_HUSAYN_MANSUR_TIRMIDHI` (`ثنا`): Muhammad ibn al-Husayn ibn Mukram from al-Husayn ibn Mansur al-Tirmidhi, on the page above.
+  - `NAR_HUSAYN_MANSUR_TIRMIDHI` <- `NAR_ABU_JAWWAB` (`ثنا`): al-Husayn ibn Mansur al-Tirmidhi from Abu al-Jawwab, on the page above.
+  - `NAR_ABU_JAWWAB` <- `NAR_AMMAR_RUZAYQ` (`ثنا`): Abu al-Jawwab from 'Ammar ibn Ruzayq, on the page above.
+  - `NAR_AMMAR_RUZAYQ` <- `NAR_MANSUR` (`عن`): 'Ammar ibn Ruzayq from Mansur ibn al-Mu'tamir, on the page above.
+  - `NAR_MANSUR` <- `NAR_SHABI` (`عن`): Mansur ibn al-Mu'tamir from 'Amir al-Sha'bi, on the page above.
+  - `NAR_SHABI` <- `NAR_WARRAD` (`عن`): 'Amir al-Sha'bi from Warrad, scribe of al-Mughirah, on the page above.
+  - `NAR_WARRAD` <- `COMP_MUGHIRAH` (`عن`): Warrad, scribe of al-Mughirah from al-Mughirah ibn Shu'bah, on the page above.
+  - `COMP_MUGHIRAH` <- `PROPHET` (`قال`): al-Mughirah ibn Shu'bah from Prophet Muhammad ﷺ, on the page above.
+- **Companion:** al-Mughirah ibn Shu'bah, the only route found for him.
+- **Wording family:** (b). Command first ("فأتوا منه ما استطعتم"), prohibition second ("فانتهوا"). The page prints "وما نهيتكم" without "عنه"; al-Haythami's copy has "وما نهيتكم عنه" and drops "أنبياءهم".
+- **al-Tabarani's remark (same page):** "لم يرو هذا الحديث عن منصور إلا عمار بن رزيق، تفرد به أبو الجواب". A single strand from the Companion to Abu al-Jawwab.
+- **al-Haythami** (Majma' al-Zawa'id #721, https://app.turath.io/book/61?page=153): "رواه الطبراني في الأوسط، وفيه من لم أعرفه". He does not say whom he did not know.
+- **Identity:** "منصور" is given by first name only. Confirmed as Mansur ibn al-Mu'tamir: the entry of 'Ammar ibn Ruzayq names him in full, "ومنصور بن المعتمر (م سي)" (https://app.turath.io/book/3722?page=10837), and his own entry lists 'Ammar among his students (https://app.turath.io/book/3722?page=15525) and "وعامر الشعبي" among his teachers (https://app.turath.io/book/3722?page=15523). An editor's note on that last page quotes Ibn Ma'in that he did not hear from al-Sha'bi; see `03-icma-and-notes.md`. al-Husayn ibn Mansur al-Tirmidhi appears in al-Awsat only in this report among the exact matches for his name; the same search shows other men called al-Husayn ibn Mansur (al-Rummani al-Missisi, al-Dabbagh, al-Wasiti), who must not be merged with him. No biography was found for him in Taqrib, Tahdhib al-Kamal or Mizan, so he stays unidentified and ungraded `[Needs Primary Verification]`.

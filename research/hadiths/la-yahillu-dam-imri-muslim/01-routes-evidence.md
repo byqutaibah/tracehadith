@@ -1,0 +1,721 @@
+# Routes Evidence: `la-yahillu-dam-imri-muslim`
+
+Primary pages retrieved from Turath (app.turath.io) during initial evidence capture. Independent re-verification is tracked in `04-verification-log.md`.
+
+## R1: Sahih al-Bukhari, 'Umar ibn Hafs
+- **Collection:** Sahih al-Bukhari (`COL_BUKHARI`), Kitab al-Diyat, no. 6484 (al-Bugha)
+- **Turath Book ID:** `735`
+- **Page ID:** `10348`
+- **Turath URL:** https://app.turath.io/book/735?page=10347
+- **Turath URL:** https://app.turath.io/book/735?page=10348
+- **Verbatim Arabic Chain:** حَدَّثَنَا عُمَرُ بْنُ حَفْصٍ: حَدَّثَنَا أَبِي: حَدَّثَنَا الْأَعْمَشُ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ، يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنِّي رَسُولُ اللَّهِ، إِلَّا بِإِحْدَى ثَلَاثٍ: النَّفْسُ بِالنَّفْسِ، وَالثَّيِّبُ الزَّانِي، والمفارق لدينه التَّارِكُ لِلْجَمَاعَةِ
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_UMAR_HAFS` (`حدثنا`).
+  - `NAR_UMAR_HAFS` <- `NAR_HAFS_GHIYATH` (`حدثنا`): «حَدَّثَنَا أَبِي».
+  - `NAR_HAFS_GHIYATH` <- `NAR_AMASH` (`حدثنا`).
+  - `NAR_AMASH` <- `NAR_ABD_ALLAH_MURRAH` (`عن`): al-A'mash from 'Abd Allah ibn Murrah.
+  - `NAR_ABD_ALLAH_MURRAH` <- `NAR_MASRUQ` (`عن`): from Masruq.
+  - `NAR_MASRUQ` <- `COMP_IBN_MASUD` (`عن`): from 'Abd Allah (ibn Mas'ud).
+  - `COMP_IBN_MASUD` <- `PROPHET` (`قال`): «قال رسول الله».
+- **Notes:**
+  - Chapter opens on page_id 10347 with Qur'an 5:45 (see Qur'an Check). Editor's gloss on 10348 mentions a variant wording «والمارق من الدين».
+
+## R2: Sahih Muslim, Ibn Abi Shaybah
+- **Collection:** Sahih Muslim (`COL_MUSLIM`), Kitab al-Qasamah, no. 25 (1676)
+- **Turath Book ID:** `1727`
+- **Page ID:** `4315`
+- **Turath URL:** https://app.turath.io/book/1727?page=4315
+- **Turath URL:** https://app.turath.io/book/1727?page=4316
+- **Verbatim Arabic Chain:** حَدَّثَنَا أبو بكر بن أبي شيبة. حدثنا حفص بْنُ غِيَاثٍ وَأَبُو مُعَاوِيَةَ وَوَكِيعٌ عَنِ الأَعْمَشِ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ قَالَ: قَالَ رسول الله ﷺ
+- **Verbatim Arabic Matn:** لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ، يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَنِّي رَسُولُ اللَّهِ، إِلَّا بِإِحْدَى ثَلَاثٍ: الثيب الزان. ... والنفس بالنفس. والتارك لدينه. المفارق للجماعة
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن / قال; stub chains (4316): حدثنا, تحويل: ح, أخبرنا, عن
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_IBN_ABI_SHAYBAH` (`حدثنا`).
+  - `NAR_IBN_ABI_SHAYBAH` <- `NAR_HAFS_GHIYATH`, `NAR_ABU_MUAWIYAH`, `NAR_WAKI_JARRAH` (`حدثنا`, jointly).
+  - The three <- `NAR_AMASH` (`عن`).
+  - `NAR_AMASH` <- `NAR_ABD_ALLAH_MURRAH` (`عن`): al-A'mash from 'Abd Allah ibn Murrah.
+  - `NAR_ABD_ALLAH_MURRAH` <- `NAR_MASRUQ` (`عن`): from Masruq.
+  - `NAR_MASRUQ` <- `COMP_IBN_MASUD` (`عن`): from 'Abd Allah (ibn Mas'ud).
+  - `COMP_IBN_MASUD` <- `PROPHET` (`قال`): «قال رسول الله».
+- **Notes:**
+  - Stub chains, page_id 4316, `text_stub`: «حَدَّثَنَا ابْنُ نُمَيْرٍ. حَدَّثَنَا أَبِي. ح وحَدَّثَنَا ابْنُ أَبِي عُمَرَ. حَدَّثَنَا سُفْيَانُ. ح وحَدَّثَنَا ابن إِبْرَاهِيمَ وَعَلِيُّ بْنُ خَشْرَمٍ. قَالَا: أَخْبَرَنَا عِيسَى بْنُ يُونُسَ. كُلُّهُمْ عَنْ الْأَعْمَشِ، بِهَذَا الْإِسْنَادِ، مثله.»
+  - Stub narrators: Muslim <- `NAR_MUH_NUMAYR` <- `NAR_ABDULLAH_NUMAYR`; Muslim <- `NAR_IBN_ABI_UMAR` <- `NAR_SUFYAN_UYAYNAH` [Needs Primary Verification: Sufyan unqualified on page]; Muslim <- `NAR_ISHAQ_RAHUYAH` [Needs Primary Verification: printed «ابن إِبْرَاهِيمَ»] and `NAR_ALI_KHASHRAM` <- `NAR_ISA_YUNUS`; all <- `NAR_AMASH`.
+  - Extra attestation, Musannaf Ibn Abi Shaybah (`COL_MUSANNAF_IAS`), book 333 page_id 44798, no. 39250: «حدثنا حفص بن غياث وأبو معاوية ووكيع عن الأعمش عن عبد اللَّه ابن مرة عن مسروق عن عبد اللَّه قال: قال رسول اللَّه ... "لا يحل دم امرئ مسلم"». Matn follows with «إلا لإحدى: ثلاث».
+  - Extra URL: https://app.turath.io/book/333?page=44798
+
+## R3: Sahih Muslim, Ibn Mahdi from Sufyan al-Thawri (with oath)
+- **Collection:** Sahih Muslim (`COL_MUSLIM`), no. 26 (1676)
+- **Turath Book ID:** `1727`
+- **Page ID:** `4317`
+- **Turath URL:** https://app.turath.io/book/1727?page=4317
+- **Turath URL:** https://app.turath.io/book/1727?page=4318
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَحْمَدُ بْنُ حَنْبَلٍ وَمُحَمَّدُ بْنُ الْمُثَنَّى (واللفظ لأحمد) قالا: حدثنا عبد الرحمن ابن مَهْدِيٍّ عَنْ سُفْيَانَ، عَنْ الْأَعْمَشِ، عَنْ عَبْدِ الله ابن مُرَّةَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ. قَالَ: قام فينا فِينَا رَسُولُ اللَّهِ ﷺ فَقَالَ
+- **Verbatim Arabic Matn:** وَالَّذِي لَا إِلَهَ غَيْرُهُ! لَا يَحِلُّ دَمُ رَجُلٍ مُسْلِمٍ يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَنِّي رَسُولُ اللَّهِ، إِلَّا ثَلَاثَةُ نَفَرٍ: التَّارِكُ الْإِسْلَامَ، الْمُفَارِقُ لِلْجَمَاعَةِ أَوِ الْجَمَاعَةَ (شَكَّ فِيهِ أَحْمَدُ). وَالثَّيِّبُ الزَّانِي. وَالنَّفْسُ بِالنَّفْسِ
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن / عن / قال
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_AHMAD_HANBAL` and `NAR_MUH_MUTHANNA` (`حدثنا`).
+  - Both <- `NAR_IBN_MAHDI` (`حدثنا`).
+  - `NAR_IBN_MAHDI` <- `NAR_SUFYAN_THAWRI` (`عن`): page says «سُفْيَانَ»; Ahmad p21477 footnote and Daraqutni 9082 p1598 make him al-Thawri.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_AMASH` (`عن`).
+  - `NAR_AMASH` <- `NAR_ABD_ALLAH_MURRAH` (`عن`): al-A'mash from 'Abd Allah ibn Murrah.
+  - `NAR_ABD_ALLAH_MURRAH` <- `NAR_MASRUQ` (`عن`): from Masruq.
+  - `NAR_MASRUQ` <- `COMP_IBN_MASUD` (`عن`): from 'Abd Allah (ibn Mas'ud).
+  - `COMP_IBN_MASUD` <- `PROPHET` (`قال`): «قال رسول الله».
+- **Notes:**
+  - Addendum on the same page (belongs to R26, Group C): «قَالَ الْأَعْمَشُ: فَحَدَّثْتُ بِهِ إِبْرَاهِيمَ. فَحَدَّثَنِي عَنْ الْأَسْوَدِ، عَنْ عَائِشَةَ، بِمِثْلِهِ.»
+  - Stub chain page_id 4318, `text_stub`: «وحَدَّثَنِي حَجَّاجُ بْنُ الشَّاعِرِ وَالْقَاسِمُ بْنُ زَكَرِيَّاءَ. قَالَا: حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى عَنِ شَيْبَانَ، عَنْ الْأَعْمَشِ، بِالْإِسْنَادَيْنِ جَمِيعًا. نَحْوَ حَدِيثِ سُفْيَانَ.» Muslim adds that they did not mention «وَالَّذِي لَا إِلَهَ غَيْرَهُ!». IDs: `NAR_HAJJAJ_SHAIR`, `NAR_QASIM_ZAKARIYYA`, `NAR_UBAYDULLAH_MUSA`, `NAR_SHAYBAN_NAHWI`.
+  - Extra attestation, Ahmad (`COL_AHMAD`), book 25794 page_id 21477 (no. 25475): «حَدَّثَنَا عَبْدُ الرَّحْمَنِ، حَدَّثَنَا سُفْيَانُ، عَنِ الْأَعْمَشِ، عَنْ عَبْدِ اللهِ بْنِ مُرَّةَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللهِ، قَالَ: قَامَ فِينَا رَسُولُ اللهِ»; same oath matn with «التَّارِكُ الْإِسْلَامَ وَالْمُفَارِقُ الْجَمَاعَةَ».
+  - Extra URL: https://app.turath.io/book/25794?page=21477
+  - Extra attestation, al-Nasa'i no. 4016, book 1339 page_id 2952-2953: «أخبرنا إسحاق بنُ منصور قال: أخبرنا عبد الرَّحمن، عن سفيان، عن الأعمش، عن عبد الله بن مُرَّة، عن مسروق» (2952) then «عن عبد الله قال: قال رسول الله ﷺ: "والَّذي لا إلهَ غيرُه"» (2953). Terms: `أخبرنا`, `عن`. ID `NAR_ISHAQ_MANSUR`.
+  - Extra URLs: https://app.turath.io/book/1339?page=2952 https://app.turath.io/book/1339?page=2953
+  - Extra attestation, al-Daraqutni Sunan (`COL_DARAQUTNI`), book 9771 page_id 2968 (no. 3090): «نا أَبُو عَلِيٍّ الْمَالِكِيُّ مُحَمَّدُ بْنُ سُلَيْمَانَ بْنِ عَلِيٍّ، نا أَبُو ... مُوسَى، نا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ سُفْيَانَ». Page_id 2969 (no. 3092) is a shortened form, `text_stub`: «نا إِبْرَاهِيمُ بْنُ عَرْعَرَةَ، نا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، نا سُفْيَانُ» with only «لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ».
+  - Extra URLs: https://app.turath.io/book/9771?page=2968 https://app.turath.io/book/9771?page=2969
+
+## R4: Sunan Abi Dawud
+- **Collection:** Sunan Abi Dawud (`COL_ABU_DAWUD`), Kitab al-Hudud, no. 4352
+- **Turath Book ID:** `117359`
+- **Page ID:** `3647`
+- **Turath URL:** https://app.turath.io/book/117359?page=3647
+- **Verbatim Arabic Chain:** حدَّثنا عمرو بن عون، أخبرنا أبو معاويةَ، عن الأعمش، عن عبدِ الله ابن مُرة، عن مسروق عن عبدِ الله، قال: قال رسولُ اللهِ -ﷺ-
+- **Verbatim Arabic Matn:** الا يحِلُّ دمُ رجلُ مُسلمٍ يشهد أن لا إله إلا الله وأنِّي رسُولُ الله، إلا بإحدى ثلاث: الثَّيِّبُ الزَّاني، والنَّفسُ بالنَّفسِ والتَارِكُ لدينه المفَارِقُ للِجَماعَةِ
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / عن / عن / عن / عن / قال
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_DAWUD` <- `NAR_AMR_AWN` (`حدثنا`).
+  - `NAR_AMR_AWN` <- `NAR_ABU_MUAWIYAH` (`أخبرنا`).
+  - `NAR_ABU_MUAWIYAH` <- `NAR_AMASH` (`عن`).
+  - `NAR_AMASH` <- `NAR_ABD_ALLAH_MURRAH` (`عن`): al-A'mash from 'Abd Allah ibn Murrah.
+  - `NAR_ABD_ALLAH_MURRAH` <- `NAR_MASRUQ` (`عن`): from Masruq.
+  - `NAR_MASRUQ` <- `COMP_IBN_MASUD` (`عن`): from 'Abd Allah (ibn Mas'ud).
+  - `COMP_IBN_MASUD` <- `PROPHET` (`قال`): «قال رسول الله».
+- **Notes:**
+  - The first word is printed «الا» (edition spelling for «لا»); kept as printed.
+
+## R5: Jami' al-Tirmidhi, Hannad
+- **Collection:** Jami' al-Tirmidhi (`COL_TIRMIDHI`), no. 1402
+- **Turath Book ID:** `1435`
+- **Page ID:** `2425`
+- **Turath URL:** https://app.turath.io/book/1435?page=2425
+- **Verbatim Arabic Chain:** حَدَّثَنَا هَنَّادٌ قَالَ: حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ الأَعْمَشِ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَنِّي رَسُولُ اللَّهِ، إِلَّا بِإِحْدَى ثَلَاثٍ: الثَّيِّبُ الزَّانِي، وَالنَّفْسُ بِالنَّفْسِ، وَالتَّارِكُ لِدِينِهِ المُفَارِقُ لِلْجَمَاعَةِ
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن / قال
+- **Edge-by-Edge Proof:**
+  - `COL_TIRMIDHI` <- `NAR_HANNAD` (`حدثنا`).
+  - `NAR_HANNAD` <- `NAR_ABU_MUAWIYAH` (`حدثنا`).
+  - `NAR_ABU_MUAWIYAH` <- `NAR_AMASH` (`عن`).
+  - `NAR_AMASH` <- `NAR_ABD_ALLAH_MURRAH` (`عن`): al-A'mash from 'Abd Allah ibn Murrah.
+  - `NAR_ABD_ALLAH_MURRAH` <- `NAR_MASRUQ` (`عن`): from Masruq.
+  - `NAR_MASRUQ` <- `COMP_IBN_MASUD` (`عن`): from 'Abd Allah (ibn Mas'ud).
+  - `COMP_IBN_MASUD` <- `PROPHET` (`قال`): «قال رسول الله».
+- **Notes:**
+  - Collector's own remark on the page: «وَفِي البَابِ عَنْ عُثْمَانَ، وَعَائِشَةَ، وَابْنِ عَبَّاسٍ: حَدِيثُ ابْنِ مَسْعُودٍ حَدِيثٌ حَسَنٌ صَحِيحٌ» (recorded, not a Stage 1 grade).
+
+## R6: Sunan al-Nasa'i, Shu'bah
+- **Collection:** Sunan al-Nasa'i (`COL_NASAI`), Kitab al-Qasamah, no. 4721
+- **Turath Book ID:** `1339`
+- **Page ID:** `3429`
+- **Turath URL:** https://app.turath.io/book/1339?page=3429
+- **Verbatim Arabic Chain:** أخبرنا بِشرُ بنُ خالدٍ قال: حدَّثنا محمدُ بنُ جَعْفَرٍ، عن شعبة، عن سليمانَ قال: سمعتُ عبد الله بن مُرَّة، عن مسروق عن عبد الله بن مسعود، عن رسول الله ﷺ قال
+- **Verbatim Arabic Matn:** لا يَحِلُّ دمُ امرئٍ مسلمٍ إلَّا بإحدى ثلاث؛ النَّفْسُ بالنَّفْس، والتَّيِّبُ الزَّانِي، والتَّارِكُ دِينَه ... المُفارق
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / عن / عن / سمعت / عن / عن / قال
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_BISHR_KHALID` (`أخبرنا`).
+  - `NAR_BISHR_KHALID` <- `NAR_GHUNDAR` (`حدثنا`).
+  - `NAR_GHUNDAR` <- `NAR_SHUBAH` (`عن`).
+  - `NAR_SHUBAH` <- `NAR_AMASH` (`عن`): printed «سليمانَ».
+  - `NAR_AMASH` <- `NAR_ABD_ALLAH_MURRAH` (`عن`): al-A'mash from 'Abd Allah ibn Murrah.
+  - `NAR_ABD_ALLAH_MURRAH` <- `NAR_MASRUQ` (`عن`): from Masruq.
+  - `NAR_MASRUQ` <- `COMP_IBN_MASUD` (`عن`): from 'Abd Allah (ibn Mas'ud).
+  - `COMP_IBN_MASUD` <- `PROPHET` (`قال`): «قال رسول الله».
+- **Notes:**
+  - Al-A'mash states `سمعت` from 'Abd Allah ibn Murrah. No testimony of faith clause. «التَّيِّبُ» is printed so. Footnote: some manuscripts add «للجماعة».
+  - Extra attestation, Ahmad, book 25794 page_id 3345 (no. 4429): «حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ سُلَيْمَانَ، قَالَ: سَمِعْتُ عَبْدَ اللهِ بْنَ مُرَّةَ، يُحَدِّثُ عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللهِ بْنِ مَسْعُودٍ، عَنِ النَّبِيِّ» with matn ending «وَالتَّارِكُ دِينَهُ، الْمُفَارِقُ - أَوِ الْفَارِقُ - الْجَمَاعَةَ».
+  - Extra URL: https://app.turath.io/book/25794?page=3345
+
+## R7: Musnad al-Tayalisi, Shu'bah
+- **Collection:** Musnad Abi Dawud al-Tayalisi (`COL_TAYALISI`), no. 287
+- **Turath Book ID:** `1456`
+- **Page ID:** `300`
+- **Turath URL:** https://app.turath.io/book/1456?page=300
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو دَاوُدَ ، قَالَ: حَدَّثَنَا شُعْبَةُ ، عَنِ الْأَعْمَشِ ، قَالَ: سَمِعْتُ عَبْدَ اللهِ بْنَ مُرَّةَ يُحَدِّثُ عَنْ مَسْرُوقٍ ، عَنْ عَبْدِ اللهِ ، قَالَ: قَالَ رَسُولُ اللهِ ﷺ
+- **Verbatim Arabic Matn:** لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا بِإِحْدَى ثَلَاثٍ: الثَّيِّبُ الزَّانِي، وَالنَّفْسُ بِالنَّفْسِ، وَتَارِكٌ لِدِينِهِ الْمُفَارِقُ لِلْجَمَاعَةِ
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / سمعت / عن / عن / قال
+- **Edge-by-Edge Proof:**
+  - `COL_TAYALISI` = `NAR_ABU_DAWUD_TAYALISI` (opening «حَدَّثَنَا أَبُو دَاوُدَ» is the book's transmitter naming the compiler).
+  - `NAR_ABU_DAWUD_TAYALISI` <- `NAR_SHUBAH` (`حدثنا`).
+  - `NAR_SHUBAH` <- `NAR_AMASH` (`عن`).
+  - `NAR_AMASH` <- `NAR_ABD_ALLAH_MURRAH` (`عن`): al-A'mash from 'Abd Allah ibn Murrah.
+  - `NAR_ABD_ALLAH_MURRAH` <- `NAR_MASRUQ` (`عن`): from Masruq.
+  - `NAR_MASRUQ` <- `COMP_IBN_MASUD` (`عن`): from 'Abd Allah (ibn Mas'ud).
+  - `COMP_IBN_MASUD` <- `PROPHET` (`قال`): «قال رسول الله».
+- **Notes:**
+  - Al-A'mash states `سمعت` from 'Abd Allah ibn Murrah. No testimony of faith clause.
+
+## R8: Musnad al-Humaydi, Ibn 'Uyaynah
+- **Collection:** Musnad al-Humaydi (new `COL_HUMAYDI`), no. 119
+- **Turath Book ID:** `8493`
+- **Page ID:** `128`
+- **Turath URL:** https://app.turath.io/book/8493?page=128
+- **Verbatim Arabic Chain:** حَدَّثَنَا الْحُمَيْدِيُّ، ثنا سُفْيَانُ قَالَ: ثنا الْأَعْمَشُ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ
+- **Verbatim Arabic Matn:** لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ شَهِدَ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنِّي رَسُولُ اللَّهِ إِلَّا فِي إِحْدَى ثَلَاثٍ: رَجُلٌ كَفَرَ بَعْدَ إِسْلَامِهِ، أَوْ زَنَى بَعْدَ إِحْصَانِهِ، أَوْ نَفْسٌ بِنَفْسٍ
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / عن / عن / عن / أن / قال
+- **Edge-by-Edge Proof:**
+  - `COL_HUMAYDI` = `NAR_HUMAYDI` (opening «حَدَّثَنَا الْحُمَيْدِيُّ» is the book's transmitter).
+  - `NAR_HUMAYDI` <- `NAR_SUFYAN_UYAYNAH` (`ثنا`): printed «سُفْيَانُ»; identified as Ibn 'Uyaynah from al-Humaydi's known teacher [Needs Primary Verification].
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_AMASH` (`ثنا`).
+  - `NAR_AMASH` <- `NAR_ABD_ALLAH_MURRAH` (`عن`): al-A'mash from 'Abd Allah ibn Murrah.
+  - `NAR_ABD_ALLAH_MURRAH` <- `NAR_MASRUQ` (`عن`): from Masruq.
+  - `NAR_MASRUQ` <- `COMP_IBN_MASUD` (`عن`): from 'Abd Allah (ibn Mas'ud).
+  - `COMP_IBN_MASUD` <- `PROPHET` (`أن`): «أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ».
+- **Notes:**
+  - Wording differs: «كَفَرَ بَعْدَ إِسْلَامِهِ، أَوْ زَنَى بَعْدَ إِحْصَانِهِ», the 'Uthman-type formula.
+
+## R9: Musannaf 'Abd al-Razzaq, al-Thawri
+- **Collection:** Musannaf 'Abd al-Razzaq (`COL_MUSANNAF_AR`), Ta'sil 2nd ed., no. 19903
+- **Turath Book ID:** `84`
+- **Page ID:** `4754`
+- **Turath URL:** https://app.turath.io/book/84?page=4754
+- **Turath URL:** https://app.turath.io/book/84?page=4755
+- **Verbatim Arabic Chain:** عبد الرزاق، عَنِ الثوْرِيِّ، عَنِ الْأَعْمَشِ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنْ مَسْرُوقٍ، عَنِ ابْنِ مَسْعُودٍ قَالَ: قَامَ فِينَا رَسُولُ اللَّهِ - ﷺ - مَقَامِي فِيكُمْ، فَقَالَ
+- **Verbatim Arabic Matn:** وَالَّذِي لَا إِلَهَ ... غَيْرُهُ ... مَا يَحِلُّ دَمُ رَجُلٍ يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنِّي رَسُولُ اللَّهِ، إِلَّا أَحَدُ ثلَاثَةِ نَفَرٍ: النَّفْسُ بِالنَّفْسِ، وَالثَّيِّبُ ... الزَّانِي، وَالتَّارِكُ لِلإسْلَامِ الْمُفَارِقُ لِلْجَمَاعَةِ
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** عن / عن / عن / عن / عن / قال
+- **Edge-by-Edge Proof:**
+  - `COL_MUSANNAF_AR` = `NAR_ABD_RAZZAQ`.
+  - `NAR_ABD_RAZZAQ` <- `NAR_SUFYAN_THAWRI` (`عن`): «عَنِ الثوْرِيِّ».
+  - `NAR_SUFYAN_THAWRI` <- `NAR_AMASH` (`عن`).
+  - `NAR_AMASH` <- `NAR_ABD_ALLAH_MURRAH` (`عن`): al-A'mash from 'Abd Allah ibn Murrah.
+  - `NAR_ABD_ALLAH_MURRAH` <- `NAR_MASRUQ` (`عن`): from Masruq.
+  - `NAR_MASRUQ` <- `COMP_IBN_MASUD` (`عن`): from 'Abd Allah (ibn Mas'ud).
+  - `COMP_IBN_MASUD` <- `PROPHET` (`قال`): «قال رسول الله».
+- **Notes:**
+  - Matn spans page_id 4754-4755. Editor footnote (book 84 page_id 4755): the manuscript base read «واللَّه الذي لا إله إلا هو»; the edition prints «والذي لا إله غيره» from another copy.
+  - Same page_id 4754 carries 19900, 19901, 19902 on 'Uthman (Group B, not traced here).
+
+## R10: Musnad Ahmad, Abu Mu'awiyah
+- **Collection:** Musnad Ahmad (`COL_AHMAD`), no. 3621
+- **Turath Book ID:** `25794`
+- **Page ID:** `2605`
+- **Turath URL:** https://app.turath.io/book/25794?page=2604
+- **Turath URL:** https://app.turath.io/book/25794?page=2605
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا الْأَعْمَشُ، عَنْ عَبْدِ اللهِ بْنِ مُرَّةَ، عَنْ مَسْرُوقٍ، ... عَنْ عَبْدِ اللهِ، قَالَ: قَالَ رَسُولُ اللهِ ﷺ
+- **Verbatim Arabic Matn:** لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ، يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنِّي رَسُولُ اللهِ، إِلَّا بِإِحْدَى ثَلَاثٍ: الثَّيِّبُ الزَّانِي، وَالنَّفْسُ بِالنَّفْسِ، وَالتَّارِكُ لِدِينِهِ الْمُفَارِقُ لِلْجَمَاعَةِ
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / قال
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_ABU_MUAWIYAH` (`حدثنا`).
+  - `NAR_ABU_MUAWIYAH` <- `NAR_AMASH` (`حدثنا`).
+  - `NAR_AMASH` <- `NAR_ABD_ALLAH_MURRAH` (`عن`): al-A'mash from 'Abd Allah ibn Murrah.
+  - `NAR_ABD_ALLAH_MURRAH` <- `NAR_MASRUQ` (`عن`): from Masruq.
+  - `NAR_MASRUQ` <- `COMP_IBN_MASUD` (`عن`): from 'Abd Allah (ibn Mas'ud).
+  - `COMP_IBN_MASUD` <- `PROPHET` (`قال`): «قال رسول الله».
+- **Notes:**
+  - Chain starts page_id 2604 and continues on 2605. Repeated at page_id 3066 (no. 4065, «لَا يَحِلُّ دَمُ امْرِئٍ يَشْهَدُ», without «مسلم»), editor calls it a repeat of 3621.
+  - Extra URL: https://app.turath.io/book/25794?page=3066
+  - p3066 question settled: the Mu'ammal from Sufyan on that page is no. 4066, al-A'mash from Zayd ibn Wahb, a different matn (trials). No further route from that page.
+  - Extra attestation, al-Bazzar (`COL_BAZZAR`), book 12981 page_id 2361 (no. 1951): «حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَعَمْرُو بْنُ عَلِيٍّ، قَالَا: نا أَبُو مُعَاوِيَةَ، عَنِ الْأَعْمَشِ»; matn «لَا يَحِلُّ دَمُ رَجُلٍ يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ إِلَّا بِإِحْدَى ثَلَاثٍ». No. 1952 is Ya'la from al-A'mash, `text_stub`: «وَحَدَّثَنَاهُ الْفَضْلُ بْنُ سَهْلٍ، قَالَ: نا يَعْلَى بْنُ عُبَيْدٍ» ... «بِنَحْوِهِ».
+  - Variant at no. 1953 (same page), `text_stub`: «حَدَّثَنَاهُ الْفَضْلُ، عَنْ أَسْوَدِ بْنِ عَامِرٍ، عَنْ زُهَيْرٍ، عَنِ الْأَعْمَشِ، عَنْ مُسْلِمٍ وَهُوَ أَبُو الضُّحَى، عَنْ مَسْرُوقٍ»; al-Bazzar: «وَحَدِيثُ مُسْلِمٍ غَيْرُ مَحْفُوظٍ، وَإِنَّمَا يُحْفَظُ مِنْ حَدِيثِ عَبْدِ اللَّهِ بْنِ مُرَّةَ». Defect note for Wave 4.
+  - Extra URL: https://app.turath.io/book/12981?page=2361
+
+## R11: Sunan Ibn Majah, Waki'
+- **Collection:** Sunan Ibn Majah (`COL_IBN_MAJAH`), no. 2534
+- **Turath Book ID:** `1194`
+- **Page ID:** `539`
+- **Turath URL:** https://app.turath.io/book/1194?page=539
+- **Verbatim Arabic Chain:** حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ وَأَبُو بَكْرِ بْنُ خَلَّادٍ الْبَاهِلِيُّ، قَالَا: حَدَّثَنَا وَكِيعٌ، عَنِ الْأَعْمَشِ، عَنْ عَبْدِ اللهِ بْن مُرَّةَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللهِ -[وَهُوَ] ... [ابْنُ مَسْعُودٍ-] ... قَالَ: قَالَ رَسُولُ اللهِ ﷺ
+- **Verbatim Arabic Matn:** لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنِّي رَسُولُ اللهِ إِلَّا أَحَدُ ثَلَاثَةِ نَفَرٍ: النَّفْسُ بِالنَّفْسِ، وَالثَّيِّبُ الزَّانِ ... وَالتَّارِكُ لِدِينِهِ الْمُفَارِقُ لِلْجَمَاعَةِ
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن / قال
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MAJAH` <- `NAR_ALI_MUH_TANAFISI` and `NAR_ABU_BAKR_KHALLAD` (`حدثنا`): page says «عَلِيُّ بْنُ مُحَمَّدٍ» only; al-Tanafisi is inferred [Needs Primary Verification].
+  - Both <- `NAR_WAKI_JARRAH` (`حدثنا`).
+  - `NAR_WAKI_JARRAH` <- `NAR_AMASH` (`عن`).
+  - `NAR_AMASH` <- `NAR_ABD_ALLAH_MURRAH` (`عن`): al-A'mash from 'Abd Allah ibn Murrah.
+  - `NAR_ABD_ALLAH_MURRAH` <- `NAR_MASRUQ` (`عن`): from Masruq.
+  - `NAR_MASRUQ` <- `COMP_IBN_MASUD` (`عن`): from 'Abd Allah (ibn Mas'ud).
+  - `COMP_IBN_MASUD` <- `PROPHET` (`قال`): «قال رسول الله».
+- **Notes:**
+  - Extra attestation, Ahmad, book 25794 page_id 3191-3192 (no. 4245): «حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الْأَعْمَشُ، عَنْ عَبْدِ اللهِ بْنِ مُرَّةَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللهِ، قَالَ: قَالَ رَسُولُ اللهِ» (3191), matn continuing on 3192 «إِلَّا أَحَدَ ثَلَاثَةِ نَفَرٍ».
+  - Extra URLs: https://app.turath.io/book/25794?page=3191 https://app.turath.io/book/25794?page=3192
+  - Extra attestation, Ibn Abi Shaybah (`COL_MUSANNAF_IAS`), book 333 page_id 34067 (no. 29739): «حدثنا أبو بكر قال: حدثنا وكيع قال: حدثنا الأعمش عن عبد اللَّه بن مرة عن مسروق عن عبد اللَّه».
+  - Extra URL: https://app.turath.io/book/333?page=34067
+
+## R12: Musnad al-Tayalisi #72 (Hammad ibn Zayd from Yahya from Abu Umamah)
+- **Collection:** Musnad Abi Dawud al-Tayalisi (`COL_TAYALISI`), #72, vol 1 p71
+- **Turath Book ID:** `1456`
+- **Page ID:** `77`
+- **Turath URL:** https://app.turath.io/book/1456?page=77
+- **Verbatim Arabic Chain:** حَدَّثَنَا يُونُسُ ، قَالَ: حَدَّثَنَا أَبُو دَاوُدَ ، قَالَ: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ ، عَنْ يَحْيَى بْنِ سَعِيدٍ الْأَنْصَارِيِّ ، عَنْ أَبِي أُمَامَةَ بْنِ سَهْلِ بْنِ حُنَيْفٍ ، قَالَ
+- **Verbatim Arabic Text (`متن`) or Excerpt:** «كُنَّا مَعَ عُثْمَانَ بْنِ عَفَّانَ ﵁ فِي الدَّارِ وَهُوَ مَحْصُورٌ ... وَقَدْ سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ: لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا بِإِحْدَى ثَلَاثٍ: رَجُلٌ كَفَرَ بَعْدَ إِسْلَامِهِ، أَوْ زَنَى بَعْدَ إِحْصَانِهِ، أَوْ قَتَلَ نَفْسًا بِغَيْرِ نَفْسٍ»
+- **Text Completeness:** `full_text` (house siege story; excerpt)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / قال / سمعت
+- **Edge-by-Edge Proof:**
+  - `COL_TAYALISI` ← `NAR_HAMMAD_ZAYD` (`حدثنا`): «حَدَّثَنَا أَبُو دَاوُدَ ، قَالَ: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ»
+  - `NAR_HAMMAD_ZAYD` ← `NAR_YAHYA_ANSARI` (`عن`)
+  - `NAR_YAHYA_ANSARI` ← `NAR_ABU_UMAMAH_SAHL` (`عن`)
+  - `NAR_ABU_UMAMAH_SAHL` ← `COMP_UTHMAN` (`قال`, present in the siege: «كُنَّا مَعَ عُثْمَانَ»)
+  - `COMP_UTHMAN` ← `PROPHET` (`سمعت`): «وَقَدْ سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ»
+- **Notes:** Yunus ibn Habib is the transmitter of the Musnad (collection chain), not a route narrator.
+
+## R13: Musnad Ahmad #437 (Sulayman ibn Harb and 'Affan from Hammad ibn Zayd)
+- **Collection:** Musnad Ahmad, ed. al-Risalah (`COL_AHMAD`), #437, vol 1 p491
+- **Turath Book ID:** `25794`
+- **Page ID:** `467`
+- **Turath URL:** https://app.turath.io/book/25794?page=467
+- **Verbatim Arabic Chain:** حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ وَعَفَّانُ، الْمَعْنَى، قَالا: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ أَبِي أُمَامَةَ بْنِ سَهْلٍ، قَالَ
+- **Verbatim Arabic Text (`متن`) or Excerpt:** «إِنِّي سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ: " لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا بِإِحْدَى ثَلاثٍ: رَجُلٌ كَفَرَ بَعْدَ إِسْلامِهِ، أَوْ زَنَى بَعْدَ إِحْصَانِهِ، أَوْ قَتَلَ نَفْسًا فَيُقْتَلُ بِهَا "»
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / قال / سمعت
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` ← `NAR_SULAYMAN_HARB` and `NAR_AFFAN` (`حدثنا`, joint, «الْمَعْنَى»)
+  - `NAR_SULAYMAN_HARB` / `NAR_AFFAN` ← `NAR_HAMMAD_ZAYD` (`حدثنا`)
+  - `NAR_HAMMAD_ZAYD` ← `NAR_YAHYA_ANSARI` (`حدثنا`)
+  - `NAR_YAHYA_ANSARI` ← `NAR_ABU_UMAMAH_SAHL` (`عن`)
+  - `NAR_ABU_UMAMAH_SAHL` ← `COMP_UTHMAN` (`قال`, «كُنَّا مَعَ عُثْمَانَ وَهُوَ مَحْصُورٌ فِي الدَّارِ»)
+  - `COMP_UTHMAN` ← `PROPHET` (`سمعت`)
+- **Extra attestations (same Hammad ibn Zayd strand, not separate R numbers):**
+  - Ahmad #438, page 468: «حَدَّثَنَا عَبْدُ اللهِ، حَدَّثَنَا عُبَيْدُ اللهِ بْنُ عُمَرَ الْقَوَارِيرِيُّ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو أُمَامَةَ بْنُ سَهْلِ بْنِ حُنَيْفٍ» (addition of 'Abd Allah ibn Ahmad; `text_stub`: «مِثْلَهُ أَوْ نَحْوَهُ»). `NAR_QAWARIRI`.
+  - Ahmad #468, page 487 (text on 488): «حَدَّثَنَا عَفَّانُ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ»; matn on p488: «إِنَّهُ لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا فِي إِحْدَى ثَلَاثٍ».
+  - Ahmad #509, page 510: «حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ».
+  - Darimi #2343, book 21795 page 3061 (`COL_DARIMI`): «أَخْبَرَنَا أَبُو النُّعْمَانِ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ» (`NAR_ABU_NUMAN_ARIM`); matn «بِكُفْرٍ بَعْدَ إِيمَانٍ، أَوْ بِزِنًى بَعْدَ إِحْصَانٍ، أَوْ يَقْتُلُ نَفْسًا بِغَيْرِ نَفْسٍ فَيُقْتَلُ».
+  - Bazzar #381, book 12981 page 492 (`COL_BAZZAR`): «حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ الْقُرَشِيُّ، قَالَ: نا حَمَّادُ بْنُ زَيْدٍ» (`NAR_MUH_ABD_MALIK_QURASHI`).
+  - Abu Hatim also reports it from Sulayman ibn Harb and Ahmad ibn Yunus from Hammad (1350 p2140, see Defects).
+- **Notes:** The editor's footnote on p467 carries «إسناده صحيح على شرط الشيخين» and says Abu Umamah «له رؤية ولم يسمع من النبي ﷺ» (editor's comment, no grading taken here).
+
+## R14: Sunan Abi Dawud #4502
+- **Collection:** Sunan Abi Dawud, ed. al-Arna'ut (`COL_ABU_DAWUD`), #4502, vol 6 pp552 to 553
+- **Turath Book ID:** `117359`
+- **Page ID:** `3792` (chain starts on `3791`)
+- **Turath URL:** https://app.turath.io/book/117359?page=3791
+- **Verbatim Arabic Chain:** حدَّثنا سليمانُ بنُ حَربٍ، حدَّثنا حمادُ بنُ زيد، عن يحيى بنِ سعيدِ ... عن أبي أُمامةَ بنِ سهلٍ، قال
+- **Verbatim Arabic Text (`متن`) or Excerpt:** «سمعتُ رسولَ الله - ﷺ - يقول: "لا يَحِلُّ دَمُ امرئٍ مسلمٍ إلا بإحدَى ثلاثٍ: رجل كَفَرَ بعدَ إسلامٍ، أو زنَى بعدَ إحصانٍ، أو قتَلَ نفسًا بغيرِ نفس"»
+- **Text Completeness:** `full_text` (siege story; excerpt)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / قال / سمعت
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_DAWUD` ← `NAR_SULAYMAN_HARB` (`حدثنا`, p3791)
+  - `NAR_SULAYMAN_HARB` ← `NAR_HAMMAD_ZAYD` (`حدثنا`, p3791)
+  - `NAR_HAMMAD_ZAYD` ← `NAR_YAHYA_ANSARI` (`عن`, p3791)
+  - `NAR_YAHYA_ANSARI` ← `NAR_ABU_UMAMAH_SAHL` (`عن`, p3792)
+  - `NAR_ABU_UMAMAH_SAHL` ← `COMP_UTHMAN` (`قال`, «كُنَّا معَ عثمانَ وهو محصورٌ في الدارِ»)
+  - `COMP_UTHMAN` ← `PROPHET` (`سمعت`)
+- **Notes:** The editor's footnote (https://app.turath.io/book/117359?page=3792) says this report was included from manuscript (ب) and appears in Ibn Dasah's transmission: «تنبيه: هذا الحديث أثبتناه من (ب)، وهو في رواية أبي بكر ابن داسه وغيره فيما قاله الحافظ المزي في "التحفة" (٩٧٨٢).» Followed by Abu Dawud's comment: «قال أبو داود: عثمانُ وأبو بكر ﵄ تركا الخمرَ في الجاهليةِ». Same Sulayman ibn Harb strand as R13.
+
+## R15: Jami' al-Tirmidhi #2158
+- **Collection:** Sunan al-Tirmidhi, ed. Shakir (`COL_TIRMIDHI`), #2158, vol 4 p460
+- **Turath Book ID:** `1435`
+- **Page ID:** `3740`
+- **Turath URL:** https://app.turath.io/book/1435?page=3740
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ قَالَ: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ أَبِي أُمَامَةَ بْنِ سَهْلِ بْنِ حُنَيْفٍ، أَنَّ عُثْمَانَ بْنَ عَفَّانَ أَشْرَفَ يَوْمَ الدَّارِ
+- **Verbatim Arabic Text (`متن`) or Excerpt:** «أَنْشُدُكُمُ اللَّهَ، أَتَعْلَمُونَ أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ: " لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا بِإِحْدَى ثَلَاثٍ: زِنًا بَعْدَ إِحْصَانٍ، ... أَوْ ارْتِدَادٍ بَعْدَ إِسْلَامٍ، أَوْ قَتْلِ نَفْسٍ بِغَيْرِ حَقٍّ فَقُتِلَ بِهِ "»
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / أن / قال
+- **Edge-by-Edge Proof:**
+  - `COL_TIRMIDHI` ← `NAR_AHMAD_ABDAH_DABBI` (`حدثنا`)
+  - `NAR_AHMAD_ABDAH_DABBI` ← `NAR_HAMMAD_ZAYD` (`حدثنا`)
+  - `NAR_HAMMAD_ZAYD` ← `NAR_YAHYA_ANSARI` (`عن`)
+  - `NAR_YAHYA_ANSARI` ← `NAR_ABU_UMAMAH_SAHL` (`عن`)
+  - `NAR_ABU_UMAMAH_SAHL` ← `COMP_UTHMAN` (`أن`)
+  - `COMP_UTHMAN` ← `PROPHET` (`قال`)
+- **Notes (raised versus stopped, verbatim on the same page):** «وَهَذَا حَدِيثٌ حَسَنٌ وَرَوَاهُ حَمَّادُ بْنُ سَلَمَةَ، عَنْ يَحْيَى بْنِ سَعِيدٍ، فَرَفَعَهُ، وَرَوَى يَحْيَى بْنُ سَعِيدٍ القَطَّانُ، وَغَيْرُ وَاحِدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ هَذَا الحَدِيثَ، فَأَوْقَفُوهُ وَلَمْ يَرْفَعُوهُ، وَقَدْ رُوِيَ هَذَا الحَدِيثُ مِنْ غَيْرِ وَجْهٍ عَنْ عُثْمَانَ، عَنِ النَّبِيِّ ﷺ مَرْفُوعًا»
+
+## R16: Sunan al-Nasa'i #4019 (Abu Umamah and 'Abd Allah ibn 'Amir together)
+- **Collection:** Sunan al-Nasa'i, ed. al-Risalah (`COL_NASAI`), #4019, vol 7 p175
+- **Turath Book ID:** `1339`
+- **Page ID:** `2955`
+- **Turath URL:** https://app.turath.io/book/1339?page=2955
+- **Verbatim Arabic Chain:** أخبرني إبراهيم بنُ يعقوب قال: حَدَّثَنَا محمد بنُ عيسى قال: حَدَّثَنَا حمَّاد بن زيد قال: حَدَّثَنَا يحيى بنُ سعيد قال: حدَّثني أبو أُمامةَ بنُ سَهل وعبد الله بنُ عامر بن ربيعة، قالا
+- **Verbatim Arabic Text (`متن`) or Excerpt:** «سمِعْتُ رسول الله ﷺ يقول: "لا يَحِلُّ دَمُ امرئٍ مسلمٍ إلَّا بإحدى ثلاث: رجُلٍ كفَرَ بعدَ إسلامِه، أو زنى بعدَ إحصانِه، أو قتَلَ نفسًا بغير نفسٍ"»
+- **Text Completeness:** `full_text` (siege story; excerpt)
+- **Transmission Terms (`صيغ الأداء`):** أخبرني / حدثنا / حدثنا / حدثنا / حدثني / قالا / سمعت
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` ← `NAR_IBRAHIM_JUZJANI` (`أخبرني`)
+  - `NAR_IBRAHIM_JUZJANI` ← `NAR_MUHAMMAD_ISA_TABBA` (`حدثنا`)
+  - `NAR_MUHAMMAD_ISA_TABBA` ← `NAR_HAMMAD_ZAYD` (`حدثنا`)
+  - `NAR_HAMMAD_ZAYD` ← `NAR_YAHYA_ANSARI` (`حدثنا`)
+  - `NAR_YAHYA_ANSARI` ← `NAR_ABU_UMAMAH_SAHL` and `NAR_ABD_ALLAH_AMIR_RABIAH` (`حدثني`, joint)
+  - `NAR_ABU_UMAMAH_SAHL` / `NAR_ABD_ALLAH_AMIR_RABIAH` ← `COMP_UTHMAN` (`قالا`, «كُنَّا مع عثمانَ وهو محصورٌ»)
+  - `COMP_UTHMAN` ← `PROPHET` (`سمعت`)
+- **Notes (editor on the conflation, p2955):** «إسناده صحيح، ورُوي مرفوعًا وموقوفًا من حديث أبي أمامة بن سهل، غير أن محمد بن عيسى - وهو أبو جعفر بن الطبَّاع - وهم في الجمع بين رواية أبي أُمامة بن سهل ورواية عبد الله بن عامر، فرواية عبد الله بن عامر موقوفة كما ذكر الدارقطني في "العلل" ٣/ ٦٠.» Also from the same note: «ولم يذكروا عبد الله بن عامر بن ربيعة في الإسناد». The Nasa'i joint 'Abd Allah ibn 'Amir edge is contested (see Defects); it is not a clean independent strand.
+
+## R17: Sunan al-Nasa'i #4057 (Matar al-Warraq from Nafi' from Ibn 'Umar)
+- **Collection:** Sunan al-Nasa'i, ed. al-Risalah (`COL_NASAI`), #4057, vol 7 p198
+- **Turath Book ID:** `1339`
+- **Page ID:** `2978`
+- **Turath URL:** https://app.turath.io/book/1339?page=2978
+- **Verbatim Arabic Chain:** أخبرنا أبو الأَزْهَر أحمد بنُ الأَزْهَرِ النَّيسابوريُّ قال: حَدَّثَنَا إسحاق بنُ سليمان الرَّازِيُّ قال: أخبرنا المُغيرة بنُ مُسْلم، عن مَطَر الورَّاق، عن نافع عن ابن عمر، أنَّ عثمانَ قال
+- **Verbatim Arabic Text (`متن`) or Excerpt:** «سمعتُ رسولَ الله ﷺ يقول: "لا يَحِلُّ دمُ امرئٍ مُسلمٍ إلَّا بإحدى ثلاث: رَجُلٍ زنى بعدَ إحصانِه، فعَلَيه الرَّجم، أو قَتلَ عمدًا، فعَلَيه القَوَد، أو ارتَدَّ بعد إسلامِه، فعليه القَتلُ"»
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / أخبرنا / عن / عن / عن / أن / قال / سمعت
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` ← `NAR_AHMAD_AZHAR` (`أخبرنا`)
+  - `NAR_AHMAD_AZHAR` ← `NAR_ISHAQ_SULAYMAN_RAZI` (`حدثنا`)
+  - `NAR_ISHAQ_SULAYMAN_RAZI` ← `NAR_MUGHIRAH_MUSLIM` (`أخبرنا`)
+  - `NAR_MUGHIRAH_MUSLIM` ← `NAR_MATAR_WARRAQ` (`عن`)
+  - `NAR_MATAR_WARRAQ` ← `NAR_NAFI_MAWLA_IBN_UMAR` (`عن`)
+  - `NAR_NAFI_MAWLA_IBN_UMAR` ← `COMP_IBN_UMAR` (`عن`)
+  - `COMP_IBN_UMAR` ← `COMP_UTHMAN` (`أن`)
+  - `COMP_UTHMAN` ← `PROPHET` (`سمعت`)
+- **Extra attestations:**
+  - The strand Ahmad takes directly from Ishaq ibn Sulayman has its own entry, R32 (Bazzar #346 is noted there).
+  - The Ya'la ibn Hakim route from Nafi' (Bazzar #345) has its own entry, R31.
+  - Bazzar's remark (https://app.turath.io/book/12981?page=452): «وَهَذَا الْحَدِيثُ لَا نَعْلَمُ رَوَاهُ عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنْ عُثْمَانَ، إِلَّا مَطَرٌ، وَيَعْلَى، وَقَدْ رُوِيَ عَنْ عُثْمَانَ مِنْ غَيْرِ هَذَا الْوَجْهِ»
+- **Notes:** Editor (p2978): «حديث صحيح، مطر الورَّاق - وهو ابن طَهْمان - حسن الحديث في المتابعات والشواهد، وقد تُوبِع». R31 (Ya'la ibn Hakim) supports Matar from Nafi'.
+
+## R18: Sunan al-Nasa'i #4058 (Ibn Jurayj from Abu al-Nadr from Busr ibn Sa'id)
+- **Collection:** Sunan al-Nasa'i, ed. al-Risalah (`COL_NASAI`), #4058, vol 7 p198
+- **Turath Book ID:** `1339`
+- **Page ID:** `2978`
+- **Turath URL:** https://app.turath.io/book/1339?page=2978
+- **Verbatim Arabic Chain:** أخبرنا مُؤمَّل بنُ إهابٍ (^٢) قال: حَدَّثَنَا عبد الرزاق قال: أخبرني ابن جُرَيْجٍ (^٣)، عن أبي النَّضْر، عن بُسْر بن سعيد عن عثمان بن عفَّان قال
+- **Verbatim Arabic Text (`متن`) or Excerpt:** «سمعتُ رسولَ الله ﷺ يقول: "لا يَحِلُّ دمُ امرئٍ مُسلم إلَّا بثلاث (^٤): أن يَزنِيَ بعد ما أُحصِنَ، أو يَقتُلَ إنسانًا فيُقتَلَ، أو يكفُرَ بعدَ إسلامِه فيُقتَلَ"»
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / أخبرني / عن / عن / عن / قال / سمعت
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` ← `NAR_MUAMMAL_IHAB` (`أخبرنا`)
+  - `NAR_MUAMMAL_IHAB` ← `NAR_ABD_RAZZAQ` (`حدثنا`)
+  - `NAR_ABD_RAZZAQ` ← `NAR_IBN_JURAYJ` (`أخبرني`)
+  - `NAR_IBN_JURAYJ` ← `NAR_SALIM_ABU_NADR` (`عن`)
+  - `NAR_SALIM_ABU_NADR` ← `NAR_BUSR_SAID` (`عن`)
+  - `NAR_BUSR_SAID` ← `COMP_UTHMAN` (`عن`)
+  - `COMP_UTHMAN` ← `PROPHET` (`سمعت`)
+- **Parallel:** the direct Musannaf 'Abd al-Razzaq strand has its own entry, R33.
+- **Notes:** Identity of «أبو النضر»: the Nasa'i editor (end of the note, https://app.turath.io/book/1339?page=2978 to p2979) says «أبو النضر: هو سالم بن أبي أمية»; Taqrib #2169 (book 8609 page 152 (https://app.turath.io/book/8609?page=152)) «سالم ابن أبي أمية أبو النضر مولى عمر ابن عبيد الله التيمي المدني» and lists Busr ibn Sa'id among his teachers and Ibn Jurayj among his students (lookup). Not NAR_HASHIM_QASIM or NAR_ABU_NADR_FAMI. Editor also says of Ibn Jurayj (https://app.turath.io/book/1339?page=2978): «وهو مدلِّس، وقد رواه بالعنعنة».
+
+## R19: Sunan Ibn Majah #2533
+- **Collection:** Sunan Ibn Majah, ed. Hadi (`COL_IBN_MAJAH`), #2533, vol 1 p544
+- **Turath Book ID:** `1194`
+- **Page ID:** `539`
+- **Turath URL:** https://app.turath.io/book/1194?page=539
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، أَنْبَأَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ أَبِي أُمَامَةَ بْنِ سَهْلِ بْنِ حُنَيْفٍ، أَنَّ عُثْمَانَ بْنَ عَفَّانَ أَشْرَفَ عَلَيْهِمْ
+- **Verbatim Arabic Text (`متن`) or Excerpt:** «وَقَدْ سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ: "لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِم إِلَّا في إِحْدَى ثَلَاثٍ: رَجُلٌ زَنَى وَهُوَ مُحْصَنٌ فَرُجِمَ، أَوْ رَجُلٌ قَتَلَ نَفْسًا بِغَيْرِ نَفْسٍ، أَوْ رَجُلٌ ارْتدَّ بَعْدَ إِسْلَامِهِ"»
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أنبأنا / عن / عن / أن / سمعت
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MAJAH` ← `NAR_AHMAD_ABDAH_DABBI` (`حدثنا`)
+  - `NAR_AHMAD_ABDAH_DABBI` ← `NAR_HAMMAD_ZAYD` (`أنبأنا`)
+  - `NAR_HAMMAD_ZAYD` ← `NAR_YAHYA_ANSARI` (`عن`)
+  - `NAR_YAHYA_ANSARI` ← `NAR_ABU_UMAMAH_SAHL` (`عن`)
+  - `NAR_ABU_UMAMAH_SAHL` ← `COMP_UTHMAN` (`أن`)
+  - `COMP_UTHMAN` ← `PROPHET` (`سمعت`)
+- **Notes:** Same Ahmad ibn 'Abdah strand as R15.
+
+## R20: Sunan al-Nasa'i #4017 (Sufyan al-Thawri from Abu Ishaq)
+- **Collection:** Sunan al-Nasa'i (al-Mujtaba), ط الرسالة, 7/173-174
+- **Turath Book ID:** `1339`
+- **Page ID:** `2953`, `2954`
+- **Turath URL:** https://app.turath.io/book/1339?page=2953
+- **Verbatim Arabic Chain:** أخبرنا عَمرو بنُ عليٍّ قال: حَدَّثَنَا يحيى قال: حَدَّثَنَا سفيان قال: حَدَّثَنَا أبو إسحاق، عن عَمرو بن غالبٍ قال:
+- **Verbatim Arabic Text (`متن`) or Excerpt:** قالت عائشةُ: أمَا عَلِمْتَ أنَّ رسولَ الله ﷺ قال: "لا يَحِلُّ دمُ امرئٍ مسلمٍ، إلَّا رجلٌ زنى بعدَ إحصانِه، أو كفَرَ بعد إسلامه، أو النَّفْسُ بالنَّفس"
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / حدثنا / عن / قال / أن ... قال
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_AMR_ALI_FALLAS` (`أخبرنا`): p2953.
+  - `NAR_AMR_ALI_FALLAS` <- `NAR_YAHYA_QATTAN` (`حدثنا`): p2953, «يحيى»; editor's note p2954 identifies him as al-Qattan.
+  - `NAR_YAHYA_QATTAN` <- `NAR_SUFYAN_THAWRI` (`حدثنا`): p2953; editor identifies al-Thawri on p2953.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_ABU_ISHAQ_SABII` (`حدثنا`): p2953; editor p2954 `1339/2954` «وهو عمرو بن عبد الله السَّبيعي».
+  - `NAR_ABU_ISHAQ_SABII` <- `NAR_AMR_GHALIB` (`عن`): p2953.
+  - `NAR_AMR_GHALIB` <- `COMP_AISHAH` (`قال: قالت`): p2954.
+  - `COMP_AISHAH` <- `PROPHET` (`أن رسول الله قال`): p2954.
+- **Attestations (no new ID):**
+  - Ahmad 25477 (25794 p21478-21479): `25794/21478` «حَدَّثَنَا عَبْدُ الرَّحْمَنِ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ غَالِبٍ، ... أَنَّ عَائِشَةَ، قَالَتْ لِلْأَشْتَرِ: أَنْتَ الَّذِي أَرَدْتَ قَتْلَ ابْنِ أُخْتِي؟»
+  - Ibn Abi Shaybah 29740 (333 p34068): `333/34068` «حدثنا وكيع قال: حدثنا سفيان عن أبي إسحاق عن عمرو بن غالب عن عائشة قالت: قال رسول اللَّه»
+  - Ishaq 1603 (13159 p1488): `13159/1488` «أَخْبَرَنَا يَحْيَى بْنُ آدَمَ، نا سُفْيَانُ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ غَالِبٍ، عَنْ عَائِشَةَ، عَنْ رَسُولِ اللَّهِ ﷺ»
+  - al-Daraqutni, al-'Ilal 3734 (9082 p6002), two chains: Abu 'Asim from Sufyan, and Yahya ibn Sa'id from Sufyan (`9082/6002` «قالت عائشة للأشتر»).
+- **Critic words (raised versus stopped):**
+  - al-Daraqutni (9082 p6002): `9082/6002` «يَرْوِيهِ أَبُو إِسْحَاقَ السَّبِيعِيُّ، وَاخْتُلِفَ عَنْهُ؛ فرواه الثوري، وإسرائيل، ويونس بن أبي إسحاق، وأبو الأحوص، عن أبي إسحاق، عن عمرو بن غالب، عن عائشة. ورواه إسماعيل بن أبان الغنوي، عَنْ إِسْمَاعِيلَ بْنِ أَبِي خَالِدٍ، عَنْ أَبِي إسحاق مرسلا، عن عائشة وتابعه حماد بن زيد، عن عقبة بن أبي ثبيت الراسبي، عن أبي إسحاق. والصواب قول الثوري ومن تابعه.»
+  - Nasa'i's own heading after 4017 (p2954): «وقَفَه (^٢) زهير»
+  - Editor's footnote (p2954): `1339/2954` «وقد اختُلِفَ على أبي إسحاق السَّبيعي في رفعه ووقفه» ... `1339/2954` «ورواه زهير بن معاوية كما في الرواية التالية، عن أبي إسحاق، به موقوفًا.»
+- **Notes:** The quoted 'Ilal passage does not name Zuhayr's stopped form; it weighs Thawri's side against two routes it calls mursal from Abu Ishaq.
+
+## R21: Sunan al-Nasa'i #4018 (Zuhayr from Abu Ishaq, stopped)
+- **Collection:** Sunan al-Nasa'i, ط الرسالة, 7/174
+- **Turath Book ID:** `1339`
+- **Page ID:** `2954`
+- **Turath URL:** https://app.turath.io/book/1339?page=2954
+- **Verbatim Arabic Chain:** أخبرنا هلال بنُ العلاء قال: حَدَّثَنَا حُسينٌ قال: حَدَّثَنَا زُهيرٌ قال: حَدَّثَنَا أبو إسحاق، عن عَمرو بن غالبٍ قال:
+- **Verbatim Arabic Text (`متن`) or Excerpt:** قالت عائشةُ: يا عمَّار، أمَا إِنَّكَ تعلَمُ أنَّه لا يحِلُّ دمُ امرئٍ (^٣) إِلَّا ثلاثةٌ: النَّفْسُ بالنَّفس، أو رجلٌ زَنَى بعد ما أُحصِنَ (^٤) … وساق الحديث
+- **Text Completeness:** `text_stub` (ends «وساق الحديث»)
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / حدثنا / عن / قال / قالت
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_HILAL_ALA` (`أخبرنا`): p2954.
+  - `NAR_HILAL_ALA` <- `NAR_HUSAYN_AYYASH` (`حدثنا`): p2954, «حُسينٌ»; editor p2955 `1339/2955` «حسين: هو ابن عياش السُّلمي».
+  - `NAR_HUSAYN_AYYASH` <- `NAR_ZUHAYR_MUAWIYAH` (`حدثنا`): p2954; editor `1339/2955` «زهير - وهو ابن معاوية».
+  - `NAR_ZUHAYR_MUAWIYAH` <- `NAR_ABU_ISHAQ_SABII` (`حدثنا`): p2954.
+  - `NAR_ABU_ISHAQ_SABII` <- `NAR_AMR_GHALIB` (`عن`): p2954.
+  - `NAR_AMR_GHALIB` <- `COMP_AISHAH` (`قالت`): p2954. Stopped on 'A'ishah; no Prophet edge.
+- **Critic words (raised versus stopped):**
+  - Editor footnote on p2954-2955: `1339/2954` «صحيح مرفوعًا، وهذا إسناد سلف الكلام عليه في الرواية السابقة، وقد خالف فيه =» ... `1339/2955` «= زهير - وهو ابن معاوية - الرُّواةَ عن أبي إسحاق - وهو السَّبيعي - فوقَفَه، ورَوَوه عنه مرفوعًا، وزهير ممَّن سمع أبا إسحاق بأَخَرة. قلت: وإن صحَّ وَقفُه فإنَّ له حكم الرفع؛ لأنَّ قولَ الصحابي: "لا يحلُّ" وأمثالَه لا يُقال بالرأي.»
+  - Same footnote on p2954: «وصوَّب الدارقطني في "العلل" ١٤/ ٣٨٥ رواية سفيان الثوري ومن تابعه.»
+  - al-Daraqutni's verdict verbatim is under R20 (9082 p6002).
+- **Notes:** The footnote comments are the Turath edition editors', not al-Nasa'i's. Nasa'i's only word here is the heading «وقَفَه زهير» (under R20).
+
+## R22: Musnad al-Tayalisi #1647 (Abu al-Ahwas Sallam from Abu Ishaq)
+- **Collection:** Musnad Abi Dawud al-Tayalisi, 3/130
+- **Turath Book ID:** `1456`
+- **Page ID:** `1938`
+- **Turath URL:** https://app.turath.io/book/1456?page=1938
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو دَاوُدَ ، قَالَ: حَدَّثَنَا سَلَّامٌ ، عَنْ أَبِي إِسْحَاقَ ، عَنْ عَمْرِو بْنِ غَالِبٍ
+- **Verbatim Arabic Text (`متن`) or Excerpt:** «أَنَّ عَائِشَةَ قَالَتْ لِعَمَّارٍ: أَمَّا أَنْتَ يَا عَمَّارُ فَقَدْ عَلِمْتَ مَا قَالَ رَسُولُ اللهِ ﷺ: لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا بِإِحْدَى ثَلَاثٍ؛ رَجُلٍ كَفَرَ بَعْدَ إِسْلَامِهِ، أَوْ زَنَى بَعْدَ إِحْصَانِهِ، أَوْ قَتَلَ فَيُقْتَلُ».
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / أن ... قالت / قال
+- **Edge-by-Edge Proof:**
+  - `COL_TAYALISI` <- `NAR_ABU_DAWUD_TAYALISI` (`حدثنا`): p1938.
+  - `NAR_ABU_DAWUD_TAYALISI` <- `NAR_ABU_AHWAS_SALLAM` (`حدثنا`): p1938; identity confirmed via 3722 p6056-6057.
+  - `NAR_ABU_AHWAS_SALLAM` <- `NAR_ABU_ISHAQ_SABII` (`عن`): p1938.
+  - `NAR_ABU_ISHAQ_SABII` <- `NAR_AMR_GHALIB` (`عن`): p1938.
+  - `NAR_AMR_GHALIB` <- `COMP_AISHAH` (`أن ... قالت`): p1938.
+  - `COMP_AISHAH` <- `PROPHET` (`قال`): p1938.
+- **Attestations (no new ID):** Ibn Abi Shaybah 29741 (333 p34069): `333/34069` «حدثنا أبو الأحوص عن أبي إسحاق عن عمرو بن غالب عن عائشة عن النبي (﵇) (^١) مثله» (`text_stub`). al-Daraqutni (9082 p6002) lists Abu al-Ahwas among the raisers.
+
+## R23: Musnad Ahmad #25700 ('Amr ibn Ghalib with the al-Ashtar story)
+- **Collection:** Musnad Ahmad, ط الرسالة, 42/462-463
+- **Turath Book ID:** `25794`
+- **Page ID:** `21633`, `21634`
+- **Turath URL:** https://app.turath.io/book/25794?page=21633
+- **Verbatim Arabic Chain:** حَدَّثَنَا وَكِيعٌ، قَالَ: حَدَّثَنَا سُفْيَانُ، وَإِسْرَائِيلُ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ غَالِبٍ قَالَ:
+- **Verbatim Arabic Text (`متن`) or Excerpt:** جَاءَ عَمَّارٌ وَمَعَهُ الْأَشْتَرُ يَسْتَأْذِنُ عَلَى عَائِشَةَ قَالَ: يَا أُمَّهْ ... فَقَالَتْ لَسْتُ لَكَ بِأُمٍّ قَالَ بَلَى وَإِنْ كَرِهْتِ قَالَتْ مَنْ هَذَا مَعَكَ قَالَ هَذَا الْأَشْتَرُ قَالَتْ أَنْتَ الَّذِي أَرَدْتَ قَتْلَ ابْنِ أُخْتِي قَالَ قَدْ أَرَدْتُ قَتْلَهُ وَأَرَادَ قَتْلِي قَالَتْ أَمَا لَوْ قَتَلْتَهُ مَا أَفْلَحْتَ أَبَدًا سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ: " لَا يُحِلُّ دَمَ امْرِئٍ مُسْلِمٍ، إِلَّا إِحْدَى ثَلَاثَةٍ: رَجُلٌ قَتَلَ فَقُتِلَ، أَوْ رَجُلٌ زَنَى بَعْدَمَا أُحْصِنَ، أَوْ رَجُلٌ ارْتَدَّ بَعْدَ إِسْلَامِهِ "
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / قال حدثنا / عن / عن / قال / سمعت
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_WAKI_JARRAH` (`حدثنا`): p21633.
+  - `NAR_WAKI_JARRAH` <- `NAR_SUFYAN_THAWRI` + `NAR_ISRAIL_YUNUS` (`حدثنا`, joined): p21633; editor p21634 identifies Sufyan al-Thawri and Isra'il ibn Yunus.
+  - `NAR_SUFYAN_THAWRI` / `NAR_ISRAIL_YUNUS` <- `NAR_ABU_ISHAQ_SABII` (`عن`): p21633.
+  - `NAR_ABU_ISHAQ_SABII` <- `NAR_AMR_GHALIB` (`عن`): p21633.
+  - `NAR_AMR_GHALIB` <- `COMP_AISHAH` (`قال`, narrating the scene): p21633-21634.
+  - `COMP_AISHAH` <- `PROPHET` (`سمعت`): p21634.
+- **Attestations (no new ID):**
+  - Ahmad 24304 (p20491-20492): `25794/20491` «حَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا يُونُسُ بْنُ أَبِي إِسْحَاقَ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ غَالِبٍ قَالَ: انْتَهَيْتُ إِلَى عَائِشَةَ أَنَا وَعَمَّارٌ وَالْأَشْتَرُ» ... matn on p20492: `25794/20492` «فَقَدْ سَمِعْتَ أَوْ سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ: " لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا مِنْ ثَلَاثَةٍ: إِلَّا مَنْ زَنَى بَعْدَمَا أُحْصِنَ، أَوْ كَفَرَ بَعْدَمَا أَسْلَمَ، أَوْ قَتَلَ نَفْسًا فَقُتِلَ بِهَا "»
+  - Ahmad 25477 (p21479): see R20.
+  - Ishaq 1602 (13159 p1487): `13159/1487` «أَخْبَرَنَا وَكِيعٌ، نا سُفْيَانُ، وَإِسْرَائِيلُ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ غَالِبٍ، قَالَ: اسْتَأْذَنَ عَمَّارٌ عَلَى عَائِشَةَ»
+- **Notes:** The editor says Waki' is repeated at Ahmad 25794 without Isra'il (p21634 footnote); that page was not opened.
+
+## R24: Sunan Abi Dawud #4353 (Ibrahim ibn Tahman, 'Ubayd ibn 'Umayr)
+- **Collection:** Sunan Abi Dawud, ت الأرنؤوط, 6/408-409
+- **Turath Book ID:** `117359`
+- **Page ID:** `3647`, `3648`
+- **Turath URL:** https://app.turath.io/book/117359?page=3647
+- **Verbatim Arabic Chain:** حدَّثنا محمدُ بنُ سِنانٍ الباهليُّ، حدَّثنا إبراهيمُ بنُ طهمانَ، عن عبدِ العزيزِ بنِ رُفيعٍ، عن عُبيدِ بنِ عُميرٍ
+- **Verbatim Arabic Text (`متن`) or Excerpt:** عن عائشة، قالت: قال رسولُ الله - ﷺ -: "لا يَحِلُّ دم امرئٍ مُسلِم يشهدُ أن لا إله إلا اللهُ وأن محمدًا رسولُ الله، إلا بإحدى ثلاثٍ (^١): رجُلٌ زَنى بعدَ إحصانٍ فإنه يُرجَمُ، ورجلٌ خرَجَ محاربًا لله ورسوله فإنَّه يُقتل أو يُصلَبُ أو يُنفَى من الأرضِ، أو يقتل نفسًا فيُقتَلُ بِها"
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / قالت
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_DAWUD` <- `NAR_MUH_SINAN_AWAQI` (`حدثنا`): p3647; al-Daraqutni p2967 calls him `9771/2967` «مُحَمَّدُ بْنُ سِنَانٍ الْعَوَقِيُّ».
+  - `NAR_MUH_SINAN_AWAQI` <- `NAR_IBRAHIM_TAHMAN` (`حدثنا`): p3647.
+  - `NAR_IBRAHIM_TAHMAN` <- `NAR_ABD_AZIZ_RUFAY` (`عن`): p3647.
+  - `NAR_ABD_AZIZ_RUFAY` <- `NAR_UBAYD_UMAYR` (`عن`): p3647.
+  - `NAR_UBAYD_UMAYR` <- `COMP_AISHAH` (`عن`): p3648.
+  - `COMP_AISHAH` <- `PROPHET` (`قال`): p3648.
+- **Attestations (no new ID):**
+  - al-Daraqutni 3087 (9771 p2967): `9771/2967` «نا مُحَمَّدُ بْنُ سِنَانٍ الْعَوَقِيُّ، قَالَا: نا إِبْرَاهِيمُ بْنُ طَهْمَانَ»; 3088 adds `9771/2967` «أَبُو حُذَيْفَةَ» with `9771/2967` «نَحْوَهُ».
+  - al-Tabarani, al-Awsat 3760 (28171 p3997): `28171/3997` «حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ الْعَزِيزِ قَالَ: نا أَبُو حُذَيْفَةَ مُوسَى بْنُ مَسْعُودٍ قَالَ: نا إِبْرَاهِيمُ بْنُ طَهْمَانَ» with `28171/3997` «لَمْ يَرْوِ هَذَا الْحَدِيثَ عَنْ عُبَيْدِ بْنِ عُمَيْرٍ، إِلَّا عَبْدُ الْعَزِيزِ بْنُ رُفَيْعٍ، تَفَرَّدَ بِهِ: إِبْرَاهِيمُ بْنُ طَهْمَانَ»
+  - al-Daraqutni, al-'Ilal (9082 p1599): the same matn from Ibrahim ibn Tahman, raised.
+- **Critic words:**
+  - al-Daraqutni 3088 (p2967): `9771/2967` «قَالَ النَّيْسَابُورِيُّ: قُلْتُ لِمُحَمَّدِ بْنِ يَحْيَى: إِبْرَاهِيمُ بْنُ طَهْمَانَ يُحْتَجُّ بِحَدِيثِهِ؟، قَالَ: لَا.»; 3089: `9771/2967` «سَمِعْتُ ابْنَ الْمُبَارَكِ، يَقُولُ: كَانَ إِبْرَاهِيمُ بْنُ طَهْمَانَ ثَبْتًا فِي الْحَدِيثِ»
+  - Editor footnote (117359 p3648): `117359/3648` «صحيح بلفظ الحديث الذي قبله، وهذا إسناد رجاله ثقات لكن إبراهيم بن طهمان يغرب، وقد أغرب في متن الحديث»
+
+## R25: Sunan al-Nasa'i #4048 (Abu 'Amir al-'Aqadi from Ibrahim ibn Tahman)
+- **Collection:** Sunan al-Nasa'i, ط الرسالة, 7/193
+- **Turath Book ID:** `1339`
+- **Page ID:** `2973`
+- **Turath URL:** https://app.turath.io/book/1339?page=2973
+- **Verbatim Arabic Chain:** أخبرنا العبَّاس بنُ محمد الدُّوريُّ قال: حَدَّثَنَا أبو عامر العَقَديُّ، عن إبراهيم بن طَهْمان، عن عبد العزيز بن رُفَيع، عن عُبَيد بن عُمَير
+- **Verbatim Arabic Text (`متن`) or Excerpt:** عن عائشة، أنَّ رسولَ الله ﷺ قال: "لا يَحِلُّ دمُ امْرِئٍ مسلمٍ إلَّا بإحدى ثلاثِ خِصال: زانٍ مُحصَنٍ، يُرجَمُ، أو رجلٍ قَتَلَ رجلًا متعمِّدًا، فيُقتَلُ، أو رجلٍ يَخرجُ من الإسلام يُحارِبُ الله ﷿ ورسولَه، فيُقتَلُ، أو يُصلَبُ، أو يُنفى من الأرض"
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / عن / عن / عن / عن / أن ... قال
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_ABBAS_DURI` (`أخبرنا`): p2973.
+  - `NAR_ABBAS_DURI` <- `NAR_ABU_AMIR_AQADI` (`حدثنا`): p2973.
+  - `NAR_ABU_AMIR_AQADI` <- `NAR_IBRAHIM_TAHMAN` (`عن`): p2973.
+  - `NAR_IBRAHIM_TAHMAN` <- `NAR_ABD_AZIZ_RUFAY` (`عن`): p2973.
+  - `NAR_ABD_AZIZ_RUFAY` <- `NAR_UBAYD_UMAYR` (`عن`): p2973.
+  - `NAR_UBAYD_UMAYR` <- `COMP_AISHAH` (`عن`): p2973.
+  - `COMP_AISHAH` <- `PROPHET` (`أن ... قال`): p2973.
+- **Attestations (no new ID):** Nasa'i 4743 (1339 p3444): `1339/3444` «أخبرنا أحمدُ بن حفص بن عبد الله قال: حدّثنى أبي قال: حدَّثني إبراهيمُ، عن عبد العزيز بن رُفَيع» (Ahmad ibn Hafs, a second student line into Ibrahim). al-Awsat 3760 (28171 p3997) is quoted under R24.
+- **Critic words:** Editor footnote (p2973): «حديث صحيح بلفظ الحديث السالف برقم (٤٠١٦)، وهذا إسناد رجاله ثقات، لكنَّ إبراهيم بن طَهْمان قال فيه الحافظ في "تقريبه": ثقة يُغرب. وقد أغرب في قوله: "أو رجل يخرج من الإسلام يحارب الله ورسوله»
+
+## R26: Sahih Muslim #1676 (26), al-A'mash from Ibrahim from al-Aswad
+- **Collection:** Sahih Muslim, ت عبد الباقي, 3/1303
+- **Turath Book ID:** `1727`
+- **Page ID:** `4317`
+- **Turath URL:** https://app.turath.io/book/1727?page=4317
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَحْمَدُ بْنُ حَنْبَلٍ وَمُحَمَّدُ بْنُ الْمُثَنَّى (واللفظ لأحمد) قالا: حدثنا عبد الرحمن ابن مَهْدِيٍّ عَنْ سُفْيَانَ، عَنْ الْأَعْمَشِ ... قَالَ الْأَعْمَشُ: فَحَدَّثْتُ بِهِ إِبْرَاهِيمَ. فَحَدَّثَنِي عَنْ الْأَسْوَدِ، عَنْ عَائِشَةَ
+- **Verbatim Arabic Text (`متن`) or Excerpt:** بِمِثْلِهِ. (the matn it refers to, Ibn Mas'ud, same page: (وَالَّذِي لَا إِلَهَ غَيْرُهُ! لَا يَحِلُّ دَمُ رَجُلٍ مُسْلِمٍ يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَنِّي رَسُولُ اللَّهِ، إِلَّا ثَلَاثَةُ نَفَرٍ: التَّارِكُ الْإِسْلَامَ، الْمُفَارِقُ لِلْجَمَاعَةِ أَوِ الْجَمَاعَةَ (شَكَّ فِيهِ أَحْمَدُ). وَالثَّيِّبُ الزَّانِي. وَالنَّفْسُ بِالنَّفْسِ))
+- **Text Completeness:** `text_stub`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / قال / فحدثت / فحدثني / عن / عن
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_AHMAD_HANBAL` + `NAR_MUH_MUTHANNA` (`حدثنا`): p4317.
+  - `NAR_AHMAD_HANBAL` / `NAR_MUH_MUTHANNA` <- `NAR_IBN_MAHDI` (`حدثنا`): p4317.
+  - `NAR_IBN_MAHDI` <- `NAR_SUFYAN_THAWRI` (`عن`): p4317.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_AMASH` (`عن`): p4317.
+  - `NAR_AMASH` <- `NAR_IBRAHIM_NAKHAI` (`فحدثني`): p4317.
+  - `NAR_IBRAHIM_NAKHAI` <- `NAR_ASWAD_YAZID` (`عن`): p4317.
+  - `NAR_ASWAD_YAZID` <- `COMP_AISHAH` (`عن`): p4317.
+  - `COMP_AISHAH` <- `PROPHET` (`بمثله`, carried by the stub): the matn is raised by reference to Ibn Mas'ud's.
+- **Attestations (no new ID):** Muslim p4318, Shayban from al-A'mash «بِالْإِسْنَادَيْنِ جَمِيعًا. نَحْوَ حَدِيثِ سُفْيَانَ» (`NAR_SHAYBAN_NAHWI`; `text_stub`). Nasa'i 4016 (1339 p2952-2953): «قال الأعمش: فحدَّثتُ به إبراهيمَ، فحدَّثني عن الأسود، عن عائشة، بمثله». Ahmad 25475 (25794 p21477-21478): «قَالَ الْأَعْمَشُ: فَحَدَّثْتُ بِهِ إِبْرَاهِيمَ، فَحَدَّثَنِي، عَنِ الْأَسْوَدِ، عَنْ عَائِشَةَ، بِمِثْلِهِ». al-Daraqutni 3090-3093 (9771 p2968-2969). al-Daraqutni, al-'Ilal (9082 p1598): «قَالَ الْأَعْمَشُ: فَحَدَّثْتُ بِهِ إِبْرَاهِيمَ».
+- **Critic words:** al-Daraqutni 9082 p1597: `9082/1597` «وَرَوَاهُ الثَّوْرِيُّ، عَنِ الْأَعْمَشِ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ، وَعَنْ إِبْرَاهِيمَ، عَنِ الْأَسْوَدِ، عَنْ عَائِشَةَ.» followed by the Mansur contradiction quoted under R27.
+- **Notes:** Muslim's addendum gives no independent 'A'ishah matn. The 9771 text at p2969 writes 3093 as `9771/2969` «قَالَ الْأَعْمَشُ: فَذَكَرْتُهُ لِإِبْرَاهِيمَ، فَقَالَ: حَدَّثَنِيهِ الْأَسْوَدُ، عَنْ عَائِشَةَ.»
+
+## R27: Sunan al-Daraqutni #3095 (Mansur, Masruq from 'A'ishah, stopped)
+- **Collection:** Sunan al-Daraqutni, 4/62
+- **Turath Book ID:** `9771`
+- **Page ID:** `2970`
+- **Turath URL:** https://app.turath.io/book/9771?page=2970
+- **Verbatim Arabic Chain:** نا أَبُو عَلِيٍّ الْمَالِكِيُّ، نا أَبُو مُوسَى، نا أَبُو عَامِرٍ، نا إِبْرَاهِيمُ بْنُ طَهْمَانَ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنْ أَبِي مَعْمَرٍ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، قَالَتْ:
+- **Verbatim Arabic Text (`متن`) or Excerpt:** " لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ مِنْ هَذِهِ الْأُمَّةِ إِلَّا بِإِحْدَى ثَلَاثٍ: رَجُلٌ قَتَلَ فَيُقْتَلُ بِهِ، وَالثَّيِّبُ الزَّانِي، وَالْمُفَارِقُ لِلْجَمَاعَةِ "، أَوْ قَالَ: «الْخَارِجُ مِنَ الْجَمَاعَةِ» مَوْقُوفٌ.
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** نا / نا / نا / نا / عن / عن / عن / عن / عن / قالت
+- **Edge-by-Edge Proof:**
+  - `COL_DARAQUTNI` <- `NAR_MUH_SULAYMAN_MALIKI` (`نا`): p2970; full name on p2968: `9771/2968` «أَبُو عَلِيٍّ الْمَالِكِيُّ مُحَمَّدُ بْنُ سُلَيْمَانَ بْنِ عَلِيٍّ».
+  - `NAR_MUH_SULAYMAN_MALIKI` <- `NAR_MUH_MUTHANNA` (`نا`): p2970, «أَبُو مُوسَى»; identification as Muhammad ibn al-Muthanna is by kunya [Needs Primary Verification].
+  - `NAR_MUH_MUTHANNA` <- `NAR_ABU_AMIR_AQADI` (`نا`): p2970.
+  - `NAR_ABU_AMIR_AQADI` <- `NAR_IBRAHIM_TAHMAN` (`نا`): p2970.
+  - `NAR_IBRAHIM_TAHMAN` <- `NAR_MANSUR` (`عن`): p2970.
+  - `NAR_MANSUR` <- `NAR_IBRAHIM_NAKHAI` (`عن`): p2970.
+  - `NAR_IBRAHIM_NAKHAI` <- `NAR_ABU_MAMAR_SAKHBARAH` (`عن`): p2970 [Needs Primary Verification].
+  - `NAR_ABU_MAMAR_SAKHBARAH` <- `NAR_MASRUQ` (`عن`): p2970.
+  - `NAR_MASRUQ` <- `COMP_AISHAH` (`عن`): p2970. Stopped on 'A'ishah; no Prophet edge.
+- **Attestations (no new ID):**
+  - al-Daraqutni 3096 (p2970), Jarir from Mansur: «نا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنْ أَبِي مَعْمَرٍ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ نَحْوَهُ، مَوْقُوفٌ» (`text_stub`).
+  - al-'Ilal (9082 p1599), same chain: `9082/1599` «عَنْ عَائِشَةَ قالت: لا يحل دم امريء مُسْلِمٍ مِنْ هَذِهِ الْأُمَّةِ»
+  - Raised variant, al-Daraqutni 3094 (p2969), Ibn Mahdi from Ibrahim ibn Tahman: `9771/2969` «وَنا عَبْدُ الرَّحْمَنِ، نا إِبْرَاهِيمُ بْنُ طَهْمَانَ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنْ أَبِي مَعْمَرٍ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، عَنِ النَّبِيِّ ﷺ مِثْلَ حَدِيثِ عَبْدِ اللَّهِ بْنِ مُرَّةَ الْأَوَّلِ.» (`text_stub`).
+- **Critic words (raised versus stopped):**
+  - al-Daraqutni 9082 p1597: `9082/1597` «وَرَوَاهُ مَنْصُورُ بْنُ الْمُعْتَمِرِ، فَخَالَفَ الْأَعْمَشُ، وَرَوَاهُ عَنْ إِبْرَاهِيمَ، عَنْ أَبِي مَعْمَرٍ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ مَوْقُوفًا. وَإِبْرَاهِيمُ بْنُ طَهْمَانَ وَوَقَفَهُ عَنْ مَنْصُورٍ. وَذَكَرَ لِعَبْدِ الرَّحْمَنِ بْنِ مَهْدِيٍّ حَدِيثَ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنْ أَبِي مَعْمَرٍ، عَنْ مسروق، عن عائشة، فقال: أفسد (١) هذين الحديثين جميعا.»
+  - Printed footnote on the same page: `9082/1597` «في المطبوع: "أسند"، وكتب محققه: في النسختين: "أفسد"»
+  - Sunan 3094 (p2969) prints: `9771/2969` «قَالَ عَبْدُ الرَّحْمَنِ: أَسْنَدَ هَذَيْنِ الْحَدِيثَيْنِ جَمِيعًا حَدِيثُ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ، وَحَدِيثُ إِبْرَاهِيمَ، عَنِ الْأَسْوَدِ»
+  - Ahmad editor footnote (25794 p21478): `25794/21478` «واختلف فيه على منصور» ... `25794/21478` «واختلف فيه على إبراهيم بن طهمان كذلك»
+- **Notes:** Ibn Mahdi's word is read as `أفسد` in one edition and `أسند` in the other; the reading affects whether it criticises or approves. Do not choose between them without checking the manuscripts note. Ibrahim ibn Tahman himself appears both raising (Ibn Mahdi, p2969) and stopping (Abu 'Amir, p2970).
+
+## R28: Musnad al-Bazzar #9804 (Abu Hurayrah)
+- **Collection:** Musnad al-Bazzar (al-Bahr al-Zakhkhar), 17/180
+- **Turath Book ID:** `12981`
+- **Page ID:** `9285`
+- **Turath URL:** https://app.turath.io/book/12981?page=9285
+- **Verbatim Arabic Chain:** حَدَّثَنا مُحَمَّد بن بشار وزياد بن يحيى قَالَا: حَدَّثَنا مُحَمَّد بن أبي عدي، حَدَّثَنا إسماعيل بن مسلم، عن عمارة بن القعقاع، عن أَبِي زُرْعَة، عَنْ أَبِي هُرَيْرَةَ ﵁، عَنِ النَّبِي ﷺ قَالَ:
+- **Verbatim Arabic Text (`متن`) or Excerpt:** لا يحل دم امرئ مسلم إلا بحدى ثلاث زنا بعد إحصان أو كفر بعد إسلام أو قتل نفسا متعمدا فيقتل به.
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن / عن / قال
+- **Edge-by-Edge Proof:**
+  - `COL_BAZZAR` <- `NAR_BUNDAR` + `NAR_ZIYAD_YAHYA` (`حدثنا`): p9285.
+  - `NAR_BUNDAR` / `NAR_ZIYAD_YAHYA` <- `NAR_IBN_ABI_ADI` (`حدثنا`): p9285.
+  - `NAR_IBN_ABI_ADI` <- `NAR_ISMAIL_MUSLIM_MAKKI` (`حدثنا`): p9285; 3722 p1214 lists him.
+  - `NAR_ISMAIL_MUSLIM_MAKKI` <- `NAR_UMARAH_QAQA` (`عن`): p9285.
+  - `NAR_UMARAH_QAQA` <- `NAR_ABU_ZURAH` (`عن`): p9285.
+  - `NAR_ABU_ZURAH` <- `COMP_ABU_HURAYRAH` (`عن`): p9285.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): p9285.
+- **Critic words:**
+  - al-Bazzar has no comment printed after #9804 on p9285 (p9286 opens with #9805). His nearest comment, on #9802 (p9284), is about a different matn from the same chain link: `12981/9284` «وهذا الحديثُ لَا نَعْلَمُ رَوَاهُ عن عمارة، عن أَبِي زُرْعَة إلا إسماعيل بن مسلم وإسماعيل قد روى عنه الأعمش، والثوري وجماعة على أنه ليس بالحافظ.»
+  - Critics on the man, Tahdhib al-Kamal (3722 p1216): `3722/1216` «وَقَال أَبُو طالب (٢): قال أَحْمَد بْن حنبل: إِسْمَاعِيل بْن مسلم المكي منكر الْحَدِيث.»
+- **Notes:** `بحدى` is printed so on the page (book slip for `بإحدى`). The Taqrib entry (8609 p36) calls him `8609/36` «ضعيف الحديث».
+
+## R29: 'Ilal Ibn Abi Hatim #1377 ('Ammar)
+- **Collection:** al-'Ilal li-Ibn Abi Hatim, ت الحميد, 4/217-218
+- **Turath Book ID:** `1350`
+- **Page ID:** `2173`, `2174`
+- **Turath URL:** https://app.turath.io/book/1350?page=2173
+- **Verbatim Arabic Chain:** وسألتُ أَبِي عَنْ حديثٍ رَوَاهُ أيُّوب بْنُ سُوَيد، عَنِ الأَوْزاعي، عن محمد بن عبد الملك، عن مُطَرِّف بن عبد الله بْنِ الشِّخِّير، عَنْ أَبِيهِ، عَنْ عمَّار بْنِ يَاسِرٍ، عَنِ النبيِّ (ص) قَالَ:
+- **Verbatim Arabic Text (`متن`) or Excerpt:** لا يَحِلُّ دَمُ المُؤْمِنِ إِلاَّ فِي ثَلاثٍ: الدَّمُ بِالدَّمِ، والثَّيِّبُ الزَّان ِ (^٥)، والمُرْتَدُّ ... عَنِ الإِيمَانِ
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** سألت / رواه / عن / عن / عن / عن / عن / عن / قال
+- **Edge-by-Edge Proof:**
+  - `COL_ILAL_IBN_ABI_HATIM` <- `NAR_AYYUB_SUWAYD` (`رواه`, no chain from Abu Hatim to him is given): p2173.
+  - `NAR_AYYUB_SUWAYD` <- `NAR_AWZAI` (`عن`): p2173.
+  - `NAR_AWZAI` <- `NAR_MUH_ABD_MALIK_MARWAN` (`عن`): p2173-2174 [Needs Primary Verification].
+  - `NAR_MUH_ABD_MALIK_MARWAN` <- `NAR_MUTARRIF_SHIKHKHIR` (`عن`): p2173.
+  - `NAR_MUTARRIF_SHIKHKHIR` <- `COMP_ABD_ALLAH_SHIKHKHIR` (`عن أبيه`): p2173.
+  - `COMP_ABD_ALLAH_SHIKHKHIR` <- `COMP_AMMAR` (`عن`): p2173.
+  - `COMP_AMMAR` <- `PROPHET` (`عن النبي ... قال`): p2173.
+- **Critic words:**
+  - Abu Hatim (p2174): «قَالَ أَبِي: هَذَا حديثٌ باطلٌ مُفتَعَلٌ، ومحمدُ ابنُ عبد الملك هذا هو: ابنُ عبد الملك بْنِ مَرْوَانَ، لَعَلَّهُ لَمْ يَرَ مُطَرِّفً (^٢) بعينِه.»
+  - Ibn Junayd (p2174): «وذكرت ُ هَذَا الحديثَ لابنِ جُنَيد (^٣)؟ فَقَالَ: هَذَا مِنْ أيُّوب بْنِ سُوَيد، وأما محمد بن عبد الملك فثقةٌ.»
+  - Editor footnote (p2174) reports al-Haythami: `1350/2174` «وفيه أيوب بن سويد، وهو متروك، وقد وثقه ابن حبان وقال: رديء الحفظ»
+- **Notes:** «مُطَرِّفً» without the alif is printed so on the page (the editor explains it as a dialect spelling). The editor says al-Tabarani also narrates it (via Majma' al-Zawa'id 6/253); that book was not opened. The full question was read.
+
+## R30: Musnad al-Darimi, Ya'la ibn 'Ubayd
+- **Collection:** Musnad al-Darimi (`COL_DARIMI`), no. 2491
+- **Turath Book ID:** `21795`
+- **Page ID:** `3318`
+- **Turath URL:** https://app.turath.io/book/21795?page=3318
+- **Turath URL:** https://app.turath.io/book/21795?page=3062
+- **Verbatim Arabic Chain:** أَخْبَرَنَا يَعْلَى، حَدَّثَنَا الْأَعْمَشُ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** لَا يَحِلُّ دَمُ رَجُلٍ يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ إِلَّا إِحْدَى ثَلَاثَةِ نَفَرٍ: النَّفْسُ بِالنَّفْسِ، وَالثَّيِّبُ الزَّانِي، وَالتَّارِكُ لِدِينِهِ الْمُفَارِقُ لِلْجَمَاعَةِ
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / عن / عن / عن / قال
+- **Edge-by-Edge Proof:**
+  - `COL_DARIMI` <- `NAR_YALA_UBAYD` (`أخبرنا`).
+  - `NAR_YALA_UBAYD` <- `NAR_AMASH` (`حدثنا`).
+  - `NAR_AMASH` <- `NAR_ABD_ALLAH_MURRAH` (`عن`): al-A'mash from 'Abd Allah ibn Murrah.
+  - `NAR_ABD_ALLAH_MURRAH` <- `NAR_MASRUQ` (`عن`): from Masruq.
+  - `NAR_MASRUQ` <- `COMP_IBN_MASUD` (`عن`): from 'Abd Allah (ibn Mas'ud).
+  - `COMP_IBN_MASUD` <- `PROPHET` (`قال`): «قال رسول الله».
+- **Notes:**
+  - The printed text at 3318 lacks «وأني رسول الله».
+  - Extra attestation, same book page_id 3062 (no. 2344): «حَدَّثَنَا يَعْلَى، حَدَّثَنَا الْأَعْمَشُ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ» (`حدثنا`), matn «لَا يَحِلُّ دَمُ رَجُلٍ يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَنِّي رَسُولُ اللَّهِ إِلَّا أَحَدَ ثَلَاثَةِ نَفَرٍ».
+  - Ya'la from al-A'mash is also reported by al-Bazzar no. 1952 (stub, see R10).
+
+## R31: Musnad al-Bazzar #345 (Ya'la ibn Hakim from Nafi' from Ibn 'Umar)
+- **Collection:** Musnad al-Bazzar, al-Bahr al-Zakhkhar (`COL_BAZZAR`), #345 (matn after #346), vol 2 pp9 to 10
+- **Turath Book ID:** `12981`
+- **Page ID:** `452`
+- **Turath URL:** https://app.turath.io/book/12981?page=452
+- **Verbatim Arabic Chain:** حَدَّثَنَا مُحَمَّدُ بْنُ مَعْمَرٍ، قَالَ: نا رَوْحُ بْنُ عُبَادَةَ، قَالَ: نا سَعِيدُ بْنُ أَبِي عَرُوبَةَ، عَنْ يَعْلَى بْنِ حَكِيمٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنْ عُثْمَانَ، عَنِ النَّبِيِّ ﷺ
+- **Verbatim Arabic Text (`متن`) or Excerpt:** «لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا بِإِحْدَى ثَلَاثٍ زِنًا بَعْدَ إِحْصَانٍ، أَوْ كُفْرٌ بَعْدَ إِسْلَامٍ، أَوْ قَتْلُ نَفْسٍ مُتَعَمِّدًا فُلْيُقْتَلْ بِهِ»
+- **Text Completeness:** `full_text` (printed after the joined chain #346, stated to be Ya'la's wording: «وَاللَّفْظُ لَفْظُ يَعْلَى بْنِ حَكِيمٍ»)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / نا / نا / عن / عن / عن / عن / عن
+- **Edge-by-Edge Proof:**
+  - `COL_BAZZAR` ← `NAR_MUH_MAMAR_BAHRANI` (`حدثنا`)
+  - `NAR_MUH_MAMAR_BAHRANI` ← `NAR_RAWH_UBADAH` (`نا`)
+  - `NAR_RAWH_UBADAH` ← `NAR_SAID_ABI_ARUBAH` (`نا`)
+  - `NAR_SAID_ABI_ARUBAH` ← `NAR_YALA_HAKIM` (`عن`)
+  - `NAR_YALA_HAKIM` ← `NAR_NAFI_MAWLA_IBN_UMAR` (`عن`)
+  - `NAR_NAFI_MAWLA_IBN_UMAR` ← `COMP_IBN_UMAR` (`عن`)
+  - `COMP_IBN_UMAR` ← `COMP_UTHMAN` (`عن`)
+  - `COMP_UTHMAN` ← `PROPHET` (`عن`)
+- **Notes:** Supports Matar al-Warraq (R17) from Nafi'. Bazzar (https://app.turath.io/book/12981?page=452): «وَهَذَا الْحَدِيثُ لَا نَعْلَمُ رَوَاهُ عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنْ عُثْمَانَ، إِلَّا مَطَرٌ، وَيَعْلَى». Identity of «محمد بن معمر»: Taqrib #6313 (book 8609 page 434, https://app.turath.io/book/8609?page=434) al-Bahrani, whose Tahdhib al-Kamal teacher list has Rawh ibn 'Ubadah (lookup; the other candidate #6314 has no list to compare). «القرشي» is not in this chain. Sa'id ibn Abi 'Arubah: Taqrib #2365 (https://app.turath.io/book/8609?page=165), who is described as «كثير التدليس» and narrates here with عن.
+
+## R32: Musnad Ahmad #452 (directly from Ishaq ibn Sulayman)
+- **Collection:** Musnad Ahmad, ed. al-Risalah (`COL_AHMAD`), #452, vol 1 p502
+- **Turath Book ID:** `25794`
+- **Page ID:** `478`
+- **Turath URL:** https://app.turath.io/book/25794?page=478
+- **Verbatim Arabic Chain:** حَدَّثَنَا إِسْحَاقُ بْنُ سُلَيْمَانَ، قَالَ: سَمِعْتُ مُغِيرَةَ بْنَ مُسْلِمٍ أَبَا سَلَمَةَ (١)، يَذْكُرُ عَنْ مَطَرٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ: أَنَّ عُثْمَانَ أَشْرَفَ عَلَى أَصْحَابِهِ وَهُوَ مَحْصُورٌ
+- **Verbatim Arabic Text (`متن`) or Excerpt:** «فَإِنِّي سَمِعْتُ رَسُولَ اللهِ ﷺ، يَقُولُ: " لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا بِإِحْدَى ثَلاثٍ: رَجُلٌ زَنَى بَعْدَ إِحْصَانِهِ فَعَلَيْهِ الرَّجْمُ، أَوْ قَتَلَ عَمْدًا فَعَلَيْهِ الْقَوَدُ، أَوِ ارْتَدَّ بَعْدَ إِسْلامِهِ فَعَلَيْهِ الْقَتْلُ "»
+- **Text Completeness:** `full_text` (siege story; excerpt)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / سمعت / يذكر عن / عن / عن / أن / فقال / سمعت
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` ← `NAR_ISHAQ_SULAYMAN_RAZI` (`حدثنا`)
+  - `NAR_ISHAQ_SULAYMAN_RAZI` ← `NAR_MUGHIRAH_MUSLIM` (`سمعت`)
+  - `NAR_MUGHIRAH_MUSLIM` ← `NAR_MATAR_WARRAQ` (`عن`, «يَذْكُرُ عَنْ مَطَرٍ»)
+  - `NAR_MATAR_WARRAQ` ← `NAR_NAFI_MAWLA_IBN_UMAR` (`عن`)
+  - `NAR_NAFI_MAWLA_IBN_UMAR` ← `COMP_IBN_UMAR` (`عن`)
+  - `COMP_IBN_UMAR` ← `COMP_UTHMAN` (`أن`)
+  - `COMP_UTHMAN` ← `PROPHET` (`سمعت`)
+- **Further attestation from Ishaq (not counted as a route):**
+  - Bazzar #346, book 12981 page 452 (https://app.turath.io/book/12981?page=452) (`COL_BAZZAR` ← `NAR_IBRAHIM_ZIYAD_SAIGH` ← Ishaq ibn Sulayman): «وَحَدَّثَنَا إِبْرَاهِيمُ بْنُ زِيَادٍ الصَّائِغُ، قَالَ: نا إِسْحَاقُ بْنُ سُلَيْمَانَ الرَّازِيُّ».
+- **Notes:** Shares Ishaq ibn Sulayman with R17. Editor's footnote on the page: «حسن. مطر - وهو ابن طهمان الوراق - وإن كانوا تكلموا في حفظه، حسن الحديث في المتابعات والشواهد وهذا منها».
+
+## R33: Musannaf 'Abd al-Razzaq #19901 (Ibn Jurayj from Abu al-Nadr from Busr ibn Sa'id)
+- **Collection:** Musannaf 'Abd al-Razzaq, 2nd Ta'sil ed. (`COL_MUSANNAF_AR`), #19901, vol 9 p345
+- **Turath Book ID:** `84`
+- **Page ID:** `4754`
+- **Turath URL:** https://app.turath.io/book/84?page=4754
+- **Verbatim Arabic Chain:** عبد الرزاق، عَنِ ابْنِ جُرَيْجٍ، عَنْ أَبِي النَّضْرِ، عَنْ بُسْرِ بْنِ سَعِيدٍ، قَالَ: قَالَ عُثْمَانُ بْنُ عَفَّانَ
+- **Verbatim Arabic Text (`متن`) or Excerpt:** «سَمِعْتُ رَسُولَ اللَّهِ - ﷺ - يَقُولُ: "لَا يَحِلُّ دَمُ الْمُسْلِمِ إِلَّا بِإِحْدَى ثَلَاثٍ: إِلَّا أَنْ يَزْنِيَ وَقَدْ أَحْصَنَ فَيُرْجَمَ، أَوْ يَقْتُلَ إِنْسَانًا فَيُقْتَلَ، أَوْ يَكْفُرَ بَعْدَ إِسْلَامِهِ فَيُقْتَلَ"»
+- **Text Completeness:** `full_text`
+- **Transmission Terms (`صيغ الأداء`):** عن / عن / عن / قال / قال / سمعت
+- **Edge-by-Edge Proof:**
+  - `COL_MUSANNAF_AR` ← `NAR_IBN_JURAYJ` (`عن`)
+  - `NAR_IBN_JURAYJ` ← `NAR_SALIM_ABU_NADR` (`عن`)
+  - `NAR_SALIM_ABU_NADR` ← `NAR_BUSR_SAID` (`عن`)
+  - `NAR_BUSR_SAID` ← `COMP_UTHMAN` (`قال`, «قَالَ عُثْمَانُ بْنُ عَفَّانَ»)
+  - `COMP_UTHMAN` ← `PROPHET` (`سمعت`)
+- **Related non-raised reports on the same page (not counted as routes):** #19900 (Ibn Jurayj from 'Umar ibn 'Abd Allah ibn 'Urwah, a stopped/broken report): «أَنَّ عُثْمَانَ وَهُوَ مَحْصُورٌ ارْتَقَى مَنْ كَنِيفٍ لَه»; #19902 (Ma'mar from Qatadah): «لَمَّا حُصِرَ (^٢) عُثْمَانُ قَالَ».
+- **Notes:** Parallel to R18 through Ibn Jurayj. Identity of Abu al-Nadr: see R18.

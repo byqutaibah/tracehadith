@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Site Changelog
+    url: https://tracehadith.com/changelog
+    about: View published updates, revisions, and credited community corrections.
+  - name: Trace Hadith Website
+    url: https://tracehadith.com
+    about: Browse published bilingual Hadith folios, transmission trees, and narrator biographies.

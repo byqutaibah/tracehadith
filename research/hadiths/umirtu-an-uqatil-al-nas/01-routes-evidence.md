@@ -1,0 +1,588 @@
+# Routes Evidence: `umirtu-an-uqatil-al-nas`
+
+Primary pages retrieved from Turath (app.turath.io) and compiled from primary-source pages. Independent re-verification is tracked in `04-verification-log.md`.
+
+## R1: Sahih al-Bukhari #25 (al-Bugha 1/17)
+- **Collection:** Sahih al-Bukhari (صحيح البخاري)
+- **Turath Book ID:** `735`
+- **Page ID:** `54`
+- **Turath URL:** https://app.turath.io/book/735?page=54
+- **Verbatim Arabic Chain:** حدثنا عبد الله بن محمد المسندي قال: حدثنا أبو روح الحرمي بن عمارة قال: حدثنا شعبة، عن واقد بن محمد قال: سمعت أبي يحدث عن ابن عمر: أن رسول الله ﷺ قال
+- **Verbatim Arabic Matn:** أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله وأن محمدا رسول الله، ويقيموا الصلاة، ويؤتوا الزكاة، فإذا فعلوا ذلك عصموا مني دماءهم وأموالهم إلا بحق الإسلام، وحسابهم على الله.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / سمعت أبي يحدث / عن / أن رسول الله ﷺ قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_ABDULLAH_MUSNADI` (`حدثنا`): Sahih al-Bukhari from 'Abd Allah ibn Muhammad al-Musnadi, on the page above.
+  - `NAR_ABDULLAH_MUSNADI` <- `NAR_HARAMI_UMARAH` (`حدثنا`): 'Abd Allah ibn Muhammad al-Musnadi from Harami ibn 'Umarah (Abu Rawh), on the page above.
+  - `NAR_HARAMI_UMARAH` <- `NAR_SHUBAH` (`حدثنا`): Harami ibn 'Umarah (Abu Rawh) from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_WAQID_MUHAMMAD` (`عن`): Shu'bah ibn al-Hajjaj from Waqid ibn Muhammad ibn Zayd al-'Umari, on the page above.
+  - `NAR_WAQID_MUHAMMAD` <- `NAR_MUH_ZAYD_UMARI` (`سمعت أبي يحدث`): Waqid ibn Muhammad ibn Zayd al-'Umari from Muhammad ibn Zayd ibn 'Abd Allah ibn 'Umar, on the page above.
+  - `NAR_MUH_ZAYD_UMARI` <- `COMP_IBN_UMAR` (`عن`): Muhammad ibn Zayd ibn 'Abd Allah ibn 'Umar from 'Abdullah ibn 'Umar ibn al-Khattab, on the page above.
+  - `COMP_IBN_UMAR` <- `PROPHET` (`أن رسول الله ﷺ قال`): 'Abdullah ibn 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Number 25 is the same in the al-Bugha and standard numbering.
+  - **Identity:** Ibn Hajar, *al-Nukat* (`132963`, page_id `270`): the form "al-Harami" is not an ascription to the Haram, since he is Basran; he is Harami ibn 'Umarah ibn Abi Hafsah. Al-Asili's copy adds after Waqid ibn Muhammad: "يعني: ابن زيد بن عبد الله بن عمر". So "my father" is Muhammad ibn Zayd.
+  - **Single strand note, verbatim (Ibn Hajar, *al-Nukat*, `132963`, page_id `270`, https://app.turath.io/book/132963?page=270):** وهذا الحديث غريب الإسناد تفرد بروايته شعبة عن واقد، قاله ابن حبان، وهو عن شعبة عزيز، تفرد بروايته عنه حرمي هذا وعبد الملك بن الصباح، وهو عزيز عن حرمي، تفرد به عنه المسندي، وإبراهيم بن محمد بن عرعرة، ومن جهة إبراهيم أخرجه أبو عوانة، وابن حبان، والإسماعيلي، وغيرهم، وهو غريب عن عبد الملك، تفرد به عنه أبو غسان مالك بن عبد الواحد شيخ مسلم، فاتفق الشيخان على الحكم بصحته مع غرابته، وليس هو في مسند أحمد على سعته.
+  - **Objection, verbatim (same page):** وقد استبعد قوم صحته بأن الحديث لو كان عند ابن عمر لما ترك أباه ينازع أبا بكر في قتال مانعي الزكاة
+  - **Ibn Hajar's answer, verbatim (page_id `271`, https://app.turath.io/book/132963?page=271):** والجواب: أنه لا يلزم من كون الحديث المذكور عند ابن عمر أن يكون استحضره في تلك الحالة، ولو كان مستحضرا له فقد يحتمل ألا يكون حضر المناظرة المذكورة، ولا يمتنع أن يكون ذكره لهما بعد. He adds: ولم ينفرد ابن عمر بالحديث المذكور، بل رواه أبو هريرة أيضا بزيادة الصلاة والزكاة فيه
+
+## R2: Sahih Muslim #22 (36) ('Abd al-Baqi 1/53)
+- **Collection:** Sahih Muslim (صحيح مسلم)
+- **Turath Book ID:** `1727`
+- **Page ID:** `96`
+- **Turath URL:** https://app.turath.io/book/1727?page=96
+- **Verbatim Arabic Chain:** حدثنا أبو غسان المسمعي، مالك بن عبد الواحد. حدثنا عبد الملك بن الصباح، عن شعبة، عن واقد بن محمد بن زيد بن عبد الله بن عمر، عن أبيه، عن عبد الله بن عمر؛ قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله وأن محمدا رسول الله. ويقيموا الصلاة. ويؤتوا الزكاة. فإذا فعلوا عصموا مني دماءهم وأموالهم إلا بحقها. وحسابهم على الله.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_ABU_GHASSAN_MISMAI` (`حدثنا`): Sahih Muslim from Abu Ghassan al-Misma'i (Malik ibn 'Abd al-Wahid), on the page above.
+  - `NAR_ABU_GHASSAN_MISMAI` <- `NAR_ABD_MALIK_SABBAH` (`حدثنا`): Abu Ghassan al-Misma'i (Malik ibn 'Abd al-Wahid) from 'Abd al-Malik ibn al-Sabbah, on the page above.
+  - `NAR_ABD_MALIK_SABBAH` <- `NAR_SHUBAH` (`عن`): 'Abd al-Malik ibn al-Sabbah from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_WAQID_MUHAMMAD` (`عن`): Shu'bah ibn al-Hajjaj from Waqid ibn Muhammad ibn Zayd al-'Umari, on the page above.
+  - `NAR_WAQID_MUHAMMAD` <- `NAR_MUH_ZAYD_UMARI` (`عن`): Waqid ibn Muhammad ibn Zayd al-'Umari from Muhammad ibn Zayd ibn 'Abd Allah ibn 'Umar, on the page above.
+  - `NAR_MUH_ZAYD_UMARI` <- `COMP_IBN_UMAR` (`عن`): Muhammad ibn Zayd ibn 'Abd Allah ibn 'Umar from 'Abdullah ibn 'Umar ibn al-Khattab, on the page above.
+  - `COMP_IBN_UMAR` <- `PROPHET` (`قال`): 'Abdullah ibn 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The chain gives Waqid's full lineage, which confirms the identity used in R1, R3 and R4.
+  - **Wording:** "إلا بحقها" here, against "إلا بحق الإسلام" in the Harami routes (R1, R3, R4). "ذلك" is absent after "فعلوا".
+  - Overflow, not traced or opened here: al-Bayhaqi 5207 (`148486`, page_id `3083`), a second student of Abu Ghassan according to the plan. Compare Ibn Hajar's statement in R1 that Abu Ghassan alone has it from 'Abd al-Malik.
+
+## R3: Sahih Ibn Hibban #219 (al-Ta'liqat al-Hisan 1/294; repeat of #175)
+- **Collection:** Sahih Ibn Hibban (صحيح ابن حبان), in al-Albani's *al-Ta'liqat al-Hisan*
+- **Turath Book ID:** `641`
+- **Page ID:** `569`
+- **Turath URL:** https://app.turath.io/book/641?page=569
+- **Verbatim Arabic Chain:** أخبرنا أحمد بن علي بن المثنى حدثنا إبراهيم بن محمد بن عرعرة حدثنا حرمي بن عمارة حدثنا شعبة عن واقد بن محمد عن أبيه عن ابن عمر قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله وأني رسول الله ويقيموا الصلاة ويؤتوا الزكاة فإذا فعلوا ذلك عصموا مني دماءهم وأموالهم إلا بحق الإسلام وحسابهم على الله
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_HIBBAN` <- `NAR_ABU_YALA` (`أخبرنا`): Sahih Ibn Hibban from Abu Ya'la al-Mawsili (Ahmad ibn 'Ali ibn al-Muthanna), on the page above.
+  - `NAR_ABU_YALA` <- `NAR_IBRAHIM_ARARAH` (`حدثنا`): Abu Ya'la al-Mawsili (Ahmad ibn 'Ali ibn al-Muthanna) from Ibrahim ibn Muhammad ibn 'Ar'arah, on the page above.
+  - `NAR_IBRAHIM_ARARAH` <- `NAR_HARAMI_UMARAH` (`حدثنا`): Ibrahim ibn Muhammad ibn 'Ar'arah from Harami ibn 'Umarah (Abu Rawh), on the page above.
+  - `NAR_HARAMI_UMARAH` <- `NAR_SHUBAH` (`حدثنا`): Harami ibn 'Umarah (Abu Rawh) from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_WAQID_MUHAMMAD` (`عن`): Shu'bah ibn al-Hajjaj from Waqid ibn Muhammad ibn Zayd al-'Umari, on the page above.
+  - `NAR_WAQID_MUHAMMAD` <- `NAR_MUH_ZAYD_UMARI` (`عن`): Waqid ibn Muhammad ibn Zayd al-'Umari from Muhammad ibn Zayd ibn 'Abd Allah ibn 'Umar, on the page above.
+  - `NAR_MUH_ZAYD_UMARI` <- `COMP_IBN_UMAR` (`عن`): Muhammad ibn Zayd ibn 'Abd Allah ibn 'Umar from 'Abdullah ibn 'Umar ibn al-Khattab, on the page above.
+  - `COMP_IBN_UMAR` <- `PROPHET` (`قال`): 'Abdullah ibn 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Same chain and matn at #175** (`641`, page_id `482`, https://app.turath.io/book/641?page=482), with "بالموصل" after the teacher's name. Ibn Hibban comments there: قال أبو حاتم: تفرد به شعبة. (Abu Hatim here is Ibn Hibban himself.)
+  - **Wording:** "وأني رسول الله" in place of "وأن محمدا رسول الله".
+  - **Identity:** Ibn Hibban calls the same teacher "أبو يعلى" from the same Ibrahim ibn Muhammad ibn 'Ar'arah at #861 (page_id `1863`). *Tahdhib al-Kamal* (`3722`, page_ids `660` and `661`) lists Harami ibn 'Umarah among Ibrahim's teachers and "أبو يعلى أحمد بن علي بن المثنى الموصلي" among his students.
+  - **Edition grade:** al-Albani writes "صحيح - وهو مكرر (١٧٥): ق".
+
+## R4: Sunan al-Daraqutni #898 (1/434)
+- **Collection:** Sunan al-Daraqutni (سنن الدارقطني)
+- **Turath Book ID:** `9771`
+- **Page ID:** `853`
+- **Turath URL:** https://app.turath.io/book/9771?page=853
+- **Verbatim Arabic Chain:** حدثنا محمد بن أحمد بن الحسن، ثنا إبراهيم بن هاشم، ثنا إبراهيم بن محمد بن عرعرة، حدثني حرمي بن عمارة، نا شعبة، عن واقد بن محمد، عن أبيه، عن ابن عمر، عن النبي ﷺ قال
+- **Verbatim Arabic Matn:** أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله ويقيموا الصلاة ويؤتوا الزكاة، فإذا فعلوا ذلك عصموا مني دماءهم وأموالهم إلا بحق الإسلام، وحسابهم على الله عز وجل
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / حدثني / نا / عن / عن / عن / عن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_DARAQUTNI` <- `NAR_IBN_SAWWAF` (`حدثنا`): Sunan al-Daraqutni from Muhammad ibn Ahmad ibn al-Hasan (Ibn al-Sawwaf), on the page above.
+  - `NAR_IBN_SAWWAF` <- `NAR_IBRAHIM_HASHIM_BAGHAWI` (`ثنا`): Muhammad ibn Ahmad ibn al-Hasan (Ibn al-Sawwaf) from Ibrahim ibn Hashim al-Baghawi, on the page above.
+  - `NAR_IBRAHIM_HASHIM_BAGHAWI` <- `NAR_IBRAHIM_ARARAH` (`ثنا`): Ibrahim ibn Hashim al-Baghawi from Ibrahim ibn Muhammad ibn 'Ar'arah, on the page above.
+  - `NAR_IBRAHIM_ARARAH` <- `NAR_HARAMI_UMARAH` (`حدثني`): Ibrahim ibn Muhammad ibn 'Ar'arah from Harami ibn 'Umarah (Abu Rawh), on the page above.
+  - `NAR_HARAMI_UMARAH` <- `NAR_SHUBAH` (`نا`): Harami ibn 'Umarah (Abu Rawh) from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_WAQID_MUHAMMAD` (`عن`): Shu'bah ibn al-Hajjaj from Waqid ibn Muhammad ibn Zayd al-'Umari, on the page above.
+  - `NAR_WAQID_MUHAMMAD` <- `NAR_MUH_ZAYD_UMARI` (`عن`): Waqid ibn Muhammad ibn Zayd al-'Umari from Muhammad ibn Zayd ibn 'Abd Allah ibn 'Umar, on the page above.
+  - `NAR_MUH_ZAYD_UMARI` <- `COMP_IBN_UMAR` (`عن`): Muhammad ibn Zayd ibn 'Abd Allah ibn 'Umar from 'Abdullah ibn 'Umar ibn al-Khattab, on the page above.
+  - `COMP_IBN_UMAR` <- `PROPHET` (`عن`): 'Abdullah ibn 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Wording:** this route has only the first testimony; the testimony to the Messenger is not in the printed text.
+  - **Identity of the first teacher:** al-Daraqutni names him in full as "محمد بن أحمد بن الحسن الصواف" at #1962 (`9771`, page_id `1941`). *Tarikh Baghdad* (`23764`, page_id `298`): "محمد بن أحمد بن الحسن بن إسحاق بن إبراهيم بن عبد الله، أبو على، المعروف بابن الصواف", with "روى عنه: أبو الحسن الدارقطني". Not the later Muhammad ibn Ahmad ibn Yahya, also called Ibn al-Sawwaf (page_id `389`).
+  - **Identity of Ibrahim ibn Hashim:** the chain gives no ascription. He is taken as Ibrahim ibn Hashim ibn al-Husayn al-Baghawi (*Tarikh Baghdad*, `23764`, page_id `2453`), because Abu Nu'aym has a chain "أبو علي محمد بن أحمد بن الحسن، قال: حدثنا إبراهيم بن هاشم البغوي" (*Hilyah* 6/196, quoted in `17835`, page_id `5681`; also directly in Abu Nu'aym, *al-Mustakhraj* #120, `5562:83`: حدثنا أبو علي محمد بن أحمد بن الحسن ثنا إبراهيم بن هاشم البغوي ثنا إبراهيم ابن عرعرة). No rijal entry opened here states that he heard from Ibn 'Ar'arah, so that link rests on the "ثنا" of this page. `[Needs Primary Verification]`
+  - **Second chain on the page (#899, note only):** حدثنا أحمد بن يوسف بن خلاد، نا المعمري، نا إبراهيم بن عرعرة، بإسناده مثله.
+
+## R5: Sahih Muslim #20 (32) ('Abd al-Baqi 1/51 to 52)
+- **Collection:** Sahih Muslim (صحيح مسلم)
+- **Turath Book ID:** `1727`
+- **Page ID:** `92`
+- **Turath URL:** https://app.turath.io/book/1727?page=92
+- **Verbatim Arabic Chain:** حدثنا قتيبة بن سعيد. حدثنا ليث بن سعد، عن عقيل، عن الزهري. قال: أخبرني عبيد الله بن عبد الله بن عتبة ابن مسعود، عن أبي هريرة؛ قال
+- **Verbatim Arabic Matn:** لما توفي رسول الله ﷺ واستخلف أبو بكر بعده، وكفر من كفر من العرب، قال عمر بن الخطاب لأبي بكر: كيف تقاتل الناس، وقد قال رسول الله ﷺ: "أمرت أن أقاتل الناس حتى يقولوا: لا إله إلا الله. فمن قال: لا إله إلا الله فقد عصم مني ماله ونفسه إلا بحقه. وحسابه على الله". فقال أبو بكر: والله! لأقتلن من فرق بين الصلاة والزكاة فإن الزكاة حق المال. والله! لو منعوني عقالا كانوا يؤدونه إلى رسول الله ﷺ لقاتلتهم على منعه. فقال عمر بن الخطاب: فوالله! ما هو إلا رأيت الله عز وجل قد شرح صدر أبي بكر للقتال. فعرفت أنه الحق.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / أخبرني / عن / قال عمر لأبي بكر / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_QUTAYBAH` (`حدثنا`): Sahih Muslim from Qutaybah ibn Sa'id, on the page above.
+  - `NAR_QUTAYBAH` <- `NAR_LAYTH` (`حدثنا`): Qutaybah ibn Sa'id from al-Layth ibn Sa'd, on the page above.
+  - `NAR_LAYTH` <- `NAR_UQAYL_KHALID` (`عن`): al-Layth ibn Sa'd from 'Uqayl ibn Khalid, on the page above.
+  - `NAR_UQAYL_KHALID` <- `NAR_ZUHRI` (`عن`): 'Uqayl ibn Khalid from Ibn Shihab al-Zuhri, on the page above.
+  - `NAR_ZUHRI` <- `NAR_UBAYDULLAH_UTBAH` (`أخبرني`): Ibn Shihab al-Zuhri from 'Ubayd Allah ibn 'Abd Allah ibn 'Utbah ibn Mas'ud, on the page above.
+  - `NAR_UBAYDULLAH_UTBAH` <- `COMP_ABU_HURAYRAH` (`عن`): 'Ubayd Allah ibn 'Abd Allah ibn 'Utbah ibn Mas'ud from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `COMP_UMAR` (`قال عمر لأبي بكر`): Abu Hurayrah from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Structure (R5 to R9):** Abu Hurayrah narrates the exchange. 'Umar quotes the Prophet ﷺ to Abu Bakr, so the Prophetic words are carried by 'Umar in this bundle. Abu Bakr is a speaker, not a link in the chain.
+  - The printed text reads "لأقتلن" and "إلا رأيت الله" on this page; they are copied as printed. This route has "عقالا"; R6 to R9 have "عناقا".
+  - **Parallel, same chain from Qutaybah:** al-Bukhari 6855 in al-Bugha's numbering (`735`, page_id `10935`). Also Qutaybah per the plan, not opened here: Abu Dawud 1556, al-Tirmidhi 2607, al-Nasa'i 2443.
+  - **al-Zuhri's students, verbatim (al-Daraqutni, *al-'Ilal*, question 3, `9082`, page_id `148`, https://app.turath.io/book/9082?page=148):** هو حديث يرويه الزهري، واختلف عنه؛ فممن رواه عنه على الصواب: شعيب بن أبي حمزة، ويحيى بن سعيد الأنصاري، ومحمد بن الوليد الزبيدي، ويونس، وعقيل، وعبد الرحمن بن خالد بن مسافر، والنعمان بن راشد، وسفيان بن حسين، وسليمان بن كثير، ومحمد بن إسحاق، وجعفر بن برقان، وعبد الرحمن بن يزيد بن تميم فرووه، عن الزهري، عن عبيد الله بن عبد الله بن عتبة، عن أبي هريرة، قال: قال عمر لأبي بكر.
+
+## R6: Sahih al-Bukhari #1335 (al-Bugha 2/507; standard #1399)
+- **Collection:** Sahih al-Bukhari (صحيح البخاري)
+- **Turath Book ID:** `735`
+- **Page ID:** `2269`
+- **Turath URL:** https://app.turath.io/book/735?page=2269
+- **Verbatim Arabic Chain:** حدثنا أبو اليمان الحكم بن نافع: أخبرنا شعيب بن أبي حمزة، عن الزهري: حدثنا عبيد الله بن عبد الله بن عتبة بن مسعود: أن أبا هريرة رضي الله عنه قال
+- **Verbatim Arabic Matn:** لما توفي رسول الله ﷺ وكان أبو بكر رضي الله عنه، وكفر من كفر من العرب، فقال عمر رضي الله عنه: كيف تقاتل الناس؟ وقد قال رسول الله ﷺ: (أمرت أن أقاتل الناس حتى يقولوا لا إله إلا الله، فمن قالها فقد عصم مني ماله ونفسه إلا بحقه، وحسابه على الله). فقال: والله لأقاتلن من فرق بين الصلاة والزكاة، فإن الزكاة حق المال، والله لو منعوني عناقا كانوا يؤدونها إلى رسول الله ﷺ لقاتلتهم على منعها. قال عمر رضي الله عنه: فوالله ما هو إلا أن قد شرح الله صدر أبي بكر رضي الله عنه، فعرفت أنه الحق.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / عن / حدثنا / أن أبا هريرة قال / قال عمر / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_ABU_YAMAN` (`حدثنا`): Sahih al-Bukhari from Abu al-Yaman al-Hakam ibn Nafi', on the page above.
+  - `NAR_ABU_YAMAN` <- `NAR_SHUAYB_ABI_HAMZAH` (`أخبرنا`): Abu al-Yaman al-Hakam ibn Nafi' from Shu'ayb ibn Abi Hamzah, on the page above.
+  - `NAR_SHUAYB_ABI_HAMZAH` <- `NAR_ZUHRI` (`عن`): Shu'ayb ibn Abi Hamzah from Ibn Shihab al-Zuhri, on the page above.
+  - `NAR_ZUHRI` <- `NAR_UBAYDULLAH_UTBAH` (`حدثنا`): Ibn Shihab al-Zuhri from 'Ubayd Allah ibn 'Abd Allah ibn 'Utbah ibn Mas'ud, on the page above.
+  - `NAR_UBAYDULLAH_UTBAH` <- `COMP_ABU_HURAYRAH` (`أن أبا هريرة قال`): 'Ubayd Allah ibn 'Abd Allah ibn 'Utbah ibn Mas'ud from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `COMP_UMAR` (`قال عمر`): Abu Hurayrah from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Numbering:** the editors of al-Nasa'i (`1339`, page_id `2257`) cite this route from Shu'ayb as al-Bukhari 1399 to 1400, two standard numbers for the one report that al-Bugha counts as 1335.
+  - See R5 for the structure of the edges and al-Daraqutni's list, in which Shu'ayb is among those who transmitted it correctly.
+
+## R7: Sahih al-Bukhari #6526 (al-Bugha 6/2538; standard #6924 `[Needs Primary Verification]`)
+- **Collection:** Sahih al-Bukhari (صحيح البخاري)
+- **Turath Book ID:** `735`
+- **Page ID:** `10421`
+- **Turath URL:** https://app.turath.io/book/735?page=10421
+- **Verbatim Arabic Chain:** حدثنا يحيى بن بكير: حدثنا الليث، عن عقيل، عن ابن شهاب: أخبرني عبيد الله بن عبد الله بن عتبة: أن أبا هريرة قال
+- **Verbatim Arabic Matn:** لما توفي النبي ﷺ واستخلف أبو بكر، وكفر من كفر من العرب، قال عمر: يا أبا بكر، كيف تقاتل الناس، وقد قال رسول الله ﷺ: (أمرت أن أقاتل الناس حتى يقولوا: لا إله إلا الله، فمن قال: لا إله إلا الله، عصم مني ماله ونفسه إلا بحقه، وحسابه على الله). قال أبو بكر: والله لأقاتلن من فرق بين الصلاة والزكاة، فإن الزكاة حق المال، والله لو منعوني عناقا كانوا يؤدونها إلى رسول الله ﷺ لقاتلتهم على منعها. قال عمر: فوالله ما هو إلا أن رأيت أن قد شرح الله صدر أبي بكر للقتال، فعرفت أنه الحق.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / أخبرني / أن أبا هريرة قال / قال عمر لأبي بكر / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_YAHYA_BUKAYR` (`حدثنا`): Sahih al-Bukhari from Yahya ibn Bukayr, on the page above.
+  - `NAR_YAHYA_BUKAYR` <- `NAR_LAYTH` (`حدثنا`): Yahya ibn Bukayr from al-Layth ibn Sa'd, on the page above.
+  - `NAR_LAYTH` <- `NAR_UQAYL_KHALID` (`عن`): al-Layth ibn Sa'd from 'Uqayl ibn Khalid, on the page above.
+  - `NAR_UQAYL_KHALID` <- `NAR_ZUHRI` (`عن`): 'Uqayl ibn Khalid from Ibn Shihab al-Zuhri, on the page above.
+  - `NAR_ZUHRI` <- `NAR_UBAYDULLAH_UTBAH` (`أخبرني`): Ibn Shihab al-Zuhri from 'Ubayd Allah ibn 'Abd Allah ibn 'Utbah ibn Mas'ud, on the page above.
+  - `NAR_UBAYDULLAH_UTBAH` <- `COMP_ABU_HURAYRAH` (`أن أبا هريرة قال`): 'Ubayd Allah ibn 'Abd Allah ibn 'Utbah ibn Mas'ud from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `COMP_UMAR` (`قال عمر لأبي بكر`): Abu Hurayrah from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Numbering:** the editor of *al-Nukat* (`132963`, page_id `270`, note 3) cites Abu Bakr's reply in al-Bukhari as 1400, 1456, 6925 and 7285. This fits 6924 for the first half of this report, but no page opened here states the equivalence directly.
+  - Al-Zuhri is named "ابن شهاب" here. Yahya ibn Bukayr is a second student of al-Layth beside Qutaybah (R5).
+
+## R8: Musnad Ahmad #335 (al-Risalah 1/416 to 417)
+- **Collection:** Musnad Ahmad (مسند أحمد)
+- **Turath Book ID:** `25794`
+- **Page ID:** `392` / `393`
+- **Turath URL:** https://app.turath.io/book/25794?page=392 , https://app.turath.io/book/25794?page=393
+- **Verbatim Arabic Chain:** حدثنا إبراهيم بن خالد، حدثنا رباح، عن معمر، عن الزهري، عن عبيد الله بن عبد الله بن عتبة، عن أبي هريرة، قال
+- **Verbatim Arabic Matn:** لما توفي رسول الله ﷺ، وكفر من كفر، قال: قال عمر بن الخطاب: يا أبا بكر، كيف تقاتل الناس وقد قال رسول الله ﷺ: "أمرت أن أقاتل الناس حتى يقولوا: لا إله إلا الله، فمن قال: لا إله إلا الله، فقد عصم مني ماله ونفسه، وحسابه على الله عز وجل"؟ قال أبو بكر: لأقاتلن من فرق بين الصلاة والزكاة، إن الزكاة حق المال، والله لو منعوني عناقا كانوا يؤدونها إلى رسول الله ﷺ لقاتلتهم عليها. فقال عمر: والله ما هو إلا أن رأيت أن الله قد شرح صدر أبي بكر بالقتال، فعرفت أنه الحق.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن / قال عمر لأبي بكر / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_IBRAHIM_KHALID` (`حدثنا`): Musnad Ahmad from Ibrahim ibn Khalid al-San'ani, on the page above.
+  - `NAR_IBRAHIM_KHALID` <- `NAR_RABAH_ZAYD` (`حدثنا`): Ibrahim ibn Khalid al-San'ani from Rabah ibn Zayd al-San'ani, on the page above.
+  - `NAR_RABAH_ZAYD` <- `NAR_MAMAR_RASHID` (`عن`): Rabah ibn Zayd al-San'ani from Ma'mar ibn Rashid, on the page above.
+  - `NAR_MAMAR_RASHID` <- `NAR_ZUHRI` (`عن`): Ma'mar ibn Rashid from Ibn Shihab al-Zuhri, on the page above.
+  - `NAR_ZUHRI` <- `NAR_UBAYDULLAH_UTBAH` (`عن`): Ibn Shihab al-Zuhri from 'Ubayd Allah ibn 'Abd Allah ibn 'Utbah ibn Mas'ud, on the page above.
+  - `NAR_UBAYDULLAH_UTBAH` <- `COMP_ABU_HURAYRAH` (`عن`): 'Ubayd Allah ibn 'Abd Allah ibn 'Utbah ibn Mas'ud from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `COMP_UMAR` (`قال عمر لأبي بكر`): Abu Hurayrah from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The chain is on page_id `392` and the matn on page_id `393`.
+  - **Identity and grade by the editors (page_id `393`, note 3):** إسناده صحيح. إبراهيم بن خالد: هو ابن عبيد الصنعاني المؤذن، ورباح: هو ابن زيد الصنعاني، كل منهما ثقة، ومن فوقهما من رجال الشيخين.
+  - **Wording:** "إلا بحقه" is absent from the Prophetic words in this route.
+  - **Defect, verbatim (al-Daraqutni, *al-'Ilal*, `9082`, page_id `149`, https://app.turath.io/book/9082?page=149):** ورواه معمر بن راشد، واختلف عنه؛ فأسنده رباح بن زيد، عن معمر، عن الزهري، عن عبيد الله، عن أبي هريرة بمتابعة من تقدم حديثه. وأرسله عبد الرزاق عن معمر، عن الزهري، عن عبيد الله لم يذكر أبا هريرة. ورواه عمران القطان، عن معمر، وقال: عن الزهري، عن أنس بن مالك، عن أبي بكر. ووهم فيه على معمر. (The last sentence is on page_id `150`.)
+  - **Confirmed in the Musannaf:** 'Abd al-Razzaq has it from Ma'mar, al-Zuhri, 'Ubayd Allah with no Abu Hurayrah at #7131 (`84`, page_id `2001`) and #10865 (`84`, page_id `2897`). The Ahmad editors' note "وأخرجه عبد الرزاق (٦٩١٦) عن معمر، بهذا الإسناد" does not mention this omission.
+
+## R9: Sunan al-Nasa'i #3092, first chain (al-Risalah 6/10)
+- **Collection:** Sunan al-Nasa'i (سنن النسائي)
+- **Turath Book ID:** `1339`
+- **Page ID:** `2256`
+- **Turath URL:** https://app.turath.io/book/1339?page=2256
+- **Verbatim Arabic Chain:** أخبرنا أحمد بن محمد بن مغيرة قال: حدثنا عثمان بن سعيد، عن شعيب، عن الزهري قال: حدثنا عبيد الله. ح: وأخبرنا كثير بن عبيد قال: حدثنا بقية، عن شعيب قال: حدثني الزهري، عن عبيد الله بن عبد الله بن عتبة بن مسعود أن أبا هريرة قال
+- **Verbatim Arabic Matn:** لما توفي رسول الله ﷺ، وكان أبو بكر بعده، وكفر من كفر من العرب؛ قال عمر رضي الله عنه: يا أبا بكر، كيف تقاتل الناس وقد قال رسول الله ﷺ: "أمرت أن أقاتل الناس حتى يقولوا: لا إله إلا الله، فمن قال: لا إله إلا الله، فقد عصم مني ماله ونفسه إلا بحقه، وحسابه على الله"؟ قال أبو بكر رضي الله عنه: لأقاتلن من فرق بين الصلاة والزكاة، فإن الزكاة حق المال، والله لو منعوني عناقا كانوا يؤدونها إلى رسول الله ﷺ لقاتلتهم على منعها. قال عمر: فوالله ما هو إلا أن رأيت أن الله عز وجل شرح صدر أبي بكر للقتال، فعرفت أنه الحق. واللفظ لأحمد.
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / عن / عن / حدثنا / أن أبا هريرة قال / قال عمر لأبي بكر / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_AHMAD_MUH_MUGHIRAH` (`أخبرنا`): Sunan al-Nasa'i from Ahmad ibn Muhammad ibn al-Mughirah al-Himsi, on the page above.
+  - `NAR_AHMAD_MUH_MUGHIRAH` <- `NAR_UTHMAN_SAID_HIMSI` (`حدثنا`): Ahmad ibn Muhammad ibn al-Mughirah al-Himsi from 'Uthman ibn Sa'id ibn Kathir al-Himsi, on the page above.
+  - `NAR_UTHMAN_SAID_HIMSI` <- `NAR_SHUAYB_ABI_HAMZAH` (`عن`): 'Uthman ibn Sa'id ibn Kathir al-Himsi from Shu'ayb ibn Abi Hamzah, on the page above.
+  - `NAR_SHUAYB_ABI_HAMZAH` <- `NAR_ZUHRI` (`عن`): Shu'ayb ibn Abi Hamzah from Ibn Shihab al-Zuhri, on the page above.
+  - `NAR_ZUHRI` <- `NAR_UBAYDULLAH_UTBAH` (`حدثنا`): Ibn Shihab al-Zuhri from 'Ubayd Allah ibn 'Abd Allah ibn 'Utbah ibn Mas'ud, on the page above.
+  - `NAR_UBAYDULLAH_UTBAH` <- `COMP_ABU_HURAYRAH` (`أن أبا هريرة قال`): 'Ubayd Allah ibn 'Abd Allah ibn 'Utbah ibn Mas'ud from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `COMP_UMAR` (`قال عمر لأبي بكر`): Abu Hurayrah from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Only the first chain is mapped.** The second (Kathir ibn 'Ubayd, Baqiyyah, Shu'ayb) joins at Shu'ayb. Al-Nasa'i states that the wording is Ahmad's, so the matn belongs to the mapped chain.
+  - **Editors' note (page_ids `2256` and `2257`):** إسناده من طريق عثمان بن سعيد - وهو ابن كثير - صحيح، أما من طريق بقية - وهو ابن الوليد - فضعيف، وهو متابع. It adds that the first chain recurs at al-Nasa'i 3973.
+  - **Identity:** *Taqrib* (`8609`, page_id `10`, no. 99, 1/84): أحمد ابن محمد ابن المغيرة ابن سنان الأزدي [أبو حميد العوهي] الحمصي صدوق; (`8609`, page_id `309`, no. 4472, 1/383): عثمان ابن سعيد ابن كثير ابن دينار القرشي مولاهم أبو عمرو الحمصي ثقة عابد. He is not 'Uthman ibn Sa'id al-Darimi.
+  - **Variant:** the margin of three manuscripts has "عقالا" as a copy reading for "عناقا" (page_id `2256`, note 4).
+
+## R10: Sahih al-Bukhari #2786 (al-Bugha), standard #2946
+- **Collection:** Sahih al-Bukhari (صحيح البخاري), al-Bugha edition, vol. 3 pp. 1077 to 1078
+- **Turath Book ID:** `735`
+- **Page ID:** `4729`
+- **Turath URL:** https://app.turath.io/book/735?page=4729
+- **Verbatim Arabic Chain:** حدثنا أبو اليمان، أخبرنا شعيب، عن الزهري: حدثنا سعيد بن المسيب: أن أبا هريرة رضي الله عنه قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** أمرت أن أقاتل الناس حتى يقولوا لا إله إلا الله، فمن قال لا إله إلا الله فقد عصم مني نفسه وماله إلا بحقه، وحسابه على الله.
+- **Chain IDs (Prophet first):** `PROPHET`, `COMP_ABU_HURAYRAH`, `NAR_SAID_MUSAYYIB`, `NAR_ZUHRI`, `NAR_SHUAYB_ABI_HAMZAH`, `NAR_ABU_YAMAN`, `COL_BUKHARI`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / عن / حدثنا / أن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_ABU_YAMAN` (`حدثنا`): Sahih al-Bukhari from Abu al-Yaman al-Hakam ibn Nafi', on the page above.
+  - `NAR_ABU_YAMAN` <- `NAR_SHUAYB_ABI_HAMZAH` (`أخبرنا`): Abu al-Yaman al-Hakam ibn Nafi' from Shu'ayb ibn Abi Hamzah, on the page above.
+  - `NAR_SHUAYB_ABI_HAMZAH` <- `NAR_ZUHRI` (`عن`): Shu'ayb ibn Abi Hamzah from Ibn Shihab al-Zuhri, on the page above.
+  - `NAR_ZUHRI` <- `NAR_SAID_MUSAYYIB` (`حدثنا`): Ibn Shihab al-Zuhri from Sa'id ibn al-Musayyib, on the page above.
+  - `NAR_SAID_MUSAYYIB` <- `COMP_ABU_HURAYRAH` (`أن`): Sa'id ibn al-Musayyib from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The page continues: رواه عمر وابن عمر، عن النبي ﷺ. [ر: ٢٥، ١٣٣٥].
+  - Corroboration of the chain with fuller hearing terms: al-Daraqutni, al-'Ilal, 9/155 (https://app.turath.io/book/9082?page=2951): حدثنا أبو اليمان، أخبرني شعيب، عن الزهري، حدثني سعيد بن المسيب، أن أبا هريرة أخبره، أن رسول الله ﷺ قال.
+  - The standard number 2946 comes from the plan's Contracts, not from this page.
+
+## R11: Sahih Muslim #21 (33)
+- **Collection:** Sahih Muslim (صحيح مسلم), 'Abd al-Baqi edition, 1/52
+- **Turath Book ID:** `1727`
+- **Page ID:** `93`
+- **Turath URL:** https://app.turath.io/book/1727?page=93
+- **Verbatim Arabic Chain:** وحدثنا أبو الطاهر وحرملة بن يحيى وأحمد بن عيسى قال: أحمد، حدثنا. وقال الآخران: أخبرنا ابن وهب. قال: أخبرني يونس، عن ابن شهاب. قال: حدثني سعيد بن المسيب؛ أن أبا هريرة أخبره؛ أن رسول الله ﷺ قال
+- **Verbatim Arabic Matn:** أمرت أن أقاتل الناس حتى يقولوا: لا إله إلا الله. فمن قال: لا إله إلا الله عصم مني ماله ونفسه إلا بحقه. وحسابه على الله.
+- **Chain IDs (Prophet first):** `PROPHET`, `COMP_ABU_HURAYRAH`, `NAR_SAID_MUSAYYIB`, `NAR_ZUHRI`, `NAR_YUNUS_YAZID`, `NAR_IBN_WAHB`, `NAR_ABU_TAHIR_SARH`, `COL_MUSLIM`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / أخبرني / عن / حدثني / أن أبا هريرة أخبره / أن رسول الله ﷺ قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_ABU_TAHIR_SARH` (`حدثنا`): Sahih Muslim from Abu al-Tahir Ahmad ibn 'Amr ibn al-Sarh, on the page above.
+  - `NAR_ABU_TAHIR_SARH` <- `NAR_IBN_WAHB` (`أخبرنا`): Abu al-Tahir Ahmad ibn 'Amr ibn al-Sarh from 'Abd Allah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_YUNUS_YAZID` (`أخبرني`): 'Abd Allah ibn Wahb from Yunus ibn Yazid al-Ayli, on the page above.
+  - `NAR_YUNUS_YAZID` <- `NAR_ZUHRI` (`عن`): Yunus ibn Yazid al-Ayli from Ibn Shihab al-Zuhri, on the page above.
+  - `NAR_ZUHRI` <- `NAR_SAID_MUSAYYIB` (`حدثني`): Ibn Shihab al-Zuhri from Sa'id ibn al-Musayyib, on the page above.
+  - `NAR_SAID_MUSAYYIB` <- `COMP_ABU_HURAYRAH` (`أن أبا هريرة أخبره`): Sa'id ibn al-Musayyib from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`أن رسول الله ﷺ قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Muslim has three teachers here. The chain uses Abu al-Tahir, who with Harmalah ibn Yahya said أخبرنا; Ahmad ibn 'Isa said حدثنا. Harmalah and Ahmad ibn 'Isa are notes only, not chain nodes.
+  - Identification: the Risalah editors of al-Nasa'i 3090 (6/9, https://app.turath.io/book/1339?page=2255) name Muslim's teacher here as أبي الطاهر أحمد بن عمرو بن السرح, and name Yunus as هو ابن يزيد الأيلي and Ibn Shihab as هو الزهري.
+  - Parallel, note only: al-Nasa'i 3090 on the same page, from Yunus ibn 'Abd al-A'la and al-Harith ibn Miskin, from Ibn Wahb, with the same chain and wording.
+
+## R12: Sahih Muslim #21 (34)
+- **Collection:** Sahih Muslim (صحيح مسلم), 'Abd al-Baqi edition, 1/52
+- **Turath Book ID:** `1727`
+- **Page ID:** `94`
+- **Turath URL:** https://app.turath.io/book/1727?page=94
+- **Verbatim Arabic Chain:** حدثنا أحمد بن عبدة الضبي. أخبرنا عبد العزيز (يعني الداوردي)، عن العلاء. ح وحدثنا أمية بن بسطام، واللفظ له. حدثنا يزيد بن زريع. حدثنا روح عن العلاء بن عبد الرحمن بن يعقوب، عن أبيه، عن أبي هريرة، عن رسول الله ﷺ قال
+- **Verbatim Arabic Matn:** أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله. ويؤمنوا بي وبما جئت به. فإذا فعلوا ذلك عصموا مني دماءهم وأموالهم إلا بحقها. وحسابهم على الله.
+- **Chain IDs (Prophet first):** `PROPHET`, `COMP_ABU_HURAYRAH`, `NAR_ABD_RAHMAN_YAQUB`, `NAR_ALA_ABD_RAHMAN`, `NAR_RAWH_QASIM`, `NAR_YAZID_ZURAY`, `NAR_UMAYYAH_BISTAM`, `COL_MUSLIM`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن / عن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_UMAYYAH_BISTAM` (`حدثنا`): Sahih Muslim from Umayyah ibn Bistam, on the page above.
+  - `NAR_UMAYYAH_BISTAM` <- `NAR_YAZID_ZURAY` (`حدثنا`): Umayyah ibn Bistam from Yazid ibn Zuray', on the page above.
+  - `NAR_YAZID_ZURAY` <- `NAR_RAWH_QASIM` (`حدثنا`): Yazid ibn Zuray' from Rawh ibn al-Qasim, on the page above.
+  - `NAR_RAWH_QASIM` <- `NAR_ALA_ABD_RAHMAN` (`عن`): Rawh ibn al-Qasim from al-'Ala' ibn 'Abd al-Rahman ibn Ya'qub, on the page above.
+  - `NAR_ALA_ABD_RAHMAN` <- `NAR_ABD_RAHMAN_YAQUB` (`عن`): al-'Ala' ibn 'Abd al-Rahman ibn Ya'qub from 'Abd al-Rahman ibn Ya'qub, on the page above.
+  - `NAR_ABD_RAHMAN_YAQUB` <- `COMP_ABU_HURAYRAH` (`عن`): 'Abd al-Rahman ibn Ya'qub from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`عن`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The wording is Umayyah's (واللفظ له), so his chain is the one traced.
+  - Parallel, note only: Ahmad ibn 'Abdah al-Dabbi, from 'Abd al-'Aziz al-Darawardi, from al-'Ala' on the same page. The name is printed الداوردي on Turath, a typing slip for الدراوردي.
+  - The page says only روح. He is Rawh ibn al-Qasim: Tahdhib al-Kamal lists العلاء بن عبد الرحمن (ر م س) among his teachers with the Muslim sign (9/252, https://app.turath.io/book/3722?page=4493) and says ويزيد بن زريع وهو راويته (خ م س) (9/253, https://app.turath.io/book/3722?page=4494).
+
+## R13: Sahih Muslim #21 (35), first chain
+- **Collection:** Sahih Muslim (صحيح مسلم), 'Abd al-Baqi edition, 1/52
+- **Turath Book ID:** `1727`
+- **Page ID:** `95`
+- **Turath URL:** https://app.turath.io/book/1727?page=95
+- **Verbatim Arabic Chain:** وحدثنا أبو بكر بن أبي شيبة. حدثنا حفص بن غياث، عن الأعمش، عن أبي سفيان، عن جابر. وعن أبي صالح، عن أبي هريرة. قالا: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** "أمرت أن أقاتل الناس" بمثل حديث ابن المسيب عن أبي هريرة.
+- **Chain IDs (Prophet first):** `PROPHET`, `COMP_ABU_HURAYRAH`, `NAR_ABU_SALIH`, `NAR_AMASH`, `NAR_HAFS_GHIYATH`, `NAR_IBN_ABI_SHAYBAH`, `COL_MUSLIM`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_IBN_ABI_SHAYBAH` (`حدثنا`): Sahih Muslim from Abu Bakr ibn Abi Shaybah, on the page above.
+  - `NAR_IBN_ABI_SHAYBAH` <- `NAR_HAFS_GHIYATH` (`حدثنا`): Abu Bakr ibn Abi Shaybah from Hafs ibn Ghiyath, on the page above.
+  - `NAR_HAFS_GHIYATH` <- `NAR_AMASH` (`عن`): Hafs ibn Ghiyath from al-A'mash, on the page above.
+  - `NAR_AMASH` <- `NAR_ABU_SALIH` (`عن`): al-A'mash from Abu Salih Dhakwan al-Samman, on the page above.
+  - `NAR_ABU_SALIH` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Salih Dhakwan al-Samman from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Muslim does not write out the full matn; he refers back to the wording of Ibn al-Musayyib (R11). Do not present a full wording for this route.
+  - The phrase وعن أبي صالح continues from al-A'mash: he has two chains here, Abu Sufyan from Jabir (a separate Companion, not in this group) and Abu Salih from Abu Hurayrah.
+  - This is confirmed by al-Nasa'i 3977 (7/148, https://app.turath.io/book/1339?page=2928): يعلى بن عبيد، عن الأعمش، عن أبي سفيان، عن جابر وعن أبي صالح، عن أبي هريرة قالا; the editors there cite this Muslim route for both chains (بهذين الإسنادين).
+  - The Qur'an verse on this page belongs to the later chain of Abu al-Zubayr from Jabir, not to this route, so it is not quoted here.
+
+## R14: Jami' al-Tirmidhi #2606
+- **Collection:** Jami' al-Tirmidhi (سنن الترمذي), Shakir edition as labelled on Turath; Turath header mislabels page_ids 4471, 4472, and 4473 as ج 5 ص 717 even though 4473 crosses page break marker ⦗٤⦘ and 4475 is ج 5 ص 4, so 4472 is likely printed ج 5 ص 3 (physical print [Needs Primary Verification])
+- **Turath Book ID:** `1435`
+- **Page ID:** `4472`
+- **Turath URL:** https://app.turath.io/book/1435?page=4472
+- **Verbatim Arabic Chain:** حدثنا هناد قال: حدثنا أبو معاوية، عن الأعمش، عن أبي صالح، عن أبي هريرة، قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** أمرت أن أقاتل الناس حتى يقولوا: لا إله إلا الله، فإذا قالوها عصموا مني دماءهم وأموالهم إلا بحقها وحسابهم على الله.
+- **Chain IDs (Prophet first):** `PROPHET`, `COMP_ABU_HURAYRAH`, `NAR_ABU_SALIH`, `NAR_AMASH`, `NAR_ABU_MUAWIYAH`, `NAR_HANNAD`, `COL_TIRMIDHI`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_TIRMIDHI` <- `NAR_HANNAD` (`حدثنا`): Jami' al-Tirmidhi from Hannad ibn al-Sari, on the page above.
+  - `NAR_HANNAD` <- `NAR_ABU_MUAWIYAH` (`حدثنا`): Hannad ibn al-Sari from Abu Mu'awiyah Muhammad ibn Khazim, on the page above.
+  - `NAR_ABU_MUAWIYAH` <- `NAR_AMASH` (`عن`): Abu Mu'awiyah Muhammad ibn Khazim from al-A'mash, on the page above.
+  - `NAR_AMASH` <- `NAR_ABU_SALIH` (`عن`): al-A'mash from Abu Salih Dhakwan al-Samman, on the page above.
+  - `NAR_ABU_SALIH` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Salih Dhakwan al-Samman from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Al-Tirmidhi's comment on the page: وفي الباب عن جابر، وسعد، وابن عمر: هذا حديث حسن صحيح.
+
+## R15: Musnad Ahmad #8544
+- **Collection:** Musnad Ahmad (مسند أحمد), al-Risalah edition, 14/221 to 222
+- **Turath Book ID:** `25794`
+- **Page ID:** `6856`, `6857`
+- **Turath URL:** https://app.turath.io/book/25794?page=6856 and https://app.turath.io/book/25794?page=6857
+- **Verbatim Arabic Chain:** حدثنا عفان، حدثنا عبد الواحد بن زياد، حدثنا سعيد بن كثير بن عبيد، قال: حدثني أبي، أنه سمع أبا هريرة، يقول: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله، وأن محمدا رسول الله، ويقيموا الصلاة، ويؤتوا الزكاة، ثم قد حرم علي دماؤهم وأموالهم، وحسابهم على الله عز وجل.
+- **Chain IDs (Prophet first):** `PROPHET`, `COMP_ABU_HURAYRAH`, `NAR_KATHIR_UBAYD`, `NAR_SAID_KATHIR_UBAYD`, `NAR_ABD_WAHID_ZIYAD`, `NAR_AFFAN`, `COL_AHMAD`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / حدثني / سمع / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_AFFAN` (`حدثنا`): Musnad Ahmad from 'Affan ibn Muslim, on the pages above.
+  - `NAR_AFFAN` <- `NAR_ABD_WAHID_ZIYAD` (`حدثنا`): 'Affan ibn Muslim from 'Abd al-Wahid ibn Ziyad, on the pages above.
+  - `NAR_ABD_WAHID_ZIYAD` <- `NAR_SAID_KATHIR_UBAYD` (`حدثنا`): 'Abd al-Wahid ibn Ziyad from Abu al-'Anbas Sa'id ibn Kathir ibn 'Ubayd, on the pages above.
+  - `NAR_SAID_KATHIR_UBAYD` <- `NAR_KATHIR_UBAYD` (`حدثني`): Abu al-'Anbas Sa'id ibn Kathir ibn 'Ubayd from Kathir ibn 'Ubayd al-Taymi al-Kufi, on the pages above.
+  - `NAR_KATHIR_UBAYD` <- `COMP_ABU_HURAYRAH` (`سمع`): Kathir ibn 'Ubayd al-Taymi al-Kufi from Abu Hurayrah, on the pages above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the pages above.
+- **Notes:**
+  - The chain begins on page_id 6856 and ends, with the matn, on page_id 6857.
+  - This route has the prayer and Zakah wording, with explicit hearing terms from Ahmad down to Abu Hurayrah.
+  - Editors' grading (6857, note 1): حديث صحيح، وهذا إسناد حسن. They also cite al-Daraqutni 1/231 to 232 through 'Affan, and Ibn Khuzaymah 2248, al-Hakim 1/387 and others through Abu Nu'aym from Sa'id ibn Kathir (secondary citations, not opened).
+  - Tahdhib al-Kamal confirms: Kathir narrated from Abu Hurayrah and his son Sa'id from him (24/143, https://app.turath.io/book/3722?page=12656); Sa'id narrated from his father, and 'Abd al-Wahid ibn Ziyad from Sa'id (11/35, https://app.turath.io/book/3722?page=5356).
+  - Name warning: this Kathir ibn 'Ubayd is the Kufan Follower, not Kathir ibn 'Ubayd ibn Numayr al-Hadhdha' of Hims (d. about 250), the teacher of al-Nasa'i in #3091.
+
+## R16: Musnad Ahmad #10158
+- **Collection:** Musnad Ahmad (مسند أحمد), al-Risalah edition, 16/138
+- **Turath Book ID:** `25794`
+- **Page ID:** `7877`
+- **Turath URL:** https://app.turath.io/book/25794?page=7877
+- **Verbatim Arabic Chain:** حدثنا وكيع، حدثنا سفيان، عن صالح، مولى التوأمة، عن أبي هريرة، عن النبي ﷺ
+- **Verbatim Arabic Matn:** أمرت أن أقاتل الناس حتى يقولوا: لا إله إلا الله، فإذا قالوا: لا إله إلا الله، عصموا مني دماءهم وأموالهم إلا بحقها، وحسابهم على الله عز وجل.
+- **Chain IDs (Prophet first):** `PROPHET`, `COMP_ABU_HURAYRAH`, `NAR_SALIH_TAWAMAH`, `NAR_SUFYAN_THAWRI`, `NAR_WAKI_JARRAH`, `COL_AHMAD`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_WAKI_JARRAH` (`حدثنا`): Musnad Ahmad from Waki' ibn al-Jarrah, on the page above.
+  - `NAR_WAKI_JARRAH` <- `NAR_SUFYAN_THAWRI` (`حدثنا`): Waki' ibn al-Jarrah from Sufyan al-Thawri, on the page above.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_SALIH_TAWAMAH` (`عن`): Sufyan al-Thawri from Salih ibn Nabhan mawla al-Taw'amah, on the page above.
+  - `NAR_SALIH_TAWAMAH` <- `COMP_ABU_HURAYRAH` (`عن`): Salih ibn Nabhan mawla al-Taw'amah from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`عن`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Editors (note 3): حديث صحيح، وهذا إسناد حسن، صالح مولى التوأمة وهو ابن نبهان وإن كان قد اختلط، ورواية سفيان وهو الثوري عنه بعد الاختلاط، لم يتفرد بهذا الحديث، فقد تابعه عليه غير واحد من الثقات. (Dashes in the printed note are omitted here.)
+  - This note identifies both Sufyan (al-Thawri) and Salih (Ibn Nabhan), and says al-Thawri heard from him after his memory declined.
+  - Parallel, note only: Ahmad 10159 (16/139, https://app.turath.io/book/25794?page=7878), Abu Ahmad al-Zubayri from Sufyan, where Salih says سمعت أبا هريرة.
+  - Tahdhib al-Kamal confirms Salih from Abu Hurayrah and Sufyan al-Thawri from Salih (13/100, https://app.turath.io/book/3722?page=6482).
+
+## R17: Musnad Ahmad #10518
+- **Collection:** Musnad Ahmad (مسند أحمد), al-Risalah edition, 16/308
+- **Turath Book ID:** `25794`
+- **Page ID:** `8047`
+- **Turath URL:** https://app.turath.io/book/25794?page=8047
+- **Verbatim Arabic Chain:** حدثنا يزيد، أخبرنا محمد، عن أبي سلمة، عن أبي هريرة، قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** أمرت أن أقاتل الناس حتى يقولوا: لا إله إلا الله، فإذا قالوها، عصموا مني دماءهم وأموالهم، إلا بحقها، وحسابهم على الله.
+- **Chain IDs (Prophet first):** `PROPHET`, `COMP_ABU_HURAYRAH`, `NAR_ABU_SALAMAH_ABD_RAHMAN`, `NAR_MUH_AMR_ALQAMAH`, `NAR_YAZID_HARUN`, `COL_AHMAD`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_YAZID_HARUN` (`حدثنا`): Musnad Ahmad from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_MUH_AMR_ALQAMAH` (`أخبرنا`): Yazid ibn Harun from Muhammad ibn 'Amr ibn 'Alqamah al-Laythi, on the page above.
+  - `NAR_MUH_AMR_ALQAMAH` <- `NAR_ABU_SALAMAH_ABD_RAHMAN` (`عن`): Muhammad ibn 'Amr ibn 'Alqamah al-Laythi from Abu Salamah ibn 'Abd al-Rahman ibn 'Awf, on the page above.
+  - `NAR_ABU_SALAMAH_ABD_RAHMAN` <- `COMP_ABU_HURAYRAH` (`عن`): Abu Salamah ibn 'Abd al-Rahman ibn 'Awf from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The chain says only محمد. The next report (10519) on the same page repeats the chain as حدثنا يزيد، أخبرنا محمد بن عمرو، عن أبي سلمة, and the editors state يزيد: هو ابن هارون (note 1).
+  - Manuscript variant (note 2): قوله: "أمرت أن" لم يرد في (ظ٣) و(عس) و(ل)، وكذلك هي رواية عجلان عن أبي هريرة السالفة برقم (٩٦٦١).
+  - Editors' grading (note 3): حديث صحيح، وهذا إسناد حسن.
+  - This is a separate chain from the Zuhri report that adds Abu Salamah, which al-Daraqutni rejects (see Defects below).
+
+## R18: Sunan Ibn Majah #71
+- **Collection:** Sunan Ibn Majah (سنن ابن ماجه), Hadi edition, 1/65
+- **Turath Book ID:** `1194`
+- **Page ID:** `60`
+- **Turath URL:** https://app.turath.io/book/1194?page=60
+- **Verbatim Arabic Chain:** حدثنا أحمد بن الأزهر، [قال:] حدثنا أبو النضر، [قال:] حدثنا أبو جعفر، عن يونس، عن الحسن، عن أبي هريرة قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله، وأني رسول الله، ويقيموا الصلاة، ويؤتوا الزكاة.
+- **Chain IDs (Prophet first):** `PROPHET`, `COMP_ABU_HURAYRAH`, `NAR_HASAN_BASRI`, `NAR_YUNUS_UBAYD`, `NAR_ABU_JAFAR_RAZI`, `NAR_HASHIM_QASIM`, `NAR_AHMAD_AZHAR`, `COL_IBN_MAJAH`
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MAJAH` <- `NAR_AHMAD_AZHAR` (`حدثنا`): Sunan Ibn Majah from Abu al-Azhar Ahmad ibn al-Azhar al-Naysaburi, on the page above.
+  - `NAR_AHMAD_AZHAR` <- `NAR_HASHIM_QASIM` (`حدثنا`): Abu al-Azhar Ahmad ibn al-Azhar al-Naysaburi from Abu al-Nadr Hashim ibn al-Qasim, on the page above.
+  - `NAR_HASHIM_QASIM` <- `NAR_ABU_JAFAR_RAZI` (`حدثنا`): Abu al-Nadr Hashim ibn al-Qasim from Abu Ja'far al-Razi 'Isa ibn Abi 'Isa Mahan, on the page above.
+  - `NAR_ABU_JAFAR_RAZI` <- `NAR_YUNUS_UBAYD` (`عن`): Abu Ja'far al-Razi 'Isa ibn Abi 'Isa Mahan from Yunus ibn 'Ubayd al-Basri, on the page above.
+  - `NAR_YUNUS_UBAYD` <- `NAR_HASAN_BASRI` (`عن`): Yunus ibn 'Ubayd al-Basri from al-Hasan al-Basri, on the page above.
+  - `NAR_HASAN_BASRI` <- `COMP_ABU_HURAYRAH` (`عن`): al-Hasan al-Basri from Abu Hurayrah, on the page above.
+  - `COMP_ABU_HURAYRAH` <- `PROPHET` (`قال`): Abu Hurayrah from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The Turath text prints وبقيموا, a typing slip for ويقيموا; the slip is corrected above.
+  - This route has the prayer and Zakah wording, but stops before the protection and reckoning clauses.
+  - Yunus is Yunus ibn 'Ubayd al-Basri, not Yunus ibn Yazid. Tahdhib al-Kamal lists him among Abu Ja'far al-Razi's teachers with the Ibn Majah sign, يونس بن عبيد (ق) (33/193, https://app.turath.io/book/3722?page=17865), Abu Ja'far al-Razi (ق) among his students (32/519, https://app.turath.io/book/3722?page=17634), and al-Hasan al-Basri among his teachers (32/518, https://app.turath.io/book/3722?page=17633).
+  - Abu Ja'far is Abu Ja'far al-Razi: named so in the reports just before this one on the page, and by al-Daraqutni below. The same Tahdhib page (33/193) lists أبو النضر هاشم بن القاسم (بخ ق) among his students.
+  - Hidden defect: al-Daraqutni, al-'Ilal #1273, 7/160 (https://app.turath.io/book/9082?page=2233): يرويه أبو خلف الخزاز، عن يونس، عن الحسن، عن أبي بكرة. وخالفه أبو جعفر الرازي، فرواه عن يونس، عن الحسن، عن أبي هريرة. وروي عن ابن أبي عدي، عن يونس، عن الحسن، عن أنس. والصحيح عن يونس، عن الحسن مرسل.
+  - So the link from al-Hasan to Abu Hurayrah is only what this chain claims; al-Daraqutni holds that the correct form has no Companion. Abu Hatim explicitly denies that al-Hasan's hearing from Abu Hurayrah is established (ولا يصح له السماع من ... أبي هريرة, *Tahdhib al-Kamal*, `3722:2787`). Only the Ahmad ibn al-Azhar from Abu al-Nadr link remains [Needs Primary Verification].
+  - The edition grades it صحيح لغيره.
+  - Tahdhib al-Kamal's list of Ahmad ibn al-Azhar's teachers (1/255 to 256, https://app.turath.io/book/3722?page=214 and https://app.turath.io/book/3722?page=215) does not name Abu al-Nadr. The link rests on Ibn Majah's own حدثنا; the additions of Abu al-Hasan al-Qattan on the page also bring it from al-Harith ibn Abi Usamah, from Abu al-Nadr.
+
+## R19: Sahih al-Bukhari #385 (al-Bugha numbering; standard #392; 1/153)
+- **Collection:** Sahih al-Bukhari (صحيح البخاري)
+- **Turath Book ID:** `735`
+- **Page ID:** `676`
+- **Turath URL:** https://app.turath.io/book/735?page=676
+- **Verbatim Arabic Chain:** حَدَّثَنَا نُعَيْمٌ قَالَ: حَدَّثَنَا ابْنُ الْمُبَارَكِ، عَنْ حُمَيْدٍ الطَّوِيلِ، عَنْ أَنَسِ بْنِ مَالِكٍ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ، حَتَّى يَقُولُوا لَا إِلَهَ إِلَّا اللَّهُ، فَإِذَا قَالُوهَا، وَصَلَّوْا صَلَاتَنَا، وَاسْتَقْبَلُوا قِبْلَتَنَا، وَذَبَحُوا ذَبِيحَتَنَا، فَقَدْ حَرُمَتْ عَلَيْنَا دِمَاؤُهُمْ وَأَمْوَالُهُمْ، إِلَّا بِحَقِّهَا، وَحِسَابُهُمْ عَلَى اللَّهِ.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_NUAYM_HAMMAD` (`حدثنا`): Sahih al-Bukhari from Nu'aym ibn Hammad al-Khuza'i, on the page above.
+  - `NAR_NUAYM_HAMMAD` <- `NAR_IBN_MUBARAK` (`حدثنا`): Nu'aym ibn Hammad al-Khuza'i from 'Abd Allah ibn al-Mubarak, on the page above.
+  - `NAR_IBN_MUBARAK` <- `NAR_HUMAYD_TAWIL` (`عن`): 'Abd Allah ibn al-Mubarak from Humayd ibn Abi Humayd al-Tawil, on the page above.
+  - `NAR_HUMAYD_TAWIL` <- `COMP_ANAS` (`عن`): Humayd ibn Abi Humayd al-Tawil from Anas ibn Malik al-Ansari, on the page above.
+  - `COMP_ANAS` <- `PROPHET` (`قال`): Anas ibn Malik al-Ansari from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Identity:** al-Bukhari writes only "نعيم". The editors of Musnad Ahmad name him Nu'aym ibn Hammad, `25794/10071` (https://app.turath.io/book/25794?page=10071). Al-Daraqutni 895 has the same Hadith from "نُعَيْمُ بْنُ حَمَّادٍ، ثنا ابْنُ الْمُبَارَكِ", `9771/852` (https://app.turath.io/book/9771?page=852).
+  - **Wording of the opening in the copies of al-Bukhari:** the Musnad Ahmad editors quote Ibn Hajar (*Fath* 1/497) that Hammad ibn Shakir's copy reads "قال نعيم بن حماد", and that the copies of Karimah and al-Asili read "قال ابن المبارك" without Nu'aym. They add that al-Baghawi, through al-Bukhari, has "قال لي نعيم". Pages: `25794/10071` (https://app.turath.io/book/25794?page=10071) and `25794/10072` (https://app.turath.io/book/25794?page=10072). So the link from al-Bukhari to Nu'aym is `حدثنا` in this print but suspended (`معلق`) in some copies.
+  - **Supporting versions cited on the same page (notes only, not mapped):** "قَالَ ابْنُ أَبِي مَرْيَمَ: أَخْبَرَنَا يَحْيَى: حَدَّثَنَا حُمَيْدٌ: حَدَّثَنَا أَنَسٌ، عَنِ النَّبِيِّ ﷺ" (raised, Humayd states direct hearing); then 'Ali ibn 'Abd Allah from Khalid ibn al-Harith from Humayd: "سَأَلَ مَيْمُونُ بْنُ سِيَاهٍ أَنَسَ بْنَ مَالِكٍ", stopped at Anas.
+  - **Only three raise it, with one addition:** Abu Hatim al-Razi said "لَا يُسْنِدُ هَذَا الْحَدِيثَ إِلَّا ثَلَاثَةُ أَنْفُسٍ: ابْنُ الْمُبَارَكِ، وَيَحْيَى بْنُ أَيُّوبَ، وَابْنُ سُمَيْعٍ", and al-Diya' al-Maqdisi replied "قُلْتُ: فَقَدْ رَوَاهُ أَبُو خَالِدٍ الْأَحْمَرُ، عَنْ حُمَيْدٍ بِنَحْوِهِ", *al-Ahadith al-Mukhtarah* 1917, `10480/2830` (https://app.turath.io/book/10480?page=2830).
+  - **Hidden defect (`علم العلل`), Anas bundle, both views:** (a) al-Daraqutni, *al-'Ilal* no. 2414, `9082/4185` (https://app.turath.io/book/9082?page=4185): Ibn al-Madini said of it "أخاف أن يكون وهما، لعله: حميد: عن الحسن، مرسلا"; al-Daraqutni rejects that suggestion and says the correct form is Humayd from Maymun ibn Siyah from Anas as his own words: "وليس هو كذلك؛ لأن معاذ بن معاذ العنبري من الأثبات، وقد رواه عن حميد الطويل، عن ميمون بن سياه، عن أنس، قوله، غير مرفوع، وهو الصواب، والله أعلم". (b) al-Bukhari, `735/676` (https://app.turath.io/book/735?page=676), placed the raised version in his Sahih and cited a version where Humayd says "حَدَّثَنَا أَنَسٌ". The editors of Musnad Ahmad, `25794/10072` (https://app.turath.io/book/25794?page=10072), report that al-Isma'ili held Humayd omitted Maymun ibn Siyah from the chain (`تدليس`) and that Ibn Hajar rejected this in *Fath al-Bari* 1/497 to 498 (reported through the editors, *Fath* itself not opened). This file does not decide between them.
+
+## R20: Sunan Abi Dawud #2641 (4/277)
+- **Collection:** Sunan Abi Dawud (سنن أبي داود)
+- **Turath Book ID:** `117359`
+- **Page ID:** `2166`
+- **Turath URL:** https://app.turath.io/book/117359?page=2166
+- **Verbatim Arabic Chain:** حدَّثنا سعيدُ بن يعقوبَ الطَّالْقانيُّ، حدَّثنا عبدُ الله بن المبارَك، عن حميدٍ عن أنس، قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** أُمِرتُ أن أُقاتِلَ الناسَ حتى يشهدوا أن لا إلهَ إلا اللهُ، وأن محمدًا عبدُه ورسولُه، وأن يستقبِلُوا قبلتَنا، وأن يأكُلوا ذبيحتَنا، وأن يُصَلُّوا صلاتَنا، فإذا فعلوا ذلك حَرُمَتْ علينا دماؤُهم وأموالُهم، إلا بحقها: لهم ما للمسلمين، وعليهم ما على المسلمين.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_DAWUD` <- `NAR_SAID_YAQUB_TALAQANI` (`حدثنا`): Sunan Abi Dawud from Sa'id ibn Ya'qub al-Talaqani, on the page above.
+  - `NAR_SAID_YAQUB_TALAQANI` <- `NAR_IBN_MUBARAK` (`حدثنا`): Sa'id ibn Ya'qub al-Talaqani from 'Abd Allah ibn al-Mubarak, on the page above.
+  - `NAR_IBN_MUBARAK` <- `NAR_HUMAYD_TAWIL` (`عن`): 'Abd Allah ibn al-Mubarak from Humayd ibn Abi Humayd al-Tawil, on the page above.
+  - `NAR_HUMAYD_TAWIL` <- `COMP_ANAS` (`عن`): Humayd ibn Abi Humayd al-Tawil from Anas ibn Malik al-Ansari, on the page above.
+  - `COMP_ANAS` <- `PROPHET` (`قال`): Anas ibn Malik al-Ansari from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Same teacher in al-Tirmidhi 2608:** "حَدَّثَنَا سَعِيدُ بْنُ يَعْقُوبَ الطَّالِقَانِيُّ قَالَ: حَدَّثَنَا ابْنُ المُبَارَكِ قَالَ: أَخْبَرَنَا حُمَيْدٌ الطَّوِيلُ، عَنْ أَنَسِ بْنِ مَالِكٍ", graded "حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ مِنْ هَذَا الوَجْهِ", `1435/4475` (https://app.turath.io/book/1435?page=4475). There Ibn al-Mubarak's term is `أخبرنا`, where Abu Dawud has `عن`.
+  - **Identity:** the editors confirm "حميد: هو ابن أبي حميد الطويل" on the page above.
+  - **Defect:** same Anas bundle; see the hidden defect note under R19.
+
+## R21: Sunan Abi Dawud #2642 (4/278)
+- **Collection:** Sunan Abi Dawud (سنن أبي داود)
+- **Turath Book ID:** `117359`
+- **Page ID:** `2167`
+- **Turath URL:** https://app.turath.io/book/117359?page=2167
+- **Verbatim Arabic Chain:** حدَّثنا سليمانُ بن داودَ المَهريُّ، أخبرنا ابنُ وَهبٍ، أخبرني يحيى ابنُ أيوبَ، عن حُميدٍ الطَّويلِ عن أنس بن مالك، قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** أُمِرْتُ أن أقاتلَ المشركين، بمعناه.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / أخبرني / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_DAWUD` <- `NAR_SULAYMAN_DAWUD_MAHRI` (`حدثنا`): Sunan Abi Dawud from Sulayman ibn Dawud al-Mahri, on the page above.
+  - `NAR_SULAYMAN_DAWUD_MAHRI` <- `NAR_IBN_WAHB` (`أخبرنا`): Sulayman ibn Dawud al-Mahri from 'Abd Allah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_YAHYA_AYYUB_MISRI` (`أخبرني`): 'Abd Allah ibn Wahb from Yahya ibn Ayyub al-Ghafiqi al-Misri, on the page above.
+  - `NAR_YAHYA_AYYUB_MISRI` <- `NAR_HUMAYD_TAWIL` (`عن`): Yahya ibn Ayyub al-Ghafiqi al-Misri from Humayd ibn Abi Humayd al-Tawil, on the page above.
+  - `NAR_HUMAYD_TAWIL` <- `COMP_ANAS` (`عن`): Humayd ibn Abi Humayd al-Tawil from Anas ibn Malik al-Ansari, on the page above.
+  - `COMP_ANAS` <- `PROPHET` (`قال`): Anas ibn Malik al-Ansari from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Abridged matn:** Abu Dawud gives only the opening and says "بمعناه" (with the meaning of #2641). Do not present the full wording as Abu Dawud's text.
+  - **Full wording by the same Ibn Wahb chain, al-Daraqutni 893 (1/433), `9771/852` (https://app.turath.io/book/9771?page=852):** "حَدَّثَنَا أَبُو بَكْرٍ النَّيْسَابُورِيُّ، ثنا يُونُسُ بْنُ عَبْدِ الْأَعْلَى، ثنا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي يَحْيَى بْنُ أَيُّوبَ، عَنْ حُمَيْدٍ، عَنْ أَنَسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: أُمِرْتُ أَنْ أُقَاتِلَ الْمُشْرِكِينَ حَتَّى يَشْهَدُوا أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، فَإِذَا شَهِدُوا أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ وَصَلُّوا صَلَاتَنَا وَاسْتَقْبَلُوا قِبْلَتَنَا وَأَكَلُوا ذَبَائِحَنَا؛ حُرِّمَتْ عَلَيْنَا أَمْوَالُهُمْ وَدِمَاؤُهُمْ إِلَّا بِحَقِّهَا، وَلَهُمْ مَا لِلْمُسْلِمِ وَعَلَيْهِمْ مَا عَلَى الْمُسْلِمِ".
+  - **Direct hearing:** al-Bukhari cites Yahya from Humayd with "حَدَّثَنَا أَنَسٌ", `735/676` (https://app.turath.io/book/735?page=676).
+  - **Identity and grade by the editors on the page above:** Yahya is "الغافقي", Ibn Wahb is "عبد الله بن وهب"; "حديث صحيح، وهذا إسناد حسن من أجل يحيي بن أيوب".
+  - **Defect:** same Anas bundle; see the hidden defect note under R19.
+
+## R22: Sunan al-Nasa'i #3966 (7/141)
+- **Collection:** Sunan al-Nasa'i, al-Mujtaba (سنن النسائي)
+- **Turath Book ID:** `1339`
+- **Page ID:** `2921`
+- **Turath URL:** https://app.turath.io/book/1339?page=2921
+- **Verbatim Arabic Chain:** أخبرنا هارون بنُ محمد بن بكَّار بن بلال، عن محمد بن عيسى - وهو ابن سُمَيْع - قال: حَدَّثَنَا حُميد الطَّويل عن أنس بن مالك، عن النَّبِيِّ ﷺ قال
+- **Verbatim Arabic Matn:** أُمِرْتُ أن أُقاتِلَ المشركينَ حتَّى يشهدوا أن لا إلَه إلَّا اللهُ، وأنَّ محمدًا عبده ورسوله، فإذا شهدوا أن لا إله إلَّا اللهُ، وأنَّ محمدًا عبدُه ورسولُه، وصلَّوا صلاتَنا، واستقبلوا قِبْلَتَنا، وأكلوا ذبائِحَنا، فقد حَرُمَتْ علينا دِماؤُهم وأموالُهم، إلَّا بحَقِّها.
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / عن / حدثنا / عن / عن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_HARUN_MUHAMMAD_BAKKAR` (`أخبرنا`): Sunan al-Nasa'i from Harun ibn Muhammad ibn Bakkar ibn Bilal, on the page above.
+  - `NAR_HARUN_MUHAMMAD_BAKKAR` <- `NAR_IBN_SUMAY` (`عن`): Harun ibn Muhammad ibn Bakkar ibn Bilal from Muhammad ibn 'Isa ibn Sumay', on the page above.
+  - `NAR_IBN_SUMAY` <- `NAR_HUMAYD_TAWIL` (`حدثنا`): Muhammad ibn 'Isa ibn Sumay' from Humayd ibn Abi Humayd al-Tawil, on the page above.
+  - `NAR_HUMAYD_TAWIL` <- `COMP_ANAS` (`عن`): Humayd ibn Abi Humayd al-Tawil from Anas ibn Malik al-Ansari, on the page above.
+  - `COMP_ANAS` <- `PROPHET` (`عن`): Anas ibn Malik al-Ansari from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Editors' grade on the page above:** "حديث صحيح، وهذا إسناد حسن، من أجل هارون بن محمد بن بَكَّار، ومحمد بن عيسى بن سُميع، فهما صدوقان، وقد توبعا، وحُمَيْد الطويل ... ثقة مدلِّس، وقد صرّح بالتحديث عن أنس عند البخاري".
+  - **Abu Hatim on the page above (*'Ilal* 1964, quoted by the editors):** "لا يُسندُ هذا الحديثَ إلا ثلاثةُ أنفس: ابن المبارك، ويحيى بن أيوب، وابن سُمَيع". Ibn Rajab explains: "يشير إلى أن غيرهم يقفُه ولا يرفعُه".
+  - **Stopped version, al-Nasa'i 3968, `1339/2922` (https://app.turath.io/book/1339?page=2922):** "أخبرنا محمد بنُ المُثنَّى قال: حدَّثنا محمد بنُ عبد الله الأنصاريُّ قال: أخبرنا حُميد قال: سألَ ميمونُ بنُ سِيَاهٍ أَنسَ بنَ مالك", with the answer as Anas's own words. The editors there call it stopped but carrying the ruling of a raised report.
+  - **Defect:** same Anas bundle; see the hidden defect note under R19.
+
+## R23: Sahih Muslim #21 (35), last chain ('Abd al-Baqi 1/52 to 53)
+- **Collection:** Sahih Muslim (صحيح مسلم)
+- **Turath Book ID:** `1727`
+- **Page ID:** `95`
+- **Turath URL:** https://app.turath.io/book/1727?page=95
+- **Verbatim Arabic Chain:** وحَدَّثَنِي مُحَمَّدُ بْنُ الْمُثَنَّى. حَدَّثَنَا عَبْدُ الرَّحْمَنِ (يَعْنِي ابْنَ مَهْدِيٍّ) قَالَا جَمِيعًا: حَدَّثَنَا سُفْيَانُ عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ؛ قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَقُولُوا: لَا إِلَهَ إِلَّا اللَّهُ. فَإِذَا قَالُوا: لَا إِلَهَ إِلَّا اللَّهُ عَصَمُوا مِنِّي دِمَاءَهُمْ وَأَمْوَالَهُمْ إِلَّا بِحَقِّهَا. وَحِسَابُهُمْ عَلَى اللَّهِ. ثُمَّ قَرَأَ
+- **Transmission Terms (`صيغ الأداء`):** حدثني / حدثنا / حدثنا / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_MUH_MUTHANNA` (`حدثني`): Sahih Muslim from Muhammad ibn al-Muthanna, on the page above.
+  - `NAR_MUH_MUTHANNA` <- `NAR_IBN_MAHDI` (`حدثنا`): Muhammad ibn al-Muthanna from 'Abd al-Rahman ibn Mahdi, on the page above.
+  - `NAR_IBN_MAHDI` <- `NAR_SUFYAN_THAWRI` (`حدثنا`): 'Abd al-Rahman ibn Mahdi from Sufyan al-Thawri, on the page above.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_ABU_ZUBAYR` (`عن`): Sufyan al-Thawri from Abu al-Zubayr Muhammad ibn Muslim ibn Tadrus al-Makki, on the page above.
+  - `NAR_ABU_ZUBAYR` <- `COMP_JABIR` (`عن`): Abu al-Zubayr Muhammad ibn Muslim ibn Tadrus al-Makki from Jabir ibn 'Abd Allah al-Ansari, on the page above.
+  - `COMP_JABIR` <- `PROPHET` (`قال`): Jabir ibn 'Abd Allah al-Ansari from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Qur'an quotation:** after the Hadith the page continues "ثُمَّ قَرَأَ" and quotes al-Ghashiyah 88:21 to 22. Verified against the Uthmani Hafs text (quran.ai): ﴿فَذَكِّرْ إِنَّمَآ أَنتَ مُذَكِّرٌ﴾ (88:21) ﴿لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ﴾ (88:22). The printed Sahih Muslim starts from "إنما أنت مذكر", without "فذكر", and spells the last word with sin, "بمسيطر". The Musnad Ahmad editors say the copies and parallel sources of this Hadith have sin, and that sin and sad are both transmitted readings, `25794/10770` (https://app.turath.io/book/25794?page=10770) and `25794/10771` (https://app.turath.io/book/25794?page=10771).
+  - **Joined chain on the same page (not mapped here):** "وحَدَّثَنِي أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ. حَدَّثَنَا وَكِيعٌ", then "قَالَا جَمِيعًا: حَدَّثَنَا سُفْيَانُ", so Waki' supports Ibn Mahdi.
+  - **Identity:** Sufyan is al-Thawri and Abu al-Zubayr is Muhammad ibn Muslim ibn Tadrus al-Makki, stated by the editors for the same chain in Ahmad 14209, `25794/10771` (https://app.turath.io/book/25794?page=10771).
+  - **Direct hearing:** Abu al-Zubayr uses `عن` here, but states that he heard Jabir in R24.
+  - **Another Jabir chain opens this same Hadith number (note only):** "حَفْصُ بْنُ غِيَاثٍ، عَنِ الأَعْمَشِ، عَنْ أَبِي سُفْيَانَ، عَنْ جَابِرٍ", joined with "أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ". It supports R25 and R26.
+
+## R24: Musnad Ahmad #14141 (22/46)
+- **Collection:** Musnad Ahmad (مسند أحمد)
+- **Turath Book ID:** `25794`
+- **Page ID:** `10697`
+- **Turath URL:** https://app.turath.io/book/25794?page=10697
+- **Verbatim Arabic Chain:** حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، أَخْبَرَنِي أَبُو الزُّبَيْرِ، أَنَّهُ: سَمِعَ جَابِرَ بْنَ عَبْدِ اللهِ، يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ
+- **Verbatim Arabic Matn:** أُقَاتِلُ النَّاسَ حَتَّى يَقُولُوا: لَا إِلَهَ إِلَّا اللهُ، فَإِذَا فَعَلُوا ذَلِكَ، عَصَمُوا دِمَاءَهُمْ وَأَمْوَالَهُمْ إِلَّا بِحَقِّهَا، وَحِسَابُهُمْ عَلَى اللهِ.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / أخبرني / سمع / سمعت (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_ABD_RAZZAQ` (`حدثنا`): Musnad Ahmad from 'Abd al-Razzaq ibn Hammam al-San'ani, on the page above.
+  - `NAR_ABD_RAZZAQ` <- `NAR_IBN_JURAYJ` (`أخبرنا`): 'Abd al-Razzaq ibn Hammam al-San'ani from Ibn Jurayj, on the page above.
+  - `NAR_IBN_JURAYJ` <- `NAR_ABU_ZUBAYR` (`أخبرني`): Ibn Jurayj from Abu al-Zubayr Muhammad ibn Muslim ibn Tadrus al-Makki, on the page above.
+  - `NAR_ABU_ZUBAYR` <- `COMP_JABIR` (`سمع`): Abu al-Zubayr Muhammad ibn Muslim ibn Tadrus al-Makki from Jabir ibn 'Abd Allah al-Ansari, on the page above.
+  - `COMP_JABIR` <- `PROPHET` (`سمعت`): Jabir ibn 'Abd Allah al-Ansari from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Wording:** this print of the Musnad begins "أُقَاتِلُ النَّاسَ", without "أُمِرْتُ أَنْ", and has no "مِنِّي". 'Abd al-Razzaq's own *Musannaf* 10864 has the same chain with "أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَقُولُوا: لَا إِلَهَ إِلَّا اللهُ، فَإِذَا فَعَلُوا ذَلِكَ عَصَمُوا مِنِّي دِمَاءَهُمْ وَأَمْوَالَهُمْ إِلَّا بِحَقِّهَا، وَحِسَابُهُمْ عَلَى اللهِ", `84/2896` (https://app.turath.io/book/84?page=2896) and `84/2897` (https://app.turath.io/book/84?page=2897) (the page prints "مئي", a typing slip for "مِنِّي").
+  - **Direct hearing:** every link states hearing or direct reporting. This answers the concern about Abu al-Zubayr's `عن` in R23.
+  - **Editors' grade on the page above:** "إسناده صحيح على شرط مسلم".
+  - **No Qur'an quotation in this version.**
+
+## R25: Sunan Ibn Majah #3928 (1/825)
+- **Collection:** Sunan Ibn Majah (سنن ابن ماجه)
+- **Turath Book ID:** `1194`
+- **Page ID:** `820`
+- **Turath URL:** https://app.turath.io/book/1194?page=820
+- **Verbatim Arabic Chain:** حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنِ الْأَعْمَشِ، عَنْ أَبِي سُفْيَانَ، عَنْ جَابِرٍ قَالَ: قَالَ رَسُولُ اللهِ ﷺ
+- **Verbatim Arabic Matn:** أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَقُولُوا: لَا إِلَهَ إِلَّا اللهُ، فَإِذَا قَالُوا: لَا إِلَهَ إِلَّا اللهُ، عَصَمُوا مِنِّي دِمَاءَهُمْ وَأَمْوَالَهُمْ إِلَّا بِحَقِّهَا، وَحِسَابُهُمْ عَلَى اللهِ عز وجل.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MAJAH` <- `NAR_SUWAYD_SAID` (`حدثنا`): Sunan Ibn Majah from Suwayd ibn Sa'id, on the page above.
+  - `NAR_SUWAYD_SAID` <- `NAR_ALI_MUSHIR` (`حدثنا`): Suwayd ibn Sa'id from 'Ali ibn Mushir al-Qurashi, on the page above.
+  - `NAR_ALI_MUSHIR` <- `NAR_AMASH` (`عن`): 'Ali ibn Mushir al-Qurashi from Sulayman ibn Mihran al-A'mash, on the page above.
+  - `NAR_AMASH` <- `NAR_ABU_SUFYAN_TALHAH` (`عن`): Sulayman ibn Mihran al-A'mash from Abu Sufyan Talhah ibn Nafi', on the page above.
+  - `NAR_ABU_SUFYAN_TALHAH` <- `COMP_JABIR` (`عن`): Abu Sufyan Talhah ibn Nafi' from Jabir ibn 'Abd Allah al-Ansari, on the page above.
+  - `COMP_JABIR` <- `PROPHET` (`قال`): Jabir ibn 'Abd Allah al-Ansari from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Identity:** Abu Sufyan is Talhah ibn Nafi', stated by the editors of al-Nasa'i 3977, who cite this Ibn Majah chain, `1339/2928` (https://app.turath.io/book/1339?page=2928).
+  - **Print:** the edition marks the Hadith "(صحيح)". This volume prints all of Ibn Majah as volume 1.
+  - **Support for Suwayd's chain:** Hafs ibn Ghiyath (Muslim 21 (35), `1727/95` (https://app.turath.io/book/1727?page=95)) and Ya'la ibn 'Ubayd (R26) both give it from al-A'mash.
+
+## R26: Sunan al-Nasa'i #3977 (7/148), first chain
+- **Collection:** Sunan al-Nasa'i, al-Mujtaba (سنن النسائي)
+- **Turath Book ID:** `1339`
+- **Page ID:** `2928`
+- **Turath URL:** https://app.turath.io/book/1339?page=2928
+- **Verbatim Arabic Chain:** أخبرنا إسحاق بن إبراهيم قال: أخبرنا يعلى بن عُبيد، عن الأعمش، عن أبي سفيان، عن جابر وعن أبي صالح، عن أبي هريرة قالا: قال رسولُ الله ﷺ
+- **Verbatim Arabic Matn:** أُمِرْتُ أن أُقاتِلَ النَّاسَ حتَّى يقولوا: لا إلَه إلَّا الله، فإذا قالوها، منعوا منِّي دماءَهم وأموالَهم إلَّا بحقها، وحسابهم على الله.
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أخبرنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_ISHAQ_RAHUYAH` (`أخبرنا`): Sunan al-Nasa'i from Ishaq ibn Rahuyah, on the page above.
+  - `NAR_ISHAQ_RAHUYAH` <- `NAR_YALA_UBAYD` (`أخبرنا`): Ishaq ibn Rahuyah from Ya'la ibn 'Ubayd al-Tanafisi, on the page above.
+  - `NAR_YALA_UBAYD` <- `NAR_AMASH` (`عن`): Ya'la ibn 'Ubayd al-Tanafisi from Sulayman ibn Mihran al-A'mash, on the page above.
+  - `NAR_AMASH` <- `NAR_ABU_SUFYAN_TALHAH` (`عن`): Sulayman ibn Mihran al-A'mash from Abu Sufyan Talhah ibn Nafi', on the page above.
+  - `NAR_ABU_SUFYAN_TALHAH` <- `COMP_JABIR` (`عن`): Abu Sufyan Talhah ibn Nafi' from Jabir ibn 'Abd Allah al-Ansari, on the page above.
+  - `COMP_JABIR` <- `PROPHET` (`قال`): Jabir ibn 'Abd Allah al-Ansari from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Two chains in one:** al-A'mash gives it from Abu Sufyan from Jabir, and from Abu Salih from Abu Hurayrah. This route maps only the Jabir chain. The editors say "إسناداه صحيحان".
+  - **Identity of Ishaq ibn Ibrahim:** confirmed by the teacher and student link. Al-Mizzi lists among the students of Ya'la ibn 'Ubayd "وإسحاق بْن راهويه (م س)", where the letter sin marks al-Nasa'i, *Tahdhib al-Kamal* 32/390, `3722/17505` (https://app.turath.io/book/3722?page=17505). He is the only Ishaq in the whole student list (32/390 to 391, `3722/17505` and `3722/17506`). Ibn Rahuyah's full name there is "إسحاق بن إِبْرَاهِيم بن مخلد", with al-Nasa'i among those who report from him (symbol س), 2/373, `3722/855` (https://app.turath.io/book/3722?page=855).
+  - **Identity of Abu Sufyan:** "أبو سفيان: هو طلحة بن نافع", editors on the page above.
+  - **Variant:** "منعوا" in the text; a marginal copy reads "عصموا".
+
+## R27: Musnad Ahmad #14560, first chain (22/423)
+- **Collection:** Musnad Ahmad (مسند أحمد)
+- **Turath Book ID:** `25794`
+- **Page ID:** `11074`
+- **Turath URL:** https://app.turath.io/book/25794?page=11074
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو عَامِرٍ، حَدَّثَنَا زُهَيْرٌ، ح وَأَبُو النَّضْرِ، حَدَّثَنَا شَرِيكٌ، عَنْ عَبْدِ اللهِ بْنِ مُحَمَّدِ بْنِ عَقِيلٍ، عَنْ جَابِرٍ، أَنَّ النَّبِيَّ ﷺ قَالَ
+- **Verbatim Arabic Matn:** أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَقُولُوا: لَا إِلَهَ إِلَّا اللهُ، فَإِذَا قَالَوهَا، عَصَمُوا مِنِّي دِمَاءَهُمْ وَأَمْوَالَهُمْ وَأَنْفُسَهُمْ، إِلَّا بِحَقِّهَا، وَحِسَابُهُمْ عَلَى اللهِ.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / أن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_ABU_AMIR_AQADI` (`حدثنا`): Musnad Ahmad from Abu 'Amir 'Abd al-Malik ibn 'Amr al-'Aqadi, on the page above.
+  - `NAR_ABU_AMIR_AQADI` <- `NAR_ZUHAYR_MUHAMMAD_TAMIMI` (`حدثنا`): Abu 'Amir 'Abd al-Malik ibn 'Amr al-'Aqadi from Zuhayr ibn Muhammad al-Tamimi al-Khurasani, on the page above.
+  - `NAR_ZUHAYR_MUHAMMAD_TAMIMI` <- `NAR_IBN_AQIL` (`عن`): Zuhayr ibn Muhammad al-Tamimi al-Khurasani from 'Abd Allah ibn Muhammad ibn 'Aqil, on the page above.
+  - `NAR_IBN_AQIL` <- `COMP_JABIR` (`عن`): 'Abd Allah ibn Muhammad ibn 'Aqil from Jabir ibn 'Abd Allah al-Ansari, on the page above.
+  - `COMP_JABIR` <- `PROPHET` (`أن`): Jabir ibn 'Abd Allah al-Ansari from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Two chains joined at Ibn 'Aqil:** this route maps only the first (Abu 'Amir from Zuhayr). The second is Abu al-Nadr Hashim ibn al-Qasim from Sharik.
+  - **Identities, stated by the editors, `25794/11075` (https://app.turath.io/book/25794?page=11075):** "أبو عامر: هو عبد الملك بن عمرو العَقَدي، وأبو النضر: هو هاشم بن القاسم، وزهير: هو ابن محمد التميمي الخراساني". Al-Mizzi also lists Ibn 'Aqil among the teachers of Zuhayr ibn Muhammad, 9/415, `3722/4656` (https://app.turath.io/book/3722?page=4656).
+  - **Editors' grade, same page and the page above:** "حديث صحيح، وله إسنادان: الأول: حسن رجاله ثقات رجال الشيخين غير عبد الله بن محمد بن عقيل ... وهو يعتبر به في المتابعات والشواهد فيُحسَّن له، والثاني: ضعيف، فيه شريك ... وهو سيئ الحفظ".
+  - **Wording:** adds "وَأَنْفُسَهُمْ", which the other Jabir routes in this group do not have.

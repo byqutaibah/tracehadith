@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" role="img" aria-labelledby="tracehadith-stats-title-dark tracehadith-stats-desc-dark">
+  <title id="tracehadith-stats-title-dark">Trace Hadith Archive Progress</title>
+  <desc id="tracehadith-stats-desc-dark">22 published Hadiths, 4 comprehensive, 1459 mapped routes, 1868 canonical narrators, 8 of 22 verified.</desc>
+  <rect x="0.5" y="0.5" width="839" height="219" rx="12" fill="#1A1714" stroke="#3A332C" stroke-width="1"/>
+  <rect x="24" y="0.5" width="792" height="2.5" rx="1.25" fill="#D17D60" opacity="0.8"/>
+
+  <g>
+    <polygon points="29,22 34,27 29,32 24,27" fill="#D17D60"/>
+    <text x="42" y="31" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#DF9378">TRACE HADITH  &#183;  ARCHIVE PROGRESS</text>
+    <text x="816" y="31" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9E9487">Updated 2026-12-29</text>
+    <line x1="24" y1="44" x2="816" y2="44" stroke="#3A332C" stroke-width="1"/>
+  </g>
+
+  <g>
+    <rect x="24" y="60" width="148" height="98" rx="8" fill="#231F1B" stroke="#3A332C" stroke-width="1"/>
+    <text x="37" y="84" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" font-weight="600" letter-spacing="0.4" fill="#9E9487">PUBLISHED HADITHS</text>
+    <text x="37" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#E8E0D4">22</text>
+    <text x="37" y="143" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#B5AB9D">18 Partial sample</text>
+  </g>
+  <g>
+    <rect x="185" y="60" width="148" height="98" rx="8" fill="#231F1B" stroke="#3A332C" stroke-width="1"/>
+    <text x="198" y="84" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" font-weight="600" letter-spacing="0.4" fill="#9E9487">COMPREHENSIVE</text>
+    <text x="198" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#E8E0D4">4</text>
+    <text x="198" y="143" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#B5AB9D">of 22 folios</text>
+  </g>
+  <g>
+    <rect x="346" y="60" width="148" height="98" rx="8" fill="#231F1B" stroke="#3A332C" stroke-width="1"/>
+    <text x="359" y="84" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" font-weight="600" letter-spacing="0.4" fill="#9E9487">MAPPED ROUTES</text>
+    <text x="359" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#E8E0D4">1,459</text>
+    <text x="359" y="143" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#B5AB9D">across 22 folios</text>
+  </g>
+  <g>
+    <rect x="507" y="60" width="148" height="98" rx="8" fill="#231F1B" stroke="#3A332C" stroke-width="1"/>
+    <text x="520" y="84" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" font-weight="600" letter-spacing="0.4" fill="#9E9487">CANONICAL NARRATORS</text>
+    <text x="520" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#E8E0D4">1,868</text>
+    <text x="520" y="143" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#B5AB9D">unique IDs</text>
+  </g>
+  <g>
+    <rect x="668" y="60" width="148" height="98" rx="8" fill="#231F1B" stroke="#3A332C" stroke-width="1"/>
+    <rect x="668" y="60" width="148" height="3" rx="1.5" fill="#7BC49F" opacity="0.85"/>
+    <text x="681" y="84" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" font-weight="600" letter-spacing="0.4" fill="#9E9487">VERIFIED</text>
+    <text x="681" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#7BC49F">8/22</text>
+    <text x="681" y="143" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#B5AB9D">PASS (15 audits)</text>
+  </g>
+
+  <g>
+    <text x="24" y="182" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E8E0D4">First Milestone: 22 / 40 Hadiths</text>
+    <text x="816" y="182" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#9E9487">55%</text>
+    <rect x="24" y="191" width="792" height="8" rx="4" fill="#141210" stroke="#3A332C" stroke-width="0.75"/>
+    <rect x="24" y="191" width="436" height="8" rx="4" fill="#D17D60"/>
+  </g>
+</svg>

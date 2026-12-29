@@ -1,0 +1,93 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {
+  CONTACT_EMAIL,
+  SISTER_SITE_URL,
+  SISTER_SITE_EN,
+  SISTER_SITE_AR,
+} from '../config/site';
+---
+
+<BaseLayout
+  lang="en"
+  title="Methodology & Standards"
+  description="Dual-lens methodology combining Classical Hadith Science (علوم الحديث) and transparent ICMA analysis, verification standards, and strict editorial boundaries."
+  canonicalPath="/about/"
+  altPath="/ar/about/"
+  ogImage="/og/default-en.png"
+>
+  <article class="prose-page">
+    <h1>Methodology &amp; Verification Standards</h1>
+    <p>
+      Trace Hadith (<bdi dir="rtl" lang="ar">تتبع الحديث</bdi>) is a free, bilingual archival atlas built purely for Allah’s sake. Each folio maps how prophetic reports traveled from the Prophet ﷺ through Companions, Successors, and canonical compilers, pairing classical scholar verdicts with transparent structural analysis.
+    </p>
+
+    <h2>Dual-Lens Methodology</h2>
+    <p>
+      Every study keeps two distinct analytical lenses visible side by side without collapsing one into the other:
+    </p>
+    <ul>
+      <li>
+        <strong>Classical Hadith Science (<bdi dir="rtl" lang="ar">علوم الحديث</bdi>):</strong> Sourcing across primary compilations (<bdi dir="rtl" lang="ar">التخريج</bdi>), narrator reliability audits (<bdi dir="rtl" lang="ar">علم الرجال</bdi> and <bdi dir="rtl" lang="ar">الجرح والتعديل</bdi>), and hidden-defect investigation (<bdi dir="rtl" lang="ar">علم العلل</bdi>), including explicit audition checks where concealed transmission (<bdi dir="rtl" lang="ar">التدليس</bdi>) is noted.
+      </li>
+      <li>
+        <strong>Historical Chain-and-Text Analysis (ICMA):</strong> Structural mapping of multi-student meeting nodes (<bdi dir="rtl" lang="ar">المدار</bdi> and <bdi dir="rtl" lang="ar">المدار الفرعي</bdi>), regional transmission centers, chronological checks, and quantitative comparison of Arabic wording across branches.
+      </li>
+    </ul>
+
+    <h2>Honesty &amp; Sample Disclosure Rules</h2>
+    <div class="disclosure-plate">
+      <p>
+        <strong>Partial Sample</strong> (also labeled <strong>Preliminary ICMA: Partial Sample</strong>) marks studies built from a curated multi-collection sample with known unmapped routes or collections. Every partial study discloses both the mapped sample size and the full audited totals reported by classical Hadith masters (such as Ibn Hajar’s 33 confirmed Companions and al-Suyuti’s 75 named Companions).
+      </p>
+      <p>
+        <strong>Comprehensive</strong> (also labeled <strong>Comprehensive Corpus</strong>) marks studies where all accessible routes have been gathered across the primary compilations. It reflects thoroughness across available sources, without claiming omniscience over lost or unindexed manuscripts.
+      </p>
+      <p>
+        <strong>[Needs Primary Verification]</strong> marks any narrator death date, biographical detail, or route citation that has not yet been confirmed directly from a primary Arabic edition. Missing dates or unverified fields are never guessed or filled in silently.
+      </p>
+    </div>
+
+    <h2>Primary Source Verification</h2>
+    <ul>
+      <li>
+        All Arabic chains, wording variants, and biographical rulings are checked against primary Hadith compilations and classical biographical lexicons, cross-referenced against verified editions on <a href="https://app.turath.io" target="_blank" rel="noopener noreferrer">turath.io</a> wherever available.
+      </li>
+      <li>
+        Every route records explicit Arabic audition phrasing (<bdi dir="rtl" lang="ar">صيغ الأداء</bdi>) between each teacher and student so readers can inspect non-explicit links directly on the tree.
+      </li>
+      <li>
+        Published studies are paired in English and Arabic RTL with zero paywalls, advertisements, or tracking scripts.
+      </li>
+    </ul>
+
+    <h2>Strict Scope Boundaries</h2>
+    <ul>
+      <li>No religious legal rulings (Fatwas): for personal Islamic legal questions, please consult a qualified scholar.</li>
+      <li>No creed polemics, sectarian debates, internet drama, or political commentary.</li>
+      <li>No synthetic commentary or guessed citations: every scholarly judgment stays anchored to named classical works and explicit sample bounds.</li>
+    </ul>
+
+    <h2 id="support">Funding &amp; Support</h2>
+    <p>
+      If you want to help me fund Trace Hadith and its sister project {SISTER_SITE_EN}, you are welcome to do so, although it is not mandatory at all. Everything will stay 100% free forever to the best of my ability. Funding helps me build faster and improve the quality of my work, and making Du’a (<bdi dir="rtl" lang="ar">الدعاء</bdi>) for me and my projects is also great. See the <a href="/support/">Free-Forever Covenant</a> page for full details{CONTACT_EMAIL ? (
+        <>
+          {' '}or write to <strong dir="ltr">{CONTACT_EMAIL}</strong>.
+        </>
+      ) : '.'}
+    </p>
+
+    {CONTACT_EMAIL && (
+      <>
+        <h2>Contact</h2>
+        <p>
+          For feedback, primary source corrections, Hadith suggestions, or general inquiries, you may write to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Please note that this address is not for issuing religious legal rulings (Fatwas); for personal legal questions, please consult a qualified scholar.
+        </p>
+      </>
+    )}
+
+    <div class="sister-link-plate">
+      <strong>Sister Archive:</strong> For calm, verified classical guides on purifying the heart (<bdi dir="rtl" lang="ar">التزكية</bdi>) and drawing closer to Allah, visit <a href={SISTER_SITE_URL} target="_blank" rel="noopener noreferrer">{SISTER_SITE_EN} (<bdi dir="rtl" lang="ar">{SISTER_SITE_AR}</bdi>)</a>.
+    </div>
+  </article>
+</BaseLayout>

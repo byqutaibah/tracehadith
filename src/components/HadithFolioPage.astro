@@ -1,0 +1,387 @@
+---
+import { OPEN_DATA_REPO_URL } from '../config/site';
+import type { NormalizedHadithBundle } from '../lib/hadiths';
+import {
+  formatNumeral,
+  getHadithRulingMeta,
+  getIcmaCorrelationMeta,
+  getIcmaOutcomeMeta,
+  getNarratorCrossIndex,
+  getSampleScopeLabels,
+} from '../lib/hadiths';
+import {
+  countRouteStatuses,
+  describeUncounted,
+  formatArabicCollections,
+  formatArabicCompanionWord,
+  formatArabicReportedWord,
+  formatArabicRoutes,
+  formatArabicUncountedRoutes,
+} from '../lib/routeStatus';
+import { buildTreeLayout } from '../lib/treeLayout';
+import ChainAtlas from './ChainAtlas.astro';
+import HadithStudySections from './HadithStudySections.astro';
+
+export interface Props {
+  hadith: NormalizedHadithBundle;
+  lang: 'en' | 'ar';
+}
+
+const { hadith, lang } = Astro.props;
+const isRtl = lang === 'ar';
+
+const layout = buildTreeLayout(hadith);
+const crossIndex = getNarratorCrossIndex();
+
+const homeHref = isRtl ? '/ar/' : '/';
+const altHref = isRtl
+  ? `/hadith/${hadith.slug}/`
+  : `/ar/hadith/${hadith.slug}/`;
+const folioDataUrl = OPEN_DATA_REPO_URL
+  ? `${OPEN_DATA_REPO_URL.replace(/\/+$/, '')}/tree/main/research/hadiths/${hadith.slug}`
+  : '';
+
+const collectionLabel = isRtl
+  ? hadith.collection_group_meta?.ar || 'الدراسة التأسيسية للحديث المتواتر'
+  : hadith.collection_group_meta?.en || hadith.collection_group || 'Flagship Study';
+
+const scopeLabels = getSampleScopeLabels(hadith, lang);
+const isPartialSample = hadith.sample_scope === 'preliminary_partial';
+
+const rulingMeta = getHadithRulingMeta(hadith.grade?.level, lang);
+const gradeLabel = isRtl ? hadith.grade.label_ar : hadith.grade.label_en;
+const gradeSummary = isRtl ? hadith.grade.summary_ar : hadith.grade.summary_en;
+
+const icmaResult = hadith.icma_lens?.result;
+const icmaOutcomeMeta = icmaResult
+  ? getIcmaOutcomeMeta(icmaResult.outcome, lang)
+  : null;
+const icmaCorrelationMeta = icmaResult
+  ? getIcmaCorrelationMeta(icmaResult.correlation_status, lang)
+  : null;
+const icmaVerdict = icmaResult
+  ? isRtl
+    ? icmaResult.verdict_ar
+    : icmaResult.verdict_en
+  : '';
+const icmaDatingFloor = icmaResult
+  ? isRtl
+    ? icmaResult.dating_floor_ar
+    : icmaResult.dating_floor_en
+  : '';
+
+const pageTitle = isRtl ? hadith.title_ar : hadith.title_en;
+const pageSubtitle = isRtl ? hadith.subtitle_ar : hadith.subtitle_en;
+
+const routeCount = hadith.routes.length;
+const statusCounts = countRouteStatuses(hadith.routes);
+const uncountedSuffix =
+  statusCounts.uncounted > 0
+    ? isRtl
+      ? ` (منها ${formatArabicUncountedRoutes(statusCounts, 'nom')})`
+      : ` (${statusCounts.uncounted} ${describeUncounted(statusCounts, 'en')})`
+    : '';
+const collectionCount = new Set(
+  hadith.routes.map((r) => r.collection_id || r.collection_en),
+).size;
+const nodeCount = layout.nodes.length;
+const census = hadith.companion_census;
+const mappedCount = census?.mapped_count ?? 0;
+const auditedTotal = census?.audited_sahih_hasan_total ?? mappedCount;
+const reportedTotal = census?.total_reported ?? auditedTotal;
+
+const executiveSummary = isRtl
+  ? hadith.executive_summary_ar ?? []
+  : hadith.executive_summary_en ?? [];
+
+const sampleDisclosure = isRtl
+  ? hadith.sample_disclosure_ar
+  : hadith.sample_disclosure_en;
+
+const primarySource = isRtl
+  ? hadith.primary_source_ar
+  : hadith.primary_source_en;
+
+const nodeCountLabelAr =
+  nodeCount === 1
+    ? 'حلقة واحدة في السند'
+    : nodeCount === 2
+      ? 'حلقتان في السند'
+      : nodeCount >= 3 && nodeCount <= 10
+        ? `${formatNumeral(nodeCount, 'ar')} حلقات في السند`
+        : `${formatNumeral(nodeCount, 'ar')} حلقة في السند`;
+
+const partialRoutePhraseAr =
+  routeCount === 1
+    ? 'طريق واحد موثق'
+    : routeCount === 2
+      ? 'طريقان موثقان'
+      : routeCount >= 3 && routeCount <= 10
+        ? `${formatNumeral(routeCount, 'ar')} طرق موثقة`
+        : `${formatNumeral(routeCount, 'ar')} طريقا موثقا`;
+
+function wrapGuillemets(text: string): string {
+  const trimmed = text.trim();
+  if (!trimmed) return '';
+  if (trimmed.startsWith('«') && trimmed.endsWith('»')) return trimmed;
+  return `«${trimmed.replace(/^«+|»+$/g, '')}»`;
+}
+---
+
+<div class="reader-shell">
+  <header class="reader-header">
+    <nav
+      class="breadcrumb"
+      data-pagefind-ignore="all"
+      aria-label={isRtl ? 'مسار الصفحة' : 'Breadcrumb'}
+    >
+      <a href={homeHref}>{isRtl ? 'تتبع الحديث' : 'Trace Hadith'}</a>
+      <span aria-hidden="true">/</span>
+      <span>{collectionLabel}</span>
+    </nav>
+
+    <div class="reader-meta" data-pagefind-ignore="all">
+      <span class="grade-badge" data-grade={rulingMeta.dataGrade} title={gradeLabel}>
+        {rulingMeta.shortLabel}
+      </span>
+      <span class={scopeLabels.isComprehensive ? 'scope-chip scope-chip--comprehensive' : 'scope-chip'}>
+        {scopeLabels.chip}
+      </span>
+      {hadith.folio_number && (
+        <>
+          <span aria-hidden="true">·</span>
+          <span>
+            {isRtl
+              ? `الدراسة ${formatNumeral(hadith.folio_number, 'ar')}`
+              : `Folio ${hadith.folio_number}`}
+          </span>
+        </>
+      )}
+      <span aria-hidden="true">·</span>
+      <span>
+        {isRtl
+          ? `${formatArabicRoutes(routeCount)}${uncountedSuffix}`
+          : `${routeCount} routes${uncountedSuffix}`}
+      </span>
+      <span aria-hidden="true">·</span>
+      <span>
+        {isRtl
+          ? formatArabicCollections(collectionCount)
+          : `${collectionCount} collections`}
+      </span>
+      <span aria-hidden="true">·</span>
+      <span>
+        {isRtl
+          ? nodeCountLabelAr
+          : `${nodeCount} nodes`}
+      </span>
+      <span aria-hidden="true">·</span>
+      <span>
+        {isRtl
+          ? `${formatNumeral(mappedCount, 'ar')} من ${formatNumeral(auditedTotal, 'ar')} ${formatArabicCompanionWord(auditedTotal)} بسند صحيح أو حسن${reportedTotal > auditedTotal ? ` (${formatNumeral(reportedTotal, 'ar')} ${formatArabicReportedWord(reportedTotal)})` : ''}`
+          : `${mappedCount} of ${auditedTotal} Sahih/Hasan ${auditedTotal === 1 ? 'Companion' : 'Companions'}${reportedTotal > auditedTotal ? ` (${reportedTotal} reported)` : ''}`}
+      </span>
+    </div>
+
+    <div data-pagefind-body data-pagefind-filter={`lang:${lang}`} data-pagefind-meta={`title:${pageTitle}`}>
+      <h1 class="reader-title">{pageTitle}</h1>
+
+      {pageSubtitle && (
+        <p class="reader-subtitle">{pageSubtitle}</p>
+      )}
+
+      <div class="hadith-matn-plate">
+        <p class="hadith-matn-arabic" dir="rtl" lang="ar">
+          {wrapGuillemets(hadith.matn_ar)}
+        </p>
+        <p class="hadith-matn-english" dir="ltr" lang="en">
+          {wrapGuillemets(hadith.matn_en)}
+        </p>
+        {primarySource && (
+          <p class="hadith-matn-citation">
+            <strong>{isRtl ? 'مراجع الحفاظ: ' : 'Audit Sources: '}</strong>
+            {primarySource}
+          </p>
+        )}
+      </div>
+
+      {(gradeLabel || gradeSummary) && (
+        <aside
+          class="verdict-plate"
+          data-grade={rulingMeta.dataGrade}
+          aria-label={isRtl ? 'الحكم على الحديث' : 'Authenticity Verdict'}
+        >
+          <p class="verdict-plate-head">
+            <strong class="verdict-plate-label">
+              {isRtl ? 'الحكم على الحديث: ' : 'Authenticity Verdict: '}
+            </strong>
+            <span>{gradeLabel || rulingMeta.shortLabel}</span>
+          </p>
+          {gradeSummary && <p class="verdict-plate-summary">{gradeSummary}</p>}
+        </aside>
+      )}
+
+      {icmaResult && icmaOutcomeMeta && icmaCorrelationMeta && (
+        isPartialSample ? (
+          <aside
+            class="verdict-plate icma-verdict-plate"
+            data-icma-outcome="preliminary_partial"
+            aria-label={
+              isRtl
+                ? 'نتيجة تحليل الإسناد والمتن'
+                : 'ICMA Historical Result'
+            }
+          >
+            <p class="verdict-plate-head">
+              <strong class="verdict-plate-label icma-verdict-label">
+                {isRtl
+                  ? 'نتيجة تحليل الإسناد والمتن: '
+                  : 'ICMA Historical Result: '}
+              </strong>
+              <span
+                class="icma-status-badge"
+                data-icma-outcome="preliminary_partial"
+              >
+                {isRtl ? 'عينة جزئية' : 'Preliminary Sample'}
+              </span>
+            </p>
+            <p class="verdict-plate-summary">
+              {isRtl
+                ? `لا يزال التحليل عينة جزئية (${partialRoutePhraseAr} حتى الآن) بانتظار مسح شامل للمصادر، ولم يصدر حكم تاريخي نهائي بعد.`
+                : `Still a partial sample (${routeCount} mapped routes so far), awaiting a comprehensive multi-corpus scan. No final ICMA verdict is stated yet.`}
+            </p>
+            <div class="icma-verdict-chips">
+              <a href="#icma-analysis" class="icma-verdict-jump">
+                {isRtl ? 'النتائج الأولية أدناه ←' : 'Preliminary ICMA findings →'}
+              </a>
+            </div>
+          </aside>
+        ) : (
+          <aside
+            class="verdict-plate icma-verdict-plate"
+            data-icma-outcome={icmaOutcomeMeta.dataOutcome}
+            aria-label={
+              isRtl
+                ? 'نتيجة تحليل الإسناد والمتن'
+                : 'ICMA Historical Result'
+            }
+          >
+            <p class="verdict-plate-head">
+              <strong class="verdict-plate-label icma-verdict-label">
+                {isRtl
+                  ? 'نتيجة تحليل الإسناد والمتن: '
+                  : 'ICMA Historical Result: '}
+              </strong>
+              <span
+                class="icma-status-badge"
+                data-icma-outcome={icmaOutcomeMeta.dataOutcome}
+                title={icmaOutcomeMeta.tooltip}
+              >
+                {`${icmaOutcomeMeta.mark} ${icmaOutcomeMeta.label}`}
+              </span>
+            </p>
+            {icmaVerdict && <p class="verdict-plate-summary">{icmaVerdict}</p>}
+            <div class="icma-verdict-chips">
+              {icmaDatingFloor && (
+                <span class="icma-meta-chip">
+                  <strong>{isRtl ? 'أقدم تاريخ موثّق: ' : 'Dating Floor: '}</strong>
+                  {icmaDatingFloor}
+                </span>
+              )}
+              <span
+                class="icma-status-badge"
+                data-correlation-status={icmaCorrelationMeta.dataStatus}
+                title={icmaCorrelationMeta.tooltip}
+              >
+                {`${icmaCorrelationMeta.mark} ${icmaCorrelationMeta.label}`}
+              </span>
+              <a href="#icma-analysis" class="icma-verdict-jump">
+                {isRtl ? 'التحليل الكامل ←' : 'Full ICMA analysis →'}
+              </a>
+            </div>
+          </aside>
+        )
+      )}
+
+      {executiveSummary.length > 0 && (
+        <section class="study-prose folio-exec-summary" aria-label={isRtl ? 'خلاصة الدراسة' : 'Executive Summary'}>
+          <h2>{isRtl ? 'خلاصة الدراسة' : 'Executive Summary'}</h2>
+          <ul>
+            {executiveSummary.map((bullet) => (
+              <li>{bullet}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {sampleDisclosure && (
+        <details class="disclosure-plate disclosure-collapsible">
+          <summary>
+            {isRtl ? 'نطاق العينة وحدودها المنهجية' : 'Sample Scope & Methodological Limits'}
+          </summary>
+          <p>
+            <strong>{isRtl ? 'نطاق العينة: ' : 'Sample Scope: '}</strong>
+            {sampleDisclosure}
+          </p>
+        </details>
+      )}
+    </div>
+
+    <div class="reader-actions" data-pagefind-ignore="all" data-md-ignore>
+      <a
+        href={altHref}
+        class="action-btn action-btn-accent"
+        hreflang={isRtl ? 'en' : 'ar'}
+        lang={isRtl ? 'en' : 'ar'}
+      >
+        {isRtl ? 'Read in English' : 'اقرأ الدراسة بالعربية'}
+      </a>
+      <a href="#chain-atlas" class="action-btn">
+        {isRtl ? 'شجرة الإسناد' : 'Chain Tree'}
+      </a>
+      {hadith.classical_lens && (
+        <a href="#classical-science" class="action-btn">
+          {isRtl ? 'علوم الحديث' : 'Classical Audit'}
+        </a>
+      )}
+      {hadith.icma_lens && (
+        <a href="#icma-analysis" class="action-btn">
+          {isRtl ? 'تحليل الإسناد والمتن' : 'ICMA Analysis'}
+        </a>
+      )}
+      {folioDataUrl && (
+        <a
+          href={folioDataUrl}
+          class="action-btn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {isRtl ? 'تحقق من البيانات والأدلة على GitHub' : 'Verify Raw Data & Evidence on GitHub'}
+        </a>
+      )}
+    </div>
+
+    <div class="header-divider" aria-hidden="true">
+      <img src="/visual-kit/svg/hairline-divider.svg" alt="" width="600" height="24" />
+    </div>
+  </header>
+
+  <ChainAtlas
+    hadith={hadith}
+    layout={layout}
+    crossIndex={crossIndex}
+    lang={lang}
+  />
+
+  <HadithStudySections
+    hadith={hadith}
+    layout={layout}
+    lang={lang}
+  />
+</div>
+
+<style>
+  .folio-exec-summary h2 {
+    margin-top: 1.5rem;
+  }
+</style>

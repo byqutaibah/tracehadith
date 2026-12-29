@@ -1,0 +1,149 @@
+---
+import { getHomepageRoadmapPreview, ROADMAP_STATUS_META } from '../data/roadmap';
+
+export interface Props {
+  lang: 'en' | 'ar';
+}
+
+const { lang } = Astro.props;
+const isRtl = lang === 'ar';
+const items = getHomepageRoadmapPreview();
+const roadmapHref = isRtl ? '/ar/roadmap/' : '/roadmap/';
+---
+
+<section
+  class="roadmap-strip"
+  dir={isRtl ? 'rtl' : 'ltr'}
+  aria-labelledby="roadmap-strip-heading"
+>
+  <header class="roadmap-strip-head">
+    <h2 id="roadmap-strip-heading" class="roadmap-strip-title">
+      {isRtl ? 'قيد العمل وما هو قادم' : 'In Progress & Ahead'}
+    </h2>
+    <a href={roadmapHref} class="roadmap-strip-link">
+      {isRtl ? 'خارطة الطريق الكاملة ←' : 'View full roadmap →'}
+    </a>
+  </header>
+
+  <ul class="roadmap-strip-list">
+    {items.map((item) => {
+      const meta = ROADMAP_STATUS_META[item.status];
+      return (
+        <li class="roadmap-strip-row" data-status={item.status}>
+          <span class="roadmap-status-pill" style={`color: var(${meta.token});`}>
+            <span class="roadmap-status-symbol" aria-hidden="true">
+              {meta.symbol}
+            </span>
+            <span>{isRtl ? meta.label_ar : meta.label_en}</span>
+          </span>
+          <span class="roadmap-row-title">
+            {isRtl ? item.title_ar : item.title_en}
+          </span>
+        </li>
+      );
+    })}
+  </ul>
+</section>
+
+<style>
+  .roadmap-strip {
+    margin-block: 2rem 1.25rem;
+    border-top: 1px solid var(--rule-strong);
+    border-bottom: 1px solid var(--rule);
+    padding-block: 1rem 0.25rem;
+    font-family: var(--font-ui-en);
+  }
+
+  html[lang="ar"] .roadmap-strip,
+  .roadmap-strip[dir="rtl"] {
+    font-family: var(--font-ui-ar);
+  }
+
+  .roadmap-strip-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.45rem 1rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .roadmap-strip-title {
+    margin: 0;
+    font-size: 0.76rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+  }
+
+  .roadmap-strip[dir="rtl"] .roadmap-strip-title {
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 0.88rem;
+  }
+
+  .roadmap-strip-link {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--accent-text);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+
+  .roadmap-strip-link:hover {
+    border-bottom-color: var(--accent-text);
+  }
+
+  .roadmap-strip-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .roadmap-strip-row {
+    display: grid;
+    grid-template-columns: 7.4rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: 0.4rem 0.9rem;
+    padding-block: 0.6rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .roadmap-strip-row:first-child {
+    border-top: 0;
+  }
+
+  .roadmap-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.36rem;
+    font-size: 0.76rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .roadmap-status-symbol {
+    font-size: 0.84rem;
+    line-height: 1;
+  }
+
+  .roadmap-row-title {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--ink-dark);
+  }
+
+  .roadmap-strip[dir="rtl"] .roadmap-row-title {
+    font-size: 0.92rem;
+    line-height: 1.65;
+  }
+
+  @media (max-width: 560px) {
+    .roadmap-strip-row {
+      grid-template-columns: 1fr;
+      gap: 0.2rem;
+      padding-block: 0.62rem;
+    }
+  }
+</style>

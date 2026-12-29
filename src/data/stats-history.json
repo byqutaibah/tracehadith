@@ -1,0 +1,90 @@
+[
+  {
+    "date": "2026-12-18",
+    "hadiths": 1,
+    "comprehensive": 0,
+    "partial": 1,
+    "routes": 18,
+    "narrators": 61,
+    "verified_hadiths": 0,
+    "total_audits": 0,
+    "note": "Published Folio 01 baseline (18 routes, 60 non-Prophet narrators)."
+  },
+  {
+    "date": "2026-12-21",
+    "hadiths": 6,
+    "comprehensive": 0,
+    "partial": 6,
+    "routes": 161,
+    "narrators": 271,
+    "verified_hadiths": 2,
+    "total_audits": 2,
+    "note": "Published Folios 02 to 06; extended Folio 01 to 75 routes; completed Audit 1 on Folios 04 and 05."
+  },
+  {
+    "date": "2026-12-22",
+    "hadiths": 6,
+    "comprehensive": 0,
+    "partial": 6,
+    "routes": 294,
+    "narrators": 525,
+    "verified_hadiths": 2,
+    "total_audits": 2,
+    "note": "Expanded Folio 02 across five research passes (18 to 151 routes, 254 new registry entries)."
+  },
+  {
+    "date": "2026-12-24",
+    "hadiths": 9,
+    "comprehensive": 0,
+    "partial": 9,
+    "routes": 372,
+    "narrators": 621,
+    "verified_hadiths": 9,
+    "total_audits": 11,
+    "note": "Published Folios 07 to 09 and completed independent primary-source audits across all 9 folios."
+  },
+  {
+    "date": "2026-12-25",
+    "hadiths": 9,
+    "comprehensive": 2,
+    "partial": 7,
+    "routes": 416,
+    "narrators": 675,
+    "verified_hadiths": 9,
+    "total_audits": 13,
+    "note": "Completed comprehensive expansions and Layer 2 audits on Folios 04 (23 routes) and 06 (49 routes)."
+  },
+  {
+    "date": "2026-12-26",
+    "hadiths": 9,
+    "comprehensive": 4,
+    "partial": 5,
+    "routes": 563,
+    "narrators": 869,
+    "verified_hadiths": 9,
+    "total_audits": 15,
+    "note": "Completed comprehensive expansions and Layer 2 audits on Folios 01 (206 routes) and 02 (167 routes)."
+  },
+  {
+    "date": "2026-12-28",
+    "hadiths": 22,
+    "comprehensive": 4,
+    "partial": 18,
+    "routes": 1195,
+    "narrators": 1630,
+    "verified_hadiths": 9,
+    "total_audits": 15,
+    "note": "Publish Folios 10 to 22 (Nawawi #9 to #21) as UNVERIFIED"
+  },
+  {
+    "date": "2026-12-29",
+    "hadiths": 22,
+    "comprehensive": 4,
+    "partial": 18,
+    "routes": 1459,
+    "narrators": 1868,
+    "verified_hadiths": 8,
+    "total_audits": 15,
+    "note": "Expanded Folio 01 man-kadhaba-alayya from 206 to 470 routes (33 collections, 52 direct Companion branches, 32/33 Ibn Hajar sahih/hasan mapped, 767 narrators) using 13 extended hadith sources"
+  }
+]

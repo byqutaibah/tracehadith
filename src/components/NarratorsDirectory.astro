@@ -1,0 +1,739 @@
+---
+import {
+  getAllNarrators,
+  getCompilerNarrators,
+  getDirectoryNarrators,
+  getNarratorAppearances,
+  getProphetRecord,
+  getRegionOptions,
+} from '../lib/narrators';
+import { getGradeMeta } from '../lib/hadiths';
+import type { NarratorReliabilityGrade } from '../types/hadith';
+import type { CanonicalNarratorProfile } from '../types/narrator';
+
+export interface Props {
+  lang: 'en' | 'ar';
+}
+
+const { lang } = Astro.props;
+const isRtl = lang === 'ar';
+
+const allNarrators = getAllNarrators();
+const humanNarrators = getDirectoryNarrators({ includeCompilers: false });
+const compilers = getCompilerNarrators();
+const prophet = getProphetRecord();
+const regionOptions = getRegionOptions();
+
+const companionCount = humanNarrators.filter((n) => n.group === 'companion').length;
+const narratorCount = humanNarrators.filter((n) => n.group === 'narrator').length;
+const compilerCount = compilers.length;
+const defaultTotal = humanNarrators.length;
+
+const directoryEntries = [...humanNarrators, ...compilers];
+
+function formatArCount(
+  n: number,
+  sg: string,
+  du: string,
+  pl: string,
+  acc: string,
+): string {
+  if (n === 1) return sg;
+  if (n === 2) return du;
+  if (n === 0 || (n >= 3 && n <= 10)) return `${n} ${pl}`;
+  return `${n} ${acc}`;
+}
+
+function getAppearanceCounts(narrator: CanonicalNarratorProfile): {
+  hadiths: number;
+  routes: number;
+} {
+  const appearances = getNarratorAppearances(narrator);
+  const routeCount = appearances.reduce((sum, item) => sum + item.route_ids.length, 0);
+  return { hadiths: appearances.length, routes: routeCount };
+}
+
+function sortEarliestDeath(a: CanonicalNarratorProfile, b: CanonicalNarratorProfile): number {
+  const ay = typeof a.death.year_ah === 'number' ? a.death.year_ah : Number.POSITIVE_INFINITY;
+  const by = typeof b.death.year_ah === 'number' ? b.death.year_ah : Number.POSITIVE_INFINITY;
+  if (ay !== by) return ay - by;
+  const aName = isRtl ? a.name_ar : a.name_en;
+  const bName = isRtl ? b.name_ar : b.name_en;
+  return aName.localeCompare(bName, isRtl ? 'ar' : 'en');
+}
+
+const preparedItems = directoryEntries
+  .slice()
+  .sort(sortEarliestDeath)
+  .map((narrator) => {
+    const gradeMeta = getGradeMeta(narrator.grade as NarratorReliabilityGrade, lang);
+    const counts = getAppearanceCounts(narrator);
+    const profileHref = isRtl
+      ? `/ar/narrators/${narrator.slug}/`
+      : `/narrators/${narrator.slug}/`;
+    const primaryName = isRtl ? narrator.name_ar : narrator.name_en;
+    const secondaryName = isRtl ? narrator.name_en : narrator.name_ar;
+
+    let deathText: string;
+    if (typeof narrator.death.year_ah === 'number') {
+      const prefix =
+        narrator.death.precision === 'approx'
+          ? '~'
+          : narrator.death.precision === 'after'
+            ? isRtl
+              ? 'بعد '
+              : 'after '
+            : '';
+      deathText = isRtl
+        ? `ت ${prefix}${narrator.death.year_ah} هـ`
+        : `d. ${prefix}${narrator.death.year_ah} AH`;
+    } else {
+      deathText = isRtl ? 'غير مسجل' : 'Unrecorded';
+    }
+
+    const regionText = (isRtl ? narrator.region_ar : narrator.region_en) || '';
+    const layerText =
+      narrator.ibn_hajar_tabaqah !== null
+        ? isRtl
+          ? `الطبقة ${narrator.ibn_hajar_tabaqah}`
+          : `Layer ${narrator.ibn_hajar_tabaqah}`
+        : '';
+
+    const metaParts = [deathText];
+    if (regionText) metaParts.push(regionText);
+    if (layerText) metaParts.push(layerText);
+
+    const hadithText = isRtl
+      ? formatArCount(counts.hadiths, 'حديث واحد', 'حديثان', 'أحاديث', 'حديثا')
+      : `${counts.hadiths} ${counts.hadiths === 1 ? 'Hadith' : 'Hadiths'}`;
+    const routeText = isRtl
+      ? formatArCount(counts.routes, 'طريق واحد', 'طريقان', 'طرق', 'طريقا')
+      : `${counts.routes} ${counts.routes === 1 ? 'route' : 'routes'}`;
+    const appearanceText = `${hadithText} · ${routeText}`;
+
+    const flags: string[] = [];
+    if (narrator.flags.tadlis) flags.push('tadlis');
+    if (narrator.disagreement.has_disagreement) flags.push('disagreement');
+    if (narrator.flags.sight_loss) flags.push('sight_loss');
+    if (narrator.flags.doctrinal_note_en || narrator.flags.doctrinal_note_ar) {
+      flags.push('doctrinal');
+    }
+
+    const searchHaystack = [
+      narrator.name_en,
+      narrator.name_ar,
+      narrator.short_en,
+      narrator.short_ar,
+      narrator.full_lineage_en ?? '',
+      narrator.full_lineage_ar ?? '',
+      narrator.kunya ?? '',
+      narrator.laqab ?? '',
+      narrator.region_en,
+      narrator.region_ar,
+      ...narrator.regions,
+      ...narrator.regions_ar,
+      ...narrator.aliases_en,
+      ...narrator.aliases_ar,
+      narrator.references.taqrib_number ? `#${narrator.references.taqrib_number}` : '',
+      narrator.references.taqrib_number ?? '',
+      narrator.slug,
+    ]
+      .join(' ')
+      .toLowerCase();
+
+    return {
+      narrator,
+      gradeMeta,
+      counts,
+      profileHref,
+      primaryName,
+      secondaryName,
+      metaLine: metaParts.join(' · '),
+      appearanceText,
+      flags,
+      hasAlert: narrator.flags.tadlis || narrator.disagreement.has_disagreement,
+      alertTitle:
+        narrator.flags.tadlis && narrator.disagreement.has_disagreement
+          ? isRtl
+            ? 'تنبيه تدليس وخلاف نقدي'
+            : 'Concealed transmission note and scholar disagreement'
+          : narrator.flags.tadlis
+            ? isRtl
+              ? 'موصوف بالتدليس'
+              : 'Concealed transmission note'
+            : isRtl
+              ? 'خلاف بين النقاد'
+              : 'Scholar disagreement',
+      searchHaystack,
+    };
+  });
+
+const prophetHref = prophet
+  ? isRtl
+    ? `/ar/narrators/${prophet.slug}/`
+    : `/narrators/${prophet.slug}/`
+  : null;
+
+const totalHadithStudies = new Set(
+  allNarrators.flatMap((n) => getNarratorAppearances(n).map((a) => a.slug)),
+).size;
+
+const verdictOptions: Array<{ value: string; labelEn: string; labelAr: string }> = [
+  { value: 'all', labelEn: 'All verdicts', labelAr: 'كل الأحكام' },
+  { value: 'companion', labelEn: 'Companion', labelAr: 'صحابي' },
+  { value: 'thiqah', labelEn: 'Trustworthy', labelAr: 'ثقة' },
+  { value: 'saduq', labelEn: 'Truthful', labelAr: 'صدوق' },
+  { value: 'maqbul', labelEn: 'Acceptable', labelAr: 'مقبول' },
+  { value: 'weak', labelEn: 'Weak', labelAr: 'ضعيف' },
+  { value: 'matruk', labelEn: 'Abandoned', labelAr: 'متروك' },
+  {
+    value: 'accused_fabricator',
+    labelEn: 'Accused / Fabricator',
+    labelAr: 'متهم / كذاب',
+  },
+  { value: 'unknown', labelEn: 'Unknown', labelAr: 'مجهول' },
+];
+---
+
+<section
+  class="narrators-page"
+  data-narrators-directory
+  data-lang={lang}
+  data-default-total={defaultTotal}
+  data-compiler-count={compilerCount}
+>
+  <!-- Shared 10-grade accessible icon sprite (matches ChainAtlas.astro) -->
+  <svg
+    class="th-icon-sprite"
+    aria-hidden="true"
+    focusable="false"
+    width="0"
+    height="0"
+  >
+    <defs>
+      <symbol id="th-ico-prophet" viewBox="0 0 12 12">
+        <path
+          d="M6 0.6l1.35 1.9 2.27-0.52-0.18 2.32 1.96 1.26-1.96 1.26 0.18 2.32-2.27-0.52L6 11.4l-1.35-1.9-2.27 0.52 0.18-2.32L0.6 6l1.96-1.26-0.18-2.32 2.27 0.52z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="th-ico-companion" viewBox="0 0 12 12">
+        <polygon points="6,1 11,6 6,11 1,6" fill="currentColor" />
+      </symbol>
+      <symbol id="th-ico-thiqah" viewBox="0 0 12 12">
+        <circle cx="6" cy="6" r="4.6" fill="currentColor" />
+      </symbol>
+      <symbol id="th-ico-saduq" viewBox="0 0 12 12">
+        <circle cx="6" cy="6" r="4.4" fill="none" stroke="currentColor" stroke-width="1.3" />
+        <path d="M6 1.6a4.4 4.4 0 0 1 0 8.8z" fill="currentColor" />
+      </symbol>
+      <symbol id="th-ico-maqbul" viewBox="0 0 12 12">
+        <circle cx="6" cy="6" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5" />
+      </symbol>
+      <symbol id="th-ico-weak" viewBox="0 0 12 12">
+        <polygon points="6,1.6 10.6,10 1.4,10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="th-ico-matruk" viewBox="0 0 12 12">
+        <rect x="1.8" y="1.8" width="8.4" height="8.4" rx="1" fill="none" stroke="currentColor" stroke-width="1.35" />
+        <line x1="2.2" y1="9.8" x2="9.8" y2="2.2" stroke="currentColor" stroke-width="1.4" />
+      </symbol>
+      <symbol id="th-ico-accused_fabricator" viewBox="0 0 12 12">
+        <polygon points="3.9,1 8.1,1 11,3.9 11,8.1 8.1,11 3.9,11 1,8.1 1,3.9" fill="currentColor" />
+        <path d="M4 4l4 4M8 4l-4 4" stroke="var(--paper-card)" stroke-width="1.4" stroke-linecap="round" />
+      </symbol>
+      <symbol id="th-ico-unknown" viewBox="0 0 12 12">
+        <rect x="1.6" y="1.6" width="8.8" height="8.8" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.3" />
+        <path
+          d="M4.55 4.45a1.55 1.55 0 0 1 2.9 0.7c0 1.05-1.45 1.2-1.45 2.15"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.25"
+          stroke-linecap="round"
+        />
+        <circle cx="6" cy="8.9" r="0.7" fill="currentColor" />
+      </symbol>
+      <symbol id="th-ico-collector" viewBox="0 0 12 12">
+        <path
+          d="M1.4 2.7c1.6 0 3.2 0.35 4.6 1.2 1.4-0.85 3-1.2 4.6-1.2v6.9c-1.6 0-3.2 0.35-4.6 1.1-1.4-0.75-3-1.1-4.6-1.1z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.2"
+          stroke-linejoin="round"
+        />
+        <line x1="6" y1="3.9" x2="6" y2="10.7" stroke="currentColor" stroke-width="1.15" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="dir-header" data-pagefind-body data-pagefind-filter={`lang:${lang}`}>
+    <p class="dir-eyebrow">
+      {isRtl ? 'تراجم الرجال والأسانيد' : 'Biographical Dictionary (علم الرجال)'}
+    </p>
+    <h1 class="dir-title">
+      {isRtl ? 'الصحابة والرواة' : 'Companions & Narrators'}
+    </h1>
+    <p class="dir-subtitle">
+      {isRtl
+        ? `${formatArCount(defaultTotal, 'راوٍ واحد', 'راويان', 'رواة', 'راويا')} · ${formatArCount(companionCount, 'صحابي واحد', 'صحابيان', 'صحابة', 'صحابيا')} · ${formatArCount(narratorCount, 'راوٍ واحد', 'راويان', 'رواة', 'راويا')} · ضمن ${formatArCount(totalHadithStudies, 'دراسة حديثية واحدة منشورة', 'دراستين حديثيتين منشورتين', 'دراسات حديثية منشورة', 'دراسة حديثية منشورة')}`
+        : `${defaultTotal} Transmitters · ${companionCount} Companions · ${narratorCount} Narrators · Across ${totalHadithStudies} published Hadith ${totalHadithStudies === 1 ? 'study' : 'studies'}`}
+    </p>
+
+    {prophet && prophetHref && (
+      <div class="dir-origin-note" data-grade="prophet">
+        <svg class="th-grade-ico" width="13" height="13" aria-hidden="true" focusable="false">
+          <use href="#th-ico-prophet" />
+        </svg>
+        <p>
+          {isRtl ? (
+            <>
+              <strong>أصل الرواية:</strong>{' '}
+              <a href={prophetHref}>{prophet.name_ar}</a>{' '}
+              خارج تصنيفات النقد والجرح والتعديل البشرية.
+            </>
+          ) : (
+            <>
+              <strong>Prophetic Origin:</strong>{' '}
+              <a href={prophetHref}>{prophet.name_en}</a>{' '}
+              stands outside human narrator critic filters and reliability rankings.
+            </>
+          )}
+        </p>
+      </div>
+    )}
+  </header>
+
+  <div class="dir-controls" data-pagefind-ignore="all">
+    <div class="dir-tabs-row">
+      <div
+        class="dir-tabs"
+        role="tablist"
+        aria-label={isRtl ? 'تصنيف الرواة' : 'Filter by group'}
+      >
+        <button
+          type="button"
+          class="dir-tab is-active"
+          role="tab"
+          aria-selected="true"
+          data-group-tab="all"
+        >
+          <span>{isRtl ? 'الكل' : 'All'}</span>
+          <span class="dir-tab-count" data-all-count>{defaultTotal}</span>
+        </button>
+        <button
+          type="button"
+          class="dir-tab"
+          role="tab"
+          aria-selected="false"
+          data-group-tab="companions"
+        >
+          <span>{isRtl ? 'الصحابة' : 'Companions'}</span>
+          <span class="dir-tab-count">{companionCount}</span>
+        </button>
+        <button
+          type="button"
+          class="dir-tab"
+          role="tab"
+          aria-selected="false"
+          data-group-tab="narrators"
+        >
+          <span>{isRtl ? 'الرواة' : 'Narrators'}</span>
+          <span class="dir-tab-count">{narratorCount}</span>
+        </button>
+      </div>
+
+      <label class="dir-compiler-toggle">
+        <input type="checkbox" data-include-compilers />
+        <span>
+          {isRtl
+            ? `إظهار المصنِّفين (${compilerCount})`
+            : `Include Compilers (${compilerCount})`}
+        </span>
+      </label>
+    </div>
+
+    <div class="dir-filter-bar">
+      <div class="dir-search-wrap">
+        <label class="sr-only" for="dir-search-input">
+          {isRtl ? 'البحث في الرواة' : 'Search narrators'}
+        </label>
+        <input
+          id="dir-search-input"
+          type="search"
+          class="dir-search-input"
+          data-dir-search
+          placeholder={
+            isRtl
+              ? 'ابحث بالاسم أو النسب أو البلد...'
+              : 'Search names, lineage, or cities...'
+          }
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="dir-facets">
+        <label class="sr-only" for="dir-verdict-select">
+          {isRtl ? 'الحكم' : 'Verdict'}
+        </label>
+        <select id="dir-verdict-select" class="dir-select" data-dir-verdict>
+          {verdictOptions.map((opt) => (
+            <option value={opt.value}>{isRtl ? opt.labelAr : opt.labelEn}</option>
+          ))}
+        </select>
+
+        <label class="sr-only" for="dir-region-select">
+          {isRtl ? 'البلد أو الإقليم' : 'Region or city'}
+        </label>
+        <select id="dir-region-select" class="dir-select" data-dir-region>
+          <option value="all">{isRtl ? 'كل البلدان' : 'All cities'}</option>
+          {regionOptions.map((region) => (
+            <option value={region.en.toLowerCase()}>
+              {isRtl ? `${region.ar} (${region.count})` : `${region.en} (${region.count})`}
+            </option>
+          ))}
+        </select>
+
+        <label class="sr-only" for="dir-flag-select">
+          {isRtl ? 'التنبيهات والملاحظات' : 'Flags'}
+        </label>
+        <select id="dir-flag-select" class="dir-select" data-dir-flag>
+          <option value="all">{isRtl ? 'كل الملاحظات' : 'All flags'}</option>
+          <option value="tadlis">
+            {isRtl ? 'تدليس' : 'Concealed transmission (التدليس)'}
+          </option>
+          <option value="disagreement">
+            {isRtl ? 'خلاف نقدي' : 'Disagreement'}
+          </option>
+          <option value="sight_loss">
+            {isRtl ? 'كف البصر' : 'Sight loss'}
+          </option>
+          <option value="doctrinal">
+            {isRtl ? 'ملاحظة عقدية' : 'Doctrinal note'}
+          </option>
+        </select>
+
+        <label class="sr-only" for="dir-sort-select">
+          {isRtl ? 'الترتيب' : 'Sort'}
+        </label>
+        <select id="dir-sort-select" class="dir-select" data-dir-sort>
+          <option value="death_asc">{isRtl ? 'الأقدم وفاة' : 'Earliest death'}</option>
+          <option value="death_desc">{isRtl ? 'الأحدث وفاة' : 'Latest death'}</option>
+          <option value="appearances">{isRtl ? 'الأكثر ورودا' : 'Appearances'}</option>
+          <option value="alpha">{isRtl ? 'أبجديا' : 'A to Z'}</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="dir-status-row">
+      <p class="dir-count-readout" data-dir-readout aria-live="polite">
+        {isRtl
+          ? `عرض ${defaultTotal} من ${defaultTotal}`
+          : `Showing ${defaultTotal} of ${defaultTotal}`}
+      </p>
+
+      <div class="dir-view-toggle" role="group" aria-label={isRtl ? 'طريقة العرض' : 'Display mode'}>
+        <button
+          type="button"
+          class="dir-view-btn is-active"
+          data-dir-view="cards"
+          aria-pressed="true"
+        >
+          {isRtl ? 'بطاقات' : 'Cards'}
+        </button>
+        <button
+          type="button"
+          class="dir-view-btn"
+          data-dir-view="ledger"
+          aria-pressed="false"
+        >
+          {isRtl ? 'صفوف' : 'Ledger Rows'}
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="dir-results is-cards" data-dir-list data-pagefind-ignore="all">
+    {preparedItems.map((item) => {
+      const { narrator, gradeMeta, counts } = item;
+      const isCompiler = narrator.group === 'compiler';
+      const regionsKey = narrator.regions.map((r) => r.toLowerCase()).join('|');
+      return (
+        <a
+          href={item.profileHref}
+          class="dir-card"
+          data-dir-item
+          data-group={narrator.group}
+          data-grade={narrator.grade}
+          data-regions={regionsKey}
+          data-flags={item.flags.join('|')}
+          data-death={narrator.death.year_ah !== null ? String(narrator.death.year_ah) : ''}
+          data-appearances={String(counts.routes)}
+          data-name={item.primaryName}
+          data-search={item.searchHaystack}
+          hidden={isCompiler}
+        >
+          <div class="dir-card-names">
+            <span class="dir-card-primary">{item.primaryName}</span>
+            <bdi
+              class="dir-card-secondary"
+              dir={isRtl ? 'ltr' : 'rtl'}
+              lang={isRtl ? 'en' : 'ar'}
+            >
+              {item.secondaryName}
+            </bdi>
+          </div>
+
+          <div class="dir-card-badges">
+            <span class="th-grade-chip" data-grade={narrator.grade}>
+              <svg class="th-grade-ico" width="12" height="12" aria-hidden="true" focusable="false">
+                <use href={`#th-ico-${narrator.grade}`} />
+              </svg>
+              <span>{gradeMeta.shortLabel}</span>
+            </span>
+            {item.hasAlert && (
+              <span
+                class="dir-alert-cue"
+                title={item.alertTitle}
+                aria-label={item.alertTitle}
+              >
+                !
+              </span>
+            )}
+          </div>
+
+          <p class="dir-card-meta">{item.metaLine}</p>
+          <p class="dir-card-appearances">{item.appearanceText}</p>
+        </a>
+      );
+    })}
+  </div>
+
+  <div class="dir-empty" data-dir-empty hidden>
+    <p>
+      {isRtl
+        ? 'لا يوجد رواة مطابقون لخيارات التصفية الحالية.'
+        : 'No narrators match the current search and filter criteria.'}
+    </p>
+    <button type="button" class="dir-reset-btn" data-dir-reset>
+      {isRtl ? 'إعادة ضبط التصفية' : 'Reset filters'}
+    </button>
+  </div>
+</section>
+
+<script>
+  const normalizeArabic = (value: string): string =>
+    value
+      .toLowerCase()
+      .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+      .replace(/[أإآٱ]/g, 'ا')
+      .replace(/ى/g, 'ي')
+      .replace(/ة/g, 'ه')
+      .trim();
+
+  document.querySelectorAll<HTMLElement>('[data-narrators-directory]').forEach((root) => {
+    const lang = root.dataset.lang === 'ar' ? 'ar' : 'en';
+    const isAr = lang === 'ar';
+    const baseTotal = Number(root.dataset.defaultTotal || '0');
+    const compilerTotal = Number(root.dataset.compilerCount || '0');
+
+    const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-group-tab]'));
+    const allCountEl = root.querySelector<HTMLElement>('[data-all-count]');
+    const compilerCheckbox = root.querySelector<HTMLInputElement>('[data-include-compilers]');
+    const searchInput = root.querySelector<HTMLInputElement>('[data-dir-search]');
+    const verdictSelect = root.querySelector<HTMLSelectElement>('[data-dir-verdict]');
+    const regionSelect = root.querySelector<HTMLSelectElement>('[data-dir-region]');
+    const flagSelect = root.querySelector<HTMLSelectElement>('[data-dir-flag]');
+    const sortSelect = root.querySelector<HTMLSelectElement>('[data-dir-sort]');
+    const readoutEl = root.querySelector<HTMLElement>('[data-dir-readout]');
+    const listEl = root.querySelector<HTMLElement>('[data-dir-list]');
+    const emptyEl = root.querySelector<HTMLElement>('[data-dir-empty]');
+    const resetBtn = root.querySelector<HTMLButtonElement>('[data-dir-reset]');
+    const viewButtons = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-dir-view]'));
+    const items = Array.from(root.querySelectorAll<HTMLAnchorElement>('[data-dir-item]'));
+
+    const normalizedSearchByItem = new Map<HTMLAnchorElement, string>();
+    for (const item of items) {
+      normalizedSearchByItem.set(item, normalizeArabic(item.dataset.search || ''));
+    }
+
+    let activeGroup: 'all' | 'companions' | 'narrators' = 'all';
+
+    const params = new URLSearchParams(window.location.search);
+    const paramGroup = params.get('group');
+    if (paramGroup === 'companions' || paramGroup === 'narrators') {
+      activeGroup = paramGroup;
+    }
+    if (params.get('compilers') === '1' && compilerCheckbox) {
+      compilerCheckbox.checked = true;
+    }
+
+    const syncTabUi = () => {
+      for (const tab of tabs) {
+        const isSelected = tab.dataset.groupTab === activeGroup;
+        tab.classList.toggle('is-active', isSelected);
+        tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+      }
+    };
+
+    const syncUrl = () => {
+      const next = new URLSearchParams(window.location.search);
+      if (activeGroup === 'all') next.delete('group');
+      else next.set('group', activeGroup);
+      if (compilerCheckbox?.checked) next.set('compilers', '1');
+      else next.delete('compilers');
+      const query = next.toString();
+      const target = query ? `${window.location.pathname}?${query}` : window.location.pathname;
+      window.history.replaceState(null, '', target);
+    };
+
+    const applyFilters = () => {
+      const includeCompilers = Boolean(compilerCheckbox?.checked);
+      const queryNorm = normalizeArabic(searchInput?.value || '');
+      const verdict = verdictSelect?.value || 'all';
+      const region = (regionSelect?.value || 'all').toLowerCase();
+      const flag = flagSelect?.value || 'all';
+      const sortMode = sortSelect?.value || 'death_asc';
+
+      const scopeTotal =
+        activeGroup === 'companions'
+          ? items.filter((el) => el.dataset.group === 'companion').length
+          : activeGroup === 'narrators'
+            ? items.filter((el) => el.dataset.group === 'narrator').length
+            : baseTotal + (includeCompilers ? compilerTotal : 0);
+
+      if (allCountEl) {
+        allCountEl.textContent = String(baseTotal + (includeCompilers ? compilerTotal : 0));
+      }
+
+      const sorted = items.slice().sort((a, b) => {
+        if (sortMode === 'alpha') {
+          return (a.dataset.name || '').localeCompare(b.dataset.name || '', isAr ? 'ar' : 'en');
+        }
+        if (sortMode === 'appearances') {
+          const diff = Number(b.dataset.appearances || '0') - Number(a.dataset.appearances || '0');
+          if (diff !== 0) return diff;
+          return (a.dataset.name || '').localeCompare(b.dataset.name || '', isAr ? 'ar' : 'en');
+        }
+        const rawA = a.dataset.death || '';
+        const rawB = b.dataset.death || '';
+        const numA = rawA ? Number(rawA) : Number.POSITIVE_INFINITY;
+        const numB = rawB ? Number(rawB) : Number.POSITIVE_INFINITY;
+        if (sortMode === 'death_desc') {
+          const descA = rawA ? Number(rawA) : Number.NEGATIVE_INFINITY;
+          const descB = rawB ? Number(rawB) : Number.NEGATIVE_INFINITY;
+          if (descA !== descB) return descB - descA;
+        } else {
+          if (numA !== numB) return numA - numB;
+        }
+        return (a.dataset.name || '').localeCompare(b.dataset.name || '', isAr ? 'ar' : 'en');
+      });
+
+      let visibleCount = 0;
+      const frag = document.createDocumentFragment();
+      for (const item of sorted) {
+        const group = item.dataset.group || '';
+        let visible = true;
+
+        if (group === 'compiler') {
+          visible = activeGroup === 'all' && includeCompilers;
+        } else if (activeGroup === 'companions') {
+          visible = group === 'companion';
+        } else if (activeGroup === 'narrators') {
+          visible = group === 'narrator';
+        }
+
+        if (visible && verdict !== 'all') {
+          visible = item.dataset.grade === verdict;
+        }
+
+        if (visible && region !== 'all') {
+          const regionTokens = (item.dataset.regions || '').split('|');
+          visible = regionTokens.includes(region);
+        }
+
+        if (visible && flag !== 'all') {
+          const flagTokens = (item.dataset.flags || '').split('|');
+          visible = flagTokens.includes(flag);
+        }
+
+        if (visible && queryNorm) {
+          const hay = normalizedSearchByItem.get(item) || '';
+          visible = hay.includes(queryNorm);
+        }
+
+        item.hidden = !visible;
+        if (visible) visibleCount += 1;
+        frag.appendChild(item);
+      }
+
+      if (listEl) {
+        listEl.appendChild(frag);
+      }
+
+      if (readoutEl) {
+        readoutEl.textContent = isAr
+          ? `عرض ${visibleCount} من ${scopeTotal}`
+          : `Showing ${visibleCount} of ${scopeTotal}`;
+      }
+
+      if (emptyEl) {
+        emptyEl.hidden = visibleCount > 0;
+      }
+      if (listEl) {
+        listEl.hidden = visibleCount === 0;
+      }
+    };
+
+    for (const tab of tabs) {
+      tab.addEventListener('click', () => {
+        const val = tab.dataset.groupTab;
+        if (val === 'all' || val === 'companions' || val === 'narrators') {
+          activeGroup = val;
+          syncTabUi();
+          syncUrl();
+          applyFilters();
+        }
+      });
+    }
+
+    compilerCheckbox?.addEventListener('change', () => {
+      syncUrl();
+      applyFilters();
+    });
+    searchInput?.addEventListener('input', applyFilters);
+    verdictSelect?.addEventListener('change', applyFilters);
+    regionSelect?.addEventListener('change', applyFilters);
+    flagSelect?.addEventListener('change', applyFilters);
+    sortSelect?.addEventListener('change', applyFilters);
+
+    for (const btn of viewButtons) {
+      btn.addEventListener('click', () => {
+        const mode = btn.dataset.dirView === 'ledger' ? 'ledger' : 'cards';
+        for (const other of viewButtons) {
+          const active = other === btn;
+          other.classList.toggle('is-active', active);
+          other.setAttribute('aria-pressed', active ? 'true' : 'false');
+        }
+        if (listEl) {
+          listEl.classList.toggle('is-ledger', mode === 'ledger');
+          listEl.classList.toggle('is-cards', mode === 'cards');
+        }
+      });
+    }
+
+    resetBtn?.addEventListener('click', () => {
+      activeGroup = 'all';
+      if (compilerCheckbox) compilerCheckbox.checked = false;
+      if (searchInput) searchInput.value = '';
+      if (verdictSelect) verdictSelect.value = 'all';
+      if (regionSelect) regionSelect.value = 'all';
+      if (flagSelect) flagSelect.value = 'all';
+      if (sortSelect) sortSelect.value = 'death_asc';
+      syncTabUi();
+      syncUrl();
+      applyFilters();
+    });
+
+    syncTabUi();
+    applyFilters();
+  });
+</script>

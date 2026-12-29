@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NarratorProfilePage from '../../components/NarratorProfilePage.astro';
+import { SITE_URL } from '../../config/site';
+import { getAllNarrators } from '../../lib/narrators';
+import { buildNarratorJsonLd } from '../../lib/seo';
+import type { CanonicalNarratorProfile } from '../../types/narrator';
+
+export function getStaticPaths() {
+  return getAllNarrators().map((narrator) => ({
+    params: { slug: narrator.slug },
+    props: { narrator },
+  }));
+}
+
+export interface Props {
+  narrator: CanonicalNarratorProfile;
+}
+
+const { narrator } = Astro.props;
+const canonicalPath = `/narrators/${narrator.slug}/`;
+const description =
+  narrator.notes_en ||
+  `Classical biographical profile, reliability evaluation, teachers, students, and Hadith chain appearances for ${narrator.name_en}.`;
+const jsonLd = buildNarratorJsonLd(
+  narrator,
+  'en',
+  description,
+  new URL(canonicalPath, SITE_URL).toString(),
+);
+---
+
+<BaseLayout
+  lang="en"
+  title={narrator.name_en}
+  description={description}
+  canonicalPath={canonicalPath}
+  altPath={`/ar/narrators/${narrator.slug}/`}
+  ogType="article"
+  jsonLd={jsonLd}
+>
+  <NarratorProfilePage narrator={narrator} lang="en" />
+</BaseLayout>

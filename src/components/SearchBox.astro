@@ -1,0 +1,119 @@
+---
+export interface Props {
+  lang: 'en' | 'ar';
+}
+
+const { lang } = Astro.props;
+const isRtl = lang === 'ar';
+---
+
+<section
+  id="search"
+  class="search-section"
+  data-pagefind-ignore="all"
+  data-md-ignore
+  aria-label={isRtl ? 'البحث في أطلس الأسانيد' : 'Search the Hadith atlas'}
+>
+  <div id="pagefind-search" data-lang={lang}></div>
+  <p id="pagefind-fallback" class="search-fallback" hidden>
+    {isRtl
+      ? 'فهرس البحث متاح في النسخة المبنية (npm run build).'
+      : 'Search index loads after running npm run build.'}
+  </p>
+</section>
+
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+<script is:inline src="/pagefind/pagefind-ui.js"></script>
+<script is:inline>
+  window.addEventListener('DOMContentLoaded', () => {
+    const target = document.getElementById('pagefind-search');
+    const fallback = document.getElementById('pagefind-fallback');
+    if (!target) return;
+    if (typeof PagefindUI === 'undefined') {
+      if (fallback) fallback.hidden = false;
+      return;
+    }
+    const lang = target.dataset.lang === 'ar' ? 'ar' : 'en';
+    const isRtl = lang === 'ar';
+    const normalizeArabicQuery = (term) => {
+      if (typeof term !== 'string') return '';
+      return term
+        .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+        .replace(/[أإآٱ]/g, 'ا')
+        .replace(/ى/g, 'ي')
+        .trim();
+    };
+    const formatArabicSearchCount = (n) => {
+      if (n === 0) return 'لا توجد نتائج';
+      if (n === 1) return 'نتيجة واحدة';
+      if (n === 2) return 'نتيجتان';
+      const mod100 = n % 100;
+      if (mod100 >= 3 && mod100 <= 10) return `${n} نتائج`;
+      if (mod100 >= 11 && mod100 <= 99) return `${n} نتيجة`;
+      return `${n} نتيجة`;
+    };
+    const ui = new PagefindUI({
+      element: '#pagefind-search',
+      showSubResults: true,
+      showImages: false,
+      excerptLength: isRtl ? 22 : 26,
+      mergeFilter: { lang: [lang] },
+      processTerm: isRtl ? normalizeArabicQuery : undefined,
+      translations: isRtl
+        ? {
+            placeholder: 'ابحث في الأحاديث أو الرواة أو كتب السنة أو الأسانيد...',
+            clear_search: 'مسح',
+            load_more: 'عرض المزيد من النتائج',
+            search_label: 'البحث في تتبع الحديث',
+            zero_results: 'لا توجد نتائج مطابقة لعبارة «[SEARCH_TERM]».',
+            many_results: '[COUNT] نتيجة لعبارة «[SEARCH_TERM]»',
+            one_result: 'نتيجة واحدة لعبارة «[SEARCH_TERM]»',
+            searching: 'جارٍ البحث عن «[SEARCH_TERM]»...',
+          }
+        : {
+            placeholder: 'Search Hadiths, narrators, collections, or chains...',
+            clear_search: 'Clear',
+            load_more: 'Load more results',
+            search_label: 'Search Trace Hadith',
+            zero_results: 'No matching records found for "[SEARCH_TERM]".',
+            many_results: '[COUNT] matching records for "[SEARCH_TERM]"',
+            one_result: '1 matching record for "[SEARCH_TERM]"',
+            searching: 'Searching for "[SEARCH_TERM]"...',
+          },
+    });
+    if (isRtl && typeof MutationObserver !== 'undefined') {
+      const fixArabicResultMessage = () => {
+        const msg = target.querySelector('.pagefind-ui__message');
+        if (!msg || !msg.textContent) return;
+        const raw = msg.textContent;
+        const updated = raw.replace(/^(\d+)\s+نتيجة/, (_, digits) =>
+          formatArabicSearchCount(Number(digits)),
+        );
+        if (updated !== raw) {
+          msg.textContent = updated;
+        }
+      };
+      const mo = new MutationObserver(fixArabicResultMessage);
+      mo.observe(target, { childList: true, subtree: true, characterData: true });
+    }
+    if (typeof ui.triggerFilters === 'function') {
+      ui.triggerFilters({ lang: [lang] });
+    }
+  });
+</script>
+
+<style is:global>
+  #pagefind-search .pagefind-ui__filter-panel {
+    display: none;
+  }
+
+  html[lang="en"] #pagefind-search .pagefind-ui__result:has(.pagefind-ui__result-title > a.pagefind-ui__result-link[href^="/ar/"]) {
+    display: none;
+  }
+
+  html[lang="ar"] #pagefind-search .pagefind-ui__result:has(.pagefind-ui__result-title > a.pagefind-ui__result-link[href^="/hadith/"]),
+  html[lang="ar"] #pagefind-search .pagefind-ui__result:has(.pagefind-ui__result-title > a.pagefind-ui__result-link[href^="/about/"]),
+  html[lang="ar"] #pagefind-search .pagefind-ui__result:has(.pagefind-ui__result-title > a.pagefind-ui__result-link[href="/"]) {
+    display: none;
+  }
+</style>

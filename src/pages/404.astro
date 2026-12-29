@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  lang="en"
+  title="Page Not Found | الصفحة غير موجودة"
+  description="The requested Hadith folio or page could not be found in Trace Hadith. الصفحة المطلوبة غير موجودة في تتبع الحديث."
+  canonicalPath="/404.html"
+  altPath="/ar/"
+  ogImage="/og/default-en.png"
+>
+  <article class="prose-page not-found-page">
+    <section class="not-found-block" aria-labelledby="not-found-en">
+      <p class="not-found-code">404</p>
+      <h1 id="not-found-en">Page Not Found</h1>
+      <p>
+        The page or Hadith folio you opened does not exist or may have moved. You can return to the Trace Hadith atlas or read our methodology below.
+      </p>
+      <p class="not-found-actions">
+        <a href="/">Browse Trace Hadith Atlas</a>
+        <span aria-hidden="true">·</span>
+        <a href="/about/">Methodology and Standards</a>
+      </p>
+    </section>
+
+    <hr class="not-found-rule" />
+
+    <section class="not-found-block not-found-ar" dir="rtl" lang="ar" aria-labelledby="not-found-ar">
+      <p class="not-found-code"><span dir="ltr">404</span></p>
+      <h2 id="not-found-ar">الصفحة غير موجودة</h2>
+      <p>
+        الصفحة أو الدراسة الحديثية التي طلبتها غير موجودة، أو لعل موضعها قد تغيّر. يمكنك العودة إلى أطلس تتبع الحديث أو الاطلاع على المنهجية ومعايير التوثيق أدناه.
+      </p>
+      <p class="not-found-actions">
+        <a href="/ar/">تصفّح أطلس تتبع الحديث</a>
+        <span aria-hidden="true">·</span>
+        <a href="/ar/about/">المنهجية ومعايير التوثيق</a>
+      </p>
+    </section>
+  </article>
+</BaseLayout>
+
+<style>
+  .not-found-page {
+    padding-top: 3.5rem;
+    padding-bottom: 4rem;
+  }
+
+  .not-found-code {
+    margin: 0 0 0.4rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+  }
+
+  .not-found-rule {
+    border: 0;
+    border-top: 1px solid var(--rule);
+    margin: 2.25rem 0;
+  }
+
+  .not-found-ar h2 {
+    margin-top: 0;
+    padding-bottom: 0;
+    border-bottom: 0;
+    font-family: var(--font-ar-prose);
+    font-size: clamp(1.9rem, 3.6vw, 2.35rem);
+    line-height: 1.4;
+  }
+
+  .not-found-ar p {
+    font-family: var(--font-ar-prose);
+    font-size: 1.15rem;
+    line-height: 1.9;
+  }
+
+  .not-found-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+    margin-top: 1.15rem;
+    margin-bottom: 0;
+  }
+
+  .not-found-actions a {
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .not-found-actions span {
+    color: var(--ink-soft);
+  }
+</style>

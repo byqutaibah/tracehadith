@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import NarratorsDirectory from '../../../components/NarratorsDirectory.astro';
+import { getDirectoryNarrators } from '../../../lib/narrators';
+
+const total = getDirectoryNarrators({ includeCompilers: false }).length;
+---
+
+<BaseLayout
+  lang="ar"
+  title="الصحابة والرواة"
+  description={`تصفح ${total} من الصحابة ورواة الحديث المفهرسين في تتبع الحديث مع درجات التوثيق الموحدة والطبقات وسنوات الوفاة وأقوال النقاد.`}
+  canonicalPath="/ar/narrators/"
+  altPath="/narrators/"
+>
+  <NarratorsDirectory lang="ar" />
+</BaseLayout>

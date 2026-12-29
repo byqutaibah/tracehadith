@@ -1,0 +1,45 @@
+name: Citation or Hadith Data Correction
+description: Report a citation, chain, wording, grading, translation, or narrator biography correction backed by primary classical books.
+labels: ["citation-correction", "hadith-data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping verify Trace Hadith. All corrections are reviewed against primary classical sources before being updated and credited at https://tracehadith.com/changelog.
+  - type: input
+    id: target_location
+    attributes:
+      label: Folio or narrator URL
+      description: Link to the page on tracehadith.com (English or Arabic) or the exact file path in this repository.
+      placeholder: https://tracehadith.com/hadiths/...
+    validations:
+      required: true
+  - type: textarea
+    id: exact_text
+    attributes:
+      label: Exact text or claim to check
+      description: Copy the exact Arabic or English text, date, chain link, grading, or citation that needs review.
+    validations:
+      required: true
+  - type: textarea
+    id: primary_source
+    attributes:
+      label: Primary classical source
+      description: Provide the book title, volume and page, printed edition, or app.turath.io link.
+      placeholder: "Example: Taqrib al-Tahdhib, entry #1234, vol. 1, p. 234, https://app.turath.io/book/8609?page=..."
+    validations:
+      required: true
+  - type: textarea
+    id: suggested_correction
+    attributes:
+      label: Suggested correction
+      description: Explain clearly what should be changed and why.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Optional screenshot or notes
+      description: Add screenshots, edition comparisons, or additional context if helpful.
+    validations:
+      required: false

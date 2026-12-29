@@ -1,0 +1,240 @@
+---
+import { CONTACT_EMAIL, SUPPORT_CONFIG } from '../config/site';
+
+export interface Props {
+  lang: 'en' | 'ar';
+}
+
+const { lang } = Astro.props;
+const isRtl = lang === 'ar';
+
+const hasLiveDonationUrl = Boolean(SUPPORT_CONFIG.active && SUPPORT_CONFIG.donationUrl);
+const hasMonthlyUrl = Boolean(SUPPORT_CONFIG.active && SUPPORT_CONFIG.monthlyUrl);
+
+const correctionSubject = encodeURIComponent(
+  isRtl ? 'تصويب مصدر أو إسناد في تتبع الحديث' : 'Source or Chain Correction for Trace Hadith',
+);
+const correctionHref = `mailto:${CONTACT_EMAIL}?subject=${correctionSubject}`;
+
+const covenantItems = isRtl
+  ? [
+      {
+        num: '01',
+        title: 'بلا إعلانات',
+        detail: 'لا لافتات إعلانية ولا رعايات تجارية ولا ترويج داخل صفحات الحديث أو تراجم الرواة.',
+      },
+      {
+        num: '02',
+        title: 'بلا حواجز مدفوعة',
+        detail: 'تبقى جميع الأسانيد والدراسات والأدلة مفتوحة للجميع مجانا دون اشتراكات أو مستويات مغلقة.',
+      },
+      {
+        num: '03',
+        title: 'بلا تتبع أو بيع بيانات',
+        detail: 'لا أدوات تتبع متطفلة ولا نوافذ لإدارة ملفات الارتباط ولا جمع لبيانات القراء أو بيعها.',
+      },
+      {
+        num: '04',
+        title: 'بلا أولوية مدفوعة للعلم',
+        detail: 'لا يؤثّر أي دعم مادي في ترتيب الأولويات العلمية أو صياغة الأحكام أو مراجعة النصوص.',
+      },
+    ]
+  : [
+      {
+        num: '01',
+        title: 'Zero ads',
+        detail: 'No banner ads, sponsored placements, or promotional clutter on any Hadith or narrator page.',
+      },
+      {
+        num: '02',
+        title: 'Zero paywalls',
+        detail: 'Every chain diagram, narrator profile, and verification note remains openly free with no locked tiers.',
+      },
+      {
+        num: '03',
+        title: 'Zero tracking or data selling',
+        detail: 'No invasive analytics scripts, cookie walls, behavioral profiles, or reader data resale.',
+      },
+      {
+        num: '04',
+        title: 'Zero paid priority on sacred knowledge',
+        detail: 'Future voluntary support will never buy preferential rulings, sponsored edits, or editorial influence.',
+      },
+    ];
+
+const freeHelpItems = isRtl
+  ? [
+      {
+        title: 'الدعاء الصادق',
+        detail: 'دعاؤك بظهر الغيب لي ولهذه المشاريع بالإخلاص والقبول والثبات على الأمانة العلمية من أعظم العون.',
+      },
+      {
+        title: 'إبلاغنا عن أي تصويب موثق',
+        detail: 'إذا لاحظت خطأ في إسناد أو سنة وفاة أو إحالة مصدرية، فراسلنا مباشرة عبر البريد الإلكتروني مع ذكر المصدر.',
+        email: true,
+      },
+      {
+        title: 'مشاركة الدراسات الموثقة',
+        detail: 'شارك الدراسات المنشورة مع طلبة العلم والأصدقاء المهتمين بالأسانيد وتراجم الرواة.',
+      },
+      {
+        title: 'دعم أهل العلم والمحتاجين مباشرة',
+        detail: 'احرص على اقتناء الكتب الشرعية المطبوعة والمحققة، وتصدّق على الفقراء والمحتاجين مباشرة.',
+      },
+    ]
+  : [
+      {
+        title: 'Sincere Du\'a (الدعاء)',
+        detail: 'Making Du\'a (الدعاء) for me and my projects, for sincerity, acceptance, and steadfastness in careful scholarship, is also great.',
+      },
+      {
+        title: 'Report a sourced correction',
+        detail: 'If you spot a chain error, death-year discrepancy, or citation slip, email us with the primary reference.',
+        email: true,
+      },
+      {
+        title: 'Share verified folios',
+        detail: 'Pass published studies to students of knowledge and friends who benefit from careful chain research.',
+      },
+      {
+        title: 'Support Islamic scholarship & the needy directly',
+        detail: 'Buy verified printed Hadith editions from reputable publishers and give charity directly to those in need.',
+      },
+    ];
+---
+
+<article class="support-page" dir={isRtl ? 'rtl' : 'ltr'}>
+  <header class="support-header">
+    <p class="page-kicker">
+      {isRtl ? 'استقلالية الأرشيف' : 'Archive Independence'}
+    </p>
+    <h1>{isRtl ? 'ميثاق الإتاحة المجانية الدائمة' : 'Free-Forever Covenant'}</h1>
+    <p class="page-lead">
+      {isRtl
+        ? 'بُني «تتبع الحديث» ليبقى مجانيا بنسبة 100% إلى الأبد قدر الاستطاعة، خالصا لوجه الله تعالى. وتوضح هذه الصفحة ميثاق الإتاحة المجانية الدائمة، وكيف يعين الدعم الاختياري على تطوير المشروع، وسبل المساهمة المجانية.'
+        : 'Trace Hadith is built to stay 100% free forever to the best of my ability, purely for Allah\'s sake. This page records the free-forever covenant, how optional funding helps, and free ways to support the work.'}
+    </p>
+  </header>
+
+  <section
+    class="support-status-seal"
+    data-active={hasLiveDonationUrl ? 'true' : 'false'}
+    aria-labelledby="support-status-heading"
+  >
+    {hasLiveDonationUrl ? (
+      <>
+        <p class="support-status-kicker" id="support-status-heading">
+          {isRtl ? 'باب الدعم التطوعي مفتوح الآن' : 'Voluntary Community Support Open'}
+        </p>
+        <p class="support-status-copy">
+          {isRtl
+            ? 'يمكنك المساهمة في دعم هذه المشاريع إن أحببت، وليس ذلك لازما بأي حال. وسيبقى كل ما في الموقع مجانيا بنسبة 100% إلى الأبد قدر استطاعتي. فأي دعم مادي يعينني على إنجاز العمل بوتيرة أسرع وجودة أعلى، والدعاء لي ولهذه المشاريع بظهر الغيب خيرٌ عظيم.'
+            : 'You can help me fund these projects if you want, although it is not mandatory at all. Everything will stay 100% free forever to the best of my ability. Any funding helps me build faster and improve the quality of my work, and making Du\'a (الدعاء) for me and my projects is also great.'}
+        </p>
+        <div class="support-live-actions">
+          <a
+            href={SUPPORT_CONFIG.donationUrl}
+            class="support-live-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {isRtl ? 'مساهمة طوعية لمرة واحدة ←' : 'Make a voluntary one-time contribution →'}
+          </a>
+          {hasMonthlyUrl && (
+            <a
+              href={SUPPORT_CONFIG.monthlyUrl}
+              class="support-live-link support-live-link--secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {isRtl ? 'دعم شهري اختياري ←' : 'Optional monthly stewardship →'}
+            </a>
+          )}
+        </div>
+      </>
+    ) : (
+      <>
+        <p class="support-status-kicker" id="support-status-heading">
+          <span class="support-seal-symbol" aria-hidden="true">◇</span>
+          <span>
+            {isRtl
+              ? 'الدعم الاختياري والدعاء'
+              : 'Optional Funding & Du\'a'}
+          </span>
+        </p>
+        <p class="support-status-copy">
+          {isRtl ? (
+            <>
+              يمكنك المساهمة في دعم «تتبع الحديث» ومشروعه الشقيق «مكتبة التزكية» إن أحببت، وليس ذلك لازما بأي حال. وسيبقى كل شيء مجانيا بنسبة 100% إلى الأبد قدر استطاعتي. فأي دعم مادي يعينني على إنجاز العمل بوتيرة أسرع وجودة أعلى، والدعاء لي ولهذه المشاريع بظهر الغيب خيرٌ عظيم. وإن رغبت في المساهمة، يمكنك مراسلتي عبر{' '}
+              <strong dir="ltr">{CONTACT_EMAIL}</strong>.
+            </>
+          ) : (
+            <>
+              You can help me fund Trace Hadith and its sister project Tazkiyah Library if you want, although it is not mandatory at all. Everything will stay 100% free forever to the best of my ability. Any funding helps me build faster and improve the quality of my work, and making Du'a (الدعاء) for me and my projects is also great. If you would like to help fund these projects, please write to{' '}
+              <strong dir="ltr">{CONTACT_EMAIL}</strong>.
+            </>
+          )}
+        </p>
+      </>
+    )}
+  </section>
+
+  <section class="support-section" aria-labelledby="covenant-heading">
+    <h2 id="covenant-heading">
+      {isRtl ? 'أركان المنهج الأربعة' : 'The 4-Part Free-Forever Covenant'}
+    </h2>
+    <ul class="covenant-grid">
+      {covenantItems.map((item) => (
+        <li class="covenant-card">
+          <span class="covenant-num" dir="ltr">{item.num}</span>
+          <h3>{item.title}</h3>
+          <p>{item.detail}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="support-section" aria-labelledby="funding-heading">
+    <h2 id="funding-heading">
+      {isRtl ? 'التمويل والدعم' : 'Funding & Support'}
+    </h2>
+    <div class="covenant-card">
+      <p>
+        {isRtl ? (
+          <>
+            يموَّل موقع «تتبع الحديث» ذاتيا وبصورة مستقلة، دون رعاة خارجيين أو إعلانات أو حواجز مدفوعة. فإن أحببت المساهمة في دعم هذه المشاريع فمرحبا بذلك، وليس ذلك لازما أبدا. وسيبقى كل شيء مجانيا بنسبة 100% إلى الأبد قدر استطاعتي. فالدعم المادي يعينني على تطوير العمل بوتيرة أسرع وجودة أعلى، والدعاء لي ولهذه المشاريع محلّ تقدير كبير.
+          </>
+        ) : (
+          <>
+            Trace Hadith is currently self-funded independently, with no outside sponsors, ads, or paywalls. If you want to help me fund these projects, you are welcome to do so, although it is never mandatory. Everything will stay 100% free forever to the best of my ability. Funding helps me build faster and improve the quality of my work, and making Du'a (الدعاء) for me and my projects is also great.
+          </>
+        )}
+      </p>
+    </div>
+  </section>
+
+  <section class="support-section" aria-labelledby="free-help-heading">
+    <h2 id="free-help-heading">
+      {isRtl ? '4 طرق مجانية للمساهمة اليوم' : '4 Free Ways to Help Today'}
+    </h2>
+    <ol class="free-help-list">
+      {freeHelpItems.map((item, idx) => (
+        <li class="free-help-item">
+          <span class="free-help-index" dir="ltr">{String(idx + 1).padStart(2, '0')}</span>
+          <div class="free-help-body">
+            <h3>{item.title}</h3>
+            <p>
+              {item.detail}
+              {item.email && (
+                <>
+                  {' '}
+                  <a href={correctionHref} dir="ltr">{CONTACT_EMAIL}</a>
+                </>
+              )}
+            </p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </section>
+</article>

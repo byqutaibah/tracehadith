@@ -1,0 +1,442 @@
+---
+import '@fontsource/ibm-plex-sans/400.css';
+import '@fontsource/ibm-plex-sans/500.css';
+import '@fontsource/ibm-plex-sans/600.css';
+import '@fontsource/ibm-plex-sans-arabic/400.css';
+import '@fontsource/ibm-plex-sans-arabic/500.css';
+import '@fontsource/ibm-plex-sans-arabic/600.css';
+import '../styles/global.css';
+import {
+  SITE_URL,
+  SITE_NAME_EN,
+  SITE_NAME_AR,
+  SISTER_SITE_URL,
+  SISTER_SITE_EN,
+  SISTER_SITE_AR,
+  CONTACT_EMAIL,
+  COMMUNITY_HUB_URL,
+  OPEN_DATA_REPO_URL,
+} from '../config/site';
+
+export interface Props {
+  lang: 'en' | 'ar';
+  title: string;
+  description: string;
+  canonicalPath: string;
+  altPath: string;
+  ogImage?: string;
+  ogType?: 'website' | 'article';
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
+}
+
+const {
+  lang,
+  title,
+  description,
+  canonicalPath,
+  altPath,
+  ogImage,
+  ogType = 'website',
+  jsonLd,
+} = Astro.props;
+
+const isRtl = lang === 'ar';
+const siteName = isRtl ? SITE_NAME_AR : SITE_NAME_EN;
+const fullTitle = title === siteName ? siteName : `${title} | ${siteName}`;
+const canonicalUrl = new URL(canonicalPath, SITE_URL).toString();
+const altUrl = new URL(altPath, SITE_URL).toString();
+const enHref = isRtl ? altUrl : canonicalUrl;
+const arHref = isRtl ? canonicalUrl : altUrl;
+const resolvedOgImage = new URL(ogImage || `/og/default-${lang}.png`, SITE_URL).toString();
+
+const normalizedPath = canonicalPath.endsWith('/') ? canonicalPath : `${canonicalPath}/`;
+const isHome = normalizedPath === '/' || normalizedPath === '/ar/';
+const isHadith = normalizedPath.startsWith('/hadith/') || normalizedPath.startsWith('/ar/hadith/');
+const isNarrators = normalizedPath.startsWith('/narrators/') || normalizedPath.startsWith('/ar/narrators/');
+const isNarratorsDir = normalizedPath === '/narrators/' || normalizedPath === '/ar/narrators/';
+const isRoadmap = normalizedPath === '/roadmap/' || normalizedPath === '/ar/roadmap/' || normalizedPath.startsWith('/roadmap/') || normalizedPath.startsWith('/ar/roadmap/');
+
+const homeHref = isRtl ? '/ar/' : '/';
+const narratorsHref = isRtl ? '/ar/narrators/' : '/narrators/';
+const roadmapHref = isRtl ? '/ar/roadmap/' : '/roadmap/';
+const aboutHref = isRtl ? '/ar/about/' : '/about/';
+const supportHref = isRtl ? '/ar/support/' : '/support/';
+const rssHref = '/rss.xml';
+const searchHref = isRtl ? '/ar/#search' : '/#search';
+const altLangLabel = isRtl ? 'English' : 'العربية';
+const altLangCode = isRtl ? 'en' : 'ar';
+---
+
+<!doctype html>
+<html lang={lang} dir={isRtl ? 'rtl' : 'ltr'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>
+      (() => {
+        try {
+          const saved = localStorage.getItem('tracehadith-theme');
+          if (saved === 'sepia' || saved === 'night') {
+            document.documentElement.dataset.theme = saved;
+          } else {
+            document.documentElement.removeAttribute('data-theme');
+          }
+        } catch (_err) {
+          // Ignore storage access errors.
+        }
+      })();
+    </script>
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" hreflang="en" href={enHref} />
+    <link rel="alternate" hreflang="ar" href={arHref} />
+    <link rel="alternate" hreflang="x-default" href={enHref} />
+    <meta name="agent:endpoint" content={`${SITE_URL}/.well-known/search?q={query}`} />
+    <meta name="agent:method" content="GET" />
+    <meta
+      name="agent:instructions"
+      content="Query GET /.well-known/search?q={query} to search bilingual English and Arabic Hadith transmission chains and narrator biographies on Trace Hadith and retrieve relevant Markdown excerpts and links."
+    />
+    <meta name="agent:documentation" content={`${SITE_URL}/about/`} />
+
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:locale" content={isRtl ? 'ar_AR' : 'en_US'} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={resolvedOgImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={resolvedOgImage} />
+    <link rel="alternate" type="application/rss+xml" title={`${siteName} RSS`} href="/rss.xml" />
+    {jsonLd && (
+      <script
+        type="application/ld+json"
+        is:inline
+        set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')}
+      />
+    )}
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <a href="#main-content" class="skip-link">
+      {isRtl ? 'تخطَّ إلى المحتوى' : 'Skip to content'}
+    </a>
+
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <header class="site-header" data-pagefind-ignore="all">
+      <div class="site-header-inner">
+        <a href={homeHref} class="brand-link">
+          <img src="/favicon.svg" alt="" width="24" height="24" class="brand-mark" />
+          <span class="brand-text">
+            <span class="brand-primary">{isRtl ? SITE_NAME_AR : SITE_NAME_EN}</span>
+            <span class="brand-secondary" dir={isRtl ? 'ltr' : 'rtl'} lang={isRtl ? 'en' : 'ar'}>
+              {isRtl ? SITE_NAME_EN : SITE_NAME_AR}
+            </span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label={isRtl ? 'التنقل الرئيسي' : 'Primary navigation'}>
+          <a
+            href={homeHref}
+            class={isHome || isHadith ? 'is-active' : undefined}
+            aria-current={isHome ? 'page' : undefined}
+          >
+            {isRtl ? 'الأحاديث' : 'Hadiths'}
+          </a>
+          <a
+            href={narratorsHref}
+            class={isNarrators ? 'is-active' : undefined}
+            aria-current={isNarratorsDir ? 'page' : undefined}
+          >
+            {isRtl ? 'الرواة' : 'Narrators'}
+          </a>
+          <a
+            href={roadmapHref}
+            class={isRoadmap ? 'is-active' : undefined}
+            aria-current={isRoadmap ? 'page' : undefined}
+          >
+            {isRtl ? 'خارطة الطريق' : 'Roadmap'}
+          </a>
+        </nav>
+
+        <div class="site-header-utils">
+          <a
+            href={searchHref}
+            class="header-search-link"
+            data-search-trigger
+            aria-label={isRtl ? 'البحث في الأطلس' : 'Search the atlas'}
+          >
+            <svg
+              class="search-icon"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="7" />
+              <line x1="16.65" y1="16.65" x2="21" y2="21" />
+            </svg>
+            <span class="header-search-label">{isRtl ? 'بحث' : 'Search'}</span>
+          </a>
+
+          <button
+            type="button"
+            class="theme-cycle-btn"
+            data-theme-cycle
+            aria-label={isRtl ? 'تغيير مظهر القراءة' : 'Change reading theme'}
+            title={isRtl ? 'تغيير مظهر القراءة' : 'Change reading theme'}
+          >
+            <span class="theme-cycle-icon" aria-hidden="true">
+              <svg
+                data-theme-icon="parchment"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="4" />
+                <line x1="12" y1="2" x2="12" y2="4.5" />
+                <line x1="12" y1="19.5" x2="12" y2="22" />
+                <line x1="4.93" y1="4.93" x2="6.7" y2="6.7" />
+                <line x1="17.3" y1="17.3" x2="19.07" y2="19.07" />
+                <line x1="2" y1="12" x2="4.5" y2="12" />
+                <line x1="19.5" y1="12" x2="22" y2="12" />
+                <line x1="4.93" y1="19.07" x2="6.7" y2="17.3" />
+                <line x1="17.3" y1="6.7" x2="19.07" y2="4.93" />
+              </svg>
+              <svg
+                data-theme-icon="sepia"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                hidden
+              >
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
+              <svg
+                data-theme-icon="night"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                hidden
+              >
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            </span>
+            <span class="theme-cycle-label" data-theme-label>
+              {isRtl ? 'ورقي' : 'Parchment'}
+            </span>
+          </button>
+
+          <a
+            href={altPath}
+            class="lang-switch"
+            hreflang={altLangCode}
+            lang={altLangCode}
+          >
+            {altLangLabel}
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="flex-1">
+      <slot />
+    </main>
+
+    <footer class="site-footer" data-pagefind-ignore="all">
+      <div class="site-footer-inner">
+        <nav class="footer-links" aria-label={isRtl ? 'روابط التذييل' : 'Footer links'}>
+          <a href={aboutHref}>{isRtl ? 'عن الأطلس' : 'About'}</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href={supportHref}>{isRtl ? 'ميثاق الإتاحة المجانية الدائمة' : 'Free-forever covenant'}</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href={SISTER_SITE_URL} target="_blank" rel="noopener noreferrer">
+            {isRtl ? SISTER_SITE_AR : SISTER_SITE_EN}
+          </a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href={rssHref}>{isRtl ? 'RSS' : 'RSS'}</a>
+          {CONTACT_EMAIL && (
+            <>
+              <span class="footer-sep" aria-hidden="true">·</span>
+              <a href={`mailto:${CONTACT_EMAIL}`} dir="ltr">
+                {CONTACT_EMAIL}
+              </a>
+            </>
+          )}
+          {COMMUNITY_HUB_URL && (
+            <>
+              <span class="footer-sep" aria-hidden="true">·</span>
+              <a href={COMMUNITY_HUB_URL} target="_blank" rel="noopener noreferrer">
+                {isRtl ? 'المجتمع المجاني' : 'Free Community Hub'}
+              </a>
+            </>
+          )}
+          {OPEN_DATA_REPO_URL && (
+            <>
+              <span class="footer-sep" aria-hidden="true">·</span>
+              <a href={OPEN_DATA_REPO_URL} target="_blank" rel="noopener noreferrer">
+                {isRtl ? 'تحقق من البيانات والأدلة على GitHub' : 'Verify Raw Data & Evidence on GitHub'}
+              </a>
+            </>
+          )}
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href={altPath} hreflang={altLangCode} lang={altLangCode}>
+            {altLangLabel}
+          </a>
+        </nav>
+
+        <p class="footer-colophon">
+          {isRtl ? (
+            <>
+              مجاني دائمًا لوجه الله تعالى. أطلس مرجعي فقط، وليس لإصدار الفتاوى. بلا إعلانات ولا اشتراكات مدفوعة ولا تتبع.
+            </>
+          ) : (
+            <>
+              Free forever for Allah’s sake. Reference atlas only, not Fatwas. Zero ads, paywalls, or tracking.
+            </>
+          )}
+        </p>
+      </div>
+    </footer>
+
+    <script is:inline>
+      (() => {
+        const ORDER = ['parchment', 'sepia', 'night'];
+        const STORAGE_KEY = 'tracehadith-theme';
+        const isAr = document.documentElement.lang === 'ar';
+        const LABELS = isAr
+          ? { parchment: 'ورقي', sepia: 'عتيق', night: 'ليلي' }
+          : { parchment: 'Parchment', sepia: 'Sepia', night: 'Night' };
+
+        const getCurrentTheme = () => {
+          const val = document.documentElement.dataset.theme;
+          return val === 'sepia' || val === 'night' ? val : 'parchment';
+        };
+
+        const syncThemeUi = (theme) => {
+          const next = ORDER[(ORDER.indexOf(theme) + 1) % ORDER.length];
+          const cycleBtn = document.querySelector('[data-theme-cycle]');
+          if (cycleBtn) {
+            const labelEl = cycleBtn.querySelector('[data-theme-label]');
+            if (labelEl) {
+              labelEl.textContent = LABELS[theme];
+            }
+            const aria = isAr
+              ? `المظهر الحالي: ${LABELS[theme]} (اضغط للتبديل إلى ${LABELS[next]})`
+              : `Theme: ${LABELS[theme]} (click for ${LABELS[next]})`;
+            cycleBtn.setAttribute('aria-label', aria);
+            cycleBtn.setAttribute('title', aria);
+            cycleBtn.querySelectorAll('[data-theme-icon]').forEach((icon) => {
+              icon.hidden = icon.getAttribute('data-theme-icon') !== theme;
+            });
+          }
+          document.querySelectorAll('[data-theme-set]').forEach((btn) => {
+            btn.setAttribute('aria-pressed', btn.getAttribute('data-theme-set') === theme ? 'true' : 'false');
+          });
+        };
+
+        const applyTheme = (theme) => {
+          const valid = theme === 'sepia' || theme === 'night' ? theme : 'parchment';
+          if (valid === 'parchment') {
+            document.documentElement.removeAttribute('data-theme');
+          } else {
+            document.documentElement.dataset.theme = valid;
+          }
+          try {
+            localStorage.setItem(STORAGE_KEY, valid);
+          } catch (_err) {
+            // Ignore storage access errors.
+          }
+          syncThemeUi(valid);
+        };
+
+        const focusSearch = () => {
+          const section = document.getElementById('search');
+          if (!section) return false;
+          section.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          window.setTimeout(() => {
+            const input = section.querySelector('input[type="text"], input[type="search"], .pagefind-ui__search-input');
+            if (input && typeof input.focus === 'function') {
+              input.focus({ preventScroll: true });
+            }
+          }, 180);
+          return true;
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+          syncThemeUi(getCurrentTheme());
+
+          const cycleBtn = document.querySelector('[data-theme-cycle]');
+          if (cycleBtn) {
+            cycleBtn.addEventListener('click', () => {
+              const current = getCurrentTheme();
+              const next = ORDER[(ORDER.indexOf(current) + 1) % ORDER.length];
+              applyTheme(next);
+            });
+          }
+
+          document.querySelectorAll('[data-theme-set]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              applyTheme(btn.getAttribute('data-theme-set') || 'parchment');
+            });
+          });
+
+          document.querySelectorAll('[data-search-trigger]').forEach((trigger) => {
+            trigger.addEventListener('click', (event) => {
+              if (document.getElementById('search')) {
+                event.preventDefault();
+                focusSearch();
+              }
+            });
+          });
+
+          document.addEventListener('keydown', (event) => {
+            const target = event.target;
+            const tag = target && target.tagName ? target.tagName.toLowerCase() : '';
+            const isEditable =
+              tag === 'input' ||
+              tag === 'textarea' ||
+              tag === 'select' ||
+              Boolean(target && target.isContentEditable);
+
+            if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+              if (document.getElementById('search')) {
+                event.preventDefault();
+                focusSearch();
+              }
+            } else if (!isEditable && !event.metaKey && !event.ctrlKey && !event.altKey && event.key === '/') {
+              if (document.getElementById('search')) {
+                event.preventDefault();
+                focusSearch();
+              }
+            }
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

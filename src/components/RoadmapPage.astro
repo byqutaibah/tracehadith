@@ -1,0 +1,149 @@
+---
+import { CONTACT_EMAIL } from '../config/site';
+import {
+  ROADMAP_STATUS_META,
+  ROADMAP_STATUS_ORDER,
+  NOT_BUILDING_ITEMS,
+  getRoadmapByStatus,
+} from '../data/roadmap';
+import ArchiveLedger from './ArchiveLedger.astro';
+
+export interface Props {
+  lang: 'en' | 'ar';
+}
+
+const { lang } = Astro.props;
+const isRtl = lang === 'ar';
+
+const supportHref = isRtl ? '/ar/support/' : '/support/';
+const suggestSubject = encodeURIComponent(
+  isRtl ? 'اقتراح حديث لتتبع الحديث' : 'Hadith Suggestion for Trace Hadith',
+);
+const suggestHref = `mailto:${CONTACT_EMAIL}?subject=${suggestSubject}`;
+---
+
+<article class="roadmap-page" dir={isRtl ? 'rtl' : 'ltr'}>
+  <header class="roadmap-header">
+    <p class="page-kicker">
+      {isRtl ? 'تطوير هادئ ومستمر · شفافية الأرشيف' : 'Calm Archival Stewardship · Public Roadmap'}
+    </p>
+    <h1>{isRtl ? 'خارطة الطريق' : 'Roadmap'}</h1>
+    <p class="page-lead">
+      {isRtl
+        ? 'يعرض هذا السجل ما هو متاح الآن، وما يجري العمل عليه، وما نخطط له مستقبلا، بوتيرة متأنية تصون الدقة العلمية والمراجعة البشرية قبل كل نشر.'
+        : 'A clear public record of what is live now, what is currently in progress, and what lies ahead at a calm pace that protects verification quality and human sign-off.'}
+    </p>
+  </header>
+
+  <ArchiveLedger lang={lang} compact />
+
+  <div class="roadmap-sections">
+    {ROADMAP_STATUS_ORDER.map((status) => {
+      const meta = ROADMAP_STATUS_META[status];
+      const items = getRoadmapByStatus(status);
+      if (items.length === 0) return null;
+
+      return (
+        <section
+          class="roadmap-section"
+          data-status={status}
+          aria-labelledby={`roadmap-heading-${status}`}
+        >
+          <header class="roadmap-section-head">
+            <h2
+              id={`roadmap-heading-${status}`}
+              class="roadmap-section-title"
+              style={`color: var(${meta.token});`}
+            >
+              <span class="roadmap-status-symbol" aria-hidden="true">
+                {meta.symbol}
+              </span>
+              <span>{isRtl ? meta.label_ar : meta.label_en}</span>
+            </h2>
+            <span class="roadmap-section-count" dir="ltr">
+              {items.length}
+            </span>
+          </header>
+
+          <ul class="roadmap-list">
+            {items.map((item) => {
+              const href = isRtl ? item.href_ar : item.href_en;
+              const linkLabel = isRtl ? item.link_label_ar : item.link_label_en;
+              const title = isRtl ? item.title_ar : item.title_en;
+              const detail = isRtl ? item.detail_ar : item.detail_en;
+
+              return (
+                <li class="roadmap-row" data-status={status}>
+                  <div class="roadmap-row-marker" aria-hidden="true" style={`color: var(${meta.token});`}>
+                    {meta.symbol}
+                  </div>
+                  <div class="roadmap-row-body">
+                    <div class="roadmap-row-top">
+                      <h3 class="roadmap-row-heading">
+                        {href ? (
+                          <a href={href} class="roadmap-row-title-link">
+                            {title}
+                          </a>
+                        ) : (
+                          <span>{title}</span>
+                        )}
+                      </h3>
+                      {href && linkLabel && (
+                        <a href={href} class="roadmap-row-action">
+                          {isRtl ? `${linkLabel} ←` : `${linkLabel} →`}
+                        </a>
+                      )}
+                    </div>
+                    <p class="roadmap-row-detail">{detail}</p>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      );
+    })}
+  </div>
+
+  <section class="not-building-box" aria-labelledby="not-building-heading">
+    <h2 id="not-building-heading">
+      {isRtl ? 'ما لن نبنيه' : 'What We Will Not Build'}
+    </h2>
+    <p class="not-building-intro">
+      {isRtl
+        ? 'التزامات ثابتة تحفظ صفاء الدراسة وأمانة العلم الشرعي.'
+        : 'Standing commitments that keep this atlas calm, trustworthy, and free from distraction.'}
+    </p>
+    <ul class="not-building-grid">
+      {NOT_BUILDING_ITEMS.map((item) => (
+        <li class="not-building-item">
+          <h3>{isRtl ? item.title_ar : item.title_en}</h3>
+          <p>{isRtl ? item.detail_ar : item.detail_en}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <footer class="roadmap-foot-note">
+    <p>
+      {isRtl ? (
+        <>
+          ألديك اقتراح لحديث يُدرس، أو تصويب موثق؟ راسلنا عبر{' '}
+          <a href={suggestHref} dir="ltr">{CONTACT_EMAIL}</a>.
+        </>
+      ) : (
+        <>
+          Want to suggest a Hadith study or share a sourced correction? Write to{' '}
+          <a href={suggestHref}>{CONTACT_EMAIL}</a>.
+        </>
+      )}
+    </p>
+    <p>
+      <a href={supportHref} class="roadmap-support-link">
+        {isRtl
+          ? 'اطّلع على ميثاق الإتاحة المجانية الدائمة والدعم الاختياري ←'
+          : 'Read the free-forever covenant & optional support →'}
+      </a>
+    </p>
+  </footer>
+</article>

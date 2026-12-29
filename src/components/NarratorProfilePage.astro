@@ -1,0 +1,1019 @@
+---
+import { CONTACT_EMAIL } from '../config/site';
+import { formatInlineBidi } from '../lib/bidi';
+import { getGradeMeta } from '../lib/hadiths';
+import { getNarratorAppearances } from '../lib/narrators';
+import {
+  ICMA_ROUTE_ROLE_ORDER,
+  getClassicalStatusMeta,
+  getIcmaRoleMeta,
+  getLensLabels,
+} from '../lib/routeStatus';
+import type { NarratorReliabilityGrade } from '../types/hadith';
+import type {
+  CanonicalNarratorProfile,
+  NarratorRelationship,
+  ScholarVerdictAttribution,
+} from '../types/narrator';
+
+export interface Props {
+  narrator: CanonicalNarratorProfile;
+  lang: 'en' | 'ar';
+}
+
+const { narrator, lang } = Astro.props;
+const isRtl = lang === 'ar';
+
+const gradeMeta = getGradeMeta(narrator.grade as NarratorReliabilityGrade, lang);
+const appearances = getNarratorAppearances(narrator);
+const lensLabels = getLensLabels(lang);
+
+const homeHref = isRtl ? '/ar/' : '/';
+const directoryHref = isRtl ? '/ar/narrators/' : '/narrators/';
+
+const primaryName = isRtl ? narrator.name_ar : narrator.name_en;
+const secondaryName = isRtl ? narrator.name_en : narrator.name_ar;
+const fullLineage = isRtl ? narrator.full_lineage_ar : narrator.full_lineage_en;
+const showLineage = Boolean(fullLineage && fullLineage.trim() !== primaryName.trim());
+
+const groupLabelMap: Record<CanonicalNarratorProfile['group'], { en: string; ar: string }> = {
+  prophet: { en: 'Prophetic Origin', ar: 'أصل الرواية' },
+  companion: { en: 'Companion', ar: 'صحابي' },
+  narrator: { en: 'Narrator', ar: 'راوٍ' },
+  compiler: { en: 'Canonical Compiler', ar: 'مصنِّف' },
+};
+const groupLabel = isRtl ? groupLabelMap[narrator.group].ar : groupLabelMap[narrator.group].en;
+
+const recordStatusMap: Record<
+  CanonicalNarratorProfile['verification']['status'],
+  { en: string; ar: string; css: string }
+> = {
+  verified: { en: 'Verified', ar: 'موثق', css: 'is-verified' },
+  partial: { en: 'Partial Record', ar: 'توثيق جزئي', css: 'is-partial' },
+  needs_primary_verification: {
+    en: 'Needs Primary Verification',
+    ar: 'بحاجة إلى تحقيق من المصدر',
+    css: 'is-pending',
+  },
+};
+const statusMeta = recordStatusMap[narrator.verification.status];
+
+const stanceLabels: Record<ScholarVerdictAttribution['stance'], { en: string; ar: string }> = {
+  tadil: { en: 'Praise (التعديل)', ar: 'تعديل' },
+  jarh: { en: 'Criticism (الجرح)', ar: 'جرح' },
+  conditional: { en: 'Conditional', ar: 'تقييم مشروط' },
+  synthesis: { en: 'Synthesis', ar: 'جمع وترجيح' },
+  consensus: { en: 'Consensus', ar: 'إجماع' },
+};
+
+const relSourceLabels: Record<NarratorRelationship['source'], { en: string; ar: string }> = {
+  chain: { en: 'Chain', ar: 'السند' },
+  biography: { en: 'Biography', ar: 'الترجمة' },
+  both: { en: 'Chain & Biography', ar: 'السند والترجمة' },
+};
+
+const roleLabels: Record<string, { en: string; ar: string }> = {
+  prophet: { en: 'Prophetic Origin', ar: 'أصل الرواية' },
+  companion: { en: 'Companion', ar: 'صحابي' },
+  compiler: { en: 'Compiler', ar: 'المصنِّف' },
+  common_link: { en: 'Common Link', ar: 'مدار الحديث' },
+  transmitter: { en: 'Transmitter', ar: 'راوٍ' },
+};
+
+function formatDeathFact(n: CanonicalNarratorProfile): string {
+  const note = isRtl ? n.death.note_ar : n.death.note_en;
+  if (n.death.year_ah === null) {
+    return note || (isRtl ? 'غير مسجلة [بحاجة إلى تحقيق من المصدر]' : 'Unrecorded [Needs Primary Verification]');
+  }
+  const precisionPrefix =
+    n.death.precision === 'approx'
+      ? isRtl
+        ? 'نحو '
+        : 'approx. '
+      : n.death.precision === 'after'
+        ? isRtl
+          ? 'بعد '
+          : 'after '
+        : n.death.precision === 'disputed'
+          ? isRtl
+            ? 'مختلف فيها: '
+            : 'disputed: '
+          : '';
+  const core = isRtl
+    ? `${precisionPrefix}${n.death.year_ah} هـ`
+    : `${precisionPrefix}d. ${n.death.year_ah} AH`;
+  if (n.death.alternatives_ah.length > 0) {
+    const alts = n.death.alternatives_ah.join(', ');
+    return isRtl ? `${core} (أو ${alts} هـ)` : `${core} (alt: ${alts} AH)`;
+  }
+  return core;
+}
+
+const spectrumStops: Array<{
+  key: string;
+  grade: NarratorReliabilityGrade;
+  labelEn: string;
+  labelAr: string;
+  matches: (g: NarratorReliabilityGrade) => boolean;
+}> = [
+  {
+    key: 'thiqah',
+    grade: 'thiqah',
+    labelEn: 'Trustworthy',
+    labelAr: 'ثقة',
+    matches: (g) => g === 'thiqah',
+  },
+  {
+    key: 'saduq',
+    grade: 'saduq',
+    labelEn: 'Truthful',
+    labelAr: 'صدوق',
+    matches: (g) => g === 'saduq',
+  },
+  {
+    key: 'maqbul',
+    grade: 'maqbul',
+    labelEn: 'Acceptable',
+    labelAr: 'مقبول',
+    matches: (g) => g === 'maqbul',
+  },
+  {
+    key: 'weak',
+    grade: 'weak',
+    labelEn: 'Weak',
+    labelAr: 'ضعيف',
+    matches: (g) => g === 'weak',
+  },
+  {
+    key: 'matruk',
+    grade: 'matruk',
+    labelEn: 'Abandoned / Accused',
+    labelAr: 'متروك / متهم',
+    matches: (g) => g === 'matruk' || g === 'accused_fabricator',
+  },
+  {
+    key: 'unknown',
+    grade: 'unknown',
+    labelEn: 'Unknown',
+    labelAr: 'مجهول',
+    matches: (g) => g === 'unknown',
+  },
+];
+
+const hasDisagreement = narrator.disagreement.has_disagreement;
+const tadilIds = new Set(narrator.disagreement.tadil_verdict_ids);
+const jarhIds = new Set(narrator.disagreement.jarh_verdict_ids);
+const tadilVerdicts = narrator.verdicts.filter((v) => tadilIds.has(v.id));
+const jarhVerdicts = narrator.verdicts.filter((v) => jarhIds.has(v.id));
+
+const hasConditionalFlags =
+  narrator.flags.tadlis ||
+  narrator.flags.ikhtilat ||
+  narrator.flags.sight_loss ||
+  Boolean(narrator.flags.doctrinal_note_en || narrator.flags.doctrinal_note_ar);
+
+const teachersInline = narrator.teachers.slice(0, 12);
+const teachersOverflow = narrator.teachers.slice(12);
+const studentsInline = narrator.students.slice(0, 12);
+const studentsOverflow = narrator.students.slice(12);
+
+const correctionSubject = isRtl
+  ? `تصحيح ترجمة راوٍ: ${narrator.name_ar} (${narrator.slug})`
+  : `Narrator correction: ${narrator.name_en} (${narrator.slug})`;
+const correctionHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(correctionSubject)}`;
+
+const extraRefs = [
+  narrator.references.tahdhib_kamal_ref
+    ? { labelEn: 'Tahdhib al-Kamal', labelAr: 'تهذيب الكمال', value: narrator.references.tahdhib_kamal_ref }
+    : null,
+  narrator.references.mizan_ref
+    ? { labelEn: 'Mizan al-Itidal', labelAr: 'ميزان الاعتدال', value: narrator.references.mizan_ref }
+    : null,
+  narrator.references.kashif_ref
+    ? { labelEn: 'Al-Kashif', labelAr: 'الكاشف', value: narrator.references.kashif_ref }
+    : null,
+  narrator.references.isabah_ref
+    ? { labelEn: 'Al-Isabah', labelAr: 'الإصابة', value: narrator.references.isabah_ref }
+    : null,
+].filter((r): r is { labelEn: string; labelAr: string; value: string } => r !== null);
+
+const taqribText = narrator.references.taqrib_number
+  ? narrator.references.taqrib_page !== null
+    ? isRtl
+      ? `#${narrator.references.taqrib_number} (ص ${narrator.references.taqrib_page})`
+      : `#${narrator.references.taqrib_number} (p. ${narrator.references.taqrib_page})`
+    : `#${narrator.references.taqrib_number}`
+  : null;
+---
+
+<article class="profile-page">
+  <!-- Shared 10-grade accessible icon sprite (matches ChainAtlas.astro) -->
+  <svg
+    class="th-icon-sprite"
+    aria-hidden="true"
+    focusable="false"
+    width="0"
+    height="0"
+  >
+    <defs>
+      <symbol id="th-ico-prophet" viewBox="0 0 12 12">
+        <path
+          d="M6 0.6l1.35 1.9 2.27-0.52-0.18 2.32 1.96 1.26-1.96 1.26 0.18 2.32-2.27-0.52L6 11.4l-1.35-1.9-2.27 0.52 0.18-2.32L0.6 6l1.96-1.26-0.18-2.32 2.27 0.52z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="th-ico-companion" viewBox="0 0 12 12">
+        <polygon points="6,1 11,6 6,11 1,6" fill="currentColor" />
+      </symbol>
+      <symbol id="th-ico-thiqah" viewBox="0 0 12 12">
+        <circle cx="6" cy="6" r="4.6" fill="currentColor" />
+      </symbol>
+      <symbol id="th-ico-saduq" viewBox="0 0 12 12">
+        <circle cx="6" cy="6" r="4.4" fill="none" stroke="currentColor" stroke-width="1.3" />
+        <path d="M6 1.6a4.4 4.4 0 0 1 0 8.8z" fill="currentColor" />
+      </symbol>
+      <symbol id="th-ico-maqbul" viewBox="0 0 12 12">
+        <circle cx="6" cy="6" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5" />
+      </symbol>
+      <symbol id="th-ico-weak" viewBox="0 0 12 12">
+        <polygon points="6,1.6 10.6,10 1.4,10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="th-ico-matruk" viewBox="0 0 12 12">
+        <rect x="1.8" y="1.8" width="8.4" height="8.4" rx="1" fill="none" stroke="currentColor" stroke-width="1.35" />
+        <line x1="2.2" y1="9.8" x2="9.8" y2="2.2" stroke="currentColor" stroke-width="1.4" />
+      </symbol>
+      <symbol id="th-ico-accused_fabricator" viewBox="0 0 12 12">
+        <polygon points="3.9,1 8.1,1 11,3.9 11,8.1 8.1,11 3.9,11 1,8.1 1,3.9" fill="currentColor" />
+        <path d="M4 4l4 4M8 4l-4 4" stroke="var(--paper-card)" stroke-width="1.4" stroke-linecap="round" />
+      </symbol>
+      <symbol id="th-ico-unknown" viewBox="0 0 12 12">
+        <rect x="1.6" y="1.6" width="8.8" height="8.8" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.3" />
+        <path
+          d="M4.55 4.45a1.55 1.55 0 0 1 2.9 0.7c0 1.05-1.45 1.2-1.45 2.15"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.25"
+          stroke-linecap="round"
+        />
+        <circle cx="6" cy="8.9" r="0.7" fill="currentColor" />
+      </symbol>
+      <symbol id="th-ico-collector" viewBox="0 0 12 12">
+        <path
+          d="M1.4 2.7c1.6 0 3.2 0.35 4.6 1.2 1.4-0.85 3-1.2 4.6-1.2v6.9c-1.6 0-3.2 0.35-4.6 1.1-1.4-0.75-3-1.1-4.6-1.1z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.2"
+          stroke-linejoin="round"
+        />
+        <line x1="6" y1="3.9" x2="6" y2="10.7" stroke="currentColor" stroke-width="1.15" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <nav
+    class="profile-breadcrumb"
+    aria-label={isRtl ? 'مسار التنقل' : 'Breadcrumb'}
+    data-pagefind-ignore="all"
+  >
+    <a href={homeHref}>{isRtl ? 'تتبع الحديث' : 'Trace Hadith'}</a>
+    <span class="crumb-sep" aria-hidden="true">/</span>
+    <a href={directoryHref}>{isRtl ? 'الرواة' : 'Narrators'}</a>
+    <span class="crumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page">{primaryName}</span>
+  </nav>
+
+  <div class="profile-layout">
+    <div class="profile-main">
+      <header class="profile-header" data-pagefind-body data-pagefind-filter={`lang:${lang}`}>
+        <div class="profile-badge-row">
+          <span class="th-grade-chip" data-grade={narrator.grade}>
+            <svg class="th-grade-ico" width="12" height="12" aria-hidden="true" focusable="false">
+              <use href={`#th-ico-${narrator.grade}`} />
+            </svg>
+            <span>{gradeMeta.label}</span>
+          </span>
+          <span class={`profile-status-seal ${statusMeta.css}`}>
+            {isRtl ? statusMeta.ar : statusMeta.en}
+          </span>
+        </div>
+
+        <h1 class="profile-title">{primaryName}</h1>
+        <p class="profile-secondary-name">
+          <bdi dir={isRtl ? 'ltr' : 'rtl'} lang={isRtl ? 'en' : 'ar'}>
+            {secondaryName}
+          </bdi>
+        </p>
+        {showLineage && (
+          <p class="profile-lineage">{fullLineage}</p>
+        )}
+      </header>
+
+      <!-- Overall Verdict Panel -->
+      <section class="profile-section" aria-labelledby="verdict-panel-heading">
+        <h2 id="verdict-panel-heading" class="profile-section-heading">
+          {isRtl ? 'الحكم على الراوي' : 'Overall Verdict'}
+        </h2>
+
+        {narrator.group === 'companion' ? (
+          <div class="profile-consensus-panel" data-grade="companion">
+            <div class="profile-panel-head">
+              <svg class="th-grade-ico" width="14" height="14" aria-hidden="true" focusable="false">
+                <use href="#th-ico-companion" />
+              </svg>
+              <h3>
+                {isRtl
+                  ? 'إجماع أهل السنة على عدالة الصحابة'
+                  : 'Sunni Consensus on Companions (عدالة الصحابة)'}
+              </h3>
+            </div>
+            <p>
+              {isRtl
+                ? 'أجمع أهل السنة على عدالة جميع الصحابة في رواية الحديث وتوثيقهم في النقل (كما قرر الخطيب البغدادي والحافظ ابن حجر في الإصابة)، والعدالة في الرواية مستقلة عن مفهوم العصمة. لذلك لا يُعرض لهم مقياس الجرح والضعف.'
+                : 'Sunni Hadith scholarship affirms the collective uprightness of all Companions in transmission (as documented by al-Khatib al-Baghdadi and Ibn Hajar in al-Isabah). Uprightness in transmission is distinct from infallibility (عصمة), so no weakness spectrum is applied here.'}
+            </p>
+          </div>
+        ) : narrator.group === 'prophet' ? (
+          <div class="profile-consensus-panel" data-grade="prophet">
+            <div class="profile-panel-head">
+              <svg class="th-grade-ico" width="14" height="14" aria-hidden="true" focusable="false">
+                <use href="#th-ico-prophet" />
+              </svg>
+              <h3>
+                {isRtl ? 'أصل الرواية النبوية' : 'Prophetic Origin'}
+              </h3>
+            </div>
+            <p>
+              {isRtl
+                ? 'يمثل هذا السجل الأصل النبوي ﷺ الذي تصدر عنه الأسانيد في هذه الدراسة، ويقف خارج مقاييس النقد والجرح والتعديل المخصصة للرواة البشر.'
+                : 'This record represents the Prophetic origin ﷺ from which the transmission chains in this study begin. It stands outside all human narrator reliability scales.'}
+            </p>
+          </div>
+        ) : narrator.group === 'compiler' ? (
+          <div class="profile-consensus-panel" data-grade="collector">
+            <div class="profile-panel-head">
+              <svg class="th-grade-ico" width="14" height="14" aria-hidden="true" focusable="false">
+                <use href="#th-ico-collector" />
+              </svg>
+              <h3>
+                {isRtl ? 'مصنِّف في دواوين السنة' : 'Canonical Hadith Compiler'}
+              </h3>
+            </div>
+            <p>
+              {isRtl
+                ? narrator.notes_ar || 'إمام مصنِّف ورد في ختام الأسانيد بوصفه مصدر تدوين الرواية في كتابه المعتمد.'
+                : narrator.notes_en || 'Canonical compiler appearing at the terminal end of the transmission routes as the primary written source.'}
+            </p>
+          </div>
+        ) : (
+          <div class="profile-spectrum-card">
+            <ol
+              class="profile-spectrum"
+              aria-label={isRtl ? 'مقياس درجات الرواة' : 'Narrator reliability spectrum'}
+            >
+              {spectrumStops.map((stop) => {
+                const isActive = stop.matches(narrator.grade as NarratorReliabilityGrade);
+                return (
+                  <li
+                    class={`spectrum-stop${isActive ? ' is-active' : ''}`}
+                    data-grade={stop.grade}
+                    aria-current={isActive ? 'true' : undefined}
+                  >
+                    <svg class="th-grade-ico" width="12" height="12" aria-hidden="true" focusable="false">
+                      <use href={`#th-ico-${stop.grade}`} />
+                    </svg>
+                    <span class="spectrum-label">{isRtl ? stop.labelAr : stop.labelEn}</span>
+                  </li>
+                );
+              })}
+            </ol>
+
+            {(isRtl ? narrator.notes_ar : narrator.notes_en) && (
+              <p
+                class="profile-takeaway"
+                set:html={formatInlineBidi(
+                  isRtl ? narrator.notes_ar : narrator.notes_en,
+                  isRtl
+                )}
+              />
+            )}
+
+            <details class="profile-rank-guide">
+              <summary>
+                {isRtl
+                  ? 'دليل مراتب تقريب التهذيب لابن حجر'
+                  : 'Ibn Hajar Taqrib rank guide'}
+              </summary>
+              <ul>
+                <li>
+                  {isRtl
+                    ? 'المرتبتان 2 و3: ثقة (ضابط متقن أو مؤكد التوثيق).'
+                    : 'Ranks 2 and 3: Trustworthy (ثقة), either emphasized or standard.'}
+                </li>
+                <li>
+                  {isRtl
+                    ? 'المرتبتان 4 و5: صدوق (حسن الضبط أو له أوهام يسيرة).'
+                    : 'Ranks 4 and 5: Truthful (صدوق), either standard or with occasional errors.'}
+                </li>
+                <li>
+                  {isRtl
+                    ? 'المرتبة 6: مقبول (قليل الحديث يُقبل إذا توبع).'
+                    : 'Rank 6: Acceptable (مقبول), accepted when corroborated.'}
+                </li>
+                <li>
+                  {isRtl
+                    ? 'المرتبة 8: ضعيف (لا يحتج به وحده).'
+                    : 'Rank 8: Weak (ضعيف), not standalone proof.'}
+                </li>
+                <li>
+                  {isRtl
+                    ? 'المراتب 10 إلى 12: متروك أو متهم أو كذاب.'
+                    : 'Ranks 10 to 12: Abandoned (متروك), accused, or fabricator.'}
+                </li>
+                <li>
+                  {isRtl
+                    ? 'المرتبتان 7 و9: مجهول الحال أو مجهول العين.'
+                    : 'Ranks 7 and 9: Unknown condition or unknown identity (مجهول).'}
+                </li>
+              </ul>
+            </details>
+          </div>
+        )}
+      </section>
+
+      <!-- Conditional Flags Callouts -->
+      {hasConditionalFlags && (
+        <section class="profile-section" aria-labelledby="flags-heading">
+          <h2 id="flags-heading" class="profile-section-heading">
+            {isRtl ? 'ملاحظات نقدية وتنبيهات خاصة' : 'Transmission & Biographical Notes'}
+          </h2>
+          <div class="profile-flags-stack">
+            {narrator.flags.tadlis && (
+              <div class="profile-flag-callout is-tadlis">
+                <strong>
+                  {isRtl
+                    ? 'تنبيه التدليس: '
+                    : 'Concealed transmission (التدليس): '}
+                </strong>
+                <span>
+                  {(isRtl ? narrator.flags.tadlis_note_ar : narrator.flags.tadlis_note_en) ||
+                    (isRtl
+                      ? 'وُصف بالتدليس في كتب الرجال؛ يُنظر في صيغة الأداء والتصريح بالسماع عند التحقيق.'
+                      : 'Noted for concealed transmission (التدليس) in biographical works. Audition wording should be checked on each route.')}
+                </span>
+              </div>
+            )}
+
+            {narrator.flags.ikhtilat && (
+              <div class="profile-flag-callout">
+                <strong>
+                  {isRtl ? 'الاختلاط وتغير الحفظ: ' : 'Memory change (الاختلاط): '}
+                </strong>
+                <span>
+                  {(isRtl ? narrator.flags.ikhtilat_note_ar : narrator.flags.ikhtilat_note_en) ||
+                    (isRtl
+                      ? 'ذُكر له تغيّر في آخر عمره؛ يُميّز بين من سمع منه قديما ومن سمع منه بعد التغير.'
+                      : 'Biographical sources note late-life memory change (الاختلاط).')}
+                </span>
+              </div>
+            )}
+
+            {narrator.flags.sight_loss && (
+              <div class="profile-flag-callout">
+                <strong>{isRtl ? 'كف البصر: ' : 'Sight loss: '}</strong>
+                <span>
+                  {(isRtl ? narrator.flags.sight_loss_note_ar : narrator.flags.sight_loss_note_en) ||
+                    (isRtl
+                      ? 'وُصف في كتب التراجم بأنه ضرير أو كُف بصره.'
+                      : 'Biographical sources record visual impairment or blindness.')}
+                </span>
+              </div>
+            )}
+
+            {(narrator.flags.doctrinal_note_en || narrator.flags.doctrinal_note_ar) && (
+              <div class="profile-flag-callout">
+                <strong>{isRtl ? 'ملاحظة عقدية: ' : 'Doctrinal note: '}</strong>
+                <span>
+                  {isRtl
+                    ? narrator.flags.doctrinal_note_ar || narrator.flags.doctrinal_note_en
+                    : narrator.flags.doctrinal_note_en || narrator.flags.doctrinal_note_ar}
+                </span>
+              </div>
+            )}
+          </div>
+        </section>
+      )}
+
+      <!-- Attributed Scholar Verdicts -->
+      <section class="profile-section" aria-labelledby="verdicts-heading">
+        <h2 id="verdicts-heading" class="profile-section-heading">
+          {isRtl ? 'أقوال الأئمة والنقاد' : 'Attributed Scholar Verdicts'}
+        </h2>
+
+        {hasDisagreement && (tadilVerdicts.length > 0 || jarhVerdicts.length > 0) && (
+          <div class="profile-disagreement-box">
+            <h3 class="profile-disagreement-title">
+              {isRtl
+                ? 'خلاف النقاد: التعديل مقابل الجرح'
+                : 'Scholarly Disagreement: Praise vs. Criticism'}
+            </h3>
+            <div class="profile-disagreement-grid">
+              <div class="disagreement-col is-tadil">
+                <h4>{isRtl ? 'التعديل' : 'Praise (التعديل)'}</h4>
+                {tadilVerdicts.map((v) => (
+                  <div class="disagreement-item">
+                    <p class="verdict-imam">
+                      {isRtl ? v.imam_ar : v.imam_en}
+                      {v.imam_death_ah !== null && (
+                        <span class="verdict-imam-death">
+                          {isRtl ? ` (ت ${v.imam_death_ah} هـ)` : ` (d. ${v.imam_death_ah} AH)`}
+                        </span>
+                      )}
+                    </p>
+                    {v.quote_ar && (
+                      <p class="verdict-quote ar-prose" dir="rtl" lang="ar">
+                        {v.is_verbatim_quote ? `«${v.quote_ar}»` : v.quote_ar}
+                      </p>
+                    )}
+                    <p
+                      class="verdict-summary"
+                      set:html={formatInlineBidi(
+                        isRtl ? v.summary_ar : v.summary_en,
+                        isRtl
+                      )}
+                    />
+                  </div>
+                ))}
+              </div>
+
+              <div class="disagreement-col is-jarh">
+                <h4>{isRtl ? 'الجرح والتحفظ' : 'Criticism (الجرح)'}</h4>
+                {jarhVerdicts.map((v) => (
+                  <div class="disagreement-item">
+                    <p class="verdict-imam">
+                      {isRtl ? v.imam_ar : v.imam_en}
+                      {v.imam_death_ah !== null && (
+                        <span class="verdict-imam-death">
+                          {isRtl ? ` (ت ${v.imam_death_ah} هـ)` : ` (d. ${v.imam_death_ah} AH)`}
+                        </span>
+                      )}
+                    </p>
+                    {v.quote_ar && (
+                      <p class="verdict-quote ar-prose" dir="rtl" lang="ar">
+                        {v.is_verbatim_quote ? `«${v.quote_ar}»` : v.quote_ar}
+                      </p>
+                    )}
+                    <p
+                      class="verdict-summary"
+                      set:html={formatInlineBidi(
+                        isRtl ? v.summary_ar : v.summary_en,
+                        isRtl
+                      )}
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {(isRtl ? narrator.disagreement.reconciliation_ar : narrator.disagreement.reconciliation_en) && (
+              <p class="disagreement-reconciliation">
+                <strong>{isRtl ? 'الجمع والترجيح: ' : 'Reconciliation: '}</strong>
+                <Fragment
+                  set:html={formatInlineBidi(
+                    isRtl
+                      ? narrator.disagreement.reconciliation_ar
+                      : narrator.disagreement.reconciliation_en,
+                    isRtl
+                  )}
+                />
+              </p>
+            )}
+          </div>
+        )}
+
+        {narrator.verdicts.length === 0 ? (
+          <p class="profile-empty-note">
+            {isRtl
+              ? 'لا توجد أقوال موثقة مسجلة بعد في ملف الدراسة.'
+              : 'No individual critic attributions are recorded in this bundle yet.'}
+          </p>
+        ) : (
+          <div class="profile-verdicts-list">
+            {narrator.verdicts.map((v) => {
+              const sLabel = isRtl ? stanceLabels[v.stance].ar : stanceLabels[v.stance].en;
+              return (
+                <article class="profile-verdict-card" data-stance={v.stance}>
+                  <div class="profile-verdict-head">
+                    <p class="verdict-imam">
+                      {isRtl ? v.imam_ar : v.imam_en}
+                      {v.imam_death_ah !== null && (
+                        <span class="verdict-imam-death">
+                          {isRtl ? ` (ت ${v.imam_death_ah} هـ)` : ` (d. ${v.imam_death_ah} AH)`}
+                        </span>
+                      )}
+                    </p>
+                    <span class="verdict-stance-tag">{sLabel}</span>
+                  </div>
+
+                  {v.quote_ar && (
+                    <div class="verdict-ar-wrap">
+                      {!v.is_verbatim_quote && (
+                        <span class="verdict-note-label">
+                          {isRtl ? 'خلاصة موثقة (غير حرفية)' : 'Summary note (not verbatim)'}
+                        </span>
+                      )}
+                      <p class="verdict-quote ar-prose" dir="rtl" lang="ar">
+                        {v.is_verbatim_quote ? `«${v.quote_ar}»` : v.quote_ar}
+                      </p>
+                    </div>
+                  )}
+
+                  <p
+                    class="verdict-summary"
+                    set:html={formatInlineBidi(
+                      isRtl ? v.summary_ar : v.summary_en,
+                      isRtl
+                    )}
+                  />
+
+                  <div class="profile-verdict-foot">
+                    <span class="verdict-source">
+                      {isRtl ? v.source_ar : v.source_en}
+                    </span>
+                    {v.turath_url && (
+                      <a
+                        href={v.turath_url}
+                        class="verdict-turath-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {isRtl ? 'التحقق في تراث' : 'Verify on Turath'}
+                      </a>
+                    )}
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        )}
+      </section>
+
+      <!-- Teachers & Students -->
+      <section class="profile-section" aria-labelledby="rels-heading">
+        <h2 id="rels-heading" class="profile-section-heading">
+          {isRtl ? 'الشيوخ والتلاميذ' : 'Teachers & Students'}
+        </h2>
+
+        <div class="profile-rels-grid">
+          <div class="profile-rel-block">
+            <h3>{isRtl ? 'شيوخه' : 'Teachers (شيوخه)'}</h3>
+            {narrator.teachers.length === 0 ? (
+              <p class="profile-empty-note">
+                {isRtl ? 'لا يوجد شيوخ مسجلون في السلاسل الحالية.' : 'None recorded in current chains.'}
+              </p>
+            ) : (
+              <>
+                <ul class="profile-rel-list">
+                  {teachersInline.map((rel) => {
+                    const relName = isRtl ? rel.name_ar : rel.name_en;
+                    const relHref = isRtl
+                      ? `/ar/narrators/${rel.slug}/`
+                      : `/narrators/${rel.slug}/`;
+                    const srcLabel = isRtl
+                      ? relSourceLabels[rel.source].ar
+                      : relSourceLabels[rel.source].en;
+                    return (
+                      <li class="profile-rel-item">
+                        {rel.published ? (
+                          <a href={relHref} class="profile-rel-link">{relName}</a>
+                        ) : (
+                          <span class="profile-rel-text">{relName}</span>
+                        )}
+                        <span class="profile-rel-source">{srcLabel}</span>
+                      </li>
+                    );
+                  })}
+                </ul>
+                {teachersOverflow.length > 0 && (
+                  <details class="profile-rel-overflow">
+                    <summary>
+                      {isRtl
+                        ? `عرض المزيد (${teachersOverflow.length})`
+                        : `Show more (${teachersOverflow.length})`}
+                    </summary>
+                    <ul class="profile-rel-list">
+                      {teachersOverflow.map((rel) => {
+                        const relName = isRtl ? rel.name_ar : rel.name_en;
+                        const relHref = isRtl
+                          ? `/ar/narrators/${rel.slug}/`
+                          : `/narrators/${rel.slug}/`;
+                        const srcLabel = isRtl
+                          ? relSourceLabels[rel.source].ar
+                          : relSourceLabels[rel.source].en;
+                        return (
+                          <li class="profile-rel-item">
+                            {rel.published ? (
+                              <a href={relHref} class="profile-rel-link">{relName}</a>
+                            ) : (
+                              <span class="profile-rel-text">{relName}</span>
+                            )}
+                            <span class="profile-rel-source">{srcLabel}</span>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </details>
+                )}
+              </>
+            )}
+          </div>
+
+          <div class="profile-rel-block">
+            <h3>{isRtl ? 'تلاميذه' : 'Students (تلاميذه)'}</h3>
+            {narrator.students.length === 0 ? (
+              <p class="profile-empty-note">
+                {isRtl ? 'لا يوجد تلاميذ مسجلون في السلاسل الحالية.' : 'None recorded in current chains.'}
+              </p>
+            ) : (
+              <>
+                <ul class="profile-rel-list">
+                  {studentsInline.map((rel) => {
+                    const relName = isRtl ? rel.name_ar : rel.name_en;
+                    const relHref = isRtl
+                      ? `/ar/narrators/${rel.slug}/`
+                      : `/narrators/${rel.slug}/`;
+                    const srcLabel = isRtl
+                      ? relSourceLabels[rel.source].ar
+                      : relSourceLabels[rel.source].en;
+                    return (
+                      <li class="profile-rel-item">
+                        {rel.published ? (
+                          <a href={relHref} class="profile-rel-link">{relName}</a>
+                        ) : (
+                          <span class="profile-rel-text">{relName}</span>
+                        )}
+                        <span class="profile-rel-source">{srcLabel}</span>
+                      </li>
+                    );
+                  })}
+                </ul>
+                {studentsOverflow.length > 0 && (
+                  <details class="profile-rel-overflow">
+                    <summary>
+                      {isRtl
+                        ? `عرض المزيد (${studentsOverflow.length})`
+                        : `Show more (${studentsOverflow.length})`}
+                    </summary>
+                    <ul class="profile-rel-list">
+                      {studentsOverflow.map((rel) => {
+                        const relName = isRtl ? rel.name_ar : rel.name_en;
+                        const relHref = isRtl
+                          ? `/ar/narrators/${rel.slug}/`
+                          : `/narrators/${rel.slug}/`;
+                        const srcLabel = isRtl
+                          ? relSourceLabels[rel.source].ar
+                          : relSourceLabels[rel.source].en;
+                        return (
+                          <li class="profile-rel-item">
+                            {rel.published ? (
+                              <a href={relHref} class="profile-rel-link">{relName}</a>
+                            ) : (
+                              <span class="profile-rel-text">{relName}</span>
+                            )}
+                            <span class="profile-rel-source">{srcLabel}</span>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </details>
+                )}
+              </>
+            )}
+          </div>
+        </div>
+      </section>
+
+      <!-- Appearances Ledger -->
+      <section class="profile-section" aria-labelledby="appearances-heading">
+        <h2 id="appearances-heading" class="profile-section-heading">
+          {isRtl ? 'الدراسات التي ورد فيها' : 'Appearances Ledger'}
+        </h2>
+        {appearances.length === 0 ? (
+          <p class="profile-empty-note">
+            {isRtl ? 'لم يُربط هذا الراوي بأي دراسة منشورة بعد.' : 'No published Hadith studies linked yet.'}
+          </p>
+        ) : (
+          <ul class="profile-appearances-list">
+            {appearances.map((app) => {
+              const href = isRtl ? app.href_ar : app.href_en;
+              const title = isRtl ? app.title_ar : app.title_en;
+              const collections = (isRtl ? app.collections_ar : app.collections_en).join(' · ');
+              const mappedRoles = app.roles
+                .map((r) => (roleLabels[r] ? (isRtl ? roleLabels[r].ar : roleLabels[r].en) : r))
+                .join(' · ');
+              return (
+                <li class="profile-appearance-card">
+                  <div class="appearance-head">
+                    {app.folio_number && (
+                      <span class="appearance-folio">
+                        {isRtl ? `الدراسة ${app.folio_number}` : `Folio ${app.folio_number}`}
+                      </span>
+                    )}
+                    <a href={href} class="appearance-title">
+                      {title}
+                    </a>
+                  </div>
+                  <p class="appearance-meta">
+                    {app.route_ids.length > 0 && (
+                      <span>
+                        {isRtl ? 'الطرق: ' : 'Routes: '}
+                        {app.route_ids.join(', ')}
+                      </span>
+                    )}
+                    {app.rejected_route_ids.length > 0 && (
+                      <span
+                        class="classical-status-badge"
+                        data-classical-status="rejected"
+                        title={`${lensLabels.classical}: ${getClassicalStatusMeta('rejected', lang).tooltip}`}
+                      >
+                        {`${getClassicalStatusMeta('rejected', lang).mark} ${getClassicalStatusMeta('rejected', lang).label}: ${app.rejected_route_ids.join(isRtl ? '، ' : ', ')}`}
+                      </span>
+                    )}
+                    {app.corroborative_route_ids.length > 0 && (
+                      <span
+                        class="classical-status-badge"
+                        data-classical-status="corroborative_only"
+                        title={`${lensLabels.classical}: ${getClassicalStatusMeta('corroborative_only', lang).tooltip}`}
+                      >
+                        {`${getClassicalStatusMeta('corroborative_only', lang).mark} ${getClassicalStatusMeta('corroborative_only', lang).label}: ${app.corroborative_route_ids.join(isRtl ? '، ' : ', ')}`}
+                      </span>
+                    )}
+                    {app.needs_verification_route_ids.length > 0 && (
+                      <span
+                        class="classical-status-badge"
+                        data-classical-status="needs_verification"
+                        title={`${lensLabels.classical}: ${getClassicalStatusMeta('needs_verification', lang).tooltip}`}
+                      >
+                        {`${getClassicalStatusMeta('needs_verification', lang).mark} ${getClassicalStatusMeta('needs_verification', lang).label}: ${app.needs_verification_route_ids.join(isRtl ? '، ' : ', ')}`}
+                      </span>
+                    )}
+                    {app.icma_role_counts &&
+                      ICMA_ROUTE_ROLE_ORDER.filter((r) => (app.icma_role_counts?.[r] ?? 0) > 0).map(
+                        (roleKey) => {
+                          const rMeta = getIcmaRoleMeta(roleKey, lang);
+                          const cnt = app.icma_role_counts?.[roleKey] ?? 0;
+                          return (
+                            <span
+                              class="icma-role-badge"
+                              data-icma-role={roleKey}
+                              title={`${lensLabels.icma}: ${rMeta.tooltip}`}
+                            >
+                              {`${rMeta.mark} ${rMeta.label} (${cnt})`}
+                            </span>
+                          );
+                        },
+                      )}
+                    {collections && (
+                      <span>
+                        {' · '}
+                        {collections}
+                      </span>
+                    )}
+                    {mappedRoles && (
+                      <span>
+                        {' · '}
+                        {mappedRoles}
+                      </span>
+                    )}
+                  </p>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </section>
+
+      <!-- Verification Transparency Footer -->
+      <footer class="profile-verification-footer">
+        <div class="verification-footer-top">
+          <span class={`profile-status-seal ${statusMeta.css}`}>
+            {isRtl ? statusMeta.ar : statusMeta.en}
+          </span>
+          <span class="verification-date">
+            {isRtl
+              ? `آخر مراجعة: ${narrator.verification.last_verified_at}`
+              : `Last updated: ${narrator.verification.last_verified_at}`}
+          </span>
+        </div>
+
+        {narrator.verification.status !== 'verified' &&
+          narrator.verification.missing_fields.length > 0 && (
+            <p class="verification-missing">
+              <strong>
+                {isRtl ? 'بيانات بحاجة إلى تحقيق من المصدر: ' : 'Fields pending primary verification: '}
+              </strong>
+              {narrator.verification.missing_fields.join(', ')}
+            </p>
+          )}
+
+        {(isRtl ? narrator.verification.notes_ar : narrator.verification.notes_en) && (
+          <p class="verification-note">
+            {isRtl ? narrator.verification.notes_ar : narrator.verification.notes_en}
+          </p>
+        )}
+
+        <p class="verification-actions">
+          <a href={correctionHref}>
+            {isRtl ? 'الإبلاغ عن تصحيح علمي (بريد إلكتروني)' : 'Report a correction (email)'}
+          </a>
+        </p>
+      </footer>
+    </div>
+
+    <!-- Archival Fact Sheet Sidebar -->
+    <aside
+      class="profile-sidebar"
+      aria-label={isRtl ? 'بطاقة بيانات الراوي' : 'Archival Fact Sheet'}
+    >
+      <div class="fact-sheet">
+        <h2 class="fact-sheet-title">
+          {isRtl ? 'بطاقة بيانات الراوي' : 'Archival Fact Sheet'}
+        </h2>
+        <dl class="fact-sheet-list">
+          <div class="fact-row">
+            <dt>{isRtl ? 'الفئة' : 'Group'}</dt>
+            <dd>{groupLabel}</dd>
+          </div>
+
+          <div class="fact-row">
+            <dt>{isRtl ? 'الطبقة (ابن حجر)' : 'Generation Layer'}</dt>
+            <dd>
+              {narrator.ibn_hajar_tabaqah !== null ? (
+                <span>
+                  {isRtl
+                    ? `الطبقة ${narrator.ibn_hajar_tabaqah}`
+                    : `Layer ${narrator.ibn_hajar_tabaqah}`}
+                </span>
+              ) : (
+                <span class="fact-unverified">
+                  {isRtl
+                    ? 'غير موثقة [بحاجة إلى تحقيق من المصدر]'
+                    : 'Unverified [Needs Primary Verification]'}
+                </span>
+              )}
+              {narrator.chain_depth !== null && (
+                <span class="fact-subnote">
+                  {isRtl
+                    ? `موقعه في سلسلة الإسناد: ${narrator.chain_depth}`
+                    : `Local chain depth: ${narrator.chain_depth}`}
+                </span>
+              )}
+            </dd>
+          </div>
+
+          <div class="fact-row">
+            <dt>{isRtl ? 'سنة الوفاة' : 'Death Year'}</dt>
+            <dd>{formatDeathFact(narrator)}</dd>
+          </div>
+
+          <div class="fact-row">
+            <dt>{isRtl ? 'البلد' : 'Region / City'}</dt>
+            <dd>
+              {(isRtl ? narrator.region_ar : narrator.region_en) ||
+                (isRtl ? 'غير مسجل' : 'Unrecorded')}
+            </dd>
+          </div>
+
+          {narrator.kunya && (
+            <div class="fact-row">
+              <dt>{isRtl ? 'الكنية' : 'Byname (الكنية)'}</dt>
+              <dd>{narrator.kunya}</dd>
+            </div>
+          )}
+
+          {taqribText && (
+            <div class="fact-row">
+              <dt>{isRtl ? 'تقريب التهذيب' : 'Taqrib Ref'}</dt>
+              <dd>{taqribText}</dd>
+            </div>
+          )}
+
+          {extraRefs.map((ref) => (
+            <div class="fact-row">
+              <dt>{isRtl ? ref.labelAr : ref.labelEn}</dt>
+              <dd>{ref.value}</dd>
+            </div>
+          ))}
+
+          <div class="fact-row">
+            <dt>{isRtl ? 'حالة التوثيق' : 'Record Status'}</dt>
+            <dd>
+              <span class={`profile-status-seal ${statusMeta.css}`}>
+                {isRtl ? statusMeta.ar : statusMeta.en}
+              </span>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </aside>
+  </div>
+</article>

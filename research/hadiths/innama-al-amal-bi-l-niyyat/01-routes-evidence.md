@@ -1,0 +1,4005 @@
+# Routes Evidence: `innama-al-amal-bi-l-niyyat` (Folio 02)
+
+Primary-source evidence dossier for all 167 routes (`R1` to `R170`, legacy unused IDs `R95`, `R146`, `R152`) in `src/data/hadiths/innama-al-amal-bi-l-niyyat.json`. 44 of them (`34` rejected and `10` `needs_verification`) are set aside and disclosed transparently, never counted as support.
+R1 to R18 were migrated verbatim from the verified Turath research dossier (initial primary-source research pass).
+
+## R1: Sahih al-Bukhari #1 (al-Bugha 1/3)
+- **Collection:** Sahih al-Bukhari (Sahih al-Bukhari #1 (al-Bugha 1/3))
+- **Turath Book ID:** `735`
+- **Page ID:** `13`
+- **Turath URL:** https://app.turath.io/book/735?page=13
+- **Verbatim Arabic Chain:** حَدَّثَنَا الْحُمَيْدِيُّ عَبْدُ اللَّهِ بْنُ الزُّبَيْرِ قَالَ: حَدَّثَنَا سُفْيَانُ قَالَ: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْأَنْصَارِيُّ قَالَ: أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ التَّيْمِيُّ: أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁ عَلَى الْمِنْبَرِ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.
+- **Transmission Terms (`صيغ الأداء`):** سمعت / سمعت / أنه سمع / أخبرني / حدثنا / حدثنا / حدثنا
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_HUMAYDI` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_HUMAYDI` <- `NAR_SUFYAN_UYAYNAH` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_YAHYA_ANSARI` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبرني`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`أنه سمع`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): verified in migrated Turath dossier.
+
+## R2: Musnad al-Humaydi #28 (1/163)
+- **Collection:** Musnad al-Humaydi (Musnad al-Humaydi #28 (1/163))
+- **Turath Book ID:** `8493`
+- **Page ID:** `32`
+- **Turath URL:** https://app.turath.io/book/8493?page=32
+- **Verbatim Arabic Chain:** حَدَّثَنَا الْحُمَيْدِيُّ، ثنا سُفْيَانُ، ثنا يَحْيَى بْنُ سَعِيدٍ، أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ التَّيْمِيُّ أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ عَلَى الْمِنْبَرِ يُخْبِرُ بِذَلِكَ عَنْ رَسُولِ اللَّهِ ﷺ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.
+- **Transmission Terms (`صيغ الأداء`):** سمعت / سمعت / أنه سمع / أخبرني / ثنا / ثنا
+- **Edge-by-Edge Proof:**
+  - `NAR_HUMAYDI` <- `NAR_SUFYAN_UYAYNAH` (`ثنا`): verified in migrated Turath dossier.
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_YAHYA_ANSARI` (`ثنا`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبرني`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`أنه سمع`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): verified in migrated Turath dossier.
+
+## R3: Musnad Ahmad #168 (Risalah 1/303)
+- **Collection:** Musnad Ahmad ibn Hanbal (Musnad Ahmad #168 (Risalah 1/303))
+- **Turath Book ID:** `25794`
+- **Page ID:** `279`
+- **Turath URL:** https://app.turath.io/book/25794?page=279
+- **Verbatim Arabic Chain:** حَدَّثَنَا سُفْيَانُ، عَنْ يَحْيَى، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، قَالَ: سَمِعْتُ عُمَرَ يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ ﷿، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.
+- **Transmission Terms (`صيغ الأداء`):** سمعت / سمعت / عن / عن / عن / حدثنا
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_SUFYAN_UYAYNAH` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_YAHYA_ANSARI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): verified in migrated Turath dossier.
+
+## R4: Sahih al-Bukhari #54 (al-Bugha 1/30)
+- **Collection:** Sahih al-Bukhari (Sahih al-Bukhari #54 (al-Bugha 1/30))
+- **Turath Book ID:** `735`
+- **Page ID:** `107`
+- **Turath URL:** https://app.turath.io/book/735?page=107
+- **Verbatim Arabic Chain:** حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ قَالَ: أَخْبَرَنَا مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ: أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ:
+- **Verbatim Arabic Matn:** الْأَعْمَالُ بِالنِّيَّةِ، وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.
+- **Transmission Terms (`صيغ الأداء`):** أن قال / عن / عن / عن / عن / أخبرنا / حدثنا
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_QANABI` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_QANABI` <- `NAR_MALIK` (`أخبرنا`): verified in migrated Turath dossier.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`أن قال`): verified in migrated Turath dossier.
+
+## R5: Sahih al-Bukhari #5070 (al-Bugha #4783, 5/1951)
+- **Collection:** Sahih al-Bukhari (Sahih al-Bukhari #5070 (al-Bugha #4783, 5/1951))
+- **Turath Book ID:** `735`
+- **Page ID:** `7655`
+- **Turath URL:** https://app.turath.io/book/735?page=7655
+- **Verbatim Arabic Chain:** حَدَّثَنَا يَحْيَى بْنُ قَزَعَةَ: حَدَّثَنَا مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ بْنِ الْحَارِثِ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ ﵁ قَالَ: قَالَ النَّبِيُّ ﷺ:
+- **Verbatim Arabic Matn:** الْعَمَلُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ ﷺ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.
+- **Transmission Terms (`صيغ الأداء`):** قال / عن / عن / عن / عن / حدثنا / حدثنا
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_YAHYA_QAZAAH` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_QAZAAH` <- `NAR_MALIK` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): verified in migrated Turath dossier.
+
+## R6: Sahih Muslim #1907 (3/1515)
+- **Collection:** Sahih Muslim (Sahih Muslim #1907 (3/1515))
+- **Turath Book ID:** `1727`
+- **Page ID:** `4862`
+- **Turath URL:** https://app.turath.io/book/1727?page=4862
+- **Verbatim Arabic Chain:** حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ بْنِ قَعْنَبٍ. حَدَّثَنَا مَالِكٌ عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بن وقاص، عن عمر ابن الْخَطَّابِ. قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ. وَإِنَّمَا لِامْرِئٍ مَا نَوَى. فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ. وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إلى ما هاجر إليه.
+- **Transmission Terms (`صيغ الأداء`):** قال / عن / عن / عن / عن / حدثنا / حدثنا
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_QANABI` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_QANABI` <- `NAR_MALIK` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): verified in migrated Turath dossier.
+
+## R7: Sahih al-Bukhari #2529 (al-Bugha #2392, 2/894)
+- **Collection:** Sahih al-Bukhari (Sahih al-Bukhari #2529 (al-Bugha #2392, 2/894))
+- **Turath Book ID:** `735`
+- **Page ID:** `4070`
+- **Turath URL:** https://app.turath.io/book/735?page=4070
+- **Verbatim Arabic Chain:** حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ، عَنْ سُفْيَانَ: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁، عَنِ النَّبِيِّ ﷺ قَالَ:
+- **Verbatim Arabic Matn:** الْأَعْمَالُ بِالنِّيَّةِ، وَلِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.
+- **Transmission Terms (`صيغ الأداء`):** عن / سمعت / عن / عن / حدثنا / عن / حدثنا
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_MUH_KATHIR_ABDI` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_MUH_KATHIR_ABDI` <- `NAR_SUFYAN_THAWRI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_YAHYA_ANSARI` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): verified in migrated Turath dossier.
+
+## R8: Sunan Abi Dawud #2201 (al-Arna'ut 3/526)
+- **Collection:** Sunan Abi Dawud (Sunan Abi Dawud #2201 (al-Arna'ut 3/526))
+- **Turath Book ID:** `117359`
+- **Page ID:** `1796`
+- **Turath URL:** https://app.turath.io/book/117359?page=1796
+- **Verbatim Arabic Chain:** حدَّثنا محمدُ بنُ كثير، أخبرنا سفيانُ، حدثني يحيي بنُ سعيد، عن محمد بنِ إبراهيمَ التيمي، عن علقمةَ بنِ وقَّاصٍ الليثيِّ سمعتُ عُمَرَ بنَ الخطاب يقول: قال رسولُ الله ﷺ:
+- **Verbatim Arabic Matn:** إنما الأعمالُ بالنيِّة، وإنما لامرىءٍ ما نَوَى، فَمَن كانت هجرتُه إلى اللهِ ورسوله، فهجرته إلى الله ورَسُوله، ومَن كانَت هِجرتُه لِدنيا يُصِيبُها أو امرأةٍ يتزوَّجُها، فهِجرته إلى ما هَاجَرَ إليه.
+- **Transmission Terms (`صيغ الأداء`):** قال / سمعت / عن / عن / حدثني / أخبرنا / حدثنا
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_DAWUD` <- `NAR_MUH_KATHIR_ABDI` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_MUH_KATHIR_ABDI` <- `NAR_SUFYAN_THAWRI` (`أخبرنا`): verified in migrated Turath dossier.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_YAHYA_ANSARI` (`حدثني`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): verified in migrated Turath dossier.
+
+## R9: Sahih al-Bukhari #3898 (al-Bugha #3685, 3/1416)
+- **Collection:** Sahih al-Bukhari (Sahih al-Bukhari #3898 (al-Bugha #3685, 3/1416))
+- **Turath Book ID:** `735`
+- **Page ID:** `5943`
+- **Turath URL:** https://app.turath.io/book/735?page=5943
+- **Verbatim Arabic Chain:** حَدَّثَنَا مُسَدَّدٌ: حَدَّثَنَا حَمَّادٌ، هُوَ ابْنُ زَيْدٍ، عَنْ يَحْيَى، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ قَالَ: سَمِعْتُ عُمَرَ ﵁ قَالَ: سَمِعْتُ النَّبِيَّ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** الْأَعْمَالُ بِالنِّيَّةِ، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ.
+- **Transmission Terms (`صيغ الأداء`):** سمعت / سمعت / عن / عن / عن / حدثنا / حدثنا
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_MUSADDAD` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_MUSADDAD` <- `NAR_HAMMAD_ZAYD` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): verified in migrated Turath dossier.
+
+## R10: Sahih al-Bukhari #6953 (al-Bugha #6553, 6/2551)
+- **Collection:** Sahih al-Bukhari (Sahih al-Bukhari #6953 (al-Bugha #6553, 6/2551))
+- **Turath Book ID:** `735`
+- **Page ID:** `10465`
+- **Turath URL:** https://app.turath.io/book/735?page=10465
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو النُّعْمَانِ: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁ يَخْطُبُ قَالَ: سَمِعْتُ النَّبِيَّ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** يَا أَيُّهَا النَّاسُ، إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ هَاجَرَ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.
+- **Transmission Terms (`صيغ الأداء`):** سمعت / سمعت / عن / عن / عن / حدثنا / حدثنا
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_ABU_NUMAN_ARIM` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_ABU_NUMAN_ARIM` <- `NAR_HAMMAD_ZAYD` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): verified in migrated Turath dossier.
+
+## R11: Sahih Ibn Khuzaymah #142 (1/73)
+- **Collection:** Sahih Ibn Khuzaymah (Sahih Ibn Khuzaymah #142 (1/73))
+- **Turath Book ID:** `1446`
+- **Page ID:** `262`
+- **Turath URL:** https://app.turath.io/book/1446?page=262
+- **Verbatim Arabic Chain:** نا يَحْيَى بْنُ حَبِيبٍ الْحَارِثِيُّ، وَأَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ قَالَا: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** سمعت / سمعت / عن / عن / عن / حدثنا / نا
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_KHUZAYMAH` <- `NAR_YAHYA_HABIB` (`نا`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_HABIB` <- `NAR_HAMMAD_ZAYD` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): verified in migrated Turath dossier.
+
+## R12: Sahih al-Bukhari #6689 (al-Bugha #6311, 6/2461 to 2462)
+- **Collection:** Sahih al-Bukhari (Sahih al-Bukhari #6689 (al-Bugha #6311, 6/2461 to 2462))
+- **Turath Book ID:** `735`
+- **Page ID:** `10064`
+- **Turath URL:** https://app.turath.io/book/735?page=10064
+- **Verbatim Arabic Chain:** حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ: حَدَّثَنَا عَبْدُ الْوَهَّابِ قَالَ: سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ يَقُولُ: أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ: أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.
+- **Transmission Terms (`صيغ الأداء`):** سمعت / سمعت / أنه سمع / أخبرني / سمعت / حدثنا / حدثنا
+- **Edge-by-Edge Proof:**
+  - `COL_BUKHARI` <- `NAR_QUTAYBAH` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_QUTAYBAH` <- `NAR_ABD_WAHHAB_THAQAF` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_ABD_WAHHAB_THAQAF` <- `NAR_YAHYA_ANSARI` (`سمعت`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبرني`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`أنه سمع`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): verified in migrated Turath dossier.
+
+## R13: Jami' al-Tirmidhi #1647 (Shakir 4/179 to 180)
+- **Collection:** Jami' al-Tirmidhi (Jami' al-Tirmidhi #1647 (Shakir 4/179 to 180))
+- **Turath Book ID:** `1435`
+- **Page ID:** `2862`
+- **Turath URL:** https://app.turath.io/book/1435?page=2862
+- **Verbatim Arabic Chain:** حَدَّثَنَا مُحَمَّدُ بْنُ المُثَنَّى قَالَ: حَدَّثَنَا عَبْدُ الوَهَّابِ الثَّقَفِيُّ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، عَنْ عُمَرَ بْنِ الخَطَّابِ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ:
+- **Verbatim Arabic Matn:** إِنَّمَا الأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوْ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** قال / عن / عن / عن / عن / حدثنا / حدثنا
+- **Edge-by-Edge Proof:**
+  - `COL_TIRMIDHI` <- `NAR_MUH_MUTHANNA` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_MUH_MUTHANNA` <- `NAR_ABD_WAHHAB_THAQAF` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_ABD_WAHHAB_THAQAF` <- `NAR_YAHYA_ANSARI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): verified in migrated Turath dossier.
+
+## R14: Musnad Ahmad #300 (Risalah 1/393)
+- **Collection:** Musnad Ahmad ibn Hanbal (Musnad Ahmad #300 (Risalah 1/393))
+- **Turath Book ID:** `25794`
+- **Page ID:** `369`
+- **Turath URL:** https://app.turath.io/book/25794?page=369
+- **Verbatim Arabic Chain:** حَدَّثَنَا يَزِيدُ، أَخْبَرَنَا يَحْيَى بْنُ سَعِيدٍ، أَنَّ مُحَمَّدَ بْنَ إِبْرَاهِيمَ أَخْبَرَهُ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ، يَقُولُ إِنَّهُ سَمِعَ عُمَرَ بْنَ الْخَطَّابِ وَهُوَ يَخْطُبُ النَّاسَ، وَهُوَ يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ، يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْعَمَلُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** سمعت / سمع / أنه سمع / أخبره / أخبرنا / حدثنا
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_YAZID_HARUN` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`أخبرنا`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبره`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`أنه سمع`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): verified in migrated Turath dossier.
+
+## R15: Sunan Ibn Majah #4227 (Hadi 1/890)
+- **Collection:** Sunan Ibn Majah (Sunan Ibn Majah #4227 (Hadi 1/890))
+- **Turath Book ID:** `1194`
+- **Page ID:** `885`
+- **Turath URL:** https://app.turath.io/book/1194?page=885
+- **Verbatim Arabic Chain:** حَدَّثنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ ح وَحَدَّثنا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، قَالَا: أَنْبَأَنَا يَحْيَى بْنُ سَعِيدٍ، أَنَّ مُحَمَّدَ بْنَ إِبْرَاهِيمَ التَّيْمِيَّ أَخْبَرَهُ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ [يقول]: أَنَّهُ سَمِعَ عُمَرَ بْنَ الْخَطَّابِ وَهُوَ يَخْطُبُ النَّاسَ، فَقَالَ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، فَهِجْرتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** سمعت / أنه سمع / أنه سمع / أخبره / أنبأنا / حدثنا / حدثنا
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MAJAH` <- `NAR_IBN_ABI_SHAYBAH` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_IBN_ABI_SHAYBAH` <- `NAR_YAZID_HARUN` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`أنبأنا`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبره`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`أنه سمع`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`أنه سمع`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): verified in migrated Turath dossier.
+
+## R16: Sunan al-Daraqutni #131 (1/76)
+- **Collection:** Sunan al-Daraqutni (Sunan al-Daraqutni #131 (1/76))
+- **Turath Book ID:** `9771`
+- **Page ID:** `124`
+- **Turath URL:** https://app.turath.io/book/9771?page=124
+- **Verbatim Arabic Chain:** نا الْحُسَيْنُ بْنُ إِسْمَاعِيلَ الْقَاضِي، نا يُوسُفُ بْنُ مُوسَى، نا يَزِيدُ بْنُ هَارُونَ، وَجَعْفَرُ بْنُ عَوْنٍ، وَاللَّفْظُ لِيَزِيدَ، أنا يَحْيَى بْنُ سَعِيدٍ، أَنَّ مُحَمَّدَ بْنَ إِبْرَاهِيمَ أَخْبَرَهُ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ، يُحَدِّثُ أَنَّهُ سَمِعَ عُمَرَ بْنَ الْخَطَّابِ، وَهُوَ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لِامْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** سمعت / سمع / أنه سمع / أخبره / أنا / نا / نا / نا
+- **Edge-by-Edge Proof:**
+  - `COL_DARAQUTNI` <- `NAR_MAHAMILI` (`نا`): verified in migrated Turath dossier.
+  - `NAR_MAHAMILI` <- `NAR_YUSUF_MUSA_QATTAN` (`نا`): verified in migrated Turath dossier.
+  - `NAR_YUSUF_MUSA_QATTAN` <- `NAR_YAZID_HARUN` (`نا`): verified in migrated Turath dossier.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`أنا`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبره`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`أنه سمع`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): verified in migrated Turath dossier.
+
+## R17: Sunan al-Nasa'i #75 (Risalah 1/59)
+- **Collection:** Sunan al-Nasa'i (Sunan al-Nasa'i #75 (Risalah 1/59))
+- **Turath Book ID:** `1339`
+- **Page ID:** `164`
+- **Turath URL:** https://app.turath.io/book/1339?page=164
+- **Verbatim Arabic Chain:** أخبرنا سليمانُ بنُ منصور قال: أخبرنا عبدُ اللهُ بنُ المُبارك واللَّفظ له، عن يحيى بن سعيد، عن محمد بن إبراهيم، عن علقمة بن وقَّاص عن عُمرَ بن الخطَّاب ﵁ قال: قال رسول الله:
+- **Verbatim Arabic Matn:** إنَّما الأعمالُ بالنِّيَّة، وإنَّما لامْرِيٍ ما نَوَى، فمَنْ كَانَتْ هِجْرَتُهُ إلى الله وإلى رسولِهِ فهجْرَتُهُ إلى الله وإلى رسولِهِ، ومَنْ كانَتْ هِجْرَتُهُ إلى دُنْيَا يُصِيبُها أو امرأةٍ يَنْكِحُها فهجْرَتُهُ إلى ما هاجَرَ إِليه
+- **Transmission Terms (`صيغ الأداء`):** قال / عن / عن / عن / عن / أخبرنا / أخبرنا
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_SULAYMAN_MANSUR_BALKHI` (`أخبرنا`): verified in migrated Turath dossier.
+  - `NAR_SULAYMAN_MANSUR_BALKHI` <- `NAR_IBN_MUBARAK` (`أخبرنا`): verified in migrated Turath dossier.
+  - `NAR_IBN_MUBARAK` <- `NAR_YAHYA_ANSARI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): verified in migrated Turath dossier.
+
+## R18: Sunan al-Nasa'i #3794 (Risalah 7/26)
+- **Collection:** Sunan al-Nasa'i (Sunan al-Nasa'i #3794 (Risalah 7/26))
+- **Turath Book ID:** `1339`
+- **Page ID:** `2806`
+- **Turath URL:** https://app.turath.io/book/1339?page=2806
+- **Verbatim Arabic Chain:** أخبرنا إسحاق بنُ إبراهيمَ قال: أخبرنا سليمانُ بنُ حيَّانَ قال: حَدَّثَنَا يحيى بنُ سعيد، عن محمد بن إبراهيم، عن علقمةَ بن وقَّاص عن عمر بن الخطّاب، عن النبيِّ ﷺ قال:
+- **Verbatim Arabic Matn:** إِنَّما الأعمالُ بالنِّيَّة، وإنَّما لامرئٍ ما نَوَى، فَمَنْ كانت هجرتُه إلى الله ورسوله، فهجرتُهُ إلى الله ورسولِه، ومَنْ كانت هجرتُه لدُنيا يصيبُها، أو امرأةٍ يتزوَّجُها، فهجرتُه إلى ما هاجَرَ إليه
+- **Transmission Terms (`صيغ الأداء`):** عن / عن / عن / عن / حدثنا / أخبرنا / أخبرنا
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_ISHAQ_RAHUYAH` (`أخبرنا`): verified in migrated Turath dossier.
+  - `NAR_ISHAQ_RAHUYAH` <- `NAR_ABU_KHALID_AHMAR` (`أخبرنا`): verified in migrated Turath dossier.
+  - `NAR_ABU_KHALID_AHMAR` <- `NAR_YAHYA_ANSARI` (`حدثنا`): verified in migrated Turath dossier.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): verified in migrated Turath dossier.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): verified in migrated Turath dossier.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): verified in migrated Turath dossier.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): verified in migrated Turath dossier.
+
+## R19: Sahih Muslim #1907 follow up a (Turkish edition 6/48), via al-Layth ibn Sa'd
+- **Collection:** Sahih Muslim (#1907, second isnad block)
+- **Turath Book ID:** `711`
+- **Page ID:** `5880`
+- **Turath URL:** https://app.turath.io/book/711?page=5880
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_LAYTH` > `NAR_MUH_RUMH` > `COL_MUSLIM`
+- **Verbatim Arabic Chain:** حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحِ بْنِ الْمُهَاجِرِ ، أَخْبَرَنَا اللَّيْثُ ... كُلُّهُمْ عَنْ يَحْيَى بْنِ سَعِيدٍ بِإِسْنَادِ مَالِكٍ وَمَعْنَى حَدِيثِهِ. وَفِي حَدِيثِ سُفْيَانَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ عَلَى الْمِنْبَرِ يُخْبِرُ عَنِ النَّبِيِّ ﷺ . [Malik's isnad above him, page_id 5879: عَنْ يَحْيَى بْنِ سَعِيدٍ ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ ، عَنْ عُمَرَ بْنِ الْخَطَّابِ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:]
+- **Verbatim Arabic Matn:** Not printed for this path (ومعنى حديثه). [Malik's wording, to which Muslim refers, page_id 5879:] إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ .
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_MUH_RUMH` (`حدثنا`): Sahih Muslim from Muhammad ibn Rumh ibn al-Muhajir, on page_id 5880.
+  - `NAR_MUH_RUMH` <- `NAR_LAYTH` (`أخبرنا`): Muhammad ibn Rumh ibn al-Muhajir from al-Layth ibn Sa'd, on page_id 5880.
+  - `NAR_LAYTH` <- `NAR_YAHYA_ANSARI` (`عن`): al-Layth ibn Sa'd from Yahya ibn Sa'id al-Ansari, on page_id 5880, by the collective phrase كلهم عن يحيى بن سعيد.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+- **Notes:**
+  - Stage 1 Batch 1B live check (`9771:124`, 1/76, `#131`): Ja'far ibn 'Awn is co-cited alongside Yazid ibn Harun (`وَاللَّفْظُ لِيَزِيدَ`), assigning the printed wording to Yazid. Ja'far ibn 'Awn is already represented in `R45`, so no separate stub route ID was split here.
+  - al-Mizzi, Tuhfat al-Ashraf #10612 (book 11385, page_id 15281, printed 8/91 to 93, https://app.turath.io/book/11385?page=15281) lists this same path: عن محمد بن رمح، عن الليث بن سعد
+  - Muhammad ibn Rumh ibn al-Muhajir is named by lineage on the page. He is not Muhammad ibn Ribh al-Bazzaz (`NAR_MUH_RIBH_BAZZAZ`).
+  - Muslim does not print the wording of this path. He refers it to Malik's report: بإسناد مالك ومعنى حديثه. The page proves the chain and the meaning, not the exact words.
+  - Same isnad as the other Muslim follow ups: R19 to R26 are eight student paths printed in one composite isnad (`ح` switches), one route each.
+  - Edition: book 711 (`صحيح مسلم - ط التركية`), printed 6/48. The registry edition (book 1727, page_id 4862) prints only the al-Qa'nabi route (R6), then moves to the next chapter (page_ids 4862 to 4863 opened and checked).
+
+## R20: Sahih Muslim #1907 follow up b (Turkish edition 6/48), via Hammad ibn Zayd
+- **Collection:** Sahih Muslim (#1907, second isnad block)
+- **Turath Book ID:** `711`
+- **Page ID:** `5880`
+- **Turath URL:** https://app.turath.io/book/711?page=5880
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAMMAD_ZAYD` > `NAR_ABU_RABI_ATAKI` > `COL_MUSLIM`
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو الرَّبِيعِ الْعَتَكِيُّ ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ ... كُلُّهُمْ عَنْ يَحْيَى بْنِ سَعِيدٍ بِإِسْنَادِ مَالِكٍ وَمَعْنَى حَدِيثِهِ. وَفِي حَدِيثِ سُفْيَانَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ عَلَى الْمِنْبَرِ يُخْبِرُ عَنِ النَّبِيِّ ﷺ . [Malik's isnad above him, page_id 5879: عَنْ يَحْيَى بْنِ سَعِيدٍ ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ ، عَنْ عُمَرَ بْنِ الْخَطَّابِ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:]
+- **Verbatim Arabic Matn:** Not printed for this path (ومعنى حديثه). [Malik's wording, to which Muslim refers, page_id 5879:] إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ .
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_ABU_RABI_ATAKI` (`حدثنا`): Sahih Muslim from Abu al-Rabi' al-'Ataki (Sulayman ibn Dawud al-Zahrani), on page_id 5880.
+  - `NAR_ABU_RABI_ATAKI` <- `NAR_HAMMAD_ZAYD` (`حدثنا`): Abu al-Rabi' al-'Ataki (Sulayman ibn Dawud al-Zahrani) from Hammad ibn Zayd, on page_id 5880.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`عن`): Hammad ibn Zayd from Yahya ibn Sa'id al-Ansari, on page_id 5880, by the collective phrase كلهم عن يحيى بن سعيد.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+- **Notes:**
+  - al-Mizzi, Tuhfat al-Ashraf #10612 (book 11385, page_id 15281, printed 8/91 to 93, https://app.turath.io/book/11385?page=15281) lists this same path: عن أبي الربيع الزهراني، عن حماد بن زيد
+  - Taqrib #2556 (book 8609, page_id 177) names him in one entry: سليمان ابن داود العتكي أبو الربيع الزهراني البصري. So al-'Ataki here and al-Zahrani in the Tuhfah are one man.
+  - Muslim does not print the wording of this path. He refers it to Malik's report: بإسناد مالك ومعنى حديثه. The page proves the chain and the meaning, not the exact words.
+  - Same isnad as the other Muslim follow ups: R19 to R26 are eight student paths printed in one composite isnad (`ح` switches), one route each.
+  - Edition: book 711 (`صحيح مسلم - ط التركية`), printed 6/48. The registry edition (book 1727, page_id 4862) prints only the al-Qa'nabi route (R6), then moves to the next chapter (page_ids 4862 to 4863 opened and checked).
+
+## R21: Sahih Muslim #1907 follow up c (Turkish edition 6/48), via 'Abd al-Wahhab al-Thaqafi
+- **Collection:** Sahih Muslim (#1907, second isnad block)
+- **Turath Book ID:** `711`
+- **Page ID:** `5880`
+- **Turath URL:** https://app.turath.io/book/711?page=5880
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ABD_WAHHAB_THAQAF` > `NAR_MUH_MUTHANNA` > `COL_MUSLIM`
+- **Verbatim Arabic Chain:** حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى ، حَدَّثَنَا عَبْدُ الْوَهَّابِ، (يَعْنِي الثَّقَفِيَّ ) ... كُلُّهُمْ عَنْ يَحْيَى بْنِ سَعِيدٍ بِإِسْنَادِ مَالِكٍ وَمَعْنَى حَدِيثِهِ. وَفِي حَدِيثِ سُفْيَانَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ عَلَى الْمِنْبَرِ يُخْبِرُ عَنِ النَّبِيِّ ﷺ . [Malik's isnad above him, page_id 5879: عَنْ يَحْيَى بْنِ سَعِيدٍ ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ ، عَنْ عُمَرَ بْنِ الْخَطَّابِ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:]
+- **Verbatim Arabic Matn:** Not printed for this path (ومعنى حديثه). [Malik's wording, to which Muslim refers, page_id 5879:] إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ .
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_MUH_MUTHANNA` (`حدثنا`): Sahih Muslim from Muhammad ibn al-Muthanna, on page_id 5880.
+  - `NAR_MUH_MUTHANNA` <- `NAR_ABD_WAHHAB_THAQAF` (`حدثنا`): Muhammad ibn al-Muthanna from 'Abd al-Wahhab al-Thaqafi, on page_id 5880.
+  - `NAR_ABD_WAHHAB_THAQAF` <- `NAR_YAHYA_ANSARI` (`عن`): 'Abd al-Wahhab al-Thaqafi from Yahya ibn Sa'id al-Ansari, on page_id 5880, by the collective phrase كلهم عن يحيى بن سعيد.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+- **Notes:**
+  - al-Mizzi, Tuhfat al-Ashraf #10612 (book 11385, page_id 15281, printed 8/91 to 93, https://app.turath.io/book/11385?page=15281) lists this same path: عن محمد بن المثنى، عن عبد الوهاب الثقفي
+  - Same path as R13 (al-Tirmidhi), here in Muslim.
+  - Muslim does not print the wording of this path. He refers it to Malik's report: بإسناد مالك ومعنى حديثه. The page proves the chain and the meaning, not the exact words.
+  - Same isnad as the other Muslim follow ups: R19 to R26 are eight student paths printed in one composite isnad (`ح` switches), one route each.
+  - Edition: book 711 (`صحيح مسلم - ط التركية`), printed 6/48. The registry edition (book 1727, page_id 4862) prints only the al-Qa'nabi route (R6), then moves to the next chapter (page_ids 4862 to 4863 opened and checked).
+
+## R22: Sahih Muslim #1907 follow up d (Turkish edition 6/48), via Abu Khalid al-Ahmar
+- **Collection:** Sahih Muslim (#1907, second isnad block)
+- **Turath Book ID:** `711`
+- **Page ID:** `5880`
+- **Turath URL:** https://app.turath.io/book/711?page=5880
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ABU_KHALID_AHMAR` > `NAR_ISHAQ_RAHUYAH` > `COL_MUSLIM`
+- **Verbatim Arabic Chain:** حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ ، أَخْبَرَنَا أَبُو خَالِدٍ الْأَحْمَرُ سُلَيْمَانُ بْنُ حَيَّانَ ... كُلُّهُمْ عَنْ يَحْيَى بْنِ سَعِيدٍ بِإِسْنَادِ مَالِكٍ وَمَعْنَى حَدِيثِهِ. وَفِي حَدِيثِ سُفْيَانَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ عَلَى الْمِنْبَرِ يُخْبِرُ عَنِ النَّبِيِّ ﷺ . [Malik's isnad above him, page_id 5879: عَنْ يَحْيَى بْنِ سَعِيدٍ ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ ، عَنْ عُمَرَ بْنِ الْخَطَّابِ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:]
+- **Verbatim Arabic Matn:** Not printed for this path (ومعنى حديثه). [Malik's wording, to which Muslim refers, page_id 5879:] إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ .
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_ISHAQ_RAHUYAH` (`حدثنا`): Sahih Muslim from Ishaq ibn Ibrahim al-Hanzali (Ibn Rahuyah), on page_id 5880.
+  - `NAR_ISHAQ_RAHUYAH` <- `NAR_ABU_KHALID_AHMAR` (`أخبرنا`): Ishaq ibn Ibrahim al-Hanzali (Ibn Rahuyah) from Abu Khalid al-Ahmar Sulayman ibn Hayyan, on page_id 5880.
+  - `NAR_ABU_KHALID_AHMAR` <- `NAR_YAHYA_ANSARI` (`عن`): Abu Khalid al-Ahmar Sulayman ibn Hayyan from Yahya ibn Sa'id al-Ansari, on page_id 5880, by the collective phrase كلهم عن يحيى بن سعيد.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+- **Notes:**
+  - al-Mizzi, Tuhfat al-Ashraf #10612 (book 11385, page_id 15281, printed 8/91 to 93, https://app.turath.io/book/11385?page=15281) lists this same path: عن إسحاق بن إبراهيم الحنظلي، عن أبي خالد الأحمر
+  - The page prints only إسحاق بن إبراهيم. Al-Mizzi's addition الحنظلي identifies him as Ibn Rahuyah. Same path as R18 (al-Nasa'i).
+  - Muslim does not print the wording of this path. He refers it to Malik's report: بإسناد مالك ومعنى حديثه. The page proves the chain and the meaning, not the exact words.
+  - Same isnad as the other Muslim follow ups: R19 to R26 are eight student paths printed in one composite isnad (`ح` switches), one route each.
+  - Edition: book 711 (`صحيح مسلم - ط التركية`), printed 6/48. The registry edition (book 1727, page_id 4862) prints only the al-Qa'nabi route (R6), then moves to the next chapter (page_ids 4862 to 4863 opened and checked).
+
+## R23: Sahih Muslim #1907 follow up e (Turkish edition 6/48), via Hafs ibn Ghiyath
+- **Collection:** Sahih Muslim (#1907, second isnad block)
+- **Turath Book ID:** `711`
+- **Page ID:** `5880`
+- **Turath URL:** https://app.turath.io/book/711?page=5880
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAFS_GHIYATH` > `NAR_MUH_NUMAYR` > `COL_MUSLIM`
+- **Verbatim Arabic Chain:** حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ نُمَيْرٍ ، حَدَّثَنَا حَفْصٌ، (يَعْنِي ابْنَ غِيَاثٍ)، وَيَزِيدُ بْنُ هَارُونَ ... كُلُّهُمْ عَنْ يَحْيَى بْنِ سَعِيدٍ بِإِسْنَادِ مَالِكٍ وَمَعْنَى حَدِيثِهِ. وَفِي حَدِيثِ سُفْيَانَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ عَلَى الْمِنْبَرِ يُخْبِرُ عَنِ النَّبِيِّ ﷺ . [Malik's isnad above him, page_id 5879: عَنْ يَحْيَى بْنِ سَعِيدٍ ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ ، عَنْ عُمَرَ بْنِ الْخَطَّابِ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:]
+- **Verbatim Arabic Matn:** Not printed for this path (ومعنى حديثه). [Malik's wording, to which Muslim refers, page_id 5879:] إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ .
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_MUH_NUMAYR` (`حدثنا`): Sahih Muslim from Muhammad ibn 'Abd Allah ibn Numayr, on page_id 5880.
+  - `NAR_MUH_NUMAYR` <- `NAR_HAFS_GHIYATH` (`حدثنا`): Muhammad ibn 'Abd Allah ibn Numayr from Hafs ibn Ghiyath, on page_id 5880.
+  - `NAR_HAFS_GHIYATH` <- `NAR_YAHYA_ANSARI` (`عن`): Hafs ibn Ghiyath from Yahya ibn Sa'id al-Ansari, on page_id 5880, by the collective phrase كلهم عن يحيى بن سعيد.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+- **Notes:**
+  - al-Mizzi, Tuhfat al-Ashraf #10612 (book 11385, page_id 15281, printed 8/91 to 93, https://app.turath.io/book/11385?page=15281) lists this same path: عن محمد بن عبد الله بن نمير، عن حفص بن غياث ويزيد بن هارون
+  - Paired with R24: Ibn Numayr reports from Hafs and Yazid together.
+  - Muslim does not print the wording of this path. He refers it to Malik's report: بإسناد مالك ومعنى حديثه. The page proves the chain and the meaning, not the exact words.
+  - Same isnad as the other Muslim follow ups: R19 to R26 are eight student paths printed in one composite isnad (`ح` switches), one route each.
+  - Edition: book 711 (`صحيح مسلم - ط التركية`), printed 6/48. The registry edition (book 1727, page_id 4862) prints only the al-Qa'nabi route (R6), then moves to the next chapter (page_ids 4862 to 4863 opened and checked).
+
+## R24: Sahih Muslim #1907 follow up f (Turkish edition 6/48), via Yazid ibn Harun
+- **Collection:** Sahih Muslim (#1907, second isnad block)
+- **Turath Book ID:** `711`
+- **Page ID:** `5880`
+- **Turath URL:** https://app.turath.io/book/711?page=5880
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_MUH_NUMAYR` > `COL_MUSLIM`
+- **Verbatim Arabic Chain:** حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ نُمَيْرٍ ، حَدَّثَنَا حَفْصٌ، (يَعْنِي ابْنَ غِيَاثٍ)، وَيَزِيدُ بْنُ هَارُونَ ... كُلُّهُمْ عَنْ يَحْيَى بْنِ سَعِيدٍ بِإِسْنَادِ مَالِكٍ وَمَعْنَى حَدِيثِهِ. وَفِي حَدِيثِ سُفْيَانَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ عَلَى الْمِنْبَرِ يُخْبِرُ عَنِ النَّبِيِّ ﷺ . [Malik's isnad above him, page_id 5879: عَنْ يَحْيَى بْنِ سَعِيدٍ ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ ، عَنْ عُمَرَ بْنِ الْخَطَّابِ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:]
+- **Verbatim Arabic Matn:** Not printed for this path (ومعنى حديثه). [Malik's wording, to which Muslim refers, page_id 5879:] إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ .
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_MUH_NUMAYR` (`حدثنا`): Sahih Muslim from Muhammad ibn 'Abd Allah ibn Numayr, on page_id 5880.
+  - `NAR_MUH_NUMAYR` <- `NAR_YAZID_HARUN` (`حدثنا`): Muhammad ibn 'Abd Allah ibn Numayr from Yazid ibn Harun, on page_id 5880.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`عن`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on page_id 5880, by the collective phrase كلهم عن يحيى بن سعيد.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+- **Notes:**
+  - al-Mizzi, Tuhfat al-Ashraf #10612 (book 11385, page_id 15281, printed 8/91 to 93, https://app.turath.io/book/11385?page=15281) lists this same path: عن محمد بن عبد الله بن نمير، عن حفص بن غياث ويزيد بن هارون
+  - Paired with R23: Yazid is joined by و to Hafs under the same حدثنا.
+  - Muslim does not print the wording of this path. He refers it to Malik's report: بإسناد مالك ومعنى حديثه. The page proves the chain and the meaning, not the exact words.
+  - Same isnad as the other Muslim follow ups: R19 to R26 are eight student paths printed in one composite isnad (`ح` switches), one route each.
+  - Edition: book 711 (`صحيح مسلم - ط التركية`), printed 6/48. The registry edition (book 1727, page_id 4862) prints only the al-Qa'nabi route (R6), then moves to the next chapter (page_ids 4862 to 4863 opened and checked).
+
+## R25: Sahih Muslim #1907 follow up g (Turkish edition 6/48), via 'Abd Allah ibn al-Mubarak
+- **Collection:** Sahih Muslim (#1907, second isnad block)
+- **Turath Book ID:** `711`
+- **Page ID:** `5880`
+- **Turath URL:** https://app.turath.io/book/711?page=5880
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_IBN_MUBARAK` > `NAR_ABU_KURAYB` > `COL_MUSLIM`
+- **Verbatim Arabic Chain:** حَدَّثَنَا مُحَمَّدُ بْنُ الْعَلَاءِ الْهَمْدَانِيُّ ، حَدَّثَنَا ابْنُ الْمُبَارَكِ ... كُلُّهُمْ عَنْ يَحْيَى بْنِ سَعِيدٍ بِإِسْنَادِ مَالِكٍ وَمَعْنَى حَدِيثِهِ. وَفِي حَدِيثِ سُفْيَانَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ عَلَى الْمِنْبَرِ يُخْبِرُ عَنِ النَّبِيِّ ﷺ . [Malik's isnad above him, page_id 5879: عَنْ يَحْيَى بْنِ سَعِيدٍ ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ ، عَنْ عُمَرَ بْنِ الْخَطَّابِ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:]
+- **Verbatim Arabic Matn:** Not printed for this path (ومعنى حديثه). [Malik's wording, to which Muslim refers, page_id 5879:] إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ .
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_ABU_KURAYB` (`حدثنا`): Sahih Muslim from Abu Kurayb Muhammad ibn al-'Ala' al-Hamdani, on page_id 5880.
+  - `NAR_ABU_KURAYB` <- `NAR_IBN_MUBARAK` (`حدثنا`): Abu Kurayb Muhammad ibn al-'Ala' al-Hamdani from 'Abd Allah ibn al-Mubarak, on page_id 5880.
+  - `NAR_IBN_MUBARAK` <- `NAR_YAHYA_ANSARI` (`عن`): 'Abd Allah ibn al-Mubarak from Yahya ibn Sa'id al-Ansari, on page_id 5880, by the collective phrase كلهم عن يحيى بن سعيد.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+- **Notes:**
+  - al-Mizzi, Tuhfat al-Ashraf #10612 (book 11385, page_id 15281, printed 8/91 to 93, https://app.turath.io/book/11385?page=15281) lists this same path: عن أبي كريب، عن ابن المبارك
+  - The page prints محمد بن العلاء الهمداني; al-Mizzi prints the kunyah أبي كريب for the same path.
+  - Muslim does not print the wording of this path. He refers it to Malik's report: بإسناد مالك ومعنى حديثه. The page proves the chain and the meaning, not the exact words.
+  - Same isnad as the other Muslim follow ups: R19 to R26 are eight student paths printed in one composite isnad (`ح` switches), one route each.
+  - Edition: book 711 (`صحيح مسلم - ط التركية`), printed 6/48. The registry edition (book 1727, page_id 4862) prints only the al-Qa'nabi route (R6), then moves to the next chapter (page_ids 4862 to 4863 opened and checked).
+
+## R26: Sahih Muslim #1907 follow up h (Turkish edition 6/48), via Sufyan ibn 'Uyaynah
+- **Collection:** Sahih Muslim (#1907, second isnad block)
+- **Turath Book ID:** `711`
+- **Page ID:** `5880`
+- **Turath URL:** https://app.turath.io/book/711?page=5880
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_UYAYNAH` > `NAR_IBN_ABI_UMAR` > `COL_MUSLIM`
+- **Verbatim Arabic Chain:** حَدَّثَنَا ابْنُ أَبِي عُمَرَ ، حَدَّثَنَا سُفْيَانُ ... كُلُّهُمْ عَنْ يَحْيَى بْنِ سَعِيدٍ بِإِسْنَادِ مَالِكٍ وَمَعْنَى حَدِيثِهِ. وَفِي حَدِيثِ سُفْيَانَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ عَلَى الْمِنْبَرِ يُخْبِرُ عَنِ النَّبِيِّ ﷺ . [Malik's isnad above him, page_id 5879: عَنْ يَحْيَى بْنِ سَعِيدٍ ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ ، عَنْ عُمَرَ بْنِ الْخَطَّابِ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:]
+- **Verbatim Arabic Matn:** Not printed for this path (ومعنى حديثه). [Malik's wording, to which Muslim refers, page_id 5879:] إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ .
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / سمعت / يخبر عن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_MUSLIM` <- `NAR_IBN_ABI_UMAR` (`حدثنا`): Sahih Muslim from Ibn Abi 'Umar al-'Adani, on page_id 5880.
+  - `NAR_IBN_ABI_UMAR` <- `NAR_SUFYAN_UYAYNAH` (`حدثنا`): Ibn Abi 'Umar al-'Adani from Sufyan ibn 'Uyaynah, on page_id 5880.
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_YAHYA_ANSARI` (`عن`): Sufyan ibn 'Uyaynah from Yahya ibn Sa'id al-Ansari, on page_id 5880, by the collective phrase كلهم عن يحيى بن سعيد.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, by the reference بإسناد مالك on page_id 5880; the link and its term are printed in Malik's chain on page_id 5879.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on page_id 5880, stated for the report of Sufyan.
+  - `COMP_UMAR` <- `PROPHET` (`يخبر عن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on page_id 5880, stated for the report of Sufyan.
+- **Notes:**
+  - Stage 1 Batch 1A live check (`711:5880`): confirmed genuine `text_stub` preceded by `(ح)` with explicit isnad wording delta `وَفِي حَدِيثِ سُفْيَانَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ عَلَى الْمِنْبَرِ يُخْبِرُ عَنِ النَّبِيِّ ﷺ`.
+  - al-Mizzi, Tuhfat al-Ashraf #10612 (book 11385, page_id 15281, printed 8/91 to 93, https://app.turath.io/book/11385?page=15281) lists this same path: عن ابن أبي عمر، عن سفيان بن عيينة
+  - The page prints only سفيان. Al-Mizzi names him Ibn 'Uyaynah, not al-Thawri.
+  - Muslim records one difference for this path: سمعت عمر بن الخطاب على المنبر يخبر عن النبي ﷺ, against عن in Malik's chain.
+  - Muslim does not print the wording of this path. He refers it to Malik's report: بإسناد مالك ومعنى حديثه. The page proves the chain and the meaning, not the exact words.
+  - Same isnad as the other Muslim follow ups: R19 to R26 are eight student paths printed in one composite isnad (`ح` switches), one route each.
+  - Edition: book 711 (`صحيح مسلم - ط التركية`), printed 6/48. The registry edition (book 1727, page_id 4862) prints only the al-Qa'nabi route (R6), then moves to the next chapter (page_ids 4862 to 4863 opened and checked).
+
+## R27: Sunan al-Nasa'i #75 (Risalah 1/59), path 1 via Hammad ibn Zayd
+- **Collection:** Sunan al-Nasa'i (Book of Taharah, chapter on intention in wudu, #75)
+- **Turath Book ID:** `1339`
+- **Page ID:** `164`
+- **Turath URL:** https://app.turath.io/book/1339?page=164
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAMMAD_ZAYD` > `NAR_YAHYA_HABIB` > `COL_NASAI`
+- **Verbatim Arabic Chain:** أخبرنا يحيى بنُ حَبيب بن عَرَبيّ، عن حمَّاد. والحارثُ بنُ مسكين قراءةً عليه وأنا أسمع، عن ابن القاسم، حدَّثني مالك. ح: وأخبرنا سليمانُ بنُ منصور قال: أخبرنا عبدُ اللهُ بنُ المُبارك واللَّفظ له، عن يحيى بن سعيد، عن محمد بن إبراهيم، عن علقمة بن وقَّاص عن عُمرَ بن الخطَّاب ﵁ قال: قال رسول الله:
+- **Verbatim Arabic Matn:** Not printed separately for this path (`text_stub`; `وَاللَّفْظُ لَهُ` assigns the printed wording on `1339:164` to Ibn al-Mubarak's path, `R17`).
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / عن / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_YAHYA_HABIB` (`أخبرنا`): Sunan al-Nasa'i from Yahya ibn Habib ibn 'Arabi, on page_id 164.
+  - `NAR_YAHYA_HABIB` <- `NAR_HAMMAD_ZAYD` (`عن`): Yahya ibn Habib ibn 'Arabi from Hammad ibn Zayd, on page_id 164.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`عن`): Hammad ibn Zayd from Yahya ibn Sa'id al-Ansari, on page_id 164.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on page_id 164.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on page_id 164.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on page_id 164.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on page_id 164.
+- **Notes:**
+  - Same isnad as R17, R27 and R28: three paths joined on one page, meeting at عن يحيى بن سعيد. The proof reads that collective عن for this path.
+  - The printed wording belongs to Ibn al-Mubarak's path (واللفظ له, R17). The wording of this path is not given separately.
+  - The editors (footnote 6) judge: أسانيده الثلاثة صحيحة, and identify حماد: هو ابن زيد, ابن القاسم: هو عبد الرحمن, يحيى بن سعيد: هو ابن قيس الأنصاري.
+  - Also in al-Nasa'i, al-Sunan al-Kubra #78 (book 8361, page_id 131, printed 1/101): وأخبرنا يحيى بن حبيب بن عربي، قال: حدثنا حماد بن زيد. That is a hearing term and the full name of Hammad. Not counted as a separate route.
+  - al-Mizzi, Tuhfat al-Ashraf #10612 (book 11385, page_id 15281, printed 8/91 to 93, https://app.turath.io/book/11385?page=15281) lists this same path: و(٦٠) عن يحيى بن حبيب بن عربي، عن حماد بن زيد به
+
+## R28: Sunan al-Nasa'i #75 (Risalah 1/59), path 2 via Malik (Ibn al-Qasim)
+- **Collection:** Sunan al-Nasa'i (Book of Taharah, chapter on intention in wudu, #75)
+- **Turath Book ID:** `1339`
+- **Page ID:** `164`
+- **Turath URL:** https://app.turath.io/book/1339?page=164
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_IBN_QASIM` > `NAR_HARITH_MISKIN` > `COL_NASAI`
+- **Verbatim Arabic Chain:** أخبرنا يحيى بنُ حَبيب بن عَرَبيّ، عن حمَّاد. والحارثُ بنُ مسكين قراءةً عليه وأنا أسمع، عن ابن القاسم، حدَّثني مالك. ح: وأخبرنا سليمانُ بنُ منصور قال: أخبرنا عبدُ اللهُ بنُ المُبارك واللَّفظ له، عن يحيى بن سعيد، عن محمد بن إبراهيم، عن علقمة بن وقَّاص عن عُمرَ بن الخطَّاب ﵁ قال: قال رسول الله:
+- **Verbatim Arabic Matn:** Not printed separately for this path (`text_stub`; `وَاللَّفْظُ لَهُ` assigns the printed wording on `1339:164` to Ibn al-Mubarak's path, `R17`).
+- **Transmission Terms (`صيغ الأداء`):** قراءة عليه وأنا أسمع / عن / حدثني / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_HARITH_MISKIN` (`قراءة عليه وأنا أسمع`): Sunan al-Nasa'i from al-Harith ibn Miskin, on page_id 164.
+  - `NAR_HARITH_MISKIN` <- `NAR_IBN_QASIM` (`عن`): al-Harith ibn Miskin from 'Abd al-Rahman ibn al-Qasim al-'Utaqi, on page_id 164.
+  - `NAR_IBN_QASIM` <- `NAR_MALIK` (`حدثني`): 'Abd al-Rahman ibn al-Qasim al-'Utaqi from Malik ibn Anas, on page_id 164.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on page_id 164.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on page_id 164.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on page_id 164.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on page_id 164.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on page_id 164.
+- **Notes:**
+  - Same isnad as R17, R27 and R28: three paths joined on one page, meeting at عن يحيى بن سعيد. The proof reads that collective عن for this path.
+  - The printed wording belongs to Ibn al-Mubarak's path (واللفظ له, R17). The wording of this path is not given separately.
+  - The editors (footnote 6) judge: أسانيده الثلاثة صحيحة, and identify حماد: هو ابن زيد, ابن القاسم: هو عبد الرحمن, يحيى بن سعيد: هو ابن قيس الأنصاري.
+  - Repeated at #3437 (page_id 2544, printed 6/298): والحارث بن مسكين قراءة عليه وأنا أسمع، عن ابن القاسم قال: أخبرني مالك. There al-Harith's version has 'Alqamah hearing directly: وفي حديث الحارث: أنه سمع عمر يقول. Also in al-Sunan al-Kubra #5601 (book 8361, page_id 7782, printed 5/267). Neither is counted as a separate route.
+  - al-Harith ibn Miskin is the Egyptian judge (Taqrib #1049, book 8609, page_id 74), not al-Harith ibn Abi Usamah.
+  - al-Mizzi, Tuhfat al-Ashraf #10612 (book 11385, page_id 15281, printed 8/91 to 93, https://app.turath.io/book/11385?page=15281) lists this same path: و(٦٠) عن الحارث بن مسكين، عن ابن القاسم، عن مالك به
+
+## R29: Sunan al-Nasa'i #3437 (Risalah 6/298), path 1 via Malik (al-Qa'nabi)
+- **Collection:** Sunan al-Nasa'i (Book of Talaq, #3437)
+- **Turath Book ID:** `1339`
+- **Page ID:** `2544`
+- **Turath URL:** https://app.turath.io/book/1339?page=2544
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_QANABI` > `NAR_AMR_MANSUR_NASAI` > `COL_NASAI`
+- **Verbatim Arabic Chain:** أخبرنا عَمرو بنُ منصور قال: حدَّثنا عبدُ الله بنُ مَسْلَمَةَ قال: حدَّثنا مالك. والحارثُ بنُ مسكين قراءةً عليه وأنا أسمع، عن ابنِ القاسم قال: أخبرني مالك، عن يحيى بن سعيد، عن محمدِ بن إبراهيم، عن علقمةَ بن وقَّاص. عن عُمَر بن الخطَّاب ﵁، وفي حديث الحارث: أنَّه سمع عُمَرَ يقول: قال رسولُ الله ﷺ:
+- **Verbatim Arabic Matn:** إنَّما الأعمالُ بالنِّيَّة، وإنَّما لامرئ ما نَوَى، فَمَنْ كانت هجرتُه إلى الله ورسولِه، فهجرتُه إلى الله ورسولِه، ومَنْ كانت هجرتُه لدنيا يُصِيبُها أو امرأةٍ يتزوَّجُها، فهجرتُه إلى ما هاجرَ إليه
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_AMR_MANSUR_NASAI` (`أخبرنا`): Sunan al-Nasa'i from 'Amr ibn Mansur al-Nasa'i, on page_id 2544.
+  - `NAR_AMR_MANSUR_NASAI` <- `NAR_QANABI` (`حدثنا`): 'Amr ibn Mansur al-Nasa'i from 'Abd Allah ibn Maslamah al-Qa'nabi, on page_id 2544.
+  - `NAR_QANABI` <- `NAR_MALIK` (`حدثنا`): 'Abd Allah ibn Maslamah al-Qa'nabi from Malik ibn Anas, on page_id 2544.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on page_id 2544.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on page_id 2544.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on page_id 2544.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on page_id 2544.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on page_id 2544.
+- **Notes:**
+  - The second path on this page (al-Harith ibn Miskin, Ibn al-Qasim, Malik) is the one recorded as R28.
+  - The page prints عبد الله بن مسلمة; the editors (footnote 4) say وهو القعنبي and judge: إسناداه صحيحان.
+  - The words أنه سمع عمر belong to al-Harith's path only. For this path the link is عن.
+  - Also in al-Sunan al-Kubra #5601 (book 8361, page_id 7782, printed 5/267), which prints his full name عمرو بن منصور النسائي. Not counted as a separate route.
+  - al-Mizzi, Tuhfat al-Ashraf #10612 (book 11385, page_id 15281, printed 8/91 to 93, https://app.turath.io/book/11385?page=15281) lists this same path: وفي الطلاق (٢٤) عن عمرو بن منصور، عن القعنبي به
+
+## R30: al-Sunan al-Kubra of al-Nasa'i #11804 (Risalah 10/389), via 'Abd Allah ibn al-Mubarak
+- **Collection:** al-Sunan al-Kubra of al-Nasa'i (Book of al-Raqa'iq, #11804)
+- **Turath Book ID:** `8361`
+- **Page ID:** `16227`
+- **Turath URL:** https://app.turath.io/book/8361?page=16227
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_IBN_MUBARAK` > `NAR_SUWAYD_NASR` > `COL_NASAI_KUBRA`
+- **Verbatim Arabic Chain:** عَنْ سُوَيْدِ بْنِ نَصْرٍ، عَنِ ابْنِ الْمُبَارَكِ، عَنْ يَحْيَى بْنِ سَعِيدٍ الْأَنْصَارِيِّ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، عَنِ النَّبِيِّ ﷺ قَالَ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** عن / عن / عن / عن / عن / عن / عن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI_KUBRA` <- `NAR_SUWAYD_NASR` (`عن`): al-Sunan al-Kubra of al-Nasa'i from Suwayd ibn Nasr al-Marwazi, on page_id 16227.
+  - `NAR_SUWAYD_NASR` <- `NAR_IBN_MUBARAK` (`عن`): Suwayd ibn Nasr al-Marwazi from 'Abd Allah ibn al-Mubarak, on page_id 16227.
+  - `NAR_IBN_MUBARAK` <- `NAR_YAHYA_ANSARI` (`عن`): 'Abd Allah ibn al-Mubarak from Yahya ibn Sa'id al-Ansari, on page_id 16227.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on page_id 16227.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on page_id 16227.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on page_id 16227.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on page_id 16227.
+- **Notes:**
+  - Edition caution: the printed entry opens with عن and gives no hearing term from al-Nasa'i. The other entries of this chapter that were opened (page_ids 16187, 16214, 16220, 16225, 16226, 16228) have the same form.
+  - al-Mizzi records the path (Tuhfat al-Ashraf #10612, book 11385, page_id 15281, printed 8/92 to 93, https://app.turath.io/book/11385?page=15281): (ك) وفي الرقائق (في الكبرى) عن سويد بن نصر، عن ابن المبارك به. He closes the entry with: (ك) حديث سويد بن نصر ليس في الرواية ولم يذكره أبو القاسم. So it was not in the transmission he refers to, and Abu al-Qasim (read here as Ibn 'Asakir) did not list it.
+  - Whether the text printed here comes from a manuscript of al-Kubra or was restored by the editors from the Tuhfah was not established: [Needs Primary Verification].
+  - Ibn al-Mubarak also reaches al-Nasa'i through another shaykh in R17 (Sulayman ibn Mansur).
+
+## R31: Musnad Abi Dawud al-Tayalisi #37, path 1 (1/41 to 42)
+- **Collection:** Musnad Abi Dawud al-Tayalisi (مسند أبي داود الطيالسي)
+- **Turath Book ID:** `1456`
+- **Page ID:** `41`
+- **Turath URL:** https://app.turath.io/book/1456?page=41
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو دَاوُدَ ، قَالَ: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ ، وَزُهَيْرُ بْنُ مُحَمَّدٍ التَّمِيمِيُّ ، كِلَاهُمَا عَنْ يَحْيَى بْنِ سَعِيدٍ الْأَنْصَارِيِّ ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ ، قَالَ: سَمِعْتُ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ، ﵁ يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** يَا أَيُّهَا النَّاسُ إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / عن / عن / سمعت / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAMMAD_ZAYD` > `COL_TAYALISI`
+- **Edge-by-Edge Proof:**
+  - `COL_TAYALISI` <- `NAR_HAMMAD_ZAYD` (`حدثنا`): Musnad Abi Dawud al-Tayalisi from Hammad ibn Zayd, on the page above.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`عن`): Hammad ibn Zayd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمعت`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Hammad ibn Zayd is paired with Zuhayr ibn Muhammad al-Tamimi (`كلاهما عن`); same isnad as R32.
+  - The opening `حدثنا أبو داود` is the voice of the book's transmitter (the edition names Yunus ibn Habib elsewhere, for example page_id 460); it is not a chain node.
+  - The matn opens with an address to the people, `يا أيها الناس`.
+
+## R32: Musnad Abi Dawud al-Tayalisi #37, path 2 (1/41 to 42)
+- **Collection:** Musnad Abi Dawud al-Tayalisi (مسند أبي داود الطيالسي)
+- **Turath Book ID:** `1456`
+- **Page ID:** `41`
+- **Turath URL:** https://app.turath.io/book/1456?page=41
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو دَاوُدَ ، قَالَ: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ ، وَزُهَيْرُ بْنُ مُحَمَّدٍ التَّمِيمِيُّ ، كِلَاهُمَا عَنْ يَحْيَى بْنِ سَعِيدٍ الْأَنْصَارِيِّ ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ ، قَالَ: سَمِعْتُ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ، ﵁ يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** يَا أَيُّهَا النَّاسُ إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / عن / عن / سمعت / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ZUHAYR_MUHAMMAD_TAMIMI` > `COL_TAYALISI`
+- **Edge-by-Edge Proof:**
+  - `COL_TAYALISI` <- `NAR_ZUHAYR_MUHAMMAD_TAMIMI` (`حدثنا`): Musnad Abi Dawud al-Tayalisi from Zuhayr ibn Muhammad al-Tamimi, on the page above.
+  - `NAR_ZUHAYR_MUHAMMAD_TAMIMI` <- `NAR_YAHYA_ANSARI` (`عن`): Zuhayr ibn Muhammad al-Tamimi from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمعت`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R31; this route follows the second paired teacher, printed in full as زهير بن محمد التميمي.
+  - Taqrib #2049 (book 8609, page_id 143) grades him reliable except that the transmission of the people of al-Sham from him is not sound. Al-Tayalisi is of Basra.
+  - He is not Zuhayr ibn Mu'awiyah.
+
+## R33: Muwatta' Malik, recension of al-Shaybani #983 (1/341)
+- **Collection:** Muwatta' Malik, recension of Muhammad ibn al-Hasan al-Shaybani (موطأ مالك - رواية محمد بن الحسن الشيباني)
+- **Turath Book ID:** `16050`
+- **Page ID:** `1303`
+- **Turath URL:** https://app.turath.io/book/16050?page=1303
+- **Verbatim Arabic Chain:** أَخْبَرَنَا مَالِكٌ، أَخْبَرَنَا يَحْيَى بْنُ سَعِيدٍ، أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ التَّيْمِيُّ، قَالَ: سَمِعْتُ عَلْقَمَةَ بْنَ أَبِي وَقَّاصٍ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ، يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أخبرنا / أخبرني / سمعت / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_MUH_HASAN_SHAYBANI`
+- **Edge-by-Edge Proof:**
+  - `NAR_MUH_HASAN_SHAYBANI` <- `NAR_MALIK` (`أخبرنا`): Muhammad ibn al-Hasan al-Shaybani from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`أخبرنا`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبرني`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمعت`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Terminal compiler as narrator: the chain ends at `NAR_MUH_HASAN_SHAYBANI`, with no `COL_` node. His name comes from the book title; the page opens `أخبرنا مالك`.
+  - This edition prints علقمة بن أبي وقاص. He is 'Alqamah ibn Waqqas, as in all the other routes of this group; the reading أبي is recorded as printed and treated as a slip.
+
+## R34: al-Zuhd wa al-Raqa'iq of Ibn al-Mubarak (1/62 to 63)
+- **Collection:** al-Zuhd wa al-Raqa'iq (الزهد والرقائق - ابن المبارك - ت الأعظمي)
+- **Turath Book ID:** `13028`
+- **Page ID:** `197`
+- **Turath URL:** https://app.turath.io/book/13028?page=197
+- **Verbatim Arabic Chain:** أَخْبَرَكُمْ أَبُو عُمَرَ بْنُ حَيَوَيْهِ، وَأَبُو بَكْرٍ الْوَرَّاقُ قَالَا: أَخْبَرَنَا يَحْيَى قَالَ: حَدَّثَنَا الْحُسَيْنُ قَالَ: أَخْبَرَنَا ابْنُ الْمُبَارَكِ قَالَ: أَخْبَرَنَا يَحْيَى بْنُ سَعِيدٍ الْأَنْصَارِيُّ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، عَنْ عُمَرَ بْنِ الْخَطَّابِ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_IBN_MUBARAK`
+- **Edge-by-Edge Proof:**
+  - `NAR_IBN_MUBARAK` <- `NAR_YAHYA_ANSARI` (`أخبرنا`): 'Abdullah ibn al-Mubarak from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Terminal compiler as narrator: the chain ends at `NAR_IBN_MUBARAK`.
+  - Riwayah of the book, not chain nodes: أبو عمر بن حيويه and أبو بكر الوراق from يحيى (Ibn Sa'id) from الحسين (al-Marwazi) from Ibn al-Mubarak. The full names in brackets are from the plan, not from this page.
+  - The digital page prints no Hadith number for this report; the next report is #189 (page_id 198).
+
+## R35: al-Zuhd of Waki' #351 (1/628 to 629)
+- **Collection:** al-Zuhd of Waki' ibn al-Jarrah (الزهد لوكيع)
+- **Turath Book ID:** `21545`
+- **Page ID:** `395`
+- **Turath URL:** https://app.turath.io/book/21545?page=395
+- **Verbatim Arabic Chain:** حَدَّثَنَا سُفْيَانُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، عَنْ عُمَرَ ﵁ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_THAWRI` > `NAR_WAKI_JARRAH`
+- **Edge-by-Edge Proof:**
+  - `NAR_WAKI_JARRAH` <- `NAR_SUFYAN_THAWRI` (`حدثنا`): Waki' ibn al-Jarrah from Sufyan al-Thawri, on the page above.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_YAHYA_ANSARI` (`عن`): Sufyan al-Thawri from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Terminal compiler as narrator: the chain ends at `NAR_WAKI_JARRAH`.
+  - Sufyan is printed without a further name. The plan reads him as al-Thawri, and al-Bazzar's comment on #257 (book 12981, page_id 341) names Sufyan al-Thawri among those who transmitted this Hadith from Yahya; Sufyan ibn 'Uyaynah also transmitted it from Yahya (R1), so the reading is [Needs Primary Verification].
+  - Matn variant: the first result clause reads `فهجرته إلى ما هاجر إليه` in place of `فهجرته إلى الله ورسوله`. Hannad's copy through Waki' (R36) has the same wording.
+
+## R36: al-Zuhd of Hannad ibn al-Sari (2/440)
+- **Collection:** al-Zuhd of Hannad ibn al-Sari (الزهد لهناد بن السري)
+- **Turath Book ID:** `13027`
+- **Page ID:** `938`
+- **Turath URL:** https://app.turath.io/book/13027?page=938
+- **Verbatim Arabic Chain:** حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، عَنْ عُمَرَ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / عن / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_THAWRI` > `NAR_WAKI_JARRAH` > `NAR_HANNAD`
+- **Edge-by-Edge Proof:**
+  - `NAR_HANNAD` <- `NAR_WAKI_JARRAH` (`حدثنا`): Hannad ibn al-Sari from Waki' ibn al-Jarrah, on the page above.
+  - `NAR_WAKI_JARRAH` <- `NAR_SUFYAN_THAWRI` (`عن`): Waki' ibn al-Jarrah from Sufyan al-Thawri, on the page above.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_YAHYA_ANSARI` (`عن`): Sufyan al-Thawri from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Terminal compiler as narrator: the chain ends at `NAR_HANNAD`.
+  - Sufyan is printed without a further name. The plan reads him as al-Thawri, and al-Bazzar's comment on #257 (book 12981, page_id 341) names Sufyan al-Thawri among those who transmitted this Hadith from Yahya; Sufyan ibn 'Uyaynah also transmitted it from Yahya (R1), so the reading is [Needs Primary Verification].
+  - Matn agrees with the book of Waki' himself (R35), including the variant first result clause.
+  - The digital page prints no Hadith number.
+
+## R37: Sunan Ibn Majah #4227, path 2 (Hadi 1/890)
+- **Collection:** Sunan Ibn Majah (سنن ابن ماجه - ت هادي)
+- **Turath Book ID:** `1194`
+- **Page ID:** `885`
+- **Turath URL:** https://app.turath.io/book/1194?page=885
+- **Verbatim Arabic Chain:** حَدَّثنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ ح وَحَدَّثنا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، قَالَا: أَنْبَأَنَا يَحْيَى بْنُ سَعِيدٍ، أَنَّ مُحَمَّدَ بْنَ إِبْرَاهِيمَ التَّيْمِيَّ أَخْبَرَهُ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ [يقول] : أَنَّهُ سَمِعَ عُمَرَ بْنَ الْخَطَّابِ وَهُوَ يَخْطُبُ النَّاسَ، فَقَالَ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتَهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، فَهِجْرتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أنبأنا / أنبأنا / أخبره / سمع / سمع / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_LAYTH` > `NAR_MUH_RUMH` > `COL_IBN_MAJAH`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MAJAH` <- `NAR_MUH_RUMH` (`حدثنا`): Sunan Ibn Majah from Muhammad ibn Rumh al-Tujibi, on the page above.
+  - `NAR_MUH_RUMH` <- `NAR_LAYTH` (`أنبأنا`): Muhammad ibn Rumh al-Tujibi from al-Layth ibn Sa'd, on the page above.
+  - `NAR_LAYTH` <- `NAR_YAHYA_ANSARI` (`أنبأنا`): al-Layth ibn Sa'd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبره`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad and page as R15 (Yazid ibn Harun, first path); this route follows the path after the `ح` switch. The paired verb is `قالا: أنبأنا يحيى بن سعيد`.
+  - Taqrib #5881 (book 8609, page_id 404): محمد بن رمح بن المهاجر التجيبي المصري. He is not Muhammad ibn Ribh al-Bazzaz.
+  - The editor marks manuscript variants: بالنيات in the Mahmudiyyah copy for بالنية, عليه in the Turkish copy for the final إليه.
+  - The same page carries an addition by Abu al-Hasan (the transmitter of the Sunan) from al-Harith ibn Abi Usamah from Yazid: a parallel to R42, not counted as a route of Ibn Majah.
+
+## R38: Sahih Ibn Khuzaymah #142, path 2 (1/73)
+- **Collection:** Sahih Ibn Khuzaymah (صحيح ابن خزيمة)
+- **Turath Book ID:** `1446`
+- **Page ID:** `262`
+- **Turath URL:** https://app.turath.io/book/1446?page=262
+- **Verbatim Arabic Chain:** نا يَحْيَى بْنُ حَبِيبٍ الْحَارِثِيُّ، وَأَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ قَالَا: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ» لَمْ يَقُلْ أَحْمَدُ: وَإِنَّمَا لِامْرِئٍ مَا نَوَى
+- **Transmission Terms (`صيغ الأداء`):** نا / حدثنا / عن / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAMMAD_ZAYD` > `NAR_AHMAD_ABDAH_DABBI` > `COL_IBN_KHUZAYMAH`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_KHUZAYMAH` <- `NAR_AHMAD_ABDAH_DABBI` (`نا`): Sahih Ibn Khuzaymah from Ahmad ibn 'Abdah al-Dabbi, on the page above.
+  - `NAR_AHMAD_ABDAH_DABBI` <- `NAR_HAMMAD_ZAYD` (`حدثنا`): Ahmad ibn 'Abdah al-Dabbi from Hammad ibn Zayd, on the page above.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`عن`): Hammad ibn Zayd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad and page as R11 (Yahya ibn Habib al-Harithi); this route follows the paired teacher Ahmad ibn 'Abdah al-Dabbi.
+  - Ibn Khuzaymah states on the page that Ahmad did not say `وإنما لامرئ ما نوى`; the clause belongs to Yahya ibn Habib's wording.
+  - Also at #455 (page_id 769, 1/232) with the same two teachers and a short matn: `إنما الأعمال بالنية`, followed by `زاد يحيى بن حبيب: وإنما لامرئ ما نوى`.
+  - Taqrib #74 (book 8609, page_id 8): أحمد بن عبدة بن موسى الضبي البصري, distinct from أحمد بن عبدة الآملي (#75).
+
+## R39: Sahih Ibn Khuzaymah #143 (1/74)
+- **Collection:** Sahih Ibn Khuzaymah (صحيح ابن خزيمة)
+- **Turath Book ID:** `1446`
+- **Page ID:** `263`
+- **Turath URL:** https://app.turath.io/book/1446?page=263
+- **Verbatim Arabic Chain:** نا مُحَمَّدُ بْنُ الْوَلِيدِ، نا عَبْدُ الْوَهَّابِ يَعْنِي ابْنَ عَبْدِ الْمَجِيدِ الثَّقَفِيَّ قَالَ: سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ يَقُولُ: أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى
+- **Transmission Terms (`صيغ الأداء`):** نا / نا / سمعت / أخبرني / سمع / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ABD_WAHHAB_THAQAF` > `NAR_MUH_WALID_BASRI` > `COL_IBN_KHUZAYMAH`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_KHUZAYMAH` <- `NAR_MUH_WALID_BASRI` (`نا`): Sahih Ibn Khuzaymah from Muhammad ibn al-Walid, on the page above.
+  - `NAR_MUH_WALID_BASRI` <- `NAR_ABD_WAHHAB_THAQAF` (`نا`): Muhammad ibn al-Walid from 'Abd al-Wahhab al-Thaqafi, on the page above.
+  - `NAR_ABD_WAHHAB_THAQAF` <- `NAR_YAHYA_ANSARI` (`سمعت`): 'Abd al-Wahhab al-Thaqafi from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبرني`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The matn is short: no Hijrah clause, and it opens `الأعمال بالنية` without إنما.
+  - The page prints only محمد بن الوليد. Ibn Khuzaymah names the shaykh محمد بن الوليد القرشي at #488 (page_id 815, 1/246). This matches محمد بن الوليد بن عبد الحميد القرشي البسري البصري, whose teachers in Tahdhib al-Kamal include 'Abd al-Wahhab al-Thaqafi (book 3722, page_id 14341, 26/592), and Taqrib #6373 (book 8609, page_id 437). The identity is strongly supported but not stated on the Hadith page; the plan's ID gloss البصري fits, and his nisbah is البسري.
+
+## R40: al-Muntaqa of Ibn al-Jarud #64 (71) (1/88)
+- **Collection:** al-Muntaqa of Ibn al-Jarud (المنتقى - ابن الجارود - قسم من أوله)
+- **Turath Book ID:** `278`
+- **Page ID:** `88`
+- **Turath URL:** https://app.turath.io/book/278?page=88
+- **Verbatim Arabic Chain:** حَدَّثَنَا ابْنُ الْمُقْرِئِ، قَالَ: ثَنَا سُفْيَانُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، قَالَ: سَمِعْتُ عُمَرَ -﵁-، عَلَى الْمِنْبَرِ وَهُوَ يُخْبِرُ ذَلِكَ عَنْ رَسُولِ اللهِ -ﷺ-:
+- **Verbatim Arabic Matn:** إِنَّ الأَعْمَالَ بِالنِّيَّةِ، وَإِنَّ لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ امْرَأَةٍ يَنْكِحُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / عن / عن / عن / سمعت / يخبر ذلك عن (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_UYAYNAH` > `NAR_IBN_MUQRI_MAKKI` > `COL_IBN_JARUD`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_JARUD` <- `NAR_IBN_MUQRI_MAKKI` (`حدثنا`): al-Muntaqa of Ibn al-Jarud from Ibn al-Muqri' (Muhammad ibn 'Abdullah ibn Yazid), on the page above.
+  - `NAR_IBN_MUQRI_MAKKI` <- `NAR_SUFYAN_UYAYNAH` (`ثنا`): Ibn al-Muqri' (Muhammad ibn 'Abdullah ibn Yazid) from Sufyan ibn 'Uyaynah, on the page above.
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_YAHYA_ANSARI` (`عن`): Sufyan ibn 'Uyaynah from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`يخبر ذلك عن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The edition's note on this page identifies Ibn al-Muqri' as محمد بن عبد الله بن يزيد and Sufyan as Ibn 'Uyaynah. He is not Abu Bakr Ibn al-Muqri' of Isfahan.
+  - 'Umar's words are on the pulpit (`على المنبر`). His term to the Prophet ﷺ is `وهو يخبر ذلك عن رسول الله`.
+  - Matn variants: `إن الأعمال` and `وإن لكل امرئ`, and the first result clause reads `فهجرته إلى ما هاجر إليه`.
+  - The digital edition holds only the first part of the book.
+
+## R41: Musnad al-Bazzar #257 (1/380)
+- **Collection:** Musnad al-Bazzar (مسند البزار = البحر الزخار)
+- **Turath Book ID:** `12981`
+- **Page ID:** `341`
+- **Turath URL:** https://app.turath.io/book/12981?page=341
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو الْحَسَنِ مُحَمَّدُ بْنُ أَيُّوبَ بْنِ حَبِيبِ بْنِ يَحْيَى الرَّقِّيُّ الصَّمُوتُ قَالَ: نا أَحْمَدُ بْنُ عَمْرِو بْنِ عَبْدِ الْخَالِقِ الْبَزَّارُ قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ الْقُرَشِيُّ قَالَ: نا حَمَّادُ بْنُ زَيْدٍ قَالَ: نا يَحْيَى بْنُ سَعِيدٍ الْأَنْصَارِيُّ قَالَ: سَمِعْتُ مُحَمَّدَ بْنَ إِبْرَاهِيمَ التَّيْمِيَّ، يُحَدِّثُ عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّ لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / نا / نا / سمعت / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAMMAD_ZAYD` > `NAR_MUH_ABD_MALIK_QURASHI` > `COL_BAZZAR`
+- **Edge-by-Edge Proof:**
+  - `COL_BAZZAR` <- `NAR_MUH_ABD_MALIK_QURASHI` (`حدثنا`): Musnad al-Bazzar from Muhammad ibn 'Abd al-Malik al-Qurashi, on the page above.
+  - `NAR_MUH_ABD_MALIK_QURASHI` <- `NAR_HAMMAD_ZAYD` (`نا`): Muhammad ibn 'Abd al-Malik al-Qurashi from Hammad ibn Zayd, on the page above.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`نا`): Hammad ibn Zayd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`سمعت`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Riwayah of the book, not a chain node: محمد بن أيوب بن حبيب الرقي الصموت from al-Bazzar.
+  - Al-Bazzar's comment on the page (1/380 to 382): `وهذا الحديث قد رواه عن يحيى بن سعيد جماعة كثيرة منهم عمرو بن الحارث ومالك بن أنس وسفيان الثوري، وعبد الوهاب في جماعة كثيرة، ولا نعلم يروى هذا الكلام إلا عن عمر بن الخطاب، عن النبي ﷺ بهذا الإسناد`. This is a direct early statement of the single strand above Yahya.
+  - The likely identity of the shaykh is محمد بن عبد الملك بن أبي الشوارب القرشي الأموي البصري (Taqrib #6098, book 8609, page_id 420; Tahdhib al-Kamal 26/19 to 21, book 3722, page_id 13768 to 13770). Those Tahdhib pages list neither Hammad ibn Zayd among his teachers nor al-Bazzar among his students, so the identity is [Needs Primary Verification]. He is not محمد بن عبد الملك الواسطي, another shaykh whom al-Bazzar names separately (#151, page_id 204).
+
+## R42: Musnad al-Harith ibn Abi Usamah #865 (2/148)
+- **Collection:** Musnad al-Harith ibn Abi Usamah (مسند الحارث بن أبي أسامة)
+- **Turath Book ID:** `30158`
+- **Page ID:** `652`
+- **Turath URL:** https://app.turath.io/book/30158?page=652
+- **Verbatim Arabic Chain:** حدثنا الحارث، قال: ثنا يزيد، قال: أنا يحيى بن سعيد، عن محمد بن إبراهيم: أنه أخبره: أنه سمع علقمة بن وقاص: أنه سمع عمر بن الخطاب ﵁ يقول: سمعت رسول الله ﷺ يقول:
+- **Verbatim Arabic Matn:** إنما الأعمال بالنية، وإنما لامرئ ما نوى، فمَن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله؛ ومن كانت هجرته لدنيا يصيبها أو امرأةٍ يتزوجها فهجرته إلى ما هاجر إليه.
+- **Transmission Terms (`صيغ الأداء`):** ثنا / أنا / عن / سمع / سمع / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_HARITH_ABI_USAMAH`
+- **Edge-by-Edge Proof:**
+  - `NAR_HARITH_ABI_USAMAH` <- `NAR_YAZID_HARUN` (`ثنا`): al-Harith ibn Abi Usamah from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`أنا`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Terminal compiler as narrator: the chain ends at `NAR_HARITH_ABI_USAMAH`. The opening `حدثنا الحارث` is the voice of the book's transmitter.
+  - Yazid is printed without his father's name. The edition's note on the page places the report among the routes from يزيد بن هارون, and the addition in Sunan Ibn Majah (book 1194, page_id 885) prints الحارث بن أبي أسامة from يزيد بن هارون in full.
+  - Between Muhammad ibn Ibrahim and 'Alqamah the page prints `عن محمد بن إبراهيم: أنه أخبره: أنه سمع علقمة`.
+
+## R43: Musnad Abi 'Awanah #7438, path 1 (4/487 to 488)
+- **Collection:** Musnad Abi 'Awanah (مستخرج أبي عوانة - ط المعرفة)
+- **Turath Book ID:** `21618`
+- **Page ID:** `6926`
+- **Turath URL:** https://app.turath.io/book/21618?page=6926
+- **Verbatim Arabic Chain:** حَدَّثَنَا عُمَرُ بْنُ شَبَّةَ النُّمَيْرِيُّ، قثنا عَبْدُ الْوَهَّابِ بْنُ عَبْدِ الْمَجِيدِ الثَّقَفِيُّ، قَالَ: سَمِعْتُ يَحْيَىَ بْنَ سَعِيدٍ، قَالَ: أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ، قَالَ: سَمِعْتُ عَلْقَمَةَ بْنَ وَقَّاصٍ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / قثنا / سمعت / أخبرني / سمعت / سمعت / سمعت (collector first)
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ABD_WAHHAB_THAQAF` > `NAR_UMAR_SHABBAH` > `COL_ABU_AWANAH`
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_AWANAH` <- `NAR_UMAR_SHABBAH` (`حدثنا`): Abu 'Awanah al-Isfara'ini from 'Umar ibn Shabbah al-Numayri, on the page above.
+  - `NAR_UMAR_SHABBAH` <- `NAR_ABD_WAHHAB_THAQAF` (`قثنا`): 'Umar ibn Shabbah al-Numayri from 'Abd al-Wahhab ibn 'Abd al-Majid al-Thaqafi, on the page above.
+  - `NAR_ABD_WAHHAB_THAQAF` <- `NAR_YAHYA_ANSARI` (`سمعت`): 'Abd al-Wahhab ibn 'Abd al-Majid al-Thaqafi from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبرني`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمعت`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same hadith number and matn as R44 and R45. Both isnads of #7438 stand before a single matn; the first breaks off at the ح after «سمعت رسول الله ﷺ», so the wording quoted belongs jointly to the paths and may be that of the second isnad.
+  - Ibn Hajar, Ithaf al-Maharah (book 26324, page_id 19349, 12/338), records this path for Abu 'Awanah (from 'Umar ibn Shabbah from 'Abd al-Wahhab al-Thaqafi).
+
+## R44: Musnad Abi 'Awanah #7438, path 2 (4/487 to 488)
+- **Collection:** Musnad Abi 'Awanah (مستخرج أبي عوانة - ط المعرفة)
+- **Turath Book ID:** `21618`
+- **Page ID:** `6926`
+- **Turath URL:** https://app.turath.io/book/21618?page=6926
+- **Verbatim Arabic Chain:** حَدَّثَنَا الصَّغَانِيُّ، قَالَ: ثنا يَزِيدُ بْنُ هَارُونَ، وَجَعْفَرُ بْنُ عَوْنٍ، قَالَا: ثنا يَحْيَى بْنُ سَعِيدٍ، أَنَّ مُحَمَّدَ بْنَ إِبْرَاهِيمَ التَّيْمِيَّ، حَدَّثَهُ، قَالَ: سَمِعْتُ عَلْقَمَةَ بْنَ وَقَّاصٍ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ، يَقُولُ
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / حدثه / سمعت / سمعت / سمعت (collector first)
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_SAGHANI` > `COL_ABU_AWANAH`
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_AWANAH` <- `NAR_SAGHANI` (`حدثنا`): Abu 'Awanah al-Isfara'ini from al-Saghani (Muhammad ibn Ishaq), on the page above.
+  - `NAR_SAGHANI` <- `NAR_YAZID_HARUN` (`ثنا`): al-Saghani (Muhammad ibn Ishaq) from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`ثنا`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`حدثه`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمعت`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R45: al-Saghani names Yazid ibn Harun and Ja'far ibn 'Awn together (قالا). Al-Saghani is printed by his nisbah only. He is Muhammad ibn Ishaq ibn Ja'far, Abu Bakr al-Saghani: al-Mizzi, Tahdhib al-Kamal (book 3722, page_ids 12907 to 12909, 24/396 to 398), lists Yazid ibn Harun among his teachers and Abu 'Awanah al-Isfara'ini among his students.
+
+## R45: Musnad Abi 'Awanah #7438, path 3 (4/487 to 488)
+- **Collection:** Musnad Abi 'Awanah (مستخرج أبي عوانة - ط المعرفة)
+- **Turath Book ID:** `21618`
+- **Page ID:** `6926`
+- **Turath URL:** https://app.turath.io/book/21618?page=6926
+- **Verbatim Arabic Chain:** حَدَّثَنَا الصَّغَانِيُّ، قَالَ: ثنا يَزِيدُ بْنُ هَارُونَ، وَجَعْفَرُ بْنُ عَوْنٍ، قَالَا: ثنا يَحْيَى بْنُ سَعِيدٍ، أَنَّ مُحَمَّدَ بْنَ إِبْرَاهِيمَ التَّيْمِيَّ، حَدَّثَهُ، قَالَ: سَمِعْتُ عَلْقَمَةَ بْنَ وَقَّاصٍ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ، يَقُولُ
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / حدثه / سمعت / سمعت / سمعت (collector first)
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_JAFAR_AWN` > `NAR_SAGHANI` > `COL_ABU_AWANAH`
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_AWANAH` <- `NAR_SAGHANI` (`حدثنا`): Abu 'Awanah al-Isfara'ini from al-Saghani (Muhammad ibn Ishaq), on the page above.
+  - `NAR_SAGHANI` <- `NAR_JAFAR_AWN` (`ثنا`): al-Saghani (Muhammad ibn Ishaq) from Ja'far ibn 'Awn, on the page above.
+  - `NAR_JAFAR_AWN` <- `NAR_YAHYA_ANSARI` (`ثنا`): Ja'far ibn 'Awn from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`حدثه`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمعت`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R44: al-Saghani names Yazid ibn Harun and Ja'far ibn 'Awn together (قالا). Al-Saghani is printed by his nisbah only. He is Muhammad ibn Ishaq ibn Ja'far, Abu Bakr al-Saghani: al-Mizzi, Tahdhib al-Kamal (book 3722, page_ids 12907 to 12909, 24/396 to 398), lists Yazid ibn Harun among his teachers and Abu 'Awanah al-Isfara'ini among his students.
+
+## R46: Musnad Abi 'Awanah #7439, path 1 (4/488)
+- **Collection:** Musnad Abi 'Awanah (مستخرج أبي عوانة - ط المعرفة)
+- **Turath Book ID:** `21618`
+- **Page ID:** `6927`
+- **Turath URL:** https://app.turath.io/book/21618?page=6927
+- **Verbatim Arabic Chain:** حَدَّثَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ، وَعِيسَى بْنُ أَحْمَدَ، قَالَا: ثنا عَبْدُ اللَّهِ بْنُ وَهْبٍ، ح وَأَخْبَرَنَا يُونُسُ بْنُ عَبْدِ الْأَعْلَى، قَالَ: أَنْبَا ابْنُ وَهْبٍ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ مُحَمَّدَ بْنَ إِبْرَاهِيمَ التَّيْمِيَّ، حَدَّثَهُ أَنَّ عَلْقَمَةَ بْنَ وَقَّاصٍ حَدَّثَهُ أَنَّهُ، سَمِعَ عُمَرَ بْنَ الْخَطَّابِ، عَلَى الْمِنْبَرِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ، يَقُولُ
+- **Verbatim Arabic Matn:** «الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / عن / عن / حدثه / حدثه / سمع / سمعت (collector first)
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_IBN_WAHB` > `NAR_RABI_SULAYMAN_MURADI` > `COL_ABU_AWANAH`
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_AWANAH` <- `NAR_RABI_SULAYMAN_MURADI` (`حدثنا`): Abu 'Awanah al-Isfara'ini from al-Rabi' ibn Sulayman, on the page above.
+  - `NAR_RABI_SULAYMAN_MURADI` <- `NAR_IBN_WAHB` (`ثنا`): al-Rabi' ibn Sulayman from 'Abdullah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_MALIK` (`عن`): 'Abdullah ibn Wahb from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`حدثه`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`حدثه`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R47 and R48. The matn is printed once for all three paths, with the closing remark: حَدِيثُهُمْ وَاحِدٌ.
+  - The page prints only «الربيع بن سليمان». The same book prints him in full from the same teacher: «حدثنا الربيع بن سليمان المرادي، قثنا ابن وهب» (#4429, page_id 4175, 3/121), and a search of the book for «الربيع بن سليمان الجيزي» returns nothing, so he is read as al-Muradi and not al-Jizi.
+  - Ibn Hajar, Ithaf al-Maharah (book 26324, page_id 19349, 12/338), records this path for Abu 'Awanah (al-Rabi', 'Isa and Yunus, all three from Ibn Wahb).
+
+## R47: Musnad Abi 'Awanah #7439, path 2 (4/488)
+- **Collection:** Musnad Abi 'Awanah (مستخرج أبي عوانة - ط المعرفة)
+- **Turath Book ID:** `21618`
+- **Page ID:** `6927`
+- **Turath URL:** https://app.turath.io/book/21618?page=6927
+- **Verbatim Arabic Chain:** حَدَّثَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ، وَعِيسَى بْنُ أَحْمَدَ، قَالَا: ثنا عَبْدُ اللَّهِ بْنُ وَهْبٍ، ح وَأَخْبَرَنَا يُونُسُ بْنُ عَبْدِ الْأَعْلَى، قَالَ: أَنْبَا ابْنُ وَهْبٍ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ مُحَمَّدَ بْنَ إِبْرَاهِيمَ التَّيْمِيَّ، حَدَّثَهُ أَنَّ عَلْقَمَةَ بْنَ وَقَّاصٍ حَدَّثَهُ أَنَّهُ، سَمِعَ عُمَرَ بْنَ الْخَطَّابِ، عَلَى الْمِنْبَرِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ، يَقُولُ
+- **Verbatim Arabic Matn:** «الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / عن / عن / حدثه / حدثه / سمع / سمعت (collector first)
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_IBN_WAHB` > `NAR_ISA_AHMAD_ASQALANI` > `COL_ABU_AWANAH`
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_AWANAH` <- `NAR_ISA_AHMAD_ASQALANI` (`حدثنا`): Abu 'Awanah al-Isfara'ini from 'Isa ibn Ahmad, on the page above.
+  - `NAR_ISA_AHMAD_ASQALANI` <- `NAR_IBN_WAHB` (`ثنا`): 'Isa ibn Ahmad from 'Abdullah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_MALIK` (`عن`): 'Abdullah ibn Wahb from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`حدثه`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`حدثه`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R46 and R48. The matn is printed once for all three paths, with the closing remark: حَدِيثُهُمْ وَاحِدٌ.
+  - The page prints only «عيسى بن أحمد». The same book prints him in full from the same teacher: «حدثنا عيسى بن أحمد العسقلاني قال: ثنا عبد الله بن وهب» (#983, page_id 881, 1/280). Al-Mizzi, Tahdhib al-Kamal (book 3722, page_ids 11838 to 11839, 22/584 to 585), names him 'Isa ibn Ahmad ibn 'Isa ibn Wardan al-'Asqalani, of 'Asqalan of Balkh, a student of 'Abdullah ibn Wahb.
+
+## R48: Musnad Abi 'Awanah #7439, path 3 (4/488)
+- **Collection:** Musnad Abi 'Awanah (مستخرج أبي عوانة - ط المعرفة)
+- **Turath Book ID:** `21618`
+- **Page ID:** `6927`
+- **Turath URL:** https://app.turath.io/book/21618?page=6927
+- **Verbatim Arabic Chain:** حَدَّثَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ، وَعِيسَى بْنُ أَحْمَدَ، قَالَا: ثنا عَبْدُ اللَّهِ بْنُ وَهْبٍ، ح وَأَخْبَرَنَا يُونُسُ بْنُ عَبْدِ الْأَعْلَى، قَالَ: أَنْبَا ابْنُ وَهْبٍ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ مُحَمَّدَ بْنَ إِبْرَاهِيمَ التَّيْمِيَّ، حَدَّثَهُ أَنَّ عَلْقَمَةَ بْنَ وَقَّاصٍ حَدَّثَهُ أَنَّهُ، سَمِعَ عُمَرَ بْنَ الْخَطَّابِ، عَلَى الْمِنْبَرِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ، يَقُولُ
+- **Verbatim Arabic Matn:** «الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أنبا / عن / عن / حدثه / حدثه / سمع / سمعت (collector first)
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_IBN_WAHB` > `NAR_YUNUS_ABD_ALA` > `COL_ABU_AWANAH`
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_AWANAH` <- `NAR_YUNUS_ABD_ALA` (`أخبرنا`): Abu 'Awanah al-Isfara'ini from Yunus ibn 'Abd al-A'la, on the page above.
+  - `NAR_YUNUS_ABD_ALA` <- `NAR_IBN_WAHB` (`أنبا`): Yunus ibn 'Abd al-A'la from 'Abdullah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_MALIK` (`عن`): 'Abdullah ibn Wahb from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`حدثه`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`حدثه`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R46 and R47. The matn is printed once for all three paths, with the closing remark: حَدِيثُهُمْ وَاحِدٌ.
+  - This path enters after the ح with its own terms: «وأخبرنا يونس بن عبد الأعلى قال: أنبا ابن وهب».
+
+## R49: Musnad Abi 'Awanah #7440 (4/488)
+- **Collection:** Musnad Abi 'Awanah (مستخرج أبي عوانة - ط المعرفة)
+- **Turath Book ID:** `21618`
+- **Page ID:** `6927`
+- **Turath URL:** https://app.turath.io/book/21618?page=6927
+- **Verbatim Arabic Chain:** حَدَّثَنَا بِشْرُ بْنُ مُوسَى، قثنا الْحُمَيْدِيُّ، قَالَ: ثنا سُفْيَانُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، بِإِسْنَادِهِ، سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَخْطُبُ عَلَى الْمِنْبَرِ يُخْبِرُ عَنِ النَّبِيِّ ﷺ، مِثْلَهُ
+- **Verbatim Arabic Matn:** «مِثْلَهُ» (no matn is printed; the page refers back to the matn of #7439: «الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ، وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / قثنا / ثنا / عن / بإسناده / بإسناده / سمعت / عن (collector first)
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_UYAYNAH` > `NAR_HUMAYDI` > `NAR_BISHR_MUSA` > `COL_ABU_AWANAH`
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_AWANAH` <- `NAR_BISHR_MUSA` (`حدثنا`): Abu 'Awanah al-Isfara'ini from Bishr ibn Musa, on the page above.
+  - `NAR_BISHR_MUSA` <- `NAR_HUMAYDI` (`قثنا`): Bishr ibn Musa from al-Humaydi, on the page above.
+  - `NAR_HUMAYDI` <- `NAR_SUFYAN_UYAYNAH` (`ثنا`): al-Humaydi from Sufyan (ibn 'Uyaynah), on the page above.
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_YAHYA_ANSARI` (`عن`): Sufyan (ibn 'Uyaynah) from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`بإسناده`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, by the reference «بإسناده» on the page above, resolved from #7439 on the same page.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`بإسناده`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, by the reference «بإسناده» on the page above, resolved from #7439 on the same page.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The two links above Yahya (Muhammad ibn Ibrahim and 'Alqamah) are not named on the page; they are carried by «بإسناده» and resolved from #7439 on the same page. They are printed in full in al-Humaydi's own Musnad, the route already recorded as R2 (book 8493, page_id 32).
+  - Shares the route of R2 up to al-Humaydi, so it is a later witness to R2 and not an independent path from Sufyan.
+  - Ibn Hajar, Ithaf al-Maharah (book 26324, page_id 19349, 12/338), records this path for Abu 'Awanah (Bishr ibn Musa, al-Humaydi, Sufyan).
+
+## R50: Sahih Ibn Hibban #3570 (Ihsan #4868) (4/359)
+- **Collection:** Sahih Ibn Hibban (صحيح ابن حبان: التقاسيم والأنواع)
+- **Turath Book ID:** `537`
+- **Page ID:** `3930`
+- **Turath URL:** https://app.turath.io/book/537?page=3930
+- **Verbatim Arabic Chain:** أَخبَرنا الْعَبَّاسُ بْنُ أَحْمَدَ بْنِ حَسَّانَ السَّامِيُّ بِالْبَصْرَةِ، حَدثنا الصَّلْتُ بْنُ مَسْعُودٍ الْجَحْدَرِيُّ، حَدثنا عُمَرُ بْنُ عَلِيٍّ، حَدثنا يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ ﵁، قَالَ: قَالَ رَسُولُ اللهِ ﷺ
+- **Verbatim Arabic Matn:** "الأَعْمَالُ بِالنِّيَّاتِ، وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ"
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_UMAR_ALI_MUQADDAMI` > `NAR_SALT_MASUD` > `NAR_ABBAS_AHMAD_SAMI` > `COL_IBN_HIBBAN`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_HIBBAN` <- `NAR_ABBAS_AHMAD_SAMI` (`أخبرنا`): Ibn Hibban from al-'Abbas ibn Ahmad ibn Hassan al-Sami, on the page above.
+  - `NAR_ABBAS_AHMAD_SAMI` <- `NAR_SALT_MASUD` (`حدثنا`): al-'Abbas ibn Ahmad ibn Hassan al-Sami from al-Salt ibn Mas'ud al-Jahdari, on the page above.
+  - `NAR_SALT_MASUD` <- `NAR_UMAR_ALI_MUQADDAMI` (`حدثنا`): al-Salt ibn Mas'ud al-Jahdari from 'Umar ibn 'Ali (al-Muqaddami), on the page above.
+  - `NAR_UMAR_ALI_MUQADDAMI` <- `NAR_YAHYA_ANSARI` (`حدثنا`): 'Umar ibn 'Ali (al-Muqaddami) from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The page prints only «عمر بن علي». Al-Mizzi, Tahdhib al-Kamal (book 3722, page_ids 11118 to 11120, 21/470 to 472), lists Yahya ibn Sa'id al-Ansari among the teachers of 'Umar ibn 'Ali ibn 'Ata' ibn Muqaddam al-Muqaddami; his long but not exhaustive student list there does not name al-Salt ibn Mas'ud, nor does the visible part of al-Salt's teacher list (page_id 6612, 13/230). The identification is `[Needs Primary Verification]`.
+  - 'Umar ibn 'Ali al-Muqaddami is reported to conceal gaps (كان يدلس, Ahmad ibn Hanbal, book 3722 page_id 11120, 21/472); here he says حدثنا.
+  - The shaykh's nisbah is disputed between السامي and الشامي (Riyy al-Zam'an, book 1498, page_id 574, 1/579, a modern reference); Turath prints السامي and places the hearing in Basra.
+  - Ibn Hajar, Ithaf al-Maharah (book 26324, page_id 19349, 12/338), records this path for Ibn Hibban.
+
+## R51: Sahih Ibn Hibban #3794 (Ihsan #388) (4/474)
+- **Collection:** Sahih Ibn Hibban (صحيح ابن حبان: التقاسيم والأنواع)
+- **Turath Book ID:** `537`
+- **Page ID:** `4170`
+- **Turath URL:** https://app.turath.io/book/537?page=4170
+- **Verbatim Arabic Chain:** أَخبَرنا عَلِيُّ بْنُ مُحَمَّدٍ الْقَبَّانِيُّ، حَدثنا عَبْدُ اللهِ بْنُ هَاشِمٍ الطُّوسِيُّ، حَدثنا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، عَنْ يَحْيَى بْنِ سَعِيدٍ الأَنْصَارِيِّ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ ﵁، قَالَ: قَالَ رَسُولُ اللهِ ﷺ
+- **Verbatim Arabic Matn:** "الأَعْمَالُ بِالنِّيَّاتِ، وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ"
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAHYA_QATTAN` > `NAR_ABDULLAH_HASHIM_TUSI` > `NAR_ALI_MUH_QABBANI` > `COL_IBN_HIBBAN`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_HIBBAN` <- `NAR_ALI_MUH_QABBANI` (`أخبرنا`): Ibn Hibban from 'Ali ibn Muhammad al-Qabbani, on the page above.
+  - `NAR_ALI_MUH_QABBANI` <- `NAR_ABDULLAH_HASHIM_TUSI` (`حدثنا`): 'Ali ibn Muhammad al-Qabbani from 'Abdullah ibn Hashim al-Tusi, on the page above.
+  - `NAR_ABDULLAH_HASHIM_TUSI` <- `NAR_YAHYA_QATTAN` (`حدثنا`): 'Abdullah ibn Hashim al-Tusi from Yahya ibn Sa'id al-Qattan, on the page above.
+  - `NAR_YAHYA_QATTAN` <- `NAR_YAHYA_ANSARI` (`عن`): Yahya ibn Sa'id al-Qattan from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The isnad prints both men of the shared name in full: «يحيى بن سعيد القطان، عن يحيى بن سعيد الأنصاري», so no collision remains.
+  - The shaykh: Riyy al-Zam'an (book 1498, page_id 63, 1/68, a modern reference) names him 'Ali ibn Muhammad ibn al-'Ala', Abu al-Hasan al-Naysaburi, with this single narration (#388). Ibn Makula, al-Ikmal (book 843, page_id 3065, 7/135), has an «علي بن الحسين القباني» who transmits from the same 'Abdullah ibn Hashim al-Tusi. Whether these are one man is unresolved, `[Needs Primary Verification]`; do not merge.
+  - Ibn Hajar, Ithaf al-Maharah (book 26324, page_id 19349, 12/338), records this path for Ibn Hibban.
+
+## R52: Sahih Ibn Hibban #4478 (Ihsan #389) (5/326)
+- **Collection:** Sahih Ibn Hibban (صحيح ابن حبان: التقاسيم والأنواع)
+- **Turath Book ID:** `537`
+- **Page ID:** `4873`
+- **Turath URL:** https://app.turath.io/book/537?page=4873
+- **Verbatim Arabic Chain:** أَخبَرنا عُمَرُ بْنُ سَعِيدِ بْنِ سِنَانٍ، قَالَ: حَدثنا أَبِي، قَالَ: حَدثنا عِيسَى بْنُ يُونُسَ، عَنْ يَحْيَى بْنِ سَعِيدٍ الأَنْصَارِيِّ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: قَالَ رَسُولُ اللهِ ﷺ
+- **Verbatim Arabic Matn:** "الأَعْمَالُ بِالنِّيَّةِ، وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ"
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain Array:** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ISA_YUNUS` > `NAR_SAID_SINAN_MANBIJI` > `NAR_UMAR_SAID_SINAN` > `COL_IBN_HIBBAN`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_HIBBAN` <- `NAR_UMAR_SAID_SINAN` (`أخبرنا`): Ibn Hibban from 'Umar ibn Sa'id ibn Sinan, on the page above.
+  - `NAR_UMAR_SAID_SINAN` <- `NAR_SAID_SINAN_MANBIJI` (`حدثنا`): 'Umar ibn Sa'id ibn Sinan from Sa'id ibn Sinan, his father, on the page above.
+  - `NAR_SAID_SINAN_MANBIJI` <- `NAR_ISA_YUNUS` (`حدثنا`): Sa'id ibn Sinan, his father from 'Isa ibn Yunus, on the page above.
+  - `NAR_ISA_YUNUS` <- `NAR_YAHYA_ANSARI` (`عن`): 'Isa ibn Yunus from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The page prints the father only as «أبي»; the name Sa'id ibn Sinan comes from the son's lineage as printed. Riyy al-Zam'an (book 1498, page_ids 727 to 728, 2/732 to 733, a modern reference) gives the son as 'Umar ibn Sa'id ibn Ahmad ibn Sa'id ibn Sinan al-Ta'i al-Manbiji and lists his father among his teachers, so the father's fuller name is Sa'id ibn Ahmad ibn Sa'id ibn Sinan. He is not Sa'id ibn Sinan al-Himsi or al-Burjumi. No biography of the father was found: `[Needs Primary Verification]`.
+  - Ibn Hajar, Ithaf al-Maharah (book 26324, page_id 19349, 12/338), records this path for Ibn Hibban.
+- **Status after the rijal pass:** Closed by the rijal pass. Ibn al-'Adim, Bughyat al-Talab (`book_id: 1160`, `page_id: 5457`, 9/564), names the father Sa'id ibn Ahmad ibn Sa'id ibn Sinan, with 'Isa ibn Yunus as his teacher and 'Umar as his student, and transmits this Hadith through him. See `NAR_SAID_SINAN_MANBIJI`. No verdict on him was found.
+
+## R53: Sharh Mushkil al-Athar #5107 (13/106)
+- **Collection:** Sharh Mushkil al-Athar (شرح مشكل الآثار للطحاوي)
+- **Turath Book ID:** `22547`
+- **Page ID:** `5308`
+- **Turath URL:** https://app.turath.io/book/22547?page=5308
+- **Verbatim Arabic Chain:** كَمَا حَدَّثَنَا يُونُسُ قَالَ: أَخْبَرَنَا ابْنُ وَهْبٍ قَالَ: حَدَّثَنَا مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ بْنِ الْحَارِثِ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، أَنَّهُ سَمِعَ عُمَرَ بْنَ الْخَطَّابِ عَلَى الْمِنْبَرِ يَقُولُ: قَالَ رَسُولُ اللهِ ﷺ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / حدثنا / عن / عن / عن / سمع / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_IBN_WAHB` > `NAR_YUNUS_ABD_ALA` > `COL_TAHAWI_MUSHKIL`
+- **Edge-by-Edge Proof:**
+  - `COL_TAHAWI_MUSHKIL` <- `NAR_YUNUS_ABD_ALA` (`حدثنا`): Sharh Mushkil al-Athar of al-Tahawi from Yunus ibn 'Abd al-A'la, on the page above.
+  - `NAR_YUNUS_ABD_ALA` <- `NAR_IBN_WAHB` (`أخبرنا`): Yunus ibn 'Abd al-A'la from 'Abdullah ibn Wahb al-Misri, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_MALIK` (`حدثنا`): 'Abdullah ibn Wahb al-Misri from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - al-Tahawi names his shaykh only `يونس`. The lineage is read from the same book, #983 (page_id 970, 3/13): `حدثنا يونس بن عبد الأعلى، حدثنا عبد الله بن وهب، أن مالكا حدثه`.
+  - Same path in al-Tahawi, Sharh Ma'ani al-Athar, book 21108, page_id 3205 (3/96) #4650, and book 1547, page_id 2457 (6/153) #4335: `حدثنا يونس، قال: أخبرنا ابن وهب أن مالكا حدثه`. Not counted as another route. The two editions differ in the matn: 21108 prints `بالنيات` and `لكل امرئ`, 1547 prints `بالنية` and `لامرئ`.
+  - 'Umar speaks on the pulpit (`على المنبر`).
+
+## R54: Sharh Mushkil al-Athar #5108 (13/107)
+- **Collection:** Sharh Mushkil al-Athar (شرح مشكل الآثار للطحاوي)
+- **Turath Book ID:** `22547`
+- **Page ID:** `5308`
+- **Turath URL:** https://app.turath.io/book/22547?page=5308
+- **Verbatim Arabic Chain:** وَكَمَا حَدَّثَنَا يَزِيدُ بْنُ سِنَانٍ قَالَ: حَدَّثَنَا الْقَعْنَبِيُّ قَالَ: حَدَّثَنَا مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ، عَنْ رَسُولِ اللهِ ﷺ مِثْلَهُ
+- **Verbatim Arabic Matn:** مِثْلَهُ (referring back to #5107, quoted in full under R53)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن / عن / عن (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_QANABI` > `NAR_YAZID_SINAN_QAZZAZ` > `COL_TAHAWI_MUSHKIL`
+- **Edge-by-Edge Proof:**
+  - `COL_TAHAWI_MUSHKIL` <- `NAR_YAZID_SINAN_QAZZAZ` (`حدثنا`): Sharh Mushkil al-Athar of al-Tahawi from Yazid ibn Sinan al-Qazzaz, on the page above.
+  - `NAR_YAZID_SINAN_QAZZAZ` <- `NAR_QANABI` (`حدثنا`): Yazid ibn Sinan al-Qazzaz from 'Abdullah ibn Maslamah al-Qa'nabi, on the page above.
+  - `NAR_QANABI` <- `NAR_MALIK` (`حدثنا`): 'Abdullah ibn Maslamah al-Qa'nabi from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The matn is not reprinted: al-Tahawi writes that it is the same (`مثله`) as #5107 (R53) on the same page. The full wording is quoted under R53; no wording variant may be drawn from this route.
+  - Yazid ibn Sinan is printed without `القزاز`; that lineage is the plan's reading and is for the rijal check `[Needs Primary Verification]`.
+- **Status after the rijal pass:** The reading `القزاز` is confirmed by the rijal pass: al-Mizzi names al-Tahawi among the students of Yazid ibn Sinan al-Qazzaz (`book_id: 3722`, 32/153). See `NAR_YAZID_SINAN_QAZZAZ`.
+
+## R55: Sharh Mushkil al-Athar #5109 (13/107)
+- **Collection:** Sharh Mushkil al-Athar (شرح مشكل الآثار للطحاوي)
+- **Turath Book ID:** `22547`
+- **Page ID:** `5308`
+- **Turath URL:** https://app.turath.io/book/22547?page=5308
+- **Verbatim Arabic Chain:** وَكَمَا حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ عَبْدِ الْحَكَمِ قَالَ: أَخْبَرَنَا أَشْهَبُ بْنُ عَبْدِ الْعَزِيزِ، عَنْ مَالِكٍ، ثُمَّ ذَكَرَ بِإِسْنَادِهِ مِثْلَهُ
+- **Verbatim Arabic Matn:** مِثْلَهُ (referring back to #5107, quoted in full under R53)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرنا / عن / عن / عن / عن / بإسناده / بإسناده (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_ASHHAB` > `NAR_MUH_ABD_HAKAM` > `COL_TAHAWI_MUSHKIL`
+- **Edge-by-Edge Proof:**
+  - `COL_TAHAWI_MUSHKIL` <- `NAR_MUH_ABD_HAKAM` (`حدثنا`): Sharh Mushkil al-Athar of al-Tahawi from Muhammad ibn 'Abdullah ibn 'Abd al-Hakam, on the page above.
+  - `NAR_MUH_ABD_HAKAM` <- `NAR_ASHHAB` (`أخبرنا`): Muhammad ibn 'Abdullah ibn 'Abd al-Hakam from Ashhab ibn 'Abd al-'Aziz, on the page above.
+  - `NAR_ASHHAB` <- `NAR_MALIK` (`عن`): Ashhab ibn 'Abd al-'Aziz from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, by reference (`بإسناده`) to Malik's isnad in #5107 and #5108 on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, by reference (`بإسناده`) to Malik's isnad in #5107 and #5108 on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`بإسناده`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, by reference (`بإسناده`) to Malik's isnad in #5107 and #5108 on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`بإسناده`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, by reference (`بإسناده`) to Malik's isnad in #5107 and #5108 on the page above.
+- **Notes:**
+  - The matn is not reprinted: al-Tahawi writes that it is the same (`مثله`) as #5107 (R53) on the same page. The full wording is quoted under R53; no wording variant may be drawn from this route.
+  - The printed isnad stops at Malik with `ثم ذكر بإسناده مثله`. The links above Malik are therefore proved by reference to Malik's isnad in #5107 and #5108 on the same page, not by words printed in #5109.
+
+## R56: Sharh Mushkil al-Athar #5110 (13/107)
+- **Collection:** Sharh Mushkil al-Athar (شرح مشكل الآثار للطحاوي)
+- **Turath Book ID:** `22547`
+- **Page ID:** `5308`
+- **Turath URL:** https://app.turath.io/book/22547?page=5308
+- **Verbatim Arabic Chain:** وَكَمَا حَدَّثَنَا يَزِيدُ قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ الْعَبْدِيُّ قَالَ: حَدَّثَنَا سُفْيَانُ الثَّوْرِيُّ قَالَ: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ قَالَ: سَمِعْتُ عُمَرَ ﵁ يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ: ثُمَّ ذَكَرَ مِثْلَهُ
+- **Verbatim Arabic Matn:** مِثْلَهُ (referring back to #5107, quoted in full under R53)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / حدثنا / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_THAWRI` > `NAR_MUH_KATHIR_ABDI` > `NAR_YAZID_SINAN_QAZZAZ` > `COL_TAHAWI_MUSHKIL`
+- **Edge-by-Edge Proof:**
+  - `COL_TAHAWI_MUSHKIL` <- `NAR_YAZID_SINAN_QAZZAZ` (`حدثنا`): Sharh Mushkil al-Athar of al-Tahawi from Yazid ibn Sinan al-Qazzaz, on the page above.
+  - `NAR_YAZID_SINAN_QAZZAZ` <- `NAR_MUH_KATHIR_ABDI` (`حدثنا`): Yazid ibn Sinan al-Qazzaz from Muhammad ibn Kathir al-'Abdi, on the page above.
+  - `NAR_MUH_KATHIR_ABDI` <- `NAR_SUFYAN_THAWRI` (`حدثنا`): Muhammad ibn Kathir al-'Abdi from Sufyan al-Thawri, on the page above.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_YAHYA_ANSARI` (`حدثنا`): Sufyan al-Thawri from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The matn is not reprinted: al-Tahawi writes that it is the same (`مثله`) as #5107 (R53) on the same page. The full wording is quoted under R53; no wording variant may be drawn from this route.
+  - The shaykh is printed only as `يزيد`; read as the Yazid ibn Sinan of #5108, two entries earlier on the same page. `القزاز` stays for the rijal check `[Needs Primary Verification]`.
+  - Sufyan is named `الثوري` in the isnad itself, so he is not confused with Ibn 'Uyaynah of R59.
+- **Status after the rijal pass:** The reading `القزاز` is confirmed by the rijal pass, with Muhammad ibn Kathir al-'Abdi as his teacher (`book_id: 3722`, 32/153). See `NAR_YAZID_SINAN_QAZZAZ`.
+
+## R57: Sharh Mushkil al-Athar #5111 (13/107 to 108)
+- **Collection:** Sharh Mushkil al-Athar (شرح مشكل الآثار للطحاوي)
+- **Turath Book ID:** `22547`
+- **Page ID:** `5308`
+- **Turath URL:** https://app.turath.io/book/22547?page=5308
+- **Verbatim Arabic Chain:** وَكَمَا حَدَّثَنَا إِبْرَاهِيمُ بْنُ مَرْزُوقٍ قَالَ: حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ قَالَ: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ قَالَ: سَمِعْتُ عُمَرَ ﵁ يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ: ثُمَّ ذَكَرَ مِثْلَهُ
+- **Verbatim Arabic Matn:** مِثْلَهُ (referring back to #5107, quoted in full under R53)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAMMAD_ZAYD` > `NAR_SULAYMAN_HARB` > `NAR_IBRAHIM_MARZUQ` > `COL_TAHAWI_MUSHKIL`
+- **Edge-by-Edge Proof:**
+  - `COL_TAHAWI_MUSHKIL` <- `NAR_IBRAHIM_MARZUQ` (`حدثنا`): Sharh Mushkil al-Athar of al-Tahawi from Ibrahim ibn Marzuq, on the page above.
+  - `NAR_IBRAHIM_MARZUQ` <- `NAR_SULAYMAN_HARB` (`حدثنا`): Ibrahim ibn Marzuq from Sulayman ibn Harb, on the page above.
+  - `NAR_SULAYMAN_HARB` <- `NAR_HAMMAD_ZAYD` (`حدثنا`): Sulayman ibn Harb from Hammad ibn Zayd, on the page above.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`عن`): Hammad ibn Zayd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The matn is not reprinted: al-Tahawi writes that it is the same (`مثله`) as #5107 (R53) on the same page. The full wording is quoted under R53; no wording variant may be drawn from this route.
+  - Same path in al-Tahawi, Sharh Ma'ani al-Athar, book 1547, page_id 2457 (6/153) #4336, and book 21108, page_id 3205 (3/96) #4651: `حدثنا إبراهيم بن مرزوق، قال: ثنا سليمان بن حرب، قال: ثنا حماد بن زيد، عن يحيى بن سعيد، فذكر بإسناده مثله`. Not counted as another route.
+
+## R58: Sharh Mushkil al-Athar #5112 (13/108)
+- **Collection:** Sharh Mushkil al-Athar (شرح مشكل الآثار للطحاوي)
+- **Turath Book ID:** `22547`
+- **Page ID:** `5308`
+- **Turath URL:** https://app.turath.io/book/22547?page=5308
+- **Verbatim Arabic Chain:** وَكَمَا حَدَّثَنَا الْمُطَّلِبُ بْنُ شُعَيْبٍ قَالَ: حَدَّثَنَا عَبْدُ اللهِ بْنُ صَالِحٍ قَالَ: حَدَّثَنِي اللَّيْثُ قَالَ: حَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ قَالَ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ: ثُمَّ ذَكَرَ مِثْلَهُ
+- **Verbatim Arabic Matn:** مِثْلَهُ (referring back to #5107, quoted in full under R53)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثني / حدثني / عن / عن / عن / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_LAYTH` > `NAR_ABDULLAH_SALIH` > `NAR_MUTTALIB_SHUAYB` > `COL_TAHAWI_MUSHKIL`
+- **Edge-by-Edge Proof:**
+  - `COL_TAHAWI_MUSHKIL` <- `NAR_MUTTALIB_SHUAYB` (`حدثنا`): Sharh Mushkil al-Athar of al-Tahawi from al-Muttalib ibn Shu'ayb, on the page above.
+  - `NAR_MUTTALIB_SHUAYB` <- `NAR_ABDULLAH_SALIH` (`حدثنا`): al-Muttalib ibn Shu'ayb from 'Abdullah ibn Salih, scribe of al-Layth, on the page above.
+  - `NAR_ABDULLAH_SALIH` <- `NAR_LAYTH` (`حدثني`): 'Abdullah ibn Salih, scribe of al-Layth from al-Layth ibn Sa'd, on the page above.
+  - `NAR_LAYTH` <- `NAR_YAHYA_ANSARI` (`حدثني`): al-Layth ibn Sa'd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The matn is not reprinted: al-Tahawi writes that it is the same (`مثله`) as #5107 (R53) on the same page. The full wording is quoted under R53; no wording variant may be drawn from this route.
+  - Identity support: Ibn 'Adi, al-Kamil, book 12579, page_id 4003 (8/225) #1945: `مطلب بن شعيب شيخ مروزي سكن مصر`, and he is the transmitter of al-Layth's copies from Abu Salih ('Abdullah ibn Salih).
+
+## R59: Sharh Mushkil al-Athar #5113 (13/108)
+- **Collection:** Sharh Mushkil al-Athar (شرح مشكل الآثار للطحاوي)
+- **Turath Book ID:** `22547`
+- **Page ID:** `5308`
+- **Turath URL:** https://app.turath.io/book/22547?page=5308
+- **Verbatim Arabic Chain:** وَكَمَا حَدَّثَنَا ابْنُ أَبِي مَرْيَمَ قَالَ: حَدَّثَنَا الْفِرْيَابِيُّ قَالَ: حَدَّثَنَا ابْنُ عُيَيْنَةَ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ قَالَ: سَمِعْتُ عُمَرَ، يَخْطُبُ النَّاسَ وَهُوَ يَقُولُ: قَالَ رَسُولُ اللهِ ﷺ، ثُمَّ ذَكَرَ مِثْلَهُ
+- **Verbatim Arabic Matn:** مِثْلَهُ (referring back to #5107, quoted in full under R53)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن / سمعت / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_UYAYNAH` > `NAR_FIRYABI` > `NAR_IBN_ABI_MARYAM_ABDULLAH` > `COL_TAHAWI_MUSHKIL`
+- **Edge-by-Edge Proof:**
+  - `COL_TAHAWI_MUSHKIL` <- `NAR_IBN_ABI_MARYAM_ABDULLAH` (`حدثنا`): Sharh Mushkil al-Athar of al-Tahawi from 'Abdullah ibn Muhammad ibn Sa'id ibn Abi Maryam, on the page above.
+  - `NAR_IBN_ABI_MARYAM_ABDULLAH` <- `NAR_FIRYABI` (`حدثنا`): 'Abdullah ibn Muhammad ibn Sa'id ibn Abi Maryam from Muhammad ibn Yusuf al-Firyabi, on the page above.
+  - `NAR_FIRYABI` <- `NAR_SUFYAN_UYAYNAH` (`حدثنا`): Muhammad ibn Yusuf al-Firyabi from Sufyan ibn 'Uyaynah, on the page above.
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_YAHYA_ANSARI` (`عن`): Sufyan ibn 'Uyaynah from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The matn is not reprinted: al-Tahawi writes that it is the same (`مثله`) as #5107 (R53) on the same page. The full wording is quoted under R53; no wording variant may be drawn from this route.
+  - The shaykh is printed only as `ابن أبي مريم`. The same book gives him in full with the same teacher, for example page_id 1082 (3/107): `حدثنا عبد الله بن محمد بن سعيد بن أبي مريم قال: حدثنا الفريابي`, and #1502 (page_id 1533, 4/146). One entry, #1475 (page_id 1505, 4/112), prints `عبيد الله` instead of `عبد الله`. He is the grandson of Sa'id ibn Abi Maryam, who must not be confused with him (#568, page_id 559, 2/39: `حدثنا جدي سعيد`).
+  - `الفريابي` is read as Muhammad ibn Yusuf (the layer that hears from Sufyan and Isra'il); the forename is not printed on the page.
+  - The teacher of al-Firyabi is printed `ابن عيينة`, so this is not al-Thawri. 'Umar was addressing the people (`يخطب الناس`).
+
+## R60: Sharh Mushkil al-Athar #5114 (13/109)
+- **Collection:** Sharh Mushkil al-Athar (شرح مشكل الآثار للطحاوي)
+- **Turath Book ID:** `22547`
+- **Page ID:** `5308`
+- **Turath URL:** https://app.turath.io/book/22547?page=5308
+- **Verbatim Arabic Chain:** وَكَمَا حَدَّثَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ الْمُرَادِيُّ قَالَ: حَدَّثَنَا أَسَدُ بْنُ مُوسَى قَالَ: حَدَّثَنَا عَبْدُ اللهِ بْنُ الْمُبَارَكِ، عَنْ يَحْيَى بْنِ سَعْدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ ﵁ قَالَ: قَالَ رَسُولُ اللهِ ﷺ، ثُمَّ ذَكَرَ مِثْلَهُ
+- **Verbatim Arabic Matn:** مِثْلَهُ (referring back to #5107, quoted in full under R53)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_IBN_MUBARAK` > `NAR_ASAD_MUSA` > `NAR_RABI_SULAYMAN_MURADI` > `COL_TAHAWI_MUSHKIL`
+- **Edge-by-Edge Proof:**
+  - `COL_TAHAWI_MUSHKIL` <- `NAR_RABI_SULAYMAN_MURADI` (`حدثنا`): Sharh Mushkil al-Athar of al-Tahawi from al-Rabi' ibn Sulayman al-Muradi, on the page above.
+  - `NAR_RABI_SULAYMAN_MURADI` <- `NAR_ASAD_MUSA` (`حدثنا`): al-Rabi' ibn Sulayman al-Muradi from Asad ibn Musa, on the page above.
+  - `NAR_ASAD_MUSA` <- `NAR_IBN_MUBARAK` (`حدثنا`): Asad ibn Musa from 'Abdullah ibn al-Mubarak, on the page above.
+  - `NAR_IBN_MUBARAK` <- `NAR_YAHYA_ANSARI` (`عن`): 'Abdullah ibn al-Mubarak from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The matn is not reprinted: al-Tahawi writes that it is the same (`مثله`) as #5107 (R53) on the same page. The full wording is quoted under R53; no wording variant may be drawn from this route.
+  - The page prints `يحيى بن سعد`. It is a slip for `يحيى بن سعيد`: the same hadith, teacher and layer stand in #5107 to #5113 on the page. The Arabic above is left as printed.
+
+## R61: al-Mu'jam al-Awsat #40 (1/17)
+- **Collection:** al-Mu'jam al-Awsat (المعجم الأوسط للطبراني)
+- **Turath Book ID:** `28171`
+- **Page ID:** `41`
+- **Turath URL:** https://app.turath.io/book/28171?page=41
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدٍ قَالَ: حَدَّثَنِي أَبِي، عَنْ أَبِيهِ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَمْرٍو الْأَوْزَاعِيِّ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثني / عن / عن / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_AWZAI` > `NAR_YAHYA_HAMZAH` > `NAR_MUH_YAHYA_HAMZAH` > `NAR_AHMAD_MUH_YAHYA_HAMZAH` > `COL_TABARANI_AWSAT`
+- **Edge-by-Edge Proof:**
+  - `COL_TABARANI_AWSAT` <- `NAR_AHMAD_MUH_YAHYA_HAMZAH` (`حدثنا`): al-Mu'jam al-Awsat of al-Tabarani from Ahmad ibn Muhammad ibn Yahya ibn Hamzah, on the page above.
+  - `NAR_AHMAD_MUH_YAHYA_HAMZAH` <- `NAR_MUH_YAHYA_HAMZAH` (`حدثني`): Ahmad ibn Muhammad ibn Yahya ibn Hamzah from Muhammad ibn Yahya ibn Hamzah, on the page above.
+  - `NAR_MUH_YAHYA_HAMZAH` <- `NAR_YAHYA_HAMZAH` (`عن`): Muhammad ibn Yahya ibn Hamzah from Yahya ibn Hamzah, on the page above.
+  - `NAR_YAHYA_HAMZAH` <- `NAR_AWZAI` (`عن`): Yahya ibn Hamzah from 'Abd al-Rahman ibn 'Amr al-Awza'i, on the page above.
+  - `NAR_AWZAI` <- `NAR_YAHYA_ANSARI` (`عن`): 'Abd al-Rahman ibn 'Amr al-Awza'i from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The shaykh is printed `أحمد بن محمد`, then `حدثني أبي، عن أبيه`. The names come from the same run of entries: #35 (page_id 36, 1/15) `أحمد بن محمد بن يحيى بن حمزة الدمشقي` and #37 (page_id 38, 1/16) with the same `حدثني أبي، عن أبيه`; al-Tabarani's comment on this page also names Yahya ibn Hamzah.
+  - al-Tabarani's comment on the same page: `لم يرو هذا الحديث عن الأوزاعي إلا يحيى بن حمزة، وأبو خليد عتبة بن حماد، والوليد بن مسلم`. He thus names two further students of al-Awza'i, without chains here.
+  - Weakness for the rijal check: on Ahmad, Abu Ahmad al-Hakim said `فيه نظر` (al-Dhahabi, Diwan al-Du'afa', book 96955, page_id 103, 1/9 #100). On his father, Ibn Hibban (al-Thiqat 9/74, seen only as quoted in the footnote of Nathl al-Nibal, book 13242, page_id 1537, 3/292) said he is reliable in himself but that what his sons Ahmad and 'Ubayd transmit from him is to be avoided, `فإنهما كانا يدخلان عليه كل شيء` `[Needs Primary Verification]`.
+
+## R62: al-Mu'jam al-Awsat #7050 (7/123)
+- **Collection:** al-Mu'jam al-Awsat (المعجم الأوسط للطبراني)
+- **Turath Book ID:** `28171`
+- **Page ID:** `7370`
+- **Turath URL:** https://app.turath.io/book/28171?page=7370
+- **Verbatim Arabic Chain:** وَبِهِ: عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: [base isnad carried by وبه, printed at #7045, page_id 7365: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْحَاقَ بْنِ إِبْرَاهِيمَ بْنِ جُوتِي الصَّنْعَانِيُّ، ثَنَا أَبِي، ثَنَا عَبْدُ الْمَلِكِ بْنُ عَبْدِ الرَّحْمَنِ الذِّمَارِيُّ، ثَنَا الْقَاسِمُ بْنُ مَعْنٍ،]
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، مَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / ثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_QASIM_MAN` > `NAR_ABD_MALIK_DHIMARI` > `NAR_ISHAQ_JUTI` > `NAR_MUH_ISHAQ_JUTI` > `COL_TABARANI_AWSAT`
+- **Edge-by-Edge Proof:**
+  - `COL_TABARANI_AWSAT` <- `NAR_MUH_ISHAQ_JUTI` (`حدثنا`): al-Mu'jam al-Awsat of al-Tabarani from Muhammad ibn Ishaq ibn Ibrahim ibn Juti al-San'ani, carried by `وبه` from #7045 (page_id 7365).
+  - `NAR_MUH_ISHAQ_JUTI` <- `NAR_ISHAQ_JUTI` (`ثنا`): Muhammad ibn Ishaq ibn Ibrahim ibn Juti al-San'ani from Ishaq ibn Ibrahim ibn Juti al-San'ani, carried by `وبه` from #7045 (page_id 7365).
+  - `NAR_ISHAQ_JUTI` <- `NAR_ABD_MALIK_DHIMARI` (`ثنا`): Ishaq ibn Ibrahim ibn Juti al-San'ani from 'Abd al-Malik ibn 'Abd al-Rahman al-Dhimari, carried by `وبه` from #7045 (page_id 7365).
+  - `NAR_ABD_MALIK_DHIMARI` <- `NAR_QASIM_MAN` (`ثنا`): 'Abd al-Malik ibn 'Abd al-Rahman al-Dhimari from al-Qasim ibn Ma'n, carried by `وبه`; printed at #7045 (page_id 7365) and #7049 (page_id 7369).
+  - `NAR_QASIM_MAN` <- `NAR_YAHYA_ANSARI` (`عن`): al-Qasim ibn Ma'n from Yahya ibn Sa'id al-Ansari, Yahya is printed on the page above; al-Qasim is carried by `وبه` from #7049 (page_id 7369), `حدثنا القاسم بن معن، عن يحيى بن سعيد`.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Stage 1 Batch 1B live check (`28171:7365`, `7370`, `7371`; `9771:2939`; `36357:726` to `727`): confirmed `ابن جوتي` is distinct from `إسحاق بن إبراهيم الطبري` per Abu Ghuddah's editorial note in *Lisan al-Mizan* (`36357:727`, 2/29, `#981`), citing their differing teacher layers. *Sunan al-Daraqutni* (`9771:2939`, 4/39, `#3059`) confirms Ibn Juti narrating from al-Dhimari. Note for Stage 2: fix typo `flaggeds` in JSON `distinctive_note_en` and `grade.summary_en`. Ibn Hajar's quote in *Takhrij Ahadith al-Rafi'i* remains `[Needs Primary Verification]`.
+  - `وبه` chain: the lower isnad is not printed on page_id 7370. It stands in full at #7045 (page_id 7365) and #7046 (page_id 7366), and #7047 to #7050 continue it with `وبه`. #7049 (page_id 7369) prints `وبه: حدثنا القاسم بن معن، عن يحيى بن سعيد`, which places al-Qasim directly below Yahya ibn Sa'id in this run.
+  - The page prints `عن يحيى بن سعيد` directly after `وبه`; the al-Qasim to Yahya link depends on the reading above.
+  - `جوتي` is confirmed with this same father, son and teacher by al-Daraqutni, al-Mu'talif wa al-Mukhtalif, book 12581, page_id 622 (2/780): `إسحاق بن إبراهيم بن جوتي الصنعاني، روى عن عبد الملك بن عبد الرحمن الذماري، حدث عنه ابنه محمد بن إسحاق`.
+  - Matn variant: `ينكحها` where R61 has `يتزوجها`.
+  - Audit tag: identity of Ishaq ibn Juti and `عبد الملك الذماري` remains open [Needs Primary Verification].
+## R63: al-Hasan ibn Sufyan al-Nasawi, al-Arba'un #12, path 1 (1/56)
+- **Collection:** al-Arba'un by al-Hasan ibn Sufyan al-Nasawi (الأربعون للنسوي)
+- **Turath Book ID:** `8205`
+- **Page ID:** `19`
+- **Turath URL:** https://app.turath.io/book/8205?page=19
+- **Verbatim Arabic Chain:** أَخْبَرَنَا الْحَسَنُ بْنُ سُفْيَانَ ثنا حِبَّانُ بْنُ مُوسَى، وَعَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ أَسْمَاءَ، قَالَا: ثنا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** ثنا / ثنا / عن / عن / عن / عن / قال قال رسول الله (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_IBN_MUBARAK` > `NAR_HIBBAN_MUSA` > `NAR_HASAN_SUFYAN`
+- **Edge-by-Edge Proof:**
+  - `NAR_HASAN_SUFYAN` <- `NAR_HIBBAN_MUSA` (`ثنا`): al-Hasan ibn Sufyan al-Nasawi from Hibban ibn Musa, on the page above.
+  - `NAR_HIBBAN_MUSA` <- `NAR_IBN_MUBARAK` (`ثنا`): Hibban ibn Musa from 'Abd Allah ibn al-Mubarak, on the page above.
+  - `NAR_IBN_MUBARAK` <- `NAR_YAHYA_ANSARI` (`عن`): 'Abd Allah ibn al-Mubarak from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال قال رسول الله`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Hibban ibn Musa is paired with 'Abd Allah ibn Muhammad ibn Asma' (`قالا`); same isnad as R64.
+  - The book is printed with its riwayah: al-Hasan ibn Sufyan is transmitted by Abu 'Amr Muhammad ibn Ahmad ibn Hamdan al-Hiri, then 'Abd al-Ghafir al-Farisi (page_id 2, printed 1/43 to 44). The opening `أخبرنا الحسن بن سفيان` is therefore the transmitter's voice, not a chain node; the route ends at the compiler himself (terminal).
+
+## R64: al-Hasan ibn Sufyan al-Nasawi, al-Arba'un #12, path 2 (1/56)
+- **Collection:** al-Arba'un by al-Hasan ibn Sufyan al-Nasawi (الأربعون للنسوي)
+- **Turath Book ID:** `8205`
+- **Page ID:** `19`
+- **Turath URL:** https://app.turath.io/book/8205?page=19
+- **Verbatim Arabic Chain:** أَخْبَرَنَا الْحَسَنُ بْنُ سُفْيَانَ ثنا حِبَّانُ بْنُ مُوسَى، وَعَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ أَسْمَاءَ، قَالَا: ثنا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** ثنا / ثنا / عن / عن / عن / عن / قال قال رسول الله (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_IBN_MUBARAK` > `NAR_ABDULLAH_MUH_ASMA` > `NAR_HASAN_SUFYAN`
+- **Edge-by-Edge Proof:**
+  - `NAR_HASAN_SUFYAN` <- `NAR_ABDULLAH_MUH_ASMA` (`ثنا`): al-Hasan ibn Sufyan al-Nasawi from 'Abd Allah ibn Muhammad ibn Asma', on the page above.
+  - `NAR_ABDULLAH_MUH_ASMA` <- `NAR_IBN_MUBARAK` (`ثنا`): 'Abd Allah ibn Muhammad ibn Asma' from 'Abd Allah ibn al-Mubarak, on the page above.
+  - `NAR_IBN_MUBARAK` <- `NAR_YAHYA_ANSARI` (`عن`): 'Abd Allah ibn al-Mubarak from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال قال رسول الله`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - 'Abd Allah ibn Muhammad ibn Asma' is paired with Hibban ibn Musa (`قالا`); same isnad as R63.
+  - The book is printed with its riwayah: al-Hasan ibn Sufyan is transmitted by Abu 'Amr Muhammad ibn Ahmad ibn Hamdan al-Hiri, then 'Abd al-Ghafir al-Farisi (page_id 2, printed 1/43 to 44). The opening `أخبرنا الحسن بن سفيان` is therefore the transmitter's voice, not a chain node; the route ends at the compiler himself (terminal).
+
+## R65: al-Ajurri, al-Arba'un #3 (1/78)
+- **Collection:** al-Arba'un by al-Ajurri (الأربعون حديثا للآجري)
+- **Turath Book ID:** `8204`
+- **Page ID:** `10`
+- **Turath URL:** https://app.turath.io/book/8204?page=10
+- **Verbatim Arabic Chain:** قَالَ حَدَّثَنَا أَبُو جَعْفَرٍ أَحْمَدُ بْنُ يَحْيَى الْحُلْوَانِيُّ، حَدَّثَنَا أَحْمَدُ بْنُ عَبْدِ اللَّهِ بْنِ يُونُسَ، حَدَّثَنَا زُهَيْرٌ يَعْنِي ابْنَ مُعَاوِيَةَ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ قَالَ: سَمِعْتُ عَلْقَمَةَ بْنَ وَقَّاصٍ يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، ﵁ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / حدثنا / عن / سمعت / سمعت / (سمعت, not printed on this page; see Notes) (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ZUHAYR_MUAWIYAH` > `NAR_AHMAD_YUNUS` > `NAR_AHMAD_YAHYA_HULWANI` > `COL_AJURRI_ARBAUN`
+- **Edge-by-Edge Proof:**
+  - `COL_AJURRI_ARBAUN` <- `NAR_AHMAD_YAHYA_HULWANI` (`حدثنا`): al-Ajurri's al-Arba'un from Abu Ja'far Ahmad ibn Yahya al-Hulwani, on the page above.
+  - `NAR_AHMAD_YAHYA_HULWANI` <- `NAR_AHMAD_YUNUS` (`حدثنا`): Abu Ja'far Ahmad ibn Yahya al-Hulwani from Ahmad ibn 'Abd Allah ibn Yunus, on the page above.
+  - `NAR_AHMAD_YUNUS` <- `NAR_ZUHAYR_MUAWIYAH` (`حدثنا`): Ahmad ibn 'Abd Allah ibn Yunus from Zuhayr ibn Mu'awiyah, on the page above.
+  - `NAR_ZUHAYR_MUAWIYAH` <- `NAR_YAHYA_ANSARI` (`حدثنا`): Zuhayr ibn Mu'awiyah from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمعت`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): NOT printed on the page above, which stops at 'Umar; supplied from al-Ajurri's own isnad as quoted in book 20989, page_id 575, and book 27104, page_id 27 `[Needs Primary Verification]`.
+- **Notes:**
+  - **Attribution gap in the printed page.** Book 8204 prints `سمعت عمر بن الخطاب، ﵁ يقول: «إنما الأعمال بالنية` with no `سمعت رسول الله ﷺ`, so read alone the page gives a saying of 'Umar. The attribution to the Prophet ﷺ is supplied by two later books that transmit this Hadith through al-Ajurri himself by the same isnad:
+    - al-Fasi, *al-'Iqd al-Thamin* (book 20989, page_id 575, printed 2/164, https://app.turath.io/book/20989?page=575): `أخبرنا أبو بكر الآجرى، قال: حدثنا أبو جعفر أحمد بن يحيى الحلوانى، قال: حدثنا أحمد بن عبد الله بن يونس، قال: حدثنا زهير، يعنى: ابن معاوية، قال: حدثنا يحيى بن سعيد عن محمد بن إبراهيم التيمى، قال: سمعت علقمة بن وقاص الليثى، يقول: سمعت عمر بن الخطاب ﵁ يقول: سمعت رسول الله ﷺ يقول: «إنما الأعمال بالنيات، وإنما لكل امرئ ما نوى.`
+    - *Mashyakhat Abi Hafs al-Maraghi* (book 27104, page_id 27, printed 1/44, https://app.turath.io/book/27104?page=27), the same isnad from al-Ajurri, with `سمعت عمر بن الخطاب ﵁ يقول: سمعت رسول الله ﷺ يقول`.
+  - Al-Ajurri's own comment on the same page calls it `هذا الحديث أصل من أصول الدين` and explains it as the Prophet's Hadith, which also points to a dropped phrase in this print or its manuscript rather than a halted report. The printed edition's apparatus was not seen `[Needs Primary Verification]`.
+  - Outside al-Ajurri, Ibn Makula has the same path from Ahmad ibn Yahya al-Hulwani with `سمعت رسول الله ﷺ` (book 1250, page_id 74, printed 1/80).
+  - The opening `قال` is the voice of the book's transmitter. The compiler is named on the page as Muhammad ibn al-Husayn.
+  - Matn wording here is `وإنما لامرئ ما نوى`, without `لكل`.
+
+## R66: Ibn al-A'rabi, Mu'jam #651 (1/340)
+- **Collection:** Mu'jam Shuyukh Ibn al-A'rabi (معجم شيوخ ابن الأعرابي)
+- **Turath Book ID:** `21494`
+- **Page ID:** `638`
+- **Turath URL:** https://app.turath.io/book/21494?page=638
+- **Verbatim Arabic Chain:** نا مُحَمَّدٌ، نا مُحَمَّدُ بْنُ عَبْدِ الْحَكَمِ، نا إِسْحَاقُ بْنُ الْفُرَاتِ، نا يَحْيَى بْنُ أَيُّوبَ قَالَ: قَالَ يَحْيَى بْنُ سَعِيدٍ: أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ بْنِ الْحَارِثِ التَّيْمِيُّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** نا / نا / نا / نا / قال قال / أخبرني / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAHYA_AYYUB_MISRI` > `NAR_ISHAQ_FURAT` > `NAR_MUH_ABD_HAKAM` > `NAR_MUH_RABI_JIZI` > `NAR_IBN_ARABI`
+- **Edge-by-Edge Proof:**
+  - `NAR_IBN_ARABI` <- `NAR_MUH_RABI_JIZI` (`نا`): Abu Sa'id ibn al-A'rabi from Muhammad ibn al-Rabi' ibn Sulayman al-Jizi, on the page above.
+  - `NAR_MUH_RABI_JIZI` <- `NAR_MUH_ABD_HAKAM` (`نا`): Muhammad ibn al-Rabi' ibn Sulayman al-Jizi from Muhammad ibn 'Abd Allah ibn 'Abd al-Hakam, on the page above.
+  - `NAR_MUH_ABD_HAKAM` <- `NAR_ISHAQ_FURAT` (`نا`): Muhammad ibn 'Abd Allah ibn 'Abd al-Hakam from Ishaq ibn al-Furat, on the page above.
+  - `NAR_ISHAQ_FURAT` <- `NAR_YAHYA_AYYUB_MISRI` (`نا`): Ishaq ibn al-Furat from Yahya ibn Ayyub, on the page above.
+  - `NAR_YAHYA_AYYUB_MISRI` <- `NAR_YAHYA_ANSARI` (`قال قال`): Yahya ibn Ayyub from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبرني`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Identity of the first shaykh, printed only as `محمد`: entry #649 (page_id 636, printed 1/337) opens the run with `نا محمد بن الربيع الجيزي`, and #650, #651 and #652 continue with a bare `نا محمد`. The next shaykh with a full name comes only at #653. R68 confirms it independently, since Ibn al-Muqri' has the same path from the same Muhammad ibn al-Rabi' al-Jizi.
+  - The edition prints `محمد بن عبد الحكم`, an ascription to the grandfather; R68 prints the full `محمد بن عبد الله بن عبد الحكم`.
+  - Yahya ibn Ayyub transmits with `قال: قال يحيى بن سعيد`, not with an explicit hearing term.
+  - Shares the path Yahya ibn Ayyub to Muhammad ibn al-Rabi' with R68, so the two are one strand down to al-Jizi, not two independent witnesses.
+  - The same page has #652, `نا محمد، نا يونس، نا ابن وهب، أن مالكا، حدثه عن يحيى بن سعيد` with `مثله`: a further path through Malik that has no route number in this group.
+
+## R67: Ibn al-A'rabi, Mu'jam #1985 (3/936 to 937)
+- **Collection:** Mu'jam Shuyukh Ibn al-A'rabi (معجم شيوخ ابن الأعرابي)
+- **Turath Book ID:** `21494`
+- **Page ID:** `1943`
+- **Turath URL:** https://app.turath.io/book/21494?page=1943
+- **Verbatim Arabic Chain:** سَمِعْتُ أَبَا رِفَاعَةَ يَقُولُ: سَمِعْتُ ابْنَ عَائِشَةَ يَقُولُ: سَمِعْتُ عَبْدَ الْوَهَّابِ بْنَ عَبْدِ الْمَجِيدِ يَقُولُ: سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ يَقُولُ: سَمِعْتُ مُحَمَّدَ بْنَ إِبْرَاهِيمَ يَقُولُ: سَمِعْتُ عَلْقَمَةَ بْنَ وَقَّاصٍ يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَأَيُّمَا رَجُلٍ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ، وَأَيُّمَا رَجُلٍ كَانَتْ هِجْرَتُهُ إِلَى امْرَأَةٍ يَتَزَوَّجُهَا أَوْ دُنْيَا يُصِيبُهَا فَهِجْرَتُهُ إِلَى مَا نَوَى
+- **Transmission Terms (`صيغ الأداء`):** سمعت / سمعت / سمعت / سمعت / سمعت / سمعت / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ABD_WAHHAB_THAQAF` > `NAR_IBN_AISHAH_UBAYDULLAH` > `NAR_ABU_RIFAAH` > `NAR_IBN_ARABI`
+- **Edge-by-Edge Proof:**
+  - `NAR_IBN_ARABI` <- `NAR_ABU_RIFAAH` (`سمعت`): Abu Sa'id ibn al-A'rabi from Abu Rifa'ah 'Abd Allah ibn Muhammad al-'Adawi, on the page above.
+  - `NAR_ABU_RIFAAH` <- `NAR_IBN_AISHAH_UBAYDULLAH` (`سمعت`): Abu Rifa'ah 'Abd Allah ibn Muhammad al-'Adawi from Ibn 'A'ishah ('Ubayd Allah ibn Muhammad ibn Hafs), on the page above.
+  - `NAR_IBN_AISHAH_UBAYDULLAH` <- `NAR_ABD_WAHHAB_THAQAF` (`سمعت`): Ibn 'A'ishah ('Ubayd Allah ibn Muhammad ibn Hafs) from 'Abd al-Wahhab ibn 'Abd al-Majid al-Thaqafi, on the page above.
+  - `NAR_ABD_WAHHAB_THAQAF` <- `NAR_YAHYA_ANSARI` (`سمعت`): 'Abd al-Wahhab ibn 'Abd al-Majid al-Thaqafi from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`سمعت`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمعت`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Every link is stated with `سمعت`, a chain of continuous hearing (`مسلسل بالسماع`) as printed.
+  - Abu Rifa'ah is named in full in the same section: `أبو رفاعة عبد الله بن محمد بن عمر بن حبيب العدوي` (#1967, page_id 1925, printed 3/930; also #1987, page_id 1945).
+  - Ibn 'A'ishah: the same book names him `عبيد الله بن عائشة` (#301, page_id 293; #741, page_id 726), and al-Mizzi gives `عبيد الله بن محمد بن حفص ... أبو عبد الرحمن البصري المعروف بالعيشي والعائشي وبابن عائشة` (Tahdhib al-Kamal, book 3722, page_id 9722, printed 19/147). His hearing from al-Thaqafi rests on this page; the Tahdhib teacher list was not checked `[Needs Primary Verification]`.
+  - The matn has a distinctive ending, `فهجرته إلى ما نوى`, and `فأيما رجل كانت هجرته`. The print breaks to page 3/937 before `يصيبها`; the page marker is omitted above.
+
+## R68: Ibn al-Muqri', Mu'jam #1 (1/31)
+- **Collection:** Mu'jam Ibn al-Muqri' (معجم ابن المقرئ)
+- **Turath Book ID:** `8244`
+- **Page ID:** `1`
+- **Turath URL:** https://app.turath.io/book/8244?page=1
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو عُبَيْدِ اللَّهِ مُحَمَّدُ بْنُ الرَّبِيعِ بْنِ سُلَيْمَانَ بْنِ دَاوُدَ الْجِيزِيُّ فِي مَسْجِدِ الْحَرَامِ، وَمَسْجِدِ رَسُولِ اللَّهِ ﷺ وَمَسْجِدِ الْأَقْصَى، حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عَبْدِ الْحَكَمِ، أَخْبَرَنَا إِسْحَاقُ بْنُ الْفُرَاتِ، عَنْ يَحْيَى بْنِ أَيُّوبَ قَالَ: قَالَ يَحْيَى بْنُ سَعِيدٍ الْأَنْصَارِيُّ: أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / أخبرنا / عن / قال قال / أخبرني / أنه سمع / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAHYA_AYYUB_MISRI` > `NAR_ISHAQ_FURAT` > `NAR_MUH_ABD_HAKAM` > `NAR_MUH_RABI_JIZI` > `COL_IBN_MUQRI_MUJAM`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MUQRI_MUJAM` <- `NAR_MUH_RABI_JIZI` (`حدثنا`): Ibn al-Muqri's Mu'jam from Muhammad ibn al-Rabi' ibn Sulayman al-Jizi, on the page above.
+  - `NAR_MUH_RABI_JIZI` <- `NAR_MUH_ABD_HAKAM` (`حدثنا`): Muhammad ibn al-Rabi' ibn Sulayman al-Jizi from Muhammad ibn 'Abd Allah ibn 'Abd al-Hakam, on the page above.
+  - `NAR_MUH_ABD_HAKAM` <- `NAR_ISHAQ_FURAT` (`أخبرنا`): Muhammad ibn 'Abd Allah ibn 'Abd al-Hakam from Ishaq ibn al-Furat, on the page above.
+  - `NAR_ISHAQ_FURAT` <- `NAR_YAHYA_AYYUB_MISRI` (`عن`): Ishaq ibn al-Furat from Yahya ibn Ayyub, on the page above.
+  - `NAR_YAHYA_AYYUB_MISRI` <- `NAR_YAHYA_ANSARI` (`قال قال`): Yahya ibn Ayyub from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبرني`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`أنه سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Al-Jizi narrated it to him in the Sacred Mosque, the Mosque of the Messenger of Allah ﷺ and al-Aqsa Mosque.
+  - Repeated in his *Fawa'id*, part 13, #5 (book 29942, page_id 5, printed 1/5, https://app.turath.io/book/29942?page=5) by the same path, with `عن` in place of `أخبرني` and `أنه سمع`, and with `وإنما لكل امرئ ما نوى` in place of `وإنما لامرئ ما نوى`. Not counted as a separate route.
+  - Yahya ibn Ayyub transmits with `قال: قال يحيى بن سعيد الأنصاري`, not with an explicit hearing term.
+  - Shares its strand down to al-Jizi with R66.
+
+## R69: Ibn al-Muqri', Mu'jam #1139 (1/347)
+- **Collection:** Mu'jam Ibn al-Muqri' (معجم ابن المقرئ)
+- **Turath Book ID:** `8244`
+- **Page ID:** `1211`
+- **Turath URL:** https://app.turath.io/book/8244?page=1211
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو الْقَاسِمِ عَلِيُّ بْنُ الْحَسَنِ بْنِ خَلَفِ بْنِ قَدَمٍ الْمِصْرِيُّ وَكِيلُ كَهْمَسَ بْنِ مَعْمَرٍ، ثنا حَرْمَلَةُ بْنُ يَحْيَى، سَنَةَ اثْنَتَيْنِ وَأَرْبَعِينَ حَدَّثَنَا ابْنُ وَهْبٍ، ثنا عَمْرُو بْنُ الْحَارِثِ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، أَنَّ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ، حَدَّثَهُ أَنَّهُ، سَمِعَ عُمَرَ بْنَ الْخَطَّابِ يَقُولُ عَلَى الْمِنْبَرِ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِلْمَرْءِ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / حدثنا / ثنا / عن / عن / أن ... حدثه / أنه سمع / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_AMR_HARITH_MISRI` > `NAR_IBN_WAHB` > `NAR_HARMALAH` > `NAR_ALI_HASAN_QUDAYD` > `COL_IBN_MUQRI_MUJAM`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MUQRI_MUJAM` <- `NAR_ALI_HASAN_QUDAYD` (`حدثنا`): Ibn al-Muqri's Mu'jam from Abu al-Qasim 'Ali ibn al-Hasan ibn Khalaf al-Misri, on the page above.
+  - `NAR_ALI_HASAN_QUDAYD` <- `NAR_HARMALAH` (`ثنا`): Abu al-Qasim 'Ali ibn al-Hasan ibn Khalaf al-Misri from Harmalah ibn Yahya, on the page above.
+  - `NAR_HARMALAH` <- `NAR_IBN_WAHB` (`حدثنا`): Harmalah ibn Yahya from 'Abd Allah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_AMR_HARITH_MISRI` (`ثنا`): 'Abd Allah ibn Wahb from 'Amr ibn al-Harith, on the page above.
+  - `NAR_AMR_HARITH_MISRI` <- `NAR_YAHYA_ANSARI` (`عن`): 'Amr ibn al-Harith from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`أن ... حدثه`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`أنه سمع`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The edition prints the first shaykh's last ancestor as `قدم`. Other sources read `علي بن الحسن بن خلف بن قديد` (al-Daraqutni, *al-Mu'talif wa al-Mukhtalif*, book 12581, page_id 1209, printed 3/1386; *Tarikh Ibn Yunus*, book 11686, page_id 1079, printed 2/360), so `قدم` is read here as a misprint of `قديد`. The rijal batch should confirm that this is the same Egyptian `[Needs Primary Verification]`.
+  - The page dates Harmalah's narration: `سنة اثنتين وأربعين`, that is 242 AH.
+  - 'Umar said it on the pulpit (`يقول على المنبر`; the print runs the two words together).
+- **Status after the rijal pass:** Closed by the rijal pass. `قدم` is a misprint of `قديد`: Ibn Yunus (`book_id: 11686`, `page_id: 355`) and the Siyar (`book_id: 10906`, `page_id: 9140` and `9141`) confirm the name, city, teacher Harmalah, and student Ibn al-Muqri'. See `NAR_ALI_HASAN_QUDAYD`.
+
+## R70: Ibn al-Muqri', Mu'jam #1265 (1/388)
+- **Collection:** Mu'jam Ibn al-Muqri' (معجم ابن المقرئ)
+- **Turath Book ID:** `8244`
+- **Page ID:** `1352`
+- **Turath URL:** https://app.turath.io/book/8244?page=1352
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو الْقَاسِمِ كَهْمَسُ بْنُ مَعْمَرٍ الْجَوْهَرِيُّ بِمِصْرَ، ثنا مُحَمَّدُ بْنُ رُمْحٍ التُّجِيبِيُّ، ثنا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ يَقُولُ: سَمِعْتُ النَّبِيَّ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / عن / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_LAYTH` > `NAR_MUH_RUMH` > `NAR_KAHMAS_MAMAR` > `COL_IBN_MUQRI_MUJAM`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MUQRI_MUJAM` <- `NAR_KAHMAS_MAMAR` (`حدثنا`): Ibn al-Muqri's Mu'jam from Abu al-Qasim Kahmas ibn Ma'mar al-Jawhari, on the page above.
+  - `NAR_KAHMAS_MAMAR` <- `NAR_MUH_RUMH` (`ثنا`): Abu al-Qasim Kahmas ibn Ma'mar al-Jawhari from Muhammad ibn Rumh al-Tujibi, on the page above.
+  - `NAR_MUH_RUMH` <- `NAR_LAYTH` (`ثنا`): Muhammad ibn Rumh al-Tujibi from al-Layth ibn Sa'd, on the page above.
+  - `NAR_LAYTH` <- `NAR_YAHYA_ANSARI` (`عن`): al-Layth ibn Sa'd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Kahmas ibn Ma'mar al-Jawhari of Egypt is not `NAR_KAHMAS_HASAN` (Kahmas ibn al-Hasan, d. 149).
+  - His path from Muhammad ibn Rumh is printed again, paired with Musa ibn Sahl al-Jawni, on the page of R71.
+
+## R71: Ibn al-Muqri', al-Arba'un #19 (1/69)
+- **Collection:** al-Arba'un by Ibn al-Muqri' (الأربعون لابن المقرئ)
+- **Turath Book ID:** `21473`
+- **Page ID:** `20`
+- **Turath URL:** https://app.turath.io/book/21473?page=20
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو عِمْرَانَ مُوسَى بْنُ سَهْلِ بْنِ عَبْدِ الْحَمِيدِ الْجَوْنِيُّ، وَكَهْمَسُ بْنُ مَعْمَرٍ الْجَوْهَرِيُّ، قَالَا: حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، قَالَ: أَخْبَرَنا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، عَنْ عُمَرَ بْنِ الْخَطَّابِ ﵁، أَنَّهُ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ، يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ هَاجَرَ إِلَى اللَّهِ وَرَسُولِهِ، فَقَدْ هَاجَرَ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ هَاجَرَ لِدُنْيَا يُصِيبُهَا، أَوِ امْرَأَةِ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / أخبرنا / عن / عن / عن / عن / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_LAYTH` > `NAR_MUH_RUMH` > `NAR_MUSA_SAHL_JAWNI` > `COL_IBN_MUQRI_ARBAUN`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MUQRI_ARBAUN` <- `NAR_MUSA_SAHL_JAWNI` (`حدثنا`): Ibn al-Muqri's al-Arba'un from Abu 'Imran Musa ibn Sahl al-Jawni, on the page above.
+  - `NAR_MUSA_SAHL_JAWNI` <- `NAR_MUH_RUMH` (`حدثنا`): Abu 'Imran Musa ibn Sahl al-Jawni from Muhammad ibn Rumh al-Tujibi, on the page above.
+  - `NAR_MUH_RUMH` <- `NAR_LAYTH` (`أخبرنا`): Muhammad ibn Rumh al-Tujibi from al-Layth ibn Sa'd, on the page above.
+  - `NAR_LAYTH` <- `NAR_YAHYA_ANSARI` (`عن`): al-Layth ibn Sa'd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Musa ibn Sahl al-Jawni is paired with Kahmas ibn Ma'mar al-Jawhari (`قالا`). Kahmas is already traced in R70, so only Musa is traced here.
+  - The wording differs from R70, which has the same teacher: `فمن هاجر إلى الله ورسوله، فقد هاجر إلى الله ورسوله، ومن هاجر لدنيا`. The compiler does not say which of the two shaykhs the wording belongs to.
+  - Printed under the chapter `باب: النية عند الوضوء`.
+
+## R72: Ibn al-Muqri', Fawa'id part 13, #1 (1/1)
+- **Collection:** al-Thalith 'Ashar min Fawa'id Ibn al-Muqri' (الثالث عشر من فوائد ابن المقرئ)
+- **Turath Book ID:** `29942`
+- **Page ID:** `1`
+- **Turath URL:** https://app.turath.io/book/29942?page=1
+- **Verbatim Arabic Chain:** أَخْبَرَنَا الشَّيْخُ الْجَلِيلُ الثِّقَةُ أَبُو غَالِبٍ زُهَيْرُ بْنُ مُحَمَّدِ بْنِ أَحْمَدَ بْنِ أَبِي سَعِيدٍ الْمَعْرُوفُ بِشَعْرَانَةَ، بِقِرَاءَةِ وَالِدِي الإِمَامِ الزَّاهِدِ أَبِي جَعْفَرٍ رَحْمَةُ اللَّهُ عَلَيْهِ، بِجَاهِ الْكَعْبَةِ الْمُعَظَّمَةِ، يَوْمَ الْخَمِيسِ النِّصْفِ مِنْ ذِي الْحِجَّةِ سَنَةَ تِسْعٍ وَسَبْعِينَ وَخَمْسِ مِائَةٍ، أنبا أَبُو الْفَرَجِ سَعِيدُ بْنُ أَبِي الرَّجَاءِ بْنِ أَبِي مَنْصُورٍ الصَّيْرَفِيُّ، أنبا أَبُو طَاهِرٍ أَحْمَدُ بْنُ مَحْمُودِ بْنِ أَحْمَدَ بْنِ مَحْمُودٍ الثَّقَفِيُّ، أنبا أَبُو بَكْرٍ مُحَمَّدُ بْنُ إِبْرَاهِيمَ بْنِ عَلِيِّ بْنِ عَاصِمِ بْنِ زَاذَانَ بْنِ الْمُقْرِئِ، قِرَاءَةً عَلَيْهِ سَنَةَ خَمْسٍ وَسِتِّينَ وَثَلاثِ مِائَةٍ، ثنا أَبُو يَعْلَى أَحْمَدُ بْنُ عَلِيِّ بْنِ الْمُثَنَّى الْمَوْصِلِيُّ، ثنا عُبَيْدُ اللَّهِ بْنُ عُمَرَ بْنِ مَيْسَرَةَ الْقَوَارِيرِيُّ، ثنا حَمَّادُ بْنُ زَيْدٍ، ثنا يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ، يَقُولُ:
+- **Verbatim Arabic Matn:** يَأَيُّهَا النَّاسُ، إِنَّمَا الأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** ثنا / ثنا / ثنا / ثنا / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAMMAD_ZAYD` > `NAR_QAWARIRI` > `NAR_ABU_YALA` > `COL_IBN_MUQRI_FAWAID`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MUQRI_FAWAID` <- `NAR_ABU_YALA` (`ثنا`): Ibn al-Muqri's Fawa'id, part 13 from Abu Ya'la Ahmad ibn 'Ali al-Mawsili, on the page above.
+  - `NAR_ABU_YALA` <- `NAR_QAWARIRI` (`ثنا`): Abu Ya'la Ahmad ibn 'Ali al-Mawsili from 'Ubayd Allah ibn 'Umar al-Qawariri, on the page above.
+  - `NAR_QAWARIRI` <- `NAR_HAMMAD_ZAYD` (`ثنا`): 'Ubayd Allah ibn 'Umar al-Qawariri from Hammad ibn Zayd, on the page above.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`ثنا`): Hammad ibn Zayd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Transmitters of the finished book, printed before the compiler and not chain nodes: Abu Ghalib Zuhayr ibn Muhammad, known as Sha'ranah (read at Makkah, Dhu al-Hijjah 579 AH), from Sa'id ibn Abi al-Raja' al-Sayrafi, from Abu Tahir Ahmad ibn Mahmud al-Thaqafi, from Ibn al-Muqri' (read to him in 365 AH).
+  - The matn opens with an address to the people, `يأيها الناس`, as in the Hammad ibn Zayd route of al-Tayalisi (R31).
+
+## R73: Musnad Hadith Malik of Isma'il al-Qadi #93 (1/56 to 57)
+- **Collection:** Musnad Hadith Malik of Isma'il al-Qadi (مسند حديث مالك لإسماعيل القاضي)
+- **Turath Book ID:** `26440`
+- **Page ID:** `94`
+- **Turath URL:** https://app.turath.io/book/26440?page=94
+- **Verbatim Arabic Chain:** حدثنا عبد الله بن مسلمة قال حدثنا مالك عن يحيى بن سعيد عن محمد بن إبراهيم عن علقمة بن وقاص عن عمر بن الخطاب قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** إنما الأعمال بالنية وإنما لامرىء ما نوى فمن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله ومن كانت هجرته لدنيا يصيبها وامرأة يتزوجها فهجرته إلى ما هاجر إليه.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_QANABI` > `NAR_ISMAIL_QADI`
+- **Edge-by-Edge Proof:**
+  - `NAR_ISMAIL_QADI` <- `NAR_QANABI` (`حدثنا`): Isma'il ibn Ishaq al-Qadi from 'Abdullah ibn Maslamah al-Qa'nabi, on the page above.
+  - `NAR_QANABI` <- `NAR_MALIK` (`حدثنا`): 'Abdullah ibn Maslamah al-Qa'nabi from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Terminal compiler: Isma'il ibn Ishaq al-Qadi transmits in his own book, so the chain ends with `NAR_ISMAIL_QADI` and no `COL_` node. The title page gives his lineage as `إسماعيل بن إسحاق بن إسماعيل بن حماد بن زيد` (page_id 1, partly restored by the editor); the book is transmitted from him by Muhammad ibn Abi al-Manzur (page_id 2 and 35).
+  - The page prints only `عبد الله بن مسلمة`; he is al-Qa'nabi, transmitter of the Muwatta'. Ibn Mandah prints the same path with the name القعنبي: `ثنا إسماعيل بن إسحاق، ثنا عبد الله القعنبي، عن مالك نحوه` (book 13005, page_id 28).
+  - The edition prints `وامرأة يتزوجها` where the other routes have `أو امرأة`. It also prints no second `قال` between 'Umar and the Messenger of Allah.
+
+## R74: 'Awali Malik of Abu Ahmad al-Hakim #37 (1/37)
+- **Audit Status:** `suspect` (not counted). No route-wide critic ruling found; al-Daraqutni called Muhammad ibn Ibrahim al-Tayalisi `متروك` and `دجال يضع الحديث` (`36357:3467`, `736:588`), Abu Ahmad al-Hakim recorded he narrated from teachers he never met, and his death year is unrecorded [Needs Primary Verification].
+- **Collection:** 'Awali Malik of Abu Ahmad al-Hakim (عوالي مالك رواية أبي أحمد الحاكم)
+- **Turath Book ID:** `26365`
+- **Page ID:** `15`
+- **Turath URL:** https://app.turath.io/book/26365?page=15
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ إِبْرَاهِيمَ بْنِ زِيَادٍ الطَّيَالِسِيُّ حَدَّثَنَا أَبُو مُصْعَبٍ يَعْنِي أَحْمَدَ بْنَ أَبِي بَكْرٍ الزُّهْرِيَّ حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ حَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ الأَنْصَارِيُّ عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ عَنْ عُمَرَ بْنِ الْخَطَّابِ قَالَ قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** إنما الأعمال بالنيات وَإِنَّمَا لامْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / حدثني / عن / عن / عن / قال قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_ABU_MUSAB_ZUHRI` > `NAR_MUH_IBRAHIM_TAYALISI` > `COL_HAKIM_KABIR_AWALI`
+- **Edge-by-Edge Proof:**
+  - `COL_HAKIM_KABIR_AWALI` <- `NAR_MUH_IBRAHIM_TAYALISI` (`حدثنا`): 'Awali Malik of Abu Ahmad al-Hakim from Muhammad ibn Ibrahim ibn Ziyad al-Tayalisi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYALISI` <- `NAR_ABU_MUSAB_ZUHRI` (`حدثنا`): Muhammad ibn Ibrahim ibn Ziyad al-Tayalisi from Abu Mus'ab Ahmad ibn Abi Bakr al-Zuhri, on the page above.
+  - `NAR_ABU_MUSAB_ZUHRI` <- `NAR_MALIK` (`حدثنا`): Abu Mus'ab Ahmad ibn Abi Bakr al-Zuhri from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`حدثني`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The compiler is Abu Ahmad al-Hakim, called al-Hakim al-Kabir. He is not Abu 'Abdullah al-Hakim (`NAR_HAKIM`).
+  - Abu Mus'ab is named on the page: `أبو مصعب يعني أحمد بن أبي بكر الزهري`.
+  - Malik says `حدثني يحيى بن سعيد الأنصاري`, an explicit statement of hearing.
+
+## R75: Shi'ar Ashab al-Hadith of Abu Ahmad al-Hakim #20 (1/35)
+- **Collection:** Shi'ar Ashab al-Hadith of Abu Ahmad al-Hakim (شعار أصحاب الحديث لأبي أحمد الحاكم)
+- **Turath Book ID:** `13126`
+- **Page ID:** `22`
+- **Turath URL:** https://app.turath.io/book/13126?page=22
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو عَرُوبَةَ الْحُسَيْنُ بْنُ أَبِي مَعْشَرٍ السُّلَمِيُّ، بِحَرَّانَ، حَدَّثَنَا عَبْدُ الْجَبَّارِ بْنُ الْعَلَا، نَا عَبْدُ الْوَهَّابِ بْنُ عَبْدِ الْمَجِيدِ، قَالَ: سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ، يَقُولُ: أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ بْنِ الْحَارِثِ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ قَالَ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّ لِكُلِّ امْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / نا / سمعت / أخبرني / سمع / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ABD_WAHHAB_THAQAF` > `NAR_ABD_JABBAR_ALA` > `NAR_ABU_ARUBAH` > `COL_HAKIM_KABIR_SHIAR`
+- **Edge-by-Edge Proof:**
+  - `COL_HAKIM_KABIR_SHIAR` <- `NAR_ABU_ARUBAH` (`أخبرنا`): Shi'ar Ashab al-Hadith of Abu Ahmad al-Hakim from Abu 'Arubah al-Husayn ibn Abi Ma'shar al-Sulami, on the page above.
+  - `NAR_ABU_ARUBAH` <- `NAR_ABD_JABBAR_ALA` (`حدثنا`): Abu 'Arubah al-Husayn ibn Abi Ma'shar al-Sulami from 'Abd al-Jabbar ibn al-'Ala', on the page above.
+  - `NAR_ABD_JABBAR_ALA` <- `NAR_ABD_WAHHAB_THAQAF` (`نا`): 'Abd al-Jabbar ibn al-'Ala' from 'Abd al-Wahhab ibn 'Abd al-Majid al-Thaqafi, on the page above.
+  - `NAR_ABD_WAHHAB_THAQAF` <- `NAR_YAHYA_ANSARI` (`سمعت`): 'Abd al-Wahhab ibn 'Abd al-Majid al-Thaqafi from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبرني`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The compiler is Abu Ahmad al-Hakim, called al-Hakim al-Kabir. He is not Abu 'Abdullah al-Hakim (`NAR_HAKIM`).
+  - Every link from 'Abd al-Wahhab to the Prophet ﷺ states hearing or direct report.
+  - The edition prints `العلا` without the final hamzah. He is 'Abd al-Jabbar ibn al-'Ala'; the nisbah العطار in the narrator list is a reading for the narrator check, not printed here.
+- **Status after the rijal pass:** The reading `العطار` is confirmed by the rijal pass: al-Mizzi (`book_id: 3722`, `page_id: 8385` and `8386`) names both his teacher al-Thaqafi and his student Abu 'Arubah. See `NAR_ABD_JABBAR_ALA`.
+
+## R76: al-Iman of Ibn Mandah #17, path 1 (1/154 to 155)
+- **Collection:** al-Iman of Ibn Mandah (الإيمان - ابن منده)
+- **Turath Book ID:** `13005`
+- **Page ID:** `28`
+- **Turath URL:** https://app.turath.io/book/13005?page=28
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، ثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ عِيسَى، ح، وَأَنْبَأَ أَحْمَدُ بْنُ الْحَسَنِ بْنِ عُتْبَةَ الرَّازِيُّ، ثَنَا أَحْمَدُ بْنُ دَاوُدَ الْمَكِّيُّ، قَالَا: ثَنَا مُحَمَّدُ بْنُ كَثِيرٍ الْعَبْدِيُّ، عَنْ سُفْيَانَ الثَّوْرِيِّ، عَنْ يَحْيَى بْنِ سَعِيدٍ الْأَنْصَارِيِّ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / عن / عن / عن / عن / عن / أن (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_THAWRI` > `NAR_MUH_KATHIR_ABDI` > `NAR_AHMAD_MUH_ISA_BIRTI` > `NAR_IBN_HAKIM_MADINI` > `COL_IBN_MANDAH_IMAN`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MANDAH_IMAN` <- `NAR_IBN_HAKIM_MADINI` (`أخبرنا`): al-Iman of Ibn Mandah from Abu 'Amr Ahmad ibn Muhammad ibn Ibrahim al-Madini, on the page above.
+  - `NAR_IBN_HAKIM_MADINI` <- `NAR_AHMAD_MUH_ISA_BIRTI` (`ثنا`): Abu 'Amr Ahmad ibn Muhammad ibn Ibrahim al-Madini from Ahmad ibn Muhammad ibn 'Isa al-Birti, on the page above.
+  - `NAR_AHMAD_MUH_ISA_BIRTI` <- `NAR_MUH_KATHIR_ABDI` (`ثنا`): Ahmad ibn Muhammad ibn 'Isa al-Birti from Muhammad ibn Kathir al-'Abdi, on the page above.
+  - `NAR_MUH_KATHIR_ABDI` <- `NAR_SUFYAN_THAWRI` (`عن`): Muhammad ibn Kathir al-'Abdi from Sufyan al-Thawri, on the page above.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_YAHYA_ANSARI` (`عن`): Sufyan al-Thawri from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`أن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R77, joined by `ح` and `قالا`; this is the first path.
+  - The page prints only `أحمد بن محمد بن عيسى`. The same shaykh of Ibn Mandah transmits from `أحمد بن محمد بن عيسى البرتي، ثنا محمد بن كثير` at #337 (page_id 414), which proves the nisbah.
+  - Ibn Mandah's shaykh is printed `أحمد بن محمد بن إبراهيم`. The same book calls him `أبو عمرو` at #25 (page_id 39) and `الوراق` at #75 (page_id 97) and #144 (page_id 174). This matches Abu 'Amr Ahmad ibn Muhammad ibn Ibrahim ibn Hakim al-Madini, known as Ibn Mammak (Siyar, book 10906, page_id 9603 to 9604, 15/332 to 333). There Ibn Mandah is listed among his students, and his death is given as Jumada al-Akhirah 333 AH. The identity is strongly supported, not stated on the Hadith page.
+  - The page adds a further chain not planned as a route: `أنبأ محمد بن عبد الله بن معروف، وعلي بن الحسن، قالا: ثنا إسماعيل بن إسحاق، ثنا عبد الله القعنبي، عن مالك نحوه`. It repeats the path of R73 (Isma'il al-Qadi from al-Qa'nabi from Malik).
+- **Status after the rijal pass:** Identity of Ibn Mandah's teacher strengthened by the rijal pass: Abu 'Amr ibn Hakim and Ibn Mandah are named in each other's entries (`book_id: 10906`, `page_id: 9577` and `10440`). See `NAR_IBN_HAKIM_MADINI`.
+
+## R77: al-Iman of Ibn Mandah #17, path 2 (1/154 to 155)
+- **Collection:** al-Iman of Ibn Mandah (الإيمان - ابن منده)
+- **Turath Book ID:** `13005`
+- **Page ID:** `28`
+- **Turath URL:** https://app.turath.io/book/13005?page=28
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، ثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ عِيسَى، ح، وَأَنْبَأَ أَحْمَدُ بْنُ الْحَسَنِ بْنِ عُتْبَةَ الرَّازِيُّ، ثَنَا أَحْمَدُ بْنُ دَاوُدَ الْمَكِّيُّ، قَالَا: ثَنَا مُحَمَّدُ بْنُ كَثِيرٍ الْعَبْدِيُّ، عَنْ سُفْيَانَ الثَّوْرِيِّ، عَنْ يَحْيَى بْنِ سَعِيدٍ الْأَنْصَارِيِّ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أنبأ / ثنا / ثنا / عن / عن / عن / عن / عن / أن (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_THAWRI` > `NAR_MUH_KATHIR_ABDI` > `NAR_AHMAD_DAWUD_MAKKI` > `NAR_AHMAD_HASAN_UTBAH_RAZI` > `COL_IBN_MANDAH_IMAN`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MANDAH_IMAN` <- `NAR_AHMAD_HASAN_UTBAH_RAZI` (`أنبأ`): al-Iman of Ibn Mandah from Ahmad ibn al-Hasan ibn 'Utbah al-Razi, on the page above.
+  - `NAR_AHMAD_HASAN_UTBAH_RAZI` <- `NAR_AHMAD_DAWUD_MAKKI` (`ثنا`): Ahmad ibn al-Hasan ibn 'Utbah al-Razi from Ahmad ibn Dawud al-Makki, on the page above.
+  - `NAR_AHMAD_DAWUD_MAKKI` <- `NAR_MUH_KATHIR_ABDI` (`ثنا`): Ahmad ibn Dawud al-Makki from Muhammad ibn Kathir al-'Abdi, on the page above.
+  - `NAR_MUH_KATHIR_ABDI` <- `NAR_SUFYAN_THAWRI` (`عن`): Muhammad ibn Kathir al-'Abdi from Sufyan al-Thawri, on the page above.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_YAHYA_ANSARI` (`عن`): Sufyan al-Thawri from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`أن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R76, joined by `ح` and `قالا`; this is the second path.
+  - Ahmad ibn Dawud al-Makki is given as `أحمد بن داود بن موسى المكي` by al-'Uqayli, who heard from him (book 13041, page_id 2642), and by al-Daraqutni (book 9082, page_id 5407).
+  - Ahmad ibn al-Hasan ibn 'Utbah al-Razi has the kunyah `أبو العباس` in al-Khila'i (book 30519, page_id 16).
+
+## R78: al-Iman of Ibn Mandah #201, path 1 (1/363)
+- **Collection:** al-Iman of Ibn Mandah (الإيمان - ابن منده)
+- **Turath Book ID:** `13005`
+- **Page ID:** `249`
+- **Turath URL:** https://app.turath.io/book/13005?page=249
+- **Verbatim Arabic Chain:** أَخْبَرَنَا مُحَمَّدُ بْنُ الْحُسَيْنِ بْنِ عَلِيٍّ الْمَدَاينِيُّ، ثَنَا أَحْمَدُ بْنُ مَهْدِيٍّ، ثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ بْنِ قَعْنَبٍ، ثَنَا مَالِكٌ، وَسُلَيْمَانُ بْنُ بِلَالٍ، عَنْ يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّمِيمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَاصٍّ اللَّيْثِيِّ، عَنْ عُمَرَ بْنِ الْخَطَّابِ ﵁، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / ثنا / عن / عن / عن / عن / قال قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_QANABI` > `NAR_AHMAD_MAHDI` > `NAR_MUH_HUSAYN_MADAINI` > `COL_IBN_MANDAH_IMAN`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MANDAH_IMAN` <- `NAR_MUH_HUSAYN_MADAINI` (`أخبرنا`): al-Iman of Ibn Mandah from Muhammad ibn al-Husayn ibn 'Ali al-Mada'ini, on the page above.
+  - `NAR_MUH_HUSAYN_MADAINI` <- `NAR_AHMAD_MAHDI` (`ثنا`): Muhammad ibn al-Husayn ibn 'Ali al-Mada'ini from Ahmad ibn Mahdi, on the page above.
+  - `NAR_AHMAD_MAHDI` <- `NAR_QANABI` (`ثنا`): Ahmad ibn Mahdi from 'Abdullah ibn Maslamah al-Qa'nabi, on the page above.
+  - `NAR_QANABI` <- `NAR_MALIK` (`ثنا`): 'Abdullah ibn Maslamah al-Qa'nabi from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R79: Malik and Sulayman ibn Bilal are paired teachers of al-Qa'nabi; this route follows Malik.
+  - Ibn Mandah's shaykh is printed `المداينى` here and at #283 (page_id 352), but `المديني` at #133 (page_id 162) and #1033 (page_id 1167), and `المستملي` at #78 (page_id 100), always from Ahmad ibn Mahdi. The man is the same in this book; which nisbah is right, and his biography, need checking `[Needs Primary Verification]`.
+  - The page prints the nisbah `التميمي` for Muhammad ibn Ibrahim, a misprint for `التيمي` (he is the fixed trunk narrator; compare 26365 page_id 15 and 772 page_id 317, which print التيمي).
+- **Status after the rijal pass:** The nisbah is settled by the rijal pass: `المديني`, of the Isbahan quarter (`book_id: 12397`, `page_id: 12076`). No verdict on him was found, so his reliability stays open. See `NAR_MUH_HUSAYN_MADAINI`.
+
+## R79: al-Iman of Ibn Mandah #201, path 2 (1/363)
+- **Collection:** al-Iman of Ibn Mandah (الإيمان - ابن منده)
+- **Turath Book ID:** `13005`
+- **Page ID:** `249`
+- **Turath URL:** https://app.turath.io/book/13005?page=249
+- **Verbatim Arabic Chain:** أَخْبَرَنَا مُحَمَّدُ بْنُ الْحُسَيْنِ بْنِ عَلِيٍّ الْمَدَاينِيُّ، ثَنَا أَحْمَدُ بْنُ مَهْدِيٍّ، ثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ بْنِ قَعْنَبٍ، ثَنَا مَالِكٌ، وَسُلَيْمَانُ بْنُ بِلَالٍ، عَنْ يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّمِيمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَاصٍّ اللَّيْثِيِّ، عَنْ عُمَرَ بْنِ الْخَطَّابِ ﵁، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / ثنا / عن / عن / عن / عن / قال قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SULAYMAN_BILAL` > `NAR_QANABI` > `NAR_AHMAD_MAHDI` > `NAR_MUH_HUSAYN_MADAINI` > `COL_IBN_MANDAH_IMAN`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MANDAH_IMAN` <- `NAR_MUH_HUSAYN_MADAINI` (`أخبرنا`): al-Iman of Ibn Mandah from Muhammad ibn al-Husayn ibn 'Ali al-Mada'ini, on the page above.
+  - `NAR_MUH_HUSAYN_MADAINI` <- `NAR_AHMAD_MAHDI` (`ثنا`): Muhammad ibn al-Husayn ibn 'Ali al-Mada'ini from Ahmad ibn Mahdi, on the page above.
+  - `NAR_AHMAD_MAHDI` <- `NAR_QANABI` (`ثنا`): Ahmad ibn Mahdi from 'Abdullah ibn Maslamah al-Qa'nabi, on the page above.
+  - `NAR_QANABI` <- `NAR_SULAYMAN_BILAL` (`ثنا`): 'Abdullah ibn Maslamah al-Qa'nabi from Sulayman ibn Bilal, on the page above.
+  - `NAR_SULAYMAN_BILAL` <- `NAR_YAHYA_ANSARI` (`عن`): Sulayman ibn Bilal from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R78; this route follows Sulayman ibn Bilal, printed `ثنا مالك، وسليمان بن بلال، عن يحيى بن سعيد`. The wording is shared by the pair and Ibn Mandah does not say whose it is.
+  - Ibn Mandah's shaykh is printed `المداينى` here and at #283 (page_id 352), but `المديني` at #133 (page_id 162) and #1033 (page_id 1167), and `المستملي` at #78 (page_id 100), always from Ahmad ibn Mahdi. The man is the same in this book; which nisbah is right, and his biography, need checking `[Needs Primary Verification]`.
+  - The page prints the nisbah `التميمي` for Muhammad ibn Ibrahim, a misprint for `التيمي` (he is the fixed trunk narrator; compare 26365 page_id 15 and 772 page_id 317, which print التيمي).
+- **Status after the rijal pass:** The nisbah is settled by the rijal pass: `المديني`, of the Isbahan quarter (`book_id: 12397`, `page_id: 12076`). No verdict on him was found, so his reliability stays open. See `NAR_MUH_HUSAYN_MADAINI`.
+
+## R80: al-Ghaylaniyyat #336, path 1 (1/329)
+- **Collection:** al-Ghaylaniyyat of Abu Bakr al-Shafi'i (الفوائد الشهير بالغيلانيات لأبي بكر الشافعي)
+- **Turath Book ID:** `772`
+- **Page ID:** `317`
+- **Turath URL:** https://app.turath.io/book/772?page=317
+- **Verbatim Arabic Chain:** حَدَّثَنَا عَبْدُ اللَّهِ بْنُ رَوْحٍ الْمَدَائِنِيُّ، وَمُحَمَّدُ بْنُ رُمْحٍ الْبَزَّازُ قَالَا: ثنا يَزِيدُ بْنُ هَارُونَ، ثنا يَحْيَى بْنُ سَعِيدٍ الْأَنْصَارِيُّ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ عَلَى الْمِنْبَرِ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا وَإِلَى امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / عن / سمع / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_ABDULLAH_RAWH_MADAINI` > `NAR_ABU_BAKR_SHAFII`
+- **Edge-by-Edge Proof:**
+  - `NAR_ABU_BAKR_SHAFII` <- `NAR_ABDULLAH_RAWH_MADAINI` (`حدثنا`): Abu Bakr Muhammad ibn 'Abdullah al-Shafi'i al-Bazzaz from 'Abdullah ibn Rawh al-Mada'ini, on the page above.
+  - `NAR_ABDULLAH_RAWH_MADAINI` <- `NAR_YAZID_HARUN` (`ثنا`): 'Abdullah ibn Rawh al-Mada'ini from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`ثنا`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R81 (`قالا`); this route follows 'Abdullah ibn Rawh. Terminal compiler, no `COL_` node.
+  - Abu Bakr al-Shafi'i the compiler is Muhammad ibn 'Abdullah ibn Ibrahim al-Bazzaz, not Imam al-Shafi'i. The book reaches us through Ibn Ghaylan; Ibn Nuqtah quotes this same Hadith with the chain Hibat Allah ibn al-Husayn > Abu Talib Ibn Ghaylan > Abu Bakr al-Shafi'i (book 5797, page_id 91). Later transmitters are not chain nodes.
+  - 'Umar speaks on the pulpit (`على المنبر`). The edition prints `وإلى امرأة يتزوجها`; Ibn Nuqtah's quotation has `أو امرأة يتزوجها`.
+
+## R81: al-Ghaylaniyyat #336, path 2 (1/329)
+- **Collection:** al-Ghaylaniyyat of Abu Bakr al-Shafi'i (الفوائد الشهير بالغيلانيات لأبي بكر الشافعي)
+- **Turath Book ID:** `772`
+- **Page ID:** `317`
+- **Turath URL:** https://app.turath.io/book/772?page=317
+- **Verbatim Arabic Chain:** حَدَّثَنَا عَبْدُ اللَّهِ بْنُ رَوْحٍ الْمَدَائِنِيُّ، وَمُحَمَّدُ بْنُ رُمْحٍ الْبَزَّازُ قَالَا: ثنا يَزِيدُ بْنُ هَارُونَ، ثنا يَحْيَى بْنُ سَعِيدٍ الْأَنْصَارِيُّ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ عَلَى الْمِنْبَرِ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا وَإِلَى امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / عن / سمع / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_MUH_RIBH_BAZZAZ` > `NAR_ABU_BAKR_SHAFII`
+- **Edge-by-Edge Proof:**
+  - `NAR_ABU_BAKR_SHAFII` <- `NAR_MUH_RIBH_BAZZAZ` (`حدثنا`): Abu Bakr Muhammad ibn 'Abdullah al-Shafi'i al-Bazzaz from Muhammad ibn Ribh al-Bazzaz, on the page above.
+  - `NAR_MUH_RIBH_BAZZAZ` <- `NAR_YAZID_HARUN` (`ثنا`): Muhammad ibn Ribh al-Bazzaz from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`ثنا`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R80 (`قالا`); this route follows the second paired teacher. Terminal compiler, no `COL_` node.
+  - The edition prints `محمد بن رمح البزاز`, a misprint for `محمد بن ربح البزاز`. Ibn Nuqtah transmits this very Hadith from this book with `ربح` (book 5797, page_id 91), and al-Khatib gives the biography of `محمد بن ربح بن سليمان، أبو بكر البزاز`, who heard Yazid ibn Harun, taught Abu Bakr al-Shafi'i, and `كان ثقة` (Tarikh Baghdad, book 736, page_id 1108, 3/194 #797). He is not the Egyptian Muhammad ibn Rumh al-Tujibi (`NAR_MUH_RUMH`).
+  - Abu Bakr al-Shafi'i the compiler is Muhammad ibn 'Abdullah ibn Ibrahim al-Bazzaz, not Imam al-Shafi'i. The book reaches us through Ibn Ghaylan; Ibn Nuqtah quotes this same Hadith with the chain Hibat Allah ibn al-Husayn > Abu Talib Ibn Ghaylan > Abu Bakr al-Shafi'i (book 5797, page_id 91). Later transmitters are not chain nodes.
+
+## R82: al-'Ilal of al-Daraqutni, after #213 (2/194)
+- **Collection:** al-'Ilal of al-Daraqutni (علل الدارقطني = العلل الواردة في الأحاديث النبوية)
+- **Turath Book ID:** `9082`
+- **Page ID:** `496`
+- **Turath URL:** https://app.turath.io/book/9082?page=496
+- **Verbatim Arabic Chain:** حدثنا أبو وهيب يحيى بن موسى، حدثنا محمد بن الوليد، قال: حدثنا عَبْدُ الْوَهَّابِ، قَالَ: سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ، يَقُولُ: سَمِعْتُ مُحَمَّدَ بْنَ إِبْرَاهِيمَ، يَقُولُ: سَمِعْتُ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ، يَقُولُ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لامْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / سمعت / سمعت / سمعت / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ABD_WAHHAB_THAQAF` > `NAR_MUH_WALID_BASRI` > `NAR_ABU_WUHAYB_YAHYA_MUSA` > `COL_ILAL_DARAQUTNI`
+- **Edge-by-Edge Proof:**
+  - `COL_ILAL_DARAQUTNI` <- `NAR_ABU_WUHAYB_YAHYA_MUSA` (`حدثنا`): al-'Ilal of al-Daraqutni from Abu Wuhayb Yahya ibn Musa, on the page above.
+  - `NAR_ABU_WUHAYB_YAHYA_MUSA` <- `NAR_MUH_WALID_BASRI` (`حدثنا`): Abu Wuhayb Yahya ibn Musa from Muhammad ibn al-Walid, on the page above.
+  - `NAR_MUH_WALID_BASRI` <- `NAR_ABD_WAHHAB_THAQAF` (`حدثنا`): Muhammad ibn al-Walid from 'Abd al-Wahhab ibn 'Abd al-Majid al-Thaqafi, on the page above.
+  - `NAR_ABD_WAHHAB_THAQAF` <- `NAR_YAHYA_ANSARI` (`سمعت`): 'Abd al-Wahhab ibn 'Abd al-Majid al-Thaqafi from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`سمعت`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمعت`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Al-Daraqutni prints this chain at the end of his answer on the Hadith (#213), where he says of the path of Yahya ibn Sa'id: `وهو حديث صحيح عنه` (page_id 494, 2/191).
+  - The page prints only `محمد بن الوليد` and `عبد الوهاب`. In the same book `محمد بن الوليد البسري` transmits from `عبد الوهاب` from Ayyub (page_id 5056, 13/203), which supports his identity as al-Qurashi al-Busri, the shaykh of Ibn Khuzaymah in R39. The ID keeps the plan's spelling BASRI although his nisbah is البسري.
+  - Al-Daraqutni's shaykh is printed `أبو وهيب يحيى بن موسى` here. In his Sunan he is `أبو وهب يحيى بن موسى بن إسحاق`, read to at al-Ubullah (book 9771, page_id 3301, #3488; also page_id 3344, #3537), and the modern dictionary of his shaykhs lists him as `أبو وهب، الأبلي`, names `محمد بن الوليد البصري` among his teachers with this page of the 'Ilal, and judges him `مجهول الحال` (book 7852, page_id 475, 1/477 #533). The kunyah وهيب or وهب is unsettled, and no early grading of him was found `[Needs Primary Verification]`.
+- **Status after the rijal pass:** Closed by the rijal pass. The kunyah is `أبو وهب` (the 'Ilal itself at `page_id: 2092`), and Maslamah ibn Qasim calls him `ثقة` in Mughaltay (`book_id: 89`, `page_id: 3542`). See `NAR_ABU_WUHAYB_YAHYA_MUSA`.
+
+## R83: al-Amali wa al-Qira'ah of Ibn 'Affan (1/34)
+- **Collection:** al-Amali wa al-Qira'ah of al-Hasan ibn 'Ali ibn 'Affan (الأمالي والقراءة)
+- **Turath Book ID:** `12998`
+- **Page ID:** `26`
+- **Turath URL:** https://app.turath.io/book/12998?page=26
+- **Verbatim Arabic Chain:** أَخْبَرَنَا عَلِيُّ بْنُ مُحَمَّدٍ، قَالَ: ثنا الْحَسَنُ بْنُ عَلِيٍّ، قَالَ: ثنا جَعْفَرُ بْنُ عَوْنٍ، قَالَ: أنا يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، قَالَ: سَمِعْتُ عُمَرَ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** ثنا / أنا / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_JAFAR_AWN` > `NAR_HASAN_ALI_AFFAN`
+- **Edge-by-Edge Proof:**
+  - `NAR_HASAN_ALI_AFFAN` <- `NAR_JAFAR_AWN` (`ثنا`): al-Hasan ibn 'Ali ibn 'Affan from Ja'far ibn 'Awn, on the page above.
+  - `NAR_JAFAR_AWN` <- `NAR_YAHYA_ANSARI` (`أنا`): Ja'far ibn 'Awn from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Terminal compiler, no `COL_` node. The page opens `أخبرنا علي بن محمد، قال: ثنا الحسن بن علي`: this first voice is the transmitter of the book, Abu al-Hasan 'Ali ibn Muhammad ibn al-Zubayr al-Qurashi, named in full with the year 347 AH at page_id 28 (1/38). He is not a chain node here; he is a node in R110, where Ibn Shadhan transmits through him.
+  - The transmission terms are listed from Ibn 'Affan outward, without the transmitter's `أخبرنا`.
+  - The full name of the compiler, الحسن بن علي بن عفان العامري, is proved from page_id 28 (`الحسن ومحمد ابنا علي بن عفان العامريان`). The page has no Hadith number.
+
+## R84: Fawa'id Tammam #483 (1/205 to 206)
+- **Collection:** Fawa'id Tammam (فوائد تمام)
+- **Turath Book ID:** `13147`
+- **Page ID:** `446`
+- **Turath URL:** https://app.turath.io/book/13147?page=446
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو الْحَسَنِ خَيْثَمَةُ بْنُ سُلَيْمَانَ، ثنا إِبْرَاهِيمُ بْنُ أَبِي الْعَنْبَسِ الْقَاضِي، بِالْكُوفَةِ، ثنا جَعْفَرُ بْنُ عَوْنٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ الْأَنْصَارِيِّ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ بْنِ الْحَارِثِ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، أَنَّهُ سَمِعَ النَّبِيَّ ﷺ عَلَى الْمِنْبَرِ يَقُولُ
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ ﷿ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ ﷿ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / عن / عن / عن / عن / سمع (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_JAFAR_AWN` > `NAR_IBRAHIM_ABI_ANBAS` > `NAR_KHAYTHAMAH` > `COL_TAMMAM`
+- **Edge-by-Edge Proof:**
+  - `COL_TAMMAM` <- `NAR_KHAYTHAMAH` (`أخبرنا`): Tammam al-Razi (Fawa'id) from Khaythamah ibn Sulayman, on the page above.
+  - `NAR_KHAYTHAMAH` <- `NAR_IBRAHIM_ABI_ANBAS` (`ثنا`): Khaythamah ibn Sulayman from Ibrahim ibn Abi al-'Anbas al-Qadi, on the page above.
+  - `NAR_IBRAHIM_ABI_ANBAS` <- `NAR_JAFAR_AWN` (`ثنا`): Ibrahim ibn Abi al-'Anbas al-Qadi from Ja'far ibn 'Awn, on the page above.
+  - `NAR_JAFAR_AWN` <- `NAR_YAHYA_ANSARI` (`عن`): Ja'far ibn 'Awn from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمع`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - 'Umar hears it from the Prophet ﷺ on the pulpit (`على المنبر`).
+  - The chain prints Yahya with his nisbah `الأنصاري`, so there is no collision with al-Qattan.
+  - The Kufan judge is Ibrahim ibn Ishaq ibn Abi al-'Anbas al-Zuhri: al-Dhahabi, Siyar (book 10906, page_id 8317, 13/198), lists Ja'far ibn 'Awn as his teacher and Khaythamah ibn Sulayman as his student. Tammam's page shortens the lineage to his grandfather's name.
+  - Same isnad in al-Rawd al-Bassam (book 122405, a modern rearrangement of the same book) page_id 213, 1/218 #162.
+
+## R85: Fawa'id Tammam #484 (1/206)
+- **Collection:** Fawa'id Tammam (فوائد تمام)
+- **Turath Book ID:** `13147`
+- **Page ID:** `447`
+- **Turath URL:** https://app.turath.io/book/13147?page=447
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ إِبْرَاهِيمَ بْنِ إِسْحَاقَ بْنِ إِبْرَاهِيمَ بْنِ مِهْرَانَ النَّيْسَابُورِيُّ السَّرَّاجُ وَمَسْكَنُهُ بَيْتُ الْمَقْدِسِ، ثنا الْحَارِثُ بْنُ مُحَمَّدِ بْنِ أَبِي أُسَامَةَ التَّمِيمِيُّ الطُّوسِيُّ، ثنا يَزِيدُ بْنُ هَارُونَ، ثنا يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، أَنَّهُ أَخْبَرَهُ أَنَّهُ، سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ، أَنَّهُ سَمِعَ عُمَرَ بْنَ الْخَطَّابٍ رَضِيَ اللَّهُ، عَنْهُ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ ﷿ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ ﷿ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / ثنا / عن (أنه أخبره) / سمع / سمع / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_HARITH_ABI_USAMAH` > `NAR_MUH_IBRAHIM_SARRAJ` > `COL_TAMMAM`
+- **Edge-by-Edge Proof:**
+  - `COL_TAMMAM` <- `NAR_MUH_IBRAHIM_SARRAJ` (`أخبرنا`): Tammam al-Razi (Fawa'id) from Muhammad ibn Ibrahim ibn Ishaq al-Sarraj, on the page above.
+  - `NAR_MUH_IBRAHIM_SARRAJ` <- `NAR_HARITH_ABI_USAMAH` (`ثنا`): Muhammad ibn Ibrahim ibn Ishaq al-Sarraj from al-Harith ibn Abi Usamah, on the page above.
+  - `NAR_HARITH_ABI_USAMAH` <- `NAR_YAZID_HARUN` (`ثنا`): al-Harith ibn Abi Usamah from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`ثنا`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن (أنه أخبره)`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Tammam's shaykh is not the Tabi'i Muhammad ibn Ibrahim al-Taymi, who stands lower in the same chain. Al-Khatib, Tarikh Baghdad (book 736, page_id 595, 2/308 #352), describes him: Muhammad ibn Ibrahim ibn Ishaq ibn Ibrahim ibn Mihran, nephew of Abu al-'Abbas al-Sarraj, settled in Jerusalem, heard al-Harith ibn Abi Usamah, transmitted to Tammam, `وكان صدوقا`.
+  - Same isnad in al-Rawd al-Bassam (book 122405, a modern rearrangement of the same book) page_id 213, 1/218 #163. It notes that manuscript (ف) reads `بالنيات` where the text has `بالنية`.
+
+## R86: Fawa'id Tammam #485, path 1 (1/206 to 207)
+- **Collection:** Fawa'id Tammam (فوائد تمام)
+- **Turath Book ID:** `13147`
+- **Page ID:** `447`
+- **Turath URL:** https://app.turath.io/book/13147?page=447
+- **Verbatim Arabic Chain:** أَخْبَرَنَا خَيْثَمَةُ بْنُ سُلَيْمَانَ، ثنا مُحَمَّدُ بْنُ عَلِيِّ بْنِ زَيْدٍ الصَّائِغُ، ثنا سَعِيدُ بْنُ مَنْصُورٍ، ثنا سُفْيَانُ بْنُ عُيَيْنَةَ، وَخَالِدُ بْنُ عَبْدِ اللَّهِ الْوَاسِطِيُّ، قَالَا: ثنا يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ عَنِ النَّبِيِّ ﷺ
+- **Verbatim Arabic Matn:** نَحْوَهُ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / ثنا / ثنا / عن / عن / عن / عن (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_UYAYNAH` > `NAR_SAID_MANSUR` > `NAR_MUH_ALI_SAIGH` > `NAR_KHAYTHAMAH` > `COL_TAMMAM`
+- **Edge-by-Edge Proof:**
+  - `COL_TAMMAM` <- `NAR_KHAYTHAMAH` (`أخبرنا`): Tammam al-Razi (Fawa'id) from Khaythamah ibn Sulayman, on the page above.
+  - `NAR_KHAYTHAMAH` <- `NAR_MUH_ALI_SAIGH` (`ثنا`): Khaythamah ibn Sulayman from Muhammad ibn 'Ali ibn Zayd al-Sa'igh, on the page above.
+  - `NAR_MUH_ALI_SAIGH` <- `NAR_SAID_MANSUR` (`ثنا`): Muhammad ibn 'Ali ibn Zayd al-Sa'igh from Sa'id ibn Mansur, on the page above.
+  - `NAR_SAID_MANSUR` <- `NAR_SUFYAN_UYAYNAH` (`ثنا`): Sa'id ibn Mansur from Sufyan ibn 'Uyaynah, on the page above.
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_YAHYA_ANSARI` (`ثنا`): Sufyan ibn 'Uyaynah from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The page gives no full wording, only `نحوه`, referring back to #484 (R85) on the same page. No wording variant may be drawn from this route.
+  - Ibn 'Uyaynah is paired with Khalid ibn 'Abd Allah al-Wasiti (`قالا`); same isnad as R87.
+  - Same isnad in al-Rawd al-Bassam (book 122405, a modern rearrangement of the same book) page_id 214, 1/219 #164.
+
+## R87: Fawa'id Tammam #485, path 2 (1/206 to 207)
+- **Collection:** Fawa'id Tammam (فوائد تمام)
+- **Turath Book ID:** `13147`
+- **Page ID:** `447`
+- **Turath URL:** https://app.turath.io/book/13147?page=447
+- **Verbatim Arabic Chain:** أَخْبَرَنَا خَيْثَمَةُ بْنُ سُلَيْمَانَ، ثنا مُحَمَّدُ بْنُ عَلِيِّ بْنِ زَيْدٍ الصَّائِغُ، ثنا سَعِيدُ بْنُ مَنْصُورٍ، ثنا سُفْيَانُ بْنُ عُيَيْنَةَ، وَخَالِدُ بْنُ عَبْدِ اللَّهِ الْوَاسِطِيُّ، قَالَا: ثنا يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ عَنِ النَّبِيِّ ﷺ
+- **Verbatim Arabic Matn:** نَحْوَهُ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / ثنا / ثنا / عن / عن / عن / عن (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_KHALID_TAHHAN` > `NAR_SAID_MANSUR` > `NAR_MUH_ALI_SAIGH` > `NAR_KHAYTHAMAH` > `COL_TAMMAM`
+- **Edge-by-Edge Proof:**
+  - `COL_TAMMAM` <- `NAR_KHAYTHAMAH` (`أخبرنا`): Tammam al-Razi (Fawa'id) from Khaythamah ibn Sulayman, on the page above.
+  - `NAR_KHAYTHAMAH` <- `NAR_MUH_ALI_SAIGH` (`ثنا`): Khaythamah ibn Sulayman from Muhammad ibn 'Ali ibn Zayd al-Sa'igh, on the page above.
+  - `NAR_MUH_ALI_SAIGH` <- `NAR_SAID_MANSUR` (`ثنا`): Muhammad ibn 'Ali ibn Zayd al-Sa'igh from Sa'id ibn Mansur, on the page above.
+  - `NAR_SAID_MANSUR` <- `NAR_KHALID_TAHHAN` (`ثنا`): Sa'id ibn Mansur from Khalid ibn 'Abd Allah al-Wasiti, on the page above.
+  - `NAR_KHALID_TAHHAN` <- `NAR_YAHYA_ANSARI` (`ثنا`): Khalid ibn 'Abd Allah al-Wasiti from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The page gives no full wording, only `نحوه`, referring back to #484 (R85) on the same page. No wording variant may be drawn from this route.
+  - Khalid ibn 'Abd Allah al-Wasiti is paired with Ibn 'Uyaynah (`قالا`); same isnad as R86.
+  - Same isnad in al-Rawd al-Bassam (book 122405, a modern rearrangement of the same book) page_id 214, 1/219 #164.
+
+## R88: Fawa'id Tammam #486 (1/207)
+- **Collection:** Fawa'id Tammam (فوائد تمام)
+- **Turath Book ID:** `13147`
+- **Page ID:** `447`
+- **Turath URL:** https://app.turath.io/book/13147?page=447
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو عَلِيٍّ الْحَسَنُ بْنُ حَبِيبٍ، ثنا أَبُو هُبَيْرَةَ مُحَمَّدُ بْنُ الْوَلِيدِ الدِّمَشْقِيُّ، ثنا سُلَيْمَانُ بْنُ عَبْدِ الرَّحْمَنِ، ثنا أَبُو خُلَيْدٍ عُتْبَةُ بْنُ حَمَّادٍ، ثَنَا الْأَوْزَاعِيُّ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ» فَذَكَرَ نَحْوَهُ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / ثنا / ثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_AWZAI` > `NAR_ABU_KHULAYD_UTBAH` > `NAR_SULAYMAN_ABD_RAHMAN` > `NAR_ABU_HUBAYRAH_DIMASHQI` > `NAR_HASAN_HABIB` > `COL_TAMMAM`
+- **Edge-by-Edge Proof:**
+  - `COL_TAMMAM` <- `NAR_HASAN_HABIB` (`حدثنا`): Tammam al-Razi (Fawa'id) from al-Hasan ibn Habib ibn 'Abd al-Malik, on the page above.
+  - `NAR_HASAN_HABIB` <- `NAR_ABU_HUBAYRAH_DIMASHQI` (`ثنا`): al-Hasan ibn Habib ibn 'Abd al-Malik from Abu Hubayrah Muhammad ibn al-Walid al-Dimashqi, on the page above.
+  - `NAR_ABU_HUBAYRAH_DIMASHQI` <- `NAR_SULAYMAN_ABD_RAHMAN` (`ثنا`): Abu Hubayrah Muhammad ibn al-Walid al-Dimashqi from Sulayman ibn 'Abd al-Rahman, on the page above.
+  - `NAR_SULAYMAN_ABD_RAHMAN` <- `NAR_ABU_KHULAYD_UTBAH` (`ثنا`): Sulayman ibn 'Abd al-Rahman from Abu Khulayd 'Utbah ibn Hammad, on the page above.
+  - `NAR_ABU_KHULAYD_UTBAH` <- `NAR_AWZAI` (`ثنا`): Abu Khulayd 'Utbah ibn Hammad from al-Awza'i, on the page above.
+  - `NAR_AWZAI` <- `NAR_YAHYA_ANSARI` (`عن`): al-Awza'i from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The matn is cut to its opening words; the rest is `فذكر نحوه`, referring back to #484 (R85).
+  - Abu Hubayrah: al-Dhahabi, Tarikh al-Islam (book 35100, page_id 6762, 6/829 #520), has Muhammad ibn al-Walid ibn Hubayrah al-Hashimi al-Dimashqi and lists al-Hasan ibn Habib al-Hasa'iri among his students.
+  - The page prints only `سليمان بن عبد الرحمن`. The reading as the Damascene of that name rests on the all Damascene isnad and layer `[Needs Primary Verification]`.
+  - Same isnad in al-Rawd al-Bassam (book 122405, a modern rearrangement of the same book) page_id 214, 1/219 #165, which prints `أخبرنا` for the first term.
+- **Status after the rijal pass:** Closed by the rijal pass. Al-Mizzi names Abu Khulayd among the teachers and Abu Hubayrah among the students of Sulayman ibn 'Abd al-Rahman al-Dimashqi (`book_id: 3722`, `page_id: 5801` and `5803`). See `NAR_SULAYMAN_ABD_RAHMAN`.
+
+## R89: Fawa'id Tammam #487 (1/207)
+- **Collection:** Fawa'id Tammam (فوائد تمام)
+- **Turath Book ID:** `13147`
+- **Page ID:** `448`
+- **Turath URL:** https://app.turath.io/book/13147?page=448
+- **Verbatim Arabic Chain:** أَخْبَرَنَا خَيْثَمَةُ بْنُ سُلَيْمَانَ، وَأَحْمَدُ بْنُ سُلَيْمَانَ بْنِ حَذْلَمٍ، وَغَيْرُهُمَا، قَالُوا: ثنا أَبُو عَبْدِ اللَّهِ أَحْمَدُ بْنُ مُحَمَّدِ بْنِ يَحْيَى بْنِ حَمْزَةَ، حَدَّثَنِي أَبِي، عَنْ أَبِيهِ، عَنِ الْأَوْزَاعِيِّ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ
+- **Verbatim Arabic Matn:** «الْأَعْمَالُ بِالنِّيَّاتِ، وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ و رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ و رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / حدثني / عن / عن / عن / عن / عن / عن / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_AWZAI` > `NAR_YAHYA_HAMZAH` > `NAR_MUH_YAHYA_HAMZAH` > `NAR_AHMAD_MUH_YAHYA_HAMZAH` > `NAR_KHAYTHAMAH` > `COL_TAMMAM`
+- **Edge-by-Edge Proof:**
+  - `COL_TAMMAM` <- `NAR_KHAYTHAMAH` (`أخبرنا`): Tammam al-Razi (Fawa'id) from Khaythamah ibn Sulayman, on the page above.
+  - `NAR_KHAYTHAMAH` <- `NAR_AHMAD_MUH_YAHYA_HAMZAH` (`ثنا`): Khaythamah ibn Sulayman from Ahmad ibn Muhammad ibn Yahya ibn Hamzah, on the page above.
+  - `NAR_AHMAD_MUH_YAHYA_HAMZAH` <- `NAR_MUH_YAHYA_HAMZAH` (`حدثني`): Ahmad ibn Muhammad ibn Yahya ibn Hamzah from his father Muhammad ibn Yahya ibn Hamzah, on the page above.
+  - `NAR_MUH_YAHYA_HAMZAH` <- `NAR_YAHYA_HAMZAH` (`عن`): His father Muhammad ibn Yahya ibn Hamzah from Yahya ibn Hamzah, on the page above.
+  - `NAR_YAHYA_HAMZAH` <- `NAR_AWZAI` (`عن`): Yahya ibn Hamzah from al-Awza'i, on the page above.
+  - `NAR_AWZAI` <- `NAR_YAHYA_ANSARI` (`عن`): al-Awza'i from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Khaythamah is paired with Ahmad ibn Sulayman ibn Hadhlam and unnamed others (`وغيرهما، قالوا`). One route is kept under the first named shaykh.
+  - The page prints `الأعمال بالنيات` without `إنما`, and `إلى الله عز وجل رسوله` without the conjunction (a printing slip). al-Rawd al-Bassam (book 122405, a modern rearrangement of the same book) page_id 214, 1/219 #166 prints `إنما الأعمال بالنيات` and `ورسوله` for the same item. The edition difference is disclosed; no wording argument should rest on it.
+  - Same line from Ahmad ibn Muhammad ibn Yahya ibn Hamzah upward as R61 (al-Tabarani), where the criticism of the father and son line is noted.
+  - Audit note (2026-12-24): Digitized Turath text on `13147:448` prints corrupted ligature `U+FDFF` twice where `و` belongs (`إلى الله ورسوله فهجرته إلى الله ورسوله`); co-narrators `أحمد بن سليمان بن حذلم وغيرهما` stand beside Khaythamah. Ahmad's hearing from his father remains unverified [Needs Primary Verification].
+## R90: Fawa'id Tammam #488 (1/207)
+- **Collection:** Fawa'id Tammam (فوائد تمام)
+- **Turath Book ID:** `13147`
+- **Page ID:** `448`
+- **Turath URL:** https://app.turath.io/book/13147?page=448
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو عَلِيٍّ الْحَسَنُ بْنُ حَبِيبِ بْنِ عَبْدِ الْمَلِكِ، ثنا الرَّبِيعُ بْنُ سُلَيْمَانَ، ثنا ابْنُ وَهْبٍ يَعْنِي عَبْدَ اللَّهِ، أبنا مَالِكُ بْنُ أَنَسٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** «الْأَعْمَالُ بِالنِّيَّاتِ» فَذَكَرَ مِثْلَهُ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / أبنا / عن / عن / سمع / سمعت / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_IBN_WAHB` > `NAR_RABI_SULAYMAN_MURADI` > `NAR_HASAN_HABIB` > `COL_TAMMAM`
+- **Edge-by-Edge Proof:**
+  - `COL_TAMMAM` <- `NAR_HASAN_HABIB` (`أخبرنا`): Tammam al-Razi (Fawa'id) from al-Hasan ibn Habib ibn 'Abd al-Malik, on the page above.
+  - `NAR_HASAN_HABIB` <- `NAR_RABI_SULAYMAN_MURADI` (`ثنا`): al-Hasan ibn Habib ibn 'Abd al-Malik from al-Rabi' ibn Sulayman, on the page above.
+  - `NAR_RABI_SULAYMAN_MURADI` <- `NAR_IBN_WAHB` (`ثنا`): al-Rabi' ibn Sulayman from 'Abd Allah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_MALIK` (`أبنا`): 'Abd Allah ibn Wahb from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The matn is cut to its opening words; the rest is `فذكر مثله`, referring back to #487 (R89).
+  - The page prints only `الربيع بن سليمان`. al-Rabi' ibn Sulayman al-Jizi is a second Egyptian student of Ibn Wahb with the same name. The reading al-Muradi follows the plan and is `[Needs Primary Verification]`.
+  - Same isnad in al-Rawd al-Bassam (book 122405, a modern rearrangement of the same book) page_id 214 to 215, 1/219 to 220 #167.
+- **Status after the rijal pass:** The reading al-Muradi is supported by the rijal pass: Ibn 'Asakir (`book_id: 71`, `page_id: 5618`) lists `الربيع بن سليمان المرادي المؤذن` among the teachers of al-Hasan ibn Habib. See `NAR_HASAN_HABIB`.
+
+## R91: Fawa'id Tammam #489 (1/207 to 208)
+- **Collection:** Fawa'id Tammam (فوائد تمام)
+- **Turath Book ID:** `13147`
+- **Page ID:** `448`
+- **Turath URL:** https://app.turath.io/book/13147?page=448
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبِي، ثنا أَبُو مُحَمَّدٍ عَبْدُ الْوَهَّابِ بْنُ مُسْلِمِ بْنِ وَارَةَ الرَّازِيُّ، ثنا إِسْحَاقُ بْنُ الْحَجَّاجِ، ثنا هَارُونُ بْنُ الْمُغِيرَةِ، عَنْ عَمْرِو بْنِ أَبِي قَيْسٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ الْأَنْصَارِيِّ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ» الْحَدِيثَ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / ثنا / عن / عن / عن / عن / عن / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_AMR_ABI_QAYS` > `NAR_HARUN_MUGHIRAH` > `NAR_ISHAQ_HAJJAJ` > `NAR_ABD_WAHHAB_MUSLIM_WARAH` > `NAR_MUH_ABDULLAH_RAZI` > `COL_TAMMAM`
+- **Edge-by-Edge Proof:**
+  - `COL_TAMMAM` <- `NAR_MUH_ABDULLAH_RAZI` (`حدثنا`): Tammam al-Razi (Fawa'id) from Muhammad ibn 'Abd Allah al-Razi (father of Tammam), on the page above.
+  - `NAR_MUH_ABDULLAH_RAZI` <- `NAR_ABD_WAHHAB_MUSLIM_WARAH` (`ثنا`): Muhammad ibn 'Abd Allah al-Razi (father of Tammam) from 'Abd al-Wahhab ibn Muslim ibn Warah, on the page above.
+  - `NAR_ABD_WAHHAB_MUSLIM_WARAH` <- `NAR_ISHAQ_HAJJAJ` (`ثنا`): 'Abd al-Wahhab ibn Muslim ibn Warah from Ishaq ibn al-Hajjaj, on the page above.
+  - `NAR_ISHAQ_HAJJAJ` <- `NAR_HARUN_MUGHIRAH` (`ثنا`): Ishaq ibn al-Hajjaj from Harun ibn al-Mughirah, on the page above.
+  - `NAR_HARUN_MUGHIRAH` <- `NAR_AMR_ABI_QAYS` (`عن`): Harun ibn al-Mughirah from 'Amr ibn Abi Qays, on the page above.
+  - `NAR_AMR_ABI_QAYS` <- `NAR_YAHYA_ANSARI` (`عن`): 'Amr ibn Abi Qays from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The matn is cut to its opening words, then `الحديث`.
+  - The chain prints Yahya with his nisbah `الأنصاري`.
+  - `أبي` is Tammam's father, Muhammad ibn 'Abd Allah ibn Ja'far al-Razi, whose entry in Tarikh Dimashq (book 71, page_id 24711, 53/335 #6515) calls him `والد تمام بن محمد` and lists `أبا محمد عبد الوهاب بن مسلم بن وارة` among his teachers. The same stretch of chain is confirmed by Ibn 'Asakir, Tarikh Dimashq (book 71, page_id 14237, 32/182): `محمد بن عبد الله بن الجنيد الرازي ... نا أبو محمد عبد الوهاب بن مسلم بن وارة نا إسحاق بن الحجاج الطاحوني نبأ ... وهارون بن المغيرة نا عمروا بن أبي قيس` (another hadith). It supplies the nisbah al-Tahuni for Ishaq.
+  - `NAR_ABD_WAHHAB_MUSLIM_WARAH` is the brother of the critic Muhammad ibn Muslim ibn Warah (Tarikh Dimashq, book 71, page_id 2279, 6/8: `عبد الوهاب بن مسلم أخي محمد بن مسلم بن وارة`). They must not be merged.
+  - Same isnad in al-Rawd al-Bassam (book 122405, a modern rearrangement of the same book) page_id 215, 1/220 #168.
+
+## R92: Mu'jam Ibn Jumay', path 1 (1/116 to 117)
+- **Collection:** Mu'jam al-Shuyukh by Ibn Jumay' al-Saydawi (معجم الشيوخ لابن جميع الصيداوي)
+- **Turath Book ID:** `13177`
+- **Page ID:** `136`
+- **Turath URL:** https://app.turath.io/book/13177?page=136
+- **Verbatim Arabic Chain:** حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ أَبُو بَكْرٍ بِالْفُسْطَاطِ، حَدَّثَنَا يُوسُفُ بْنُ يَزِيدَ، حَدَّثَنَا أَسَدُ بْنُ مُوسَى، حَدَّثَنَا ابْنُ الْمُبَارَكِ، وَإِسْمَاعِيلُ بْنُ عَيَّاشٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيّةِ»
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_IBN_MUBARAK` > `NAR_ASAD_MUSA` > `NAR_YUSUF_YAZID` > `NAR_MUH_ABD_ZANJUWAYH` > `COL_IBN_JUMAY`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_JUMAY` <- `NAR_MUH_ABD_ZANJUWAYH` (`حدثنا`): Ibn Jumay' al-Saydawi (Mu'jam al-Shuyukh) from Muhammad ibn 'Abd Allah Abu Bakr, on the page above.
+  - `NAR_MUH_ABD_ZANJUWAYH` <- `NAR_YUSUF_YAZID` (`حدثنا`): Muhammad ibn 'Abd Allah Abu Bakr from Yusuf ibn Yazid, on the page above.
+  - `NAR_YUSUF_YAZID` <- `NAR_ASAD_MUSA` (`حدثنا`): Yusuf ibn Yazid from Asad ibn Musa, on the page above.
+  - `NAR_ASAD_MUSA` <- `NAR_IBN_MUBARAK` (`حدثنا`): Asad ibn Musa from 'Abd Allah ibn al-Mubarak, on the page above.
+  - `NAR_IBN_MUBARAK` <- `NAR_YAHYA_ANSARI` (`عن`): 'Abd Allah ibn al-Mubarak from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Only the opening clause is printed.
+  - Ibn al-Mubarak is paired with Isma'il ibn 'Ayyash; same isnad as R93.
+  - The shaykh is printed `محمد بن عبد الله أبو بكر بالفسطاط`. The entry heading just above (page_id 135, 1/116) names him `محمد بن عبد الله بن جعفر بن محمد بن زنجويه البغدادي`. No separate biography was found `[Needs Primary Verification]`.
+  - Yusuf ibn Yazid is read as Abu Yazid al-Qaratisi of Egypt: al-Mizzi, Tahdhib al-Kamal, lists `أبو يزيد يوسف بن يزيد القراطيسي` among the students of several Egyptians of this layer (book 3722, page_id 2497, 5/419; page_id 7586, 15/101). His hearing from Asad ibn Musa rests on `حدثنا` on this page.
+- **Status after the rijal pass:** The reading al-Qaratisi is confirmed by the rijal pass (`book_id: 3722`, `page_id: 17591`). The identity of Ibn Jumay''s teacher stays open. See `NAR_MUH_ABD_ZANJUWAYH`.
+  - Audit note (2026-12-24): `13177:136` prints only `محمد بن عبد الله أبو بكر بالفسطاط`; candidate identity `بن زنجويه` is withdrawn as an assertion [Needs Primary Verification].
+## R93: Mu'jam Ibn Jumay', path 2 (1/116 to 117)
+- **Collection:** Mu'jam al-Shuyukh by Ibn Jumay' al-Saydawi (معجم الشيوخ لابن جميع الصيداوي)
+- **Turath Book ID:** `13177`
+- **Page ID:** `136`
+- **Turath URL:** https://app.turath.io/book/13177?page=136
+- **Verbatim Arabic Chain:** حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ أَبُو بَكْرٍ بِالْفُسْطَاطِ، حَدَّثَنَا يُوسُفُ بْنُ يَزِيدَ، حَدَّثَنَا أَسَدُ بْنُ مُوسَى، حَدَّثَنَا ابْنُ الْمُبَارَكِ، وَإِسْمَاعِيلُ بْنُ عَيَّاشٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيّةِ»
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ISMAIL_AYYASH` > `NAR_ASAD_MUSA` > `NAR_YUSUF_YAZID` > `NAR_MUH_ABD_ZANJUWAYH` > `COL_IBN_JUMAY`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_JUMAY` <- `NAR_MUH_ABD_ZANJUWAYH` (`حدثنا`): Ibn Jumay' al-Saydawi (Mu'jam al-Shuyukh) from Muhammad ibn 'Abd Allah Abu Bakr, on the page above.
+  - `NAR_MUH_ABD_ZANJUWAYH` <- `NAR_YUSUF_YAZID` (`حدثنا`): Muhammad ibn 'Abd Allah Abu Bakr from Yusuf ibn Yazid, on the page above.
+  - `NAR_YUSUF_YAZID` <- `NAR_ASAD_MUSA` (`حدثنا`): Yusuf ibn Yazid from Asad ibn Musa, on the page above.
+  - `NAR_ASAD_MUSA` <- `NAR_ISMAIL_AYYASH` (`حدثنا`): Asad ibn Musa from Isma'il ibn 'Ayyash, on the page above.
+  - `NAR_ISMAIL_AYYASH` <- `NAR_YAHYA_ANSARI` (`عن`): Isma'il ibn 'Ayyash from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Only the opening clause is printed.
+  - Isma'il ibn 'Ayyash is paired with Ibn al-Mubarak; same isnad as R92.
+  - Isma'il is a Syrian (Himsi) transmitting here from a Madinan. His standing in Hijazi hadith is a point for the rijal check.
+  - The shaykh is printed `محمد بن عبد الله أبو بكر بالفسطاط`. The entry heading just above (page_id 135, 1/116) names him `محمد بن عبد الله بن جعفر بن محمد بن زنجويه البغدادي`. No separate biography was found `[Needs Primary Verification]`.
+  - Yusuf ibn Yazid is read as Abu Yazid al-Qaratisi of Egypt: al-Mizzi, Tahdhib al-Kamal, lists `أبو يزيد يوسف بن يزيد القراطيسي` among the students of several Egyptians of this layer (book 3722, page_id 2497, 5/419; page_id 7586, 15/101). His hearing from Asad ibn Musa rests on `حدثنا` on this page.
+- **Status after the rijal pass:** The reading al-Qaratisi is confirmed by the rijal pass (`book_id: 3722`, `page_id: 17591`). Isma'il ibn 'Ayyash is weak from Yahya ibn Sa'id according to 'Amr ibn 'Ali (`page_id: 1191`). The identity of Ibn Jumay''s teacher stays open. See `NAR_ISMAIL_AYYASH`.
+  - Audit note (2026-12-24): `13177:136` prints only `محمد بن عبد الله أبو بكر بالفسطاط`; candidate identity `بن زنجويه` is withdrawn as an assertion [Needs Primary Verification].
+## R94: Mu'jam Ibn Jumay' (1/310)
+- **Collection:** Mu'jam al-Shuyukh by Ibn Jumay' al-Saydawi (معجم الشيوخ لابن جميع الصيداوي)
+- **Turath Book ID:** `13177`
+- **Page ID:** `576`
+- **Turath URL:** https://app.turath.io/book/13177?page=576
+- **Verbatim Arabic Chain:** أَخْبَرَنِي عَبْدُ الرَّحْمَنِ بْنُ مُحَمَّدٍ، فِي كِتَابِهِ، حَدَّثَنَا جَدِّي، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ، عَنِ النَّبِيِّ ﷺ قَالَ
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ»، وَذَكَرَ الْحَدِيثَ
+- **Transmission Terms (`صيغ الأداء`):** أخبرني (في كتابه) / حدثنا / حدثنا / عن / عن / عن / عن / عن (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_UYAYNAH` > `NAR_IBN_MUQRI_MAKKI` > `NAR_ABD_RAHMAN_MUQRI_MAKKI` > `COL_IBN_JUMAY`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_JUMAY` <- `NAR_ABD_RAHMAN_MUQRI_MAKKI` (`أخبرني (في كتابه)`): Ibn Jumay' al-Saydawi (Mu'jam al-Shuyukh) from 'Abd al-Rahman ibn Muhammad al-Muqri', on the page above.
+  - `NAR_ABD_RAHMAN_MUQRI_MAKKI` <- `NAR_IBN_MUQRI_MAKKI` (`حدثنا`): 'Abd al-Rahman ibn Muhammad al-Muqri' from his grandfather, Muhammad ibn 'Abd Allah ibn Yazid al-Muqri', on the page above.
+  - `NAR_IBN_MUQRI_MAKKI` <- `NAR_SUFYAN_UYAYNAH` (`حدثنا`): His grandfather, Muhammad ibn 'Abd Allah ibn Yazid al-Muqri' from Sufyan ibn 'Uyaynah, on the page above.
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_YAHYA_ANSARI` (`عن`): Sufyan ibn 'Uyaynah from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The first link is a written transmission: `أخبرني عبد الرحمن بن محمد، في كتابه`. Al-Dhahabi calls it a licence, `روى عنه ابن جميع بالإجازة`.
+  - The grandfather is not named on the page. The entry heading (page_id 575, 1/310) names the shaykh `عبد الرحمن بن محمد بن عبد الله بن يزيد المقرئ أبو محمد`. Al-Dhahabi, Tarikh al-Islam (book 35100, page_id 7655, 7/661 #62), gives the fuller lineage `عبد الرحمن بن عبد الله بن محمد بن أبي عبد الرحمن عبد الله بن يزيد المقرئ، أبو محمد المكي. سمع من: جده محمد`, citing this same Mu'jam entry (#277). So the grandfather is Muhammad ibn 'Abd Allah ibn Yazid al-Muqri', the same man as in R40 (Ibn al-Jarud), and the Mu'jam heading drops one generation.
+  - Only the opening clause is printed, then `وذكر الحديث`.
+
+## R96: Musnad Ibrahim ibn Adham (Ibn Mandah) #13, path 1 (1/24 to 25)
+- **Audit Status:** `suspect` (not counted). No route-wide critic ruling found; passes through Qatan ibn Salih (al-Azdi: `كذاب`, `1692:1742`, `36357:3390`; Ibn Hajar: `أحد الكذابين`, `3722:510`) and al-Hasan ibn Sahl ibn Aban (no biography found) [Needs Primary Verification].
+- **Collection:** Musnad Ibrahim ibn Adham al-Zahid by Ibn Mandah (مسند إبراهيم بن أدهم الزاهد لابن منده)
+- **Turath Book ID:** `13153`
+- **Page ID:** `16`
+- **Turath URL:** https://app.turath.io/book/13153?page=16
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ شَارَكٍ الْهَرَوِيُّ، إِجَازَةً ثَنَا الْحَسَنُ بْنُ سَهْلِ بْنِ أَبَانَ الْبَصْرِيُّ، ثَنَا قَطَنُ بْنُ صَالِحٍ الدِّمَشْقِيُّ، ثَنَا ابْنُ جُرَيْجٍ، وَإِبْرَاهِيمُ بْنُ أَدْهَمَ، وَالْأَوْزَاعِيُّ، كُلُّهُمْ عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، ﵁ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا (إجازة) / ثنا / ثنا / ثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_IBRAHIM_ADHAM` > `NAR_QATAN_SALIH` > `NAR_HASAN_SAHL_ABAN` > `NAR_AHMAD_MUH_SHARIK` > `COL_IBN_MANDAH_IBRAHIM_ADHAM`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MANDAH_IBRAHIM_ADHAM` <- `NAR_AHMAD_MUH_SHARIK` (`أخبرنا (إجازة)`): Musnad Ibrahim ibn Adham of Ibn Mandah from Ahmad ibn Muhammad ibn Sharik al-Harawi (as printed), on the page above.
+  - `NAR_AHMAD_MUH_SHARIK` <- `NAR_HASAN_SAHL_ABAN` (`ثنا`): Ahmad ibn Muhammad ibn Sharik al-Harawi (as printed) from al-Hasan ibn Sahl ibn Aban al-Basri, on the page above.
+  - `NAR_HASAN_SAHL_ABAN` <- `NAR_QATAN_SALIH` (`ثنا`): al-Hasan ibn Sahl ibn Aban al-Basri from Qatan ibn Salih al-Dimashqi, on the page above.
+  - `NAR_QATAN_SALIH` <- `NAR_IBRAHIM_ADHAM` (`ثنا`): Qatan ibn Salih al-Dimashqi from Ibrahim ibn Adham, on the page above.
+  - `NAR_IBRAHIM_ADHAM` <- `NAR_YAHYA_ANSARI` (`عن`): Ibrahim ibn Adham from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The page joins three students of Yahya (`كلهم عن يحيى بن سعيد`): Ibn Jurayj (R97), Ibrahim ibn Adham (this route) and al-Awza'i (R98).
+  - Yahya is al-Ansari: the chapter heading on page_id 15 reads `رواية إبراهيم بن أدهم، عن يحيى بن سعيد الأنصاري`.
+  - The printed page break marker (1/24 to 1/25) inside the isnad was left out of the quotation.
+  - The first link is by written licence (`إجازة`), not by hearing.
+  - Shaykh's name disputed: this edition prints `أحمد بن محمد بن شارك الهروي، إجازة`. Ibn 'Asakir, Tarikh Dimashq (book 71, page_id 22953 to 22954, 49/339 to 340), quotes the same report through Ibn Mandah's son from Ibn Mandah himself with `أحمد بن محمد بن ياسين الهروي إجازة`, the name also printed in the Hilyah (R99). The printed reading is kept here, not corrected. [Needs Primary Verification]
+  - Weak strand: `قطن بن صالح` is graded by al-Dhahabi, Mizan (book 1692, page_id 1742, 3/391 #6900): "قطن بن صالح الدمشقي. عن ابن جريج. قال أبو الفتح الأزدي: كذاب." The matn itself is authentic through other students of Yahya; this strand does not add corroboration.
+- **Status after the rijal pass:** The rijal pass supports `ياسين` against the printed `شارك`: Ibn 'Asakir (`book_id: 71`, `page_id: 22953`), the Hilyah and Ibn 'Adi all reach this source through Ibn Yasin, who is weak. No manuscript was checked, so it stays open. See `NAR_AHMAD_MUH_SHARIK`.
+
+## R97: Musnad Ibrahim ibn Adham (Ibn Mandah) #13, path 2 (1/24 to 25)
+- **Audit Status:** `suspect` (not counted). No route-wide critic ruling found; passes through Qatan ibn Salih (al-Azdi: `كذاب`, `1692:1742`, `36357:3390`; Ibn Hajar: `أحد الكذابين`, `3722:510`) and al-Hasan ibn Sahl ibn Aban (no biography found) [Needs Primary Verification].
+- **Collection:** Musnad Ibrahim ibn Adham al-Zahid by Ibn Mandah (مسند إبراهيم بن أدهم الزاهد لابن منده)
+- **Turath Book ID:** `13153`
+- **Page ID:** `16`
+- **Turath URL:** https://app.turath.io/book/13153?page=16
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ شَارَكٍ الْهَرَوِيُّ، إِجَازَةً ثَنَا الْحَسَنُ بْنُ سَهْلِ بْنِ أَبَانَ الْبَصْرِيُّ، ثَنَا قَطَنُ بْنُ صَالِحٍ الدِّمَشْقِيُّ، ثَنَا ابْنُ جُرَيْجٍ، وَإِبْرَاهِيمُ بْنُ أَدْهَمَ، وَالْأَوْزَاعِيُّ، كُلُّهُمْ عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، ﵁ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا (إجازة) / ثنا / ثنا / ثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_IBN_JURAYJ` > `NAR_QATAN_SALIH` > `NAR_HASAN_SAHL_ABAN` > `NAR_AHMAD_MUH_SHARIK` > `COL_IBN_MANDAH_IBRAHIM_ADHAM`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MANDAH_IBRAHIM_ADHAM` <- `NAR_AHMAD_MUH_SHARIK` (`أخبرنا (إجازة)`): Musnad Ibrahim ibn Adham of Ibn Mandah from Ahmad ibn Muhammad ibn Sharik al-Harawi (as printed), on the page above.
+  - `NAR_AHMAD_MUH_SHARIK` <- `NAR_HASAN_SAHL_ABAN` (`ثنا`): Ahmad ibn Muhammad ibn Sharik al-Harawi (as printed) from al-Hasan ibn Sahl ibn Aban al-Basri, on the page above.
+  - `NAR_HASAN_SAHL_ABAN` <- `NAR_QATAN_SALIH` (`ثنا`): al-Hasan ibn Sahl ibn Aban al-Basri from Qatan ibn Salih al-Dimashqi, on the page above.
+  - `NAR_QATAN_SALIH` <- `NAR_IBN_JURAYJ` (`ثنا`): Qatan ibn Salih al-Dimashqi from Ibn Jurayj, on the page above.
+  - `NAR_IBN_JURAYJ` <- `NAR_YAHYA_ANSARI` (`عن`): Ibn Jurayj from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same page, same isnad and same matn as R96. The page joins the three students: `ثنا ابن جريج، وإبراهيم بن أدهم، والأوزاعي، كلهم عن يحيى بن سعيد`.
+  - The first link is by written licence (`إجازة`), not by hearing.
+  - Shaykh's name disputed: this edition prints `أحمد بن محمد بن شارك الهروي، إجازة`. Ibn 'Asakir, Tarikh Dimashq (book 71, page_id 22953 to 22954, 49/339 to 340), quotes the same report through Ibn Mandah's son from Ibn Mandah himself with `أحمد بن محمد بن ياسين الهروي إجازة`, the name also printed in the Hilyah (R99). The printed reading is kept here, not corrected. [Needs Primary Verification]
+  - Weak strand: `قطن بن صالح` is graded by al-Dhahabi, Mizan (book 1692, page_id 1742, 3/391 #6900): "قطن بن صالح الدمشقي. عن ابن جريج. قال أبو الفتح الأزدي: كذاب." The matn itself is authentic through other students of Yahya; this strand does not add corroboration.
+- **Status after the rijal pass:** The rijal pass supports `ياسين` against the printed `شارك`: Ibn 'Asakir (`book_id: 71`, `page_id: 22953`), the Hilyah and Ibn 'Adi all reach this source through Ibn Yasin, who is weak. No manuscript was checked, so it stays open. See `NAR_AHMAD_MUH_SHARIK`.
+
+## R98: Musnad Ibrahim ibn Adham (Ibn Mandah) #13, path 3 (1/24 to 25)
+- **Audit Status:** `suspect` (not counted). No route-wide critic ruling found; passes through Qatan ibn Salih (al-Azdi: `كذاب`, `1692:1742`, `36357:3390`; Ibn Hajar: `أحد الكذابين`, `3722:510`) and al-Hasan ibn Sahl ibn Aban (no biography found) [Needs Primary Verification].
+- **Collection:** Musnad Ibrahim ibn Adham al-Zahid by Ibn Mandah (مسند إبراهيم بن أدهم الزاهد لابن منده)
+- **Turath Book ID:** `13153`
+- **Page ID:** `16`
+- **Turath URL:** https://app.turath.io/book/13153?page=16
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ شَارَكٍ الْهَرَوِيُّ، إِجَازَةً ثَنَا الْحَسَنُ بْنُ سَهْلِ بْنِ أَبَانَ الْبَصْرِيُّ، ثَنَا قَطَنُ بْنُ صَالِحٍ الدِّمَشْقِيُّ، ثَنَا ابْنُ جُرَيْجٍ، وَإِبْرَاهِيمُ بْنُ أَدْهَمَ، وَالْأَوْزَاعِيُّ، كُلُّهُمْ عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، ﵁ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا (إجازة) / ثنا / ثنا / ثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_AWZAI` > `NAR_QATAN_SALIH` > `NAR_HASAN_SAHL_ABAN` > `NAR_AHMAD_MUH_SHARIK` > `COL_IBN_MANDAH_IBRAHIM_ADHAM`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_MANDAH_IBRAHIM_ADHAM` <- `NAR_AHMAD_MUH_SHARIK` (`أخبرنا (إجازة)`): Musnad Ibrahim ibn Adham of Ibn Mandah from Ahmad ibn Muhammad ibn Sharik al-Harawi (as printed), on the page above.
+  - `NAR_AHMAD_MUH_SHARIK` <- `NAR_HASAN_SAHL_ABAN` (`ثنا`): Ahmad ibn Muhammad ibn Sharik al-Harawi (as printed) from al-Hasan ibn Sahl ibn Aban al-Basri, on the page above.
+  - `NAR_HASAN_SAHL_ABAN` <- `NAR_QATAN_SALIH` (`ثنا`): al-Hasan ibn Sahl ibn Aban al-Basri from Qatan ibn Salih al-Dimashqi, on the page above.
+  - `NAR_QATAN_SALIH` <- `NAR_AWZAI` (`ثنا`): Qatan ibn Salih al-Dimashqi from al-Awza'i, on the page above.
+  - `NAR_AWZAI` <- `NAR_YAHYA_ANSARI` (`عن`): al-Awza'i from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same page, same isnad and same matn as R96. The page joins the three students: `ثنا ابن جريج، وإبراهيم بن أدهم، والأوزاعي، كلهم عن يحيى بن سعيد`.
+  - The first link is by written licence (`إجازة`), not by hearing.
+  - Shaykh's name disputed: this edition prints `أحمد بن محمد بن شارك الهروي، إجازة`. Ibn 'Asakir, Tarikh Dimashq (book 71, page_id 22953 to 22954, 49/339 to 340), quotes the same report through Ibn Mandah's son from Ibn Mandah himself with `أحمد بن محمد بن ياسين الهروي إجازة`, the name also printed in the Hilyah (R99). The printed reading is kept here, not corrected. [Needs Primary Verification]
+  - Weak strand: `قطن بن صالح` is graded by al-Dhahabi, Mizan (book 1692, page_id 1742, 3/391 #6900): "قطن بن صالح الدمشقي. عن ابن جريج. قال أبو الفتح الأزدي: كذاب." The matn itself is authentic through other students of Yahya; this strand does not add corroboration.
+- **Status after the rijal pass:** The rijal pass supports `ياسين` against the printed `شارك`: Ibn 'Asakir (`book_id: 71`, `page_id: 22953`), the Hilyah and Ibn 'Adi all reach this source through Ibn Yasin, who is weak. No manuscript was checked, so it stays open. See `NAR_AHMAD_MUH_SHARIK`.
+
+## R99: Hilyat al-Awliya' 8/42, path 1
+- **Audit Status:** `suspect` (not counted). No route-wide critic ruling found; passes through Qatan ibn Salih (al-Azdi: `كذاب`, `1692:1742`), Ibn Yasin al-Harawi (al-Daraqutni: `متروك` and `شر من أبي بشر المروزي، وكذبهما`, `10906:9610`; al-Dhahabi: `لا يوثق به`, `35100:7671`), and Ibrahim al-Bazuri (weak). Printed chain (`10495:2746`) confirms student d. 323 AH died before teacher d. 334 AH [Needs Primary Verification].
+- **Collection:** Hilyat al-Awliya' by Abu Nu'aym al-Asbahani (حلية الأولياء وطبقات الأصفياء)
+- **Turath Book ID:** `10495`
+- **Page ID:** `2746`
+- **Turath URL:** https://app.turath.io/book/10495?page=2746
+- **Verbatim Arabic Chain:** حدثنا أبو إسحاق ابراهيم بن أحمد البزورى المقرى ثنا علي بن الفضل بن طاهر وأحمد بن محمد بن رميح. ح. وحدثنا أبو بكر داهر بن محمد بن عبدة المؤذن الأصبهانى بالبصرة مؤذن جامعها: ثنا خالد ابن عبد الله بن خالد المروزي قالا: ثنا أحمد بن محمد بن ياسين حدثني الحسن ابن سهل بن أبان ثنا قطن بن صالح الدمشقي عن إبراهيم بن أدهم وابن جريج عن يحيى بن سعيد الأنصاري عن محمد بن إبراهيم التيمي عن علقمة بن وقاص عن عمر بن الخطاب عن النبي ﷺ قال
+- **Verbatim Arabic Matn:** «إنما الأعمال بالنيات، وإنما لكل امرئ ما نوى»
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / حدثني / ثنا / عن / عن / عن / عن / عن / عن (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_IBRAHIM_ADHAM` > `NAR_QATAN_SALIH` > `NAR_HASAN_SAHL_ABAN` > `NAR_AHMAD_MUH_YASIN` > `NAR_ALI_FADL_BALKHI` > `NAR_IBRAHIM_AHMAD_BAZURI` > `COL_HILYAH`
+- **Edge-by-Edge Proof:**
+  - `COL_HILYAH` <- `NAR_IBRAHIM_AHMAD_BAZURI` (`حدثنا`): Abu Nu'aym al-Asbahani (Hilyat al-Awliya') from Abu Ishaq Ibrahim ibn Ahmad al-Bazuri al-Muqri', on the page above.
+  - `NAR_IBRAHIM_AHMAD_BAZURI` <- `NAR_ALI_FADL_BALKHI` (`ثنا`): Abu Ishaq Ibrahim ibn Ahmad al-Bazuri al-Muqri' from Ali ibn al-Fadl ibn Tahir (al-Balkhi), on the page above.
+  - `NAR_ALI_FADL_BALKHI` <- `NAR_AHMAD_MUH_YASIN` (`ثنا`): Ali ibn al-Fadl ibn Tahir (al-Balkhi) from Ahmad ibn Muhammad ibn Yasin (al-Harawi), on the page above.
+  - `NAR_AHMAD_MUH_YASIN` <- `NAR_HASAN_SAHL_ABAN` (`حدثني`): Ahmad ibn Muhammad ibn Yasin (al-Harawi) from al-Hasan ibn Sahl ibn Aban al-Basri, on the page above.
+  - `NAR_HASAN_SAHL_ABAN` <- `NAR_QATAN_SALIH` (`ثنا`): al-Hasan ibn Sahl ibn Aban al-Basri from Qatan ibn Salih al-Dimashqi, on the page above.
+  - `NAR_QATAN_SALIH` <- `NAR_IBRAHIM_ADHAM` (`عن`): Qatan ibn Salih al-Dimashqi from Ibrahim ibn Adham, on the page above.
+  - `NAR_IBRAHIM_ADHAM` <- `NAR_YAHYA_ANSARI` (`عن`): Ibrahim ibn Adham from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The page joins two students of Yahya: `عن إبراهيم بن أدهم وابن جريج عن يحيى بن سعيد الأنصاري`. Ibn Jurayj is R100.
+  - Abu Nu'aym's verdict, same page: "الحديث هذا من صحاح الأحاديث وعيونها، رواه عن يحيى بن سعيد الجم الغفير، وحديث إبراهيم بن أدهم عن يحيى تفرد به الحسن بن سهل عن قطن."
+  - One route for the paired lower shaykhs. The page gives two strands down to Ibn Yasin: (a) al-Bazuri from `علي بن الفضل بن طاهر وأحمد بن محمد بن رميح`; (b) after `ح`, `أبو بكر داهر بن محمد بن عبدة المؤذن الأصبهاني` from `خالد بن عبد الله بن خالد المروزي`. The first named of strand (a) is used.
+  - Variants: the page prints `داهر` and `قالا`; al-Haythami's rearrangement, Taqrib al-Bughyah (book 645, page_id 274, 1/281 #740), prints `زاهر` and `قالوا`. In another report Ibn 'Asakir (71:22954) has 'Ali ibn al-Fadl transmit from Ibn Yasin through Ibn Rumayh, not beside him, so the direct link of 'Ali ibn al-Fadl to Ibn Yasin rests on this page's `و`. [Needs Primary Verification]
+  - Ibn Yasin is criticised: al-Dhahabi, Tarikh al-Islam (book 35100, page_id 7671, 7/677 #129): "لا يوثق به؛ حط عليه الدارقطني والناس".
+  - Weak strand: `قطن بن صالح` is graded by al-Dhahabi, Mizan (book 1692, page_id 1742, 3/391 #6900): "قطن بن صالح الدمشقي. عن ابن جريج. قال أبو الفتح الأزدي: كذاب." The matn itself is authentic through other students of Yahya; this strand does not add corroboration.
+  - The page quotes only the opening of the matn.
+
+## R100: Hilyat al-Awliya' 8/42, path 2
+- **Audit Status:** `suspect` (not counted). No route-wide critic ruling found; passes through Qatan ibn Salih (al-Azdi: `كذاب`, `1692:1742`), Ibn Yasin al-Harawi (al-Daraqutni: `متروك` and `شر من أبي بشر المروزي، وكذبهما`, `10906:9610`; al-Dhahabi: `لا يوثق به`, `35100:7671`), and Ibrahim al-Bazuri (weak). Printed chain (`10495:2746`) confirms student d. 323 AH died before teacher d. 334 AH [Needs Primary Verification].
+- **Collection:** Hilyat al-Awliya' by Abu Nu'aym al-Asbahani (حلية الأولياء وطبقات الأصفياء)
+- **Turath Book ID:** `10495`
+- **Page ID:** `2746`
+- **Turath URL:** https://app.turath.io/book/10495?page=2746
+- **Verbatim Arabic Chain:** حدثنا أبو إسحاق ابراهيم بن أحمد البزورى المقرى ثنا علي بن الفضل بن طاهر وأحمد بن محمد بن رميح. ح. وحدثنا أبو بكر داهر بن محمد بن عبدة المؤذن الأصبهانى بالبصرة مؤذن جامعها: ثنا خالد ابن عبد الله بن خالد المروزي قالا: ثنا أحمد بن محمد بن ياسين حدثني الحسن ابن سهل بن أبان ثنا قطن بن صالح الدمشقي عن إبراهيم بن أدهم وابن جريج عن يحيى بن سعيد الأنصاري عن محمد بن إبراهيم التيمي عن علقمة بن وقاص عن عمر بن الخطاب عن النبي ﷺ قال
+- **Verbatim Arabic Matn:** «إنما الأعمال بالنيات، وإنما لكل امرئ ما نوى»
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / حدثني / ثنا / عن / عن / عن / عن / عن / عن (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_IBN_JURAYJ` > `NAR_QATAN_SALIH` > `NAR_HASAN_SAHL_ABAN` > `NAR_AHMAD_MUH_YASIN` > `NAR_ALI_FADL_BALKHI` > `NAR_IBRAHIM_AHMAD_BAZURI` > `COL_HILYAH`
+- **Edge-by-Edge Proof:**
+  - `COL_HILYAH` <- `NAR_IBRAHIM_AHMAD_BAZURI` (`حدثنا`): Abu Nu'aym al-Asbahani (Hilyat al-Awliya') from Abu Ishaq Ibrahim ibn Ahmad al-Bazuri al-Muqri', on the page above.
+  - `NAR_IBRAHIM_AHMAD_BAZURI` <- `NAR_ALI_FADL_BALKHI` (`ثنا`): Abu Ishaq Ibrahim ibn Ahmad al-Bazuri al-Muqri' from Ali ibn al-Fadl ibn Tahir (al-Balkhi), on the page above.
+  - `NAR_ALI_FADL_BALKHI` <- `NAR_AHMAD_MUH_YASIN` (`ثنا`): Ali ibn al-Fadl ibn Tahir (al-Balkhi) from Ahmad ibn Muhammad ibn Yasin (al-Harawi), on the page above.
+  - `NAR_AHMAD_MUH_YASIN` <- `NAR_HASAN_SAHL_ABAN` (`حدثني`): Ahmad ibn Muhammad ibn Yasin (al-Harawi) from al-Hasan ibn Sahl ibn Aban al-Basri, on the page above.
+  - `NAR_HASAN_SAHL_ABAN` <- `NAR_QATAN_SALIH` (`ثنا`): al-Hasan ibn Sahl ibn Aban al-Basri from Qatan ibn Salih al-Dimashqi, on the page above.
+  - `NAR_QATAN_SALIH` <- `NAR_IBN_JURAYJ` (`عن`): Qatan ibn Salih al-Dimashqi from Ibn Jurayj, on the page above.
+  - `NAR_IBN_JURAYJ` <- `NAR_YAHYA_ANSARI` (`عن`): Ibn Jurayj from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad and same matn as R99; Ibn Jurayj is joined to Ibrahim ibn Adham by `و`.
+  - Abu Nu'aym's verdict, same page: "الحديث هذا من صحاح الأحاديث وعيونها، رواه عن يحيى بن سعيد الجم الغفير، وحديث إبراهيم بن أدهم عن يحيى تفرد به الحسن بن سهل عن قطن."
+  - One route for the paired lower shaykhs. The page gives two strands down to Ibn Yasin: (a) al-Bazuri from `علي بن الفضل بن طاهر وأحمد بن محمد بن رميح`; (b) after `ح`, `أبو بكر داهر بن محمد بن عبدة المؤذن الأصبهاني` from `خالد بن عبد الله بن خالد المروزي`. The first named of strand (a) is used.
+  - Variants: the page prints `داهر` and `قالا`; al-Haythami's rearrangement, Taqrib al-Bughyah (book 645, page_id 274, 1/281 #740), prints `زاهر` and `قالوا`. In another report Ibn 'Asakir (71:22954) has 'Ali ibn al-Fadl transmit from Ibn Yasin through Ibn Rumayh, not beside him, so the direct link of 'Ali ibn al-Fadl to Ibn Yasin rests on this page's `و`. [Needs Primary Verification]
+  - Ibn Yasin is criticised: al-Dhahabi, Tarikh al-Islam (book 35100, page_id 7671, 7/677 #129): "لا يوثق به؛ حط عليه الدارقطني والناس".
+  - Weak strand: `قطن بن صالح` is graded by al-Dhahabi, Mizan (book 1692, page_id 1742, 3/391 #6900): "قطن بن صالح الدمشقي. عن ابن جريج. قال أبو الفتح الأزدي: كذاب." The matn itself is authentic through other students of Yahya; this strand does not add corroboration.
+  - The page quotes only the opening of the matn.
+
+## R101: Hadith Malik (Ibn Sakhr al-Azdi) #48, path 1 (1/14 to 15)
+- **Collection:** Min Hadith Malik ibn Anas by Ibn Sakhr al-Azdi (من حديث مالك بن أنس لأبي الحسن الأزدي)
+- **Turath Book ID:** `21696`
+- **Page ID:** `16`
+- **Turath URL:** https://app.turath.io/book/21696?page=16
+- **Verbatim Arabic Chain:** حدثنا محمد بن عمرو ثنا عبد الله بن سليمان ثنا احمد بن عبد الرحمن بن وهب ثنا عمى ثنا عمرو بن الحارث والليث بن سعد ومالك بن أنس عن يحيى بن سعيد الأنصارى أن محمد بن إبراهيم بن الحارث التيمى حدثه أن علقمة بن وقاص الليثى حدثه انه سمع عمر بن الخطاب ﵁ [21696:16] على المنبر يقول سمعت رسول الله ﷺ يقول
+- **Verbatim Arabic Matn:** انما الأعمال بالنيات وإنما للمرء ما نوى فمن كانت هجرته الى الله ورسوله فهجرته الى الله ورسوله ومن كانت هجرته لدنيا يصيبها أو امراه يتزوجها فهجرته إلى ما هاجر إليه
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / ثنا / ثنا / عن / أن ... حدثه / أن ... حدثه / سمع / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_AMR_HARITH_MISRI` > `NAR_IBN_WAHB` > `NAR_AHMAD_ABD_RAHMAN_WAHB` > `NAR_IBN_ABI_DAWUD` > `NAR_MUH_AMR_SHAYKH_SAKHR` > `COL_IBN_SAKHR`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_SAKHR` <- `NAR_MUH_AMR_SHAYKH_SAKHR` (`حدثنا`): Ibn Sakhr al-Azdi (Hadith Malik) from Muhammad ibn 'Amr (as printed), on page_id 15 (the isnad page).
+  - `NAR_MUH_AMR_SHAYKH_SAKHR` <- `NAR_IBN_ABI_DAWUD` (`ثنا`): Muhammad ibn 'Amr (as printed) from 'Abd Allah ibn Sulayman (Abu Bakr ibn Abi Dawud), on page_id 15 (the isnad page).
+  - `NAR_IBN_ABI_DAWUD` <- `NAR_AHMAD_ABD_RAHMAN_WAHB` (`ثنا`): 'Abd Allah ibn Sulayman (Abu Bakr ibn Abi Dawud) from Ahmad ibn 'Abd al-Rahman ibn Wahb, on page_id 15 (the isnad page).
+  - `NAR_AHMAD_ABD_RAHMAN_WAHB` <- `NAR_IBN_WAHB` (`ثنا`): Ahmad ibn 'Abd al-Rahman ibn Wahb from 'Abd Allah ibn Wahb, on page_id 15 (the isnad page).
+  - `NAR_IBN_WAHB` <- `NAR_AMR_HARITH_MISRI` (`ثنا`): 'Abd Allah ibn Wahb from 'Amr ibn al-Harith al-Misri, on page_id 15 (the isnad page).
+  - `NAR_AMR_HARITH_MISRI` <- `NAR_YAHYA_ANSARI` (`عن`): 'Amr ibn al-Harith al-Misri from Yahya ibn Sa'id al-Ansari, on page_id 15 (the isnad page).
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أن ... حدثه`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on page_id 15 (the isnad page).
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`أن ... حدثه`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on page_id 15 (the isnad page).
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on page_id 15 (the isnad page).
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on page_id 16 (the page above).
+- **Notes:**
+  - The page joins three students of Yahya, all heard by Ibn Wahb: `ثنا عمرو بن الحارث والليث بن سعد ومالك بن أنس عن يحيى بن سعيد الأنصارى`. al-Layth is R102, Malik is R103.
+  - The isnad is on page_id 15 (1/14) and the matn on page_id 16 (1/15); `[21696:16]` marks the page turn. `عمى` is 'Abd Allah ibn Wahb, uncle of Ahmad ibn 'Abd al-Rahman ibn Wahb.
+  - `عبد الله بن سليمان` is read as Abu Bakr ibn Abi Dawud al-Sijistani: the same book, #91 (page_id 26), prints `محمد بن عمر ثنا عبد الله بن أبي داود` with the same shaykh pattern as #89 and #94 (`محمد بن عمر ... ثنا عبد الله بن سليمان`).
+  - The shaykh `محمد بن عمرو` is not securely identified. #47, on the same page, prints `محمد بن عمر` from the same teacher; #89 (page_id 25) prints `محمد بن عمر الوراق ببغداد`. He may be Abu Bakr Muhammad ibn 'Umar ibn 'Ali ibn Khalaf ibn Zunbur al-Warraq (d. 396), who transmits from Ibn Abi Dawud and whom al-Khatib calls `ضعيفا جدا` (book 736, page_id 1679, 4/57 #1228); but `محمد بن عمرو` in #63 (page_id 19) could also be a slip for `أبو محمد بن عمرو` (#58). The printed name is kept and nobody is merged. [Needs Primary Verification]
+  - The edition is a transcription of a damaged manuscript, with gaps marked by its editor on these pages; #48 itself has no marked gap.
+
+## R102: Hadith Malik (Ibn Sakhr al-Azdi) #48, path 2 (1/14 to 15)
+- **Collection:** Min Hadith Malik ibn Anas by Ibn Sakhr al-Azdi (من حديث مالك بن أنس لأبي الحسن الأزدي)
+- **Turath Book ID:** `21696`
+- **Page ID:** `16`
+- **Turath URL:** https://app.turath.io/book/21696?page=16
+- **Verbatim Arabic Chain:** حدثنا محمد بن عمرو ثنا عبد الله بن سليمان ثنا احمد بن عبد الرحمن بن وهب ثنا عمى ثنا عمرو بن الحارث والليث بن سعد ومالك بن أنس عن يحيى بن سعيد الأنصارى أن محمد بن إبراهيم بن الحارث التيمى حدثه أن علقمة بن وقاص الليثى حدثه انه سمع عمر بن الخطاب ﵁ [21696:16] على المنبر يقول سمعت رسول الله ﷺ يقول
+- **Verbatim Arabic Matn:** انما الأعمال بالنيات وإنما للمرء ما نوى فمن كانت هجرته الى الله ورسوله فهجرته الى الله ورسوله ومن كانت هجرته لدنيا يصيبها أو امراه يتزوجها فهجرته إلى ما هاجر إليه
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / ثنا / ثنا / عن / أن ... حدثه / أن ... حدثه / سمع / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_LAYTH` > `NAR_IBN_WAHB` > `NAR_AHMAD_ABD_RAHMAN_WAHB` > `NAR_IBN_ABI_DAWUD` > `NAR_MUH_AMR_SHAYKH_SAKHR` > `COL_IBN_SAKHR`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_SAKHR` <- `NAR_MUH_AMR_SHAYKH_SAKHR` (`حدثنا`): Ibn Sakhr al-Azdi (Hadith Malik) from Muhammad ibn 'Amr (as printed), on page_id 15 (the isnad page).
+  - `NAR_MUH_AMR_SHAYKH_SAKHR` <- `NAR_IBN_ABI_DAWUD` (`ثنا`): Muhammad ibn 'Amr (as printed) from 'Abd Allah ibn Sulayman (Abu Bakr ibn Abi Dawud), on page_id 15 (the isnad page).
+  - `NAR_IBN_ABI_DAWUD` <- `NAR_AHMAD_ABD_RAHMAN_WAHB` (`ثنا`): 'Abd Allah ibn Sulayman (Abu Bakr ibn Abi Dawud) from Ahmad ibn 'Abd al-Rahman ibn Wahb, on page_id 15 (the isnad page).
+  - `NAR_AHMAD_ABD_RAHMAN_WAHB` <- `NAR_IBN_WAHB` (`ثنا`): Ahmad ibn 'Abd al-Rahman ibn Wahb from 'Abd Allah ibn Wahb, on page_id 15 (the isnad page).
+  - `NAR_IBN_WAHB` <- `NAR_LAYTH` (`ثنا`): 'Abd Allah ibn Wahb from al-Layth ibn Sa'd, on page_id 15 (the isnad page).
+  - `NAR_LAYTH` <- `NAR_YAHYA_ANSARI` (`عن`): al-Layth ibn Sa'd from Yahya ibn Sa'id al-Ansari, on page_id 15 (the isnad page).
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أن ... حدثه`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on page_id 15 (the isnad page).
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`أن ... حدثه`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on page_id 15 (the isnad page).
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on page_id 15 (the isnad page).
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on page_id 16 (the page above).
+- **Notes:**
+  - Same isnad and same matn as R101; this is the path of the second student named together by Ibn Wahb.
+  - The isnad is on page_id 15 (1/14) and the matn on page_id 16 (1/15); `[21696:16]` marks the page turn. `عمى` is 'Abd Allah ibn Wahb, uncle of Ahmad ibn 'Abd al-Rahman ibn Wahb.
+  - `عبد الله بن سليمان` is read as Abu Bakr ibn Abi Dawud al-Sijistani: the same book, #91 (page_id 26), prints `محمد بن عمر ثنا عبد الله بن أبي داود` with the same shaykh pattern as #89 and #94 (`محمد بن عمر ... ثنا عبد الله بن سليمان`).
+  - The shaykh `محمد بن عمرو` is not securely identified. #47, on the same page, prints `محمد بن عمر` from the same teacher; #89 (page_id 25) prints `محمد بن عمر الوراق ببغداد`. He may be Abu Bakr Muhammad ibn 'Umar ibn 'Ali ibn Khalaf ibn Zunbur al-Warraq (d. 396), who transmits from Ibn Abi Dawud and whom al-Khatib calls `ضعيفا جدا` (book 736, page_id 1679, 4/57 #1228); but `محمد بن عمرو` in #63 (page_id 19) could also be a slip for `أبو محمد بن عمرو` (#58). The printed name is kept and nobody is merged. [Needs Primary Verification]
+  - The edition is a transcription of a damaged manuscript, with gaps marked by its editor on these pages; #48 itself has no marked gap.
+
+## R103: Hadith Malik (Ibn Sakhr al-Azdi) #48, path 3 (1/14 to 15)
+- **Collection:** Min Hadith Malik ibn Anas by Ibn Sakhr al-Azdi (من حديث مالك بن أنس لأبي الحسن الأزدي)
+- **Turath Book ID:** `21696`
+- **Page ID:** `16`
+- **Turath URL:** https://app.turath.io/book/21696?page=16
+- **Verbatim Arabic Chain:** حدثنا محمد بن عمرو ثنا عبد الله بن سليمان ثنا احمد بن عبد الرحمن بن وهب ثنا عمى ثنا عمرو بن الحارث والليث بن سعد ومالك بن أنس عن يحيى بن سعيد الأنصارى أن محمد بن إبراهيم بن الحارث التيمى حدثه أن علقمة بن وقاص الليثى حدثه انه سمع عمر بن الخطاب ﵁ [21696:16] على المنبر يقول سمعت رسول الله ﷺ يقول
+- **Verbatim Arabic Matn:** انما الأعمال بالنيات وإنما للمرء ما نوى فمن كانت هجرته الى الله ورسوله فهجرته الى الله ورسوله ومن كانت هجرته لدنيا يصيبها أو امراه يتزوجها فهجرته إلى ما هاجر إليه
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / ثنا / ثنا / عن / أن ... حدثه / أن ... حدثه / سمع / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_IBN_WAHB` > `NAR_AHMAD_ABD_RAHMAN_WAHB` > `NAR_IBN_ABI_DAWUD` > `NAR_MUH_AMR_SHAYKH_SAKHR` > `COL_IBN_SAKHR`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_SAKHR` <- `NAR_MUH_AMR_SHAYKH_SAKHR` (`حدثنا`): Ibn Sakhr al-Azdi (Hadith Malik) from Muhammad ibn 'Amr (as printed), on page_id 15 (the isnad page).
+  - `NAR_MUH_AMR_SHAYKH_SAKHR` <- `NAR_IBN_ABI_DAWUD` (`ثنا`): Muhammad ibn 'Amr (as printed) from 'Abd Allah ibn Sulayman (Abu Bakr ibn Abi Dawud), on page_id 15 (the isnad page).
+  - `NAR_IBN_ABI_DAWUD` <- `NAR_AHMAD_ABD_RAHMAN_WAHB` (`ثنا`): 'Abd Allah ibn Sulayman (Abu Bakr ibn Abi Dawud) from Ahmad ibn 'Abd al-Rahman ibn Wahb, on page_id 15 (the isnad page).
+  - `NAR_AHMAD_ABD_RAHMAN_WAHB` <- `NAR_IBN_WAHB` (`ثنا`): Ahmad ibn 'Abd al-Rahman ibn Wahb from 'Abd Allah ibn Wahb, on page_id 15 (the isnad page).
+  - `NAR_IBN_WAHB` <- `NAR_MALIK` (`ثنا`): 'Abd Allah ibn Wahb from Malik ibn Anas, on page_id 15 (the isnad page).
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on page_id 15 (the isnad page).
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أن ... حدثه`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on page_id 15 (the isnad page).
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`أن ... حدثه`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on page_id 15 (the isnad page).
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on page_id 15 (the isnad page).
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on page_id 16 (the page above).
+- **Notes:**
+  - Same isnad and same matn as R101; this is the path of the third student named together by Ibn Wahb.
+  - The isnad is on page_id 15 (1/14) and the matn on page_id 16 (1/15); `[21696:16]` marks the page turn. `عمى` is 'Abd Allah ibn Wahb, uncle of Ahmad ibn 'Abd al-Rahman ibn Wahb.
+  - `عبد الله بن سليمان` is read as Abu Bakr ibn Abi Dawud al-Sijistani: the same book, #91 (page_id 26), prints `محمد بن عمر ثنا عبد الله بن أبي داود` with the same shaykh pattern as #89 and #94 (`محمد بن عمر ... ثنا عبد الله بن سليمان`).
+  - The shaykh `محمد بن عمرو` is not securely identified. #47, on the same page, prints `محمد بن عمر` from the same teacher; #89 (page_id 25) prints `محمد بن عمر الوراق ببغداد`. He may be Abu Bakr Muhammad ibn 'Umar ibn 'Ali ibn Khalaf ibn Zunbur al-Warraq (d. 396), who transmits from Ibn Abi Dawud and whom al-Khatib calls `ضعيفا جدا` (book 736, page_id 1679, 4/57 #1228); but `محمد بن عمرو` in #63 (page_id 19) could also be a slip for `أبو محمد بن عمرو` (#58). The printed name is kept and nobody is merged. [Needs Primary Verification]
+  - The edition is a transcription of a damaged manuscript, with gaps marked by its editor on these pages; #48 itself has no marked gap.
+
+## R104: Hadith Malik (Ibn Sakhr al-Azdi) #81, path 1 (1/22)
+- **Collection:** Min Hadith Malik ibn Anas by Ibn Sakhr al-Azdi (من حديث مالك بن أنس لأبي الحسن الأزدي)
+- **Turath Book ID:** `21696`
+- **Page ID:** `23`
+- **Turath URL:** https://app.turath.io/book/21696?page=23
+- **Verbatim Arabic Chain:** حدثنا عمر بن سيف ثنا محمد بن محمد بن سليمان ثنا عيسى بن حماد زغبة انا الليث بن سعد قال ابن سيف وحدثنا محمد بن محمد ثنا أبو الطاهر أحمد بن عمرو بن السرح ثنا ابن وهب أخبرنى عمرو بن الحارث ومالك بن أنس والليث بن سعد جميعا عن يحيى بن سعيد الأنصارى عن محمد بن إبراهيم التيمى عن علقمة بن وقاص الليثى عن عمر بن الخطاب قال قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** إنما الاعمال بالنيات فمن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله ما نوى ومن كانت هجرته إلى مال أو زوجه يتزوج بها فهجرته إلى ما نوى
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / انا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_LAYTH` > `NAR_ISA_HAMMAD_ZUGHBAH` > `NAR_BAGHANDI` > `NAR_UMAR_MUH_SAYF` > `COL_IBN_SAKHR`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_SAKHR` <- `NAR_UMAR_MUH_SAYF` (`حدثنا`): Ibn Sakhr al-Azdi (Hadith Malik) from 'Umar (ibn Muhammad) ibn Sayf, on the page above.
+  - `NAR_UMAR_MUH_SAYF` <- `NAR_BAGHANDI` (`ثنا`): 'Umar (ibn Muhammad) ibn Sayf from Muhammad ibn Muhammad ibn Sulayman al-Baghandi, on the page above.
+  - `NAR_BAGHANDI` <- `NAR_ISA_HAMMAD_ZUGHBAH` (`ثنا`): Muhammad ibn Muhammad ibn Sulayman al-Baghandi from 'Isa ibn Hammad Zughbah, on the page above.
+  - `NAR_ISA_HAMMAD_ZUGHBAH` <- `NAR_LAYTH` (`انا`): 'Isa ibn Hammad Zughbah from al-Layth ibn Sa'd, on the page above.
+  - `NAR_LAYTH` <- `NAR_YAHYA_ANSARI` (`عن`): al-Layth ibn Sa'd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The page prints two isnads from al-Baghandi, joined by `قال ابن سيف وحدثنا`. This is the first: al-Baghandi from 'Isa ibn Hammad from al-Layth. It stops at al-Layth and continues through the shared ending `جميعا عن يحيى بن سعيد الأنصارى`, so the al-Layth to Yahya link is read from the merged isnad. The second isnad gives R105 to R107.
+  - al-Layth also comes here through Ibn Wahb (R107).
+  - `عمر بن سيف` is shortened by the page: #14 (page_id 7) prints `أبو القاسم عمر بن محمد بن سيف بالبصرة` from `محمد بن محمد الباغندي`, which also identifies `محمد بن محمد بن سليمان`. al-Khatib, Tarikh Baghdad (book 736, page_id 7166, 13/123 #5971), lists al-Baghandi among his teachers.
+  - Matn variant: the general clause (every person has what he intended) is absent as such; the page prints `فهجرته إلى الله ورسوله ما نوى` and ends `فهجرته إلى ما نوى`, with `مال أو زوجه` for the usual worldly gain or woman. This looks like a paraphrase or a copying slip and is quoted exactly as printed.
+
+## R105: Hadith Malik (Ibn Sakhr al-Azdi) #81, path 2 (1/22)
+- **Collection:** Min Hadith Malik ibn Anas by Ibn Sakhr al-Azdi (من حديث مالك بن أنس لأبي الحسن الأزدي)
+- **Turath Book ID:** `21696`
+- **Page ID:** `23`
+- **Turath URL:** https://app.turath.io/book/21696?page=23
+- **Verbatim Arabic Chain:** حدثنا عمر بن سيف ثنا محمد بن محمد بن سليمان ثنا عيسى بن حماد زغبة انا الليث بن سعد قال ابن سيف وحدثنا محمد بن محمد ثنا أبو الطاهر أحمد بن عمرو بن السرح ثنا ابن وهب أخبرنى عمرو بن الحارث ومالك بن أنس والليث بن سعد جميعا عن يحيى بن سعيد الأنصارى عن محمد بن إبراهيم التيمى عن علقمة بن وقاص الليثى عن عمر بن الخطاب قال قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** إنما الاعمال بالنيات فمن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله ما نوى ومن كانت هجرته إلى مال أو زوجه يتزوج بها فهجرته إلى ما نوى
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / وحدثنا / ثنا / ثنا / أخبرنى / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_AMR_HARITH_MISRI` > `NAR_IBN_WAHB` > `NAR_ABU_TAHIR_SARH` > `NAR_BAGHANDI` > `NAR_UMAR_MUH_SAYF` > `COL_IBN_SAKHR`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_SAKHR` <- `NAR_UMAR_MUH_SAYF` (`حدثنا`): Ibn Sakhr al-Azdi (Hadith Malik) from 'Umar (ibn Muhammad) ibn Sayf, on the page above.
+  - `NAR_UMAR_MUH_SAYF` <- `NAR_BAGHANDI` (`وحدثنا`): 'Umar (ibn Muhammad) ibn Sayf from Muhammad ibn Muhammad ibn Sulayman al-Baghandi, on the page above.
+  - `NAR_BAGHANDI` <- `NAR_ABU_TAHIR_SARH` (`ثنا`): Muhammad ibn Muhammad ibn Sulayman al-Baghandi from Abu al-Tahir Ahmad ibn 'Amr ibn al-Sarh, on the page above.
+  - `NAR_ABU_TAHIR_SARH` <- `NAR_IBN_WAHB` (`ثنا`): Abu al-Tahir Ahmad ibn 'Amr ibn al-Sarh from 'Abd Allah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_AMR_HARITH_MISRI` (`أخبرنى`): 'Abd Allah ibn Wahb from 'Amr ibn al-Harith al-Misri, on the page above.
+  - `NAR_AMR_HARITH_MISRI` <- `NAR_YAHYA_ANSARI` (`عن`): 'Amr ibn al-Harith al-Misri from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Second isnad of #81. Ibn Wahb joins three teachers: `أخبرنى عمرو بن الحارث ومالك بن أنس والليث بن سعد جميعا عن يحيى بن سعيد الأنصارى`. Malik is R106, al-Layth is R107; the first isnad is R104.
+
+## R106: Hadith Malik (Ibn Sakhr al-Azdi) #81, path 3 (1/22)
+- **Collection:** Min Hadith Malik ibn Anas by Ibn Sakhr al-Azdi (من حديث مالك بن أنس لأبي الحسن الأزدي)
+- **Turath Book ID:** `21696`
+- **Page ID:** `23`
+- **Turath URL:** https://app.turath.io/book/21696?page=23
+- **Verbatim Arabic Chain:** حدثنا عمر بن سيف ثنا محمد بن محمد بن سليمان ثنا عيسى بن حماد زغبة انا الليث بن سعد قال ابن سيف وحدثنا محمد بن محمد ثنا أبو الطاهر أحمد بن عمرو بن السرح ثنا ابن وهب أخبرنى عمرو بن الحارث ومالك بن أنس والليث بن سعد جميعا عن يحيى بن سعيد الأنصارى عن محمد بن إبراهيم التيمى عن علقمة بن وقاص الليثى عن عمر بن الخطاب قال قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** إنما الاعمال بالنيات فمن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله ما نوى ومن كانت هجرته إلى مال أو زوجه يتزوج بها فهجرته إلى ما نوى
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / وحدثنا / ثنا / ثنا / أخبرنى / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_IBN_WAHB` > `NAR_ABU_TAHIR_SARH` > `NAR_BAGHANDI` > `NAR_UMAR_MUH_SAYF` > `COL_IBN_SAKHR`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_SAKHR` <- `NAR_UMAR_MUH_SAYF` (`حدثنا`): Ibn Sakhr al-Azdi (Hadith Malik) from 'Umar (ibn Muhammad) ibn Sayf, on the page above.
+  - `NAR_UMAR_MUH_SAYF` <- `NAR_BAGHANDI` (`وحدثنا`): 'Umar (ibn Muhammad) ibn Sayf from Muhammad ibn Muhammad ibn Sulayman al-Baghandi, on the page above.
+  - `NAR_BAGHANDI` <- `NAR_ABU_TAHIR_SARH` (`ثنا`): Muhammad ibn Muhammad ibn Sulayman al-Baghandi from Abu al-Tahir Ahmad ibn 'Amr ibn al-Sarh, on the page above.
+  - `NAR_ABU_TAHIR_SARH` <- `NAR_IBN_WAHB` (`ثنا`): Abu al-Tahir Ahmad ibn 'Amr ibn al-Sarh from 'Abd Allah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_MALIK` (`أخبرنى`): 'Abd Allah ibn Wahb from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same page, same isnad and same matn as R105; another of the three teachers joined by Ibn Wahb.
+
+## R107: Hadith Malik (Ibn Sakhr al-Azdi) #81, path 4 (1/22)
+- **Collection:** Min Hadith Malik ibn Anas by Ibn Sakhr al-Azdi (من حديث مالك بن أنس لأبي الحسن الأزدي)
+- **Turath Book ID:** `21696`
+- **Page ID:** `23`
+- **Turath URL:** https://app.turath.io/book/21696?page=23
+- **Verbatim Arabic Chain:** حدثنا عمر بن سيف ثنا محمد بن محمد بن سليمان ثنا عيسى بن حماد زغبة انا الليث بن سعد قال ابن سيف وحدثنا محمد بن محمد ثنا أبو الطاهر أحمد بن عمرو بن السرح ثنا ابن وهب أخبرنى عمرو بن الحارث ومالك بن أنس والليث بن سعد جميعا عن يحيى بن سعيد الأنصارى عن محمد بن إبراهيم التيمى عن علقمة بن وقاص الليثى عن عمر بن الخطاب قال قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** إنما الاعمال بالنيات فمن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله ما نوى ومن كانت هجرته إلى مال أو زوجه يتزوج بها فهجرته إلى ما نوى
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / وحدثنا / ثنا / ثنا / أخبرنى / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_LAYTH` > `NAR_IBN_WAHB` > `NAR_ABU_TAHIR_SARH` > `NAR_BAGHANDI` > `NAR_UMAR_MUH_SAYF` > `COL_IBN_SAKHR`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_SAKHR` <- `NAR_UMAR_MUH_SAYF` (`حدثنا`): Ibn Sakhr al-Azdi (Hadith Malik) from 'Umar (ibn Muhammad) ibn Sayf, on the page above.
+  - `NAR_UMAR_MUH_SAYF` <- `NAR_BAGHANDI` (`وحدثنا`): 'Umar (ibn Muhammad) ibn Sayf from Muhammad ibn Muhammad ibn Sulayman al-Baghandi, on the page above.
+  - `NAR_BAGHANDI` <- `NAR_ABU_TAHIR_SARH` (`ثنا`): Muhammad ibn Muhammad ibn Sulayman al-Baghandi from Abu al-Tahir Ahmad ibn 'Amr ibn al-Sarh, on the page above.
+  - `NAR_ABU_TAHIR_SARH` <- `NAR_IBN_WAHB` (`ثنا`): Abu al-Tahir Ahmad ibn 'Amr ibn al-Sarh from 'Abd Allah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_LAYTH` (`أخبرنى`): 'Abd Allah ibn Wahb from al-Layth ibn Sa'd, on the page above.
+  - `NAR_LAYTH` <- `NAR_YAHYA_ANSARI` (`عن`): al-Layth ibn Sa'd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same page, same isnad and same matn as R105; another of the three teachers joined by Ibn Wahb.
+  - al-Layth is reached a second time on this page: through 'Isa ibn Hammad in R104 and through Ibn Wahb here.
+
+## R108: al-Jarh wa al-Ta'dil, Taqdimah (1/213)
+- **Collection:** al-Jarh wa al-Ta'dil by Ibn Abi Hatim (الجرح والتعديل لابن أبي حاتم)
+- **Turath Book ID:** `2170`
+- **Page ID:** `240`
+- **Turath URL:** https://app.turath.io/book/2170?page=240
+- **Verbatim Arabic Chain:** حدثنا عبد الرحمن [نا أبي - ١] نا أحمد بن أبي الحواري قَالَ سَمِعْتُ مَرْوَانَ (٢) بْنَ مُحَمَّدٍ عَنِ الأَوْزَاعِيِّ قَالَ سَأَلَنِي عَبْدُ اللَّهِ بْنُ عَلِيٍّ - قَالَ وَدَخَلْتُ أَتَخَطَّى الْقَتْلَى -: مَا تَقُولُ فِي مَخْرَجِنَا هَذَا؟ قَالَ قُلْتُ حدثنا أَصْلَحَكَ اللَّهُ يَحْيَى بْنُ سَعِيدٍ نا مُحَمَّدُ بْنُ إِبْرَاهِيمَ التَّيْمِيُّ نا عَلْقَمَةُ بْنُ وَقَّاصٍ اللَّيْثِيُّ قال سمعت عمر بن الخطاب قَالَ سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ
+- **Verbatim Arabic Matn:** إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ وَلِكُلِّ امْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى الله و[إلى - ٣] رسوله فهجرته إلى الله و[إلى - ٣] رَسُولِهِ وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دنيا يصيبها أو امرأة يتزوجها فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.
+- **Transmission Terms (`صيغ الأداء`):** نا / نا / سمعت / عن / حدثنا / نا / نا / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_AWZAI` > `NAR_MARWAN_MUH_TATARI` > `NAR_AHMAD_ABI_HAWARI` > `NAR_ABU_HATIM_RAZI` > `COL_JARH_IBN_ABI_HATIM`
+- **Edge-by-Edge Proof:**
+  - `COL_JARH_IBN_ABI_HATIM` <- `NAR_ABU_HATIM_RAZI` (`نا`): Ibn Abi Hatim (al-Jarh wa al-Ta'dil, Taqdimah) from Abu Hatim al-Razi, on the page above.
+  - `NAR_ABU_HATIM_RAZI` <- `NAR_AHMAD_ABI_HAWARI` (`نا`): Abu Hatim al-Razi from Ahmad ibn Abi al-Hawari, on the page above.
+  - `NAR_AHMAD_ABI_HAWARI` <- `NAR_MARWAN_MUH_TATARI` (`سمعت`): Ahmad ibn Abi al-Hawari from Marwan ibn Muhammad al-Tatari, on the page above.
+  - `NAR_MARWAN_MUH_TATARI` <- `NAR_AWZAI` (`عن`): Marwan ibn Muhammad al-Tatari from al-Awza'i, on the page above.
+  - `NAR_AWZAI` <- `NAR_YAHYA_ANSARI` (`حدثنا`): al-Awza'i from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`نا`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`نا`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The Hadith sits inside a report: al-Awza'i quotes it, with his isnad, in answer to 'Abd Allah ibn 'Ali. The opening `حدثنا عبد الرحمن` is the transmitter of the book naming Ibn Abi Hatim himself, so it is not an extra link.
+  - `[نا أبي - ١]` is bracketed by the editor, whose footnote says it is missing from one manuscript: "(١) سقط من ك". The next isnad on the same page prints it without brackets: `حدثنا عبد الرحمن نا أبي نا أحمد بن أبي الحواري`. The digits in the quotation are the edition's footnote marks.
+  - The page says only `يحيى بن سعيد`; he is al-Ansari because he transmits here from Muhammad ibn Ibrahim al-Taymi.
+  - The page prints `مروان بن محمد` without a title; al-Tatari is the plan's reading from his place between al-Awza'i and Ahmad ibn Abi al-Hawari. [Needs Primary Verification]
+- **Status after the rijal pass:** The identity al-Tatari is confirmed by the rijal pass (`book_id: 3722`, `page_id: 14790`). His hearing from al-Awza'i is not: he was born in 147 AH, al-Awza'i died in 157 AH, and al-Khalili (`book_id: 12993`, `page_id: 347`, 1/457) says after the same report `لم يسمعه من الأوزاعي، وإنما أرسله`. He names no subject; Marwan is the natural reading. See `NAR_MARWAN_MUH_TATARI`.
+
+## R109: Musnad al-Muwatta' of al-Jawhari #4 (1/82)
+- **Collection:** Musnad al-Muwatta' by Abu al-Qasim al-Jawhari (مسند الموطأ للجوهري)
+- **Turath Book ID:** `21479`
+- **Page ID:** `2`
+- **Turath URL:** https://app.turath.io/book/21479?page=2
+- **Verbatim Arabic Chain:** حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ الْعَبْدِيُّ، قَالَ: حَدَّثَنَا بِشْرُ بْنُ مُوسَى، قَالَ: حَدَّثَنَا الحُمَيْدِيُّ، قَالَ: حَدَّثَنَا سُفْيَانُ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قَالَ: أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ التَّيْمِيُّ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁ يُخْبِرُ بِذَلِكَ، عَنْ رَسُولِ اللَّهِ ﷺ، يَقُولُ
+- **Verbatim Arabic Matn:** إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / حدثنا / حدثنا / أخبرني / سمع / سمعت / عن (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_UYAYNAH` > `NAR_HUMAYDI` > `NAR_BISHR_MUSA` > `NAR_ABD_AZIZ_MUH_ABDI` > `COL_JAWHARI_MUWATTA`
+- **Edge-by-Edge Proof:**
+  - `COL_JAWHARI_MUWATTA` <- `NAR_ABD_AZIZ_MUH_ABDI` (`حدثنا`): al-Jawhari (Musnad al-Muwatta') from 'Abd al-'Aziz ibn Muhammad al-'Abdi, on the page above.
+  - `NAR_ABD_AZIZ_MUH_ABDI` <- `NAR_BISHR_MUSA` (`حدثنا`): 'Abd al-'Aziz ibn Muhammad al-'Abdi from Bishr ibn Musa al-Asadi, on the page above.
+  - `NAR_BISHR_MUSA` <- `NAR_HUMAYDI` (`حدثنا`): Bishr ibn Musa al-Asadi from al-Humaydi, on the page above.
+  - `NAR_HUMAYDI` <- `NAR_SUFYAN_UYAYNAH` (`حدثنا`): al-Humaydi from Sufyan ibn 'Uyaynah, on the page above.
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_YAHYA_ANSARI` (`حدثنا`): Sufyan ibn 'Uyaynah from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبرني`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Lower strand of the Humaydi path already archived in R2 (Musnad al-Humaydi #28). The clause about migration to Allah and His Messenger, printed in R2, is absent on this page, and the page has `لامرئ` where R2 has `لكل امرئ`.
+  - The page says only `سفيان`; al-Humaydi's own Musnad (R2) has the same isnad, where he is Ibn 'Uyaynah.
+  - `عبد العزيز بن محمد العبدي` fits the entry in al-Dhahabi, Tarikh al-Islam (book 35100, page_id 8024, 8/116 #221): "عبد العزيز بن محمد بن زياد بن أبي رافع العبدي البغدادي. نزل مصر، وحدث بها عن إسماعيل القاضي، وإبراهيم الحربي", with "وثقه محمد بن علي الصوري". That entry does not name Bishr ibn Musa or al-Jawhari, so the match rests on name, generation and Egypt. [Needs Primary Verification]
+- **Status after the rijal pass:** Closed by the rijal pass. Tarikh Baghdad (`book_id: 736`, `page_id: 6758` and `6759`) names Bishr ibn Musa al-Asadi among the teachers of 'Abd al-'Aziz al-'Abdi. See `NAR_ABD_AZIZ_MUH_ABDI`.
+
+## R110: Mashyakhat Ibn Shadhan al-Sughra #7 (1/18)
+- **Collection:** Mashyakhat Ibn Shadhan al-Sughra (مشيخة ابن شاذان الصغرى)
+- **Turath Book ID:** `5723`
+- **Page ID:** `5`
+- **Turath URL:** https://app.turath.io/book/5723?page=5
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أبُو الْحَسَنِ عَلِيُّ بْنُ مُحَمَّدِ بْنِ الزَّبَيْرِ الْقُرَشِيُّ الْكُوفِيُّ قَدِمَ عَلَيْنَا نَا الْحَسَنُ بْنُ عَلِيِّ بْنِ عَفَّانٍ الْعَامِرِيُّ نَا جَعْفَرُ بن عون يَعْنِي الْعمريّ أَنا يحيى ابْن سَعِيدٍ عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ قَالَ سَمِعْتُ عُمَرَ ﵁ يَقُولُ سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ
+- **Verbatim Arabic Matn:** إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ وَإِنَّمَا لِكُلِّ امْرِىءٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أوْ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / نا / نا / أنا / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_JAFAR_AWN` > `NAR_HASAN_ALI_AFFAN` > `NAR_ALI_MUH_ZUBAYR` > `COL_IBN_SHADHAN`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_SHADHAN` <- `NAR_ALI_MUH_ZUBAYR` (`أخبرنا`): Ibn Shadhan (al-Mashyakhah al-Sughra) from 'Ali ibn Muhammad ibn al-Zubayr al-Qurashi al-Kufi, on the page above.
+  - `NAR_ALI_MUH_ZUBAYR` <- `NAR_HASAN_ALI_AFFAN` (`نا`): 'Ali ibn Muhammad ibn al-Zubayr al-Qurashi al-Kufi from al-Hasan ibn 'Ali ibn 'Affan al-'Amiri, on the page above.
+  - `NAR_HASAN_ALI_AFFAN` <- `NAR_JAFAR_AWN` (`نا`): al-Hasan ibn 'Ali ibn 'Affan al-'Amiri from Ja'far ibn 'Awn, on the page above.
+  - `NAR_JAFAR_AWN` <- `NAR_YAHYA_ANSARI` (`أنا`): Ja'far ibn 'Awn from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The page glosses Ja'far ibn 'Awn as `يعني العمري`; this is quoted as printed.
+  - The edition adds after the matn: "أَخْرَجَهُ الْبُخَارِيُّ عَنْ قُتَيْبَةَ عَنْ عَبْدِ الْوَهَّابِ الثَّقَفِيِّ عَنْ يَحْيَى بْنِ سَعِيدٍ".
+  - Same upper path as the earlier route ending at al-Hasan ibn 'Ali ibn 'Affan; the two lower links are new.
+
+## R111: Ma'rifat al-Sahabah #212 (1/55 to 56)
+- **Collection:** Ma'rifat al-Sahabah by Abu Nu'aym al-Asbahani (معرفة الصحابة لأبي نعيم)
+- **Turath Book ID:** `10490`
+- **Page ID:** `231`
+- **Turath URL:** https://app.turath.io/book/10490?page=231
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلَّادٍ، ثَنَا الْحَارِثُ بْنُ أَبِي أُسَامَةَ، ثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَ يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، أَنَّهُ أَخْبَرَهُ أَنَّهُ، سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ، أَنَّهُ سَمِعَ عُمَرَ بْنَ الْخَطَّابِ، ﵁ يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / أنبأ / عن ... أنه أخبره / سمع / سمع / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_HARITH_ABI_USAMAH` > `NAR_IBN_KHALLAD` > `COL_MARIFAT_SAHABAH`
+- **Edge-by-Edge Proof:**
+  - `COL_MARIFAT_SAHABAH` <- `NAR_IBN_KHALLAD` (`حدثنا`): Abu Nu'aym al-Asbahani (Ma'rifat al-Sahabah) from Abu Bakr ibn Khallad, on the page above.
+  - `NAR_IBN_KHALLAD` <- `NAR_HARITH_ABI_USAMAH` (`ثنا`): Abu Bakr ibn Khallad from al-Harith ibn Abi Usamah, on the page above.
+  - `NAR_HARITH_ABI_USAMAH` <- `NAR_YAZID_HARUN` (`ثنا`): al-Harith ibn Abi Usamah from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`أنبأ`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن ... أنه أخبره`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same upper path as the earlier routes that pass through al-Harith ibn Abi Usamah from Yazid ibn Harun; Ibn Khallad is a further student of al-Harith.
+  - The page break marker (1/55 to 1/56) inside the matn was left out of the quotation.
+
+## R112: al-Majalis al-'Asharah al-Amali of al-Khallal #13 (1/26)
+- **Collection:** al-Majalis al-'Asharah al-Amali by al-Hasan ibn Muhammad al-Khallal (المجالس العشرة الأمالي للحسن الخلال)
+- **Turath Book ID:** `9311`
+- **Page ID:** `13`
+- **Turath URL:** https://app.turath.io/book/9311?page=13
+- **Verbatim Arabic Chain:** ثَنَا أَبُو بَكْرٍ أَحْمَدُ بْنُ جَعْفَرِ بْنِ حَمْدَانَ بْنِ مَالِكٍ الْقَطِيعِيُّ إِمْلَاءً، ثنا إِبْرَاهِيمُ بْنُ شَرِيكِ بْنِ الْفَضْلِ الْأَسَدِيِّ بْنِ أَحْمَدَ بْنِ عَبْدِ اللَّهِ بْنِ يُونُسَ، ثنا زُهَيْرُ بْنُ مُعَاوِيَةَ عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ؛ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا؛ فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** ثنا (إملاء) / ثنا / [بن] (printed in place of a transmission term) / ثنا / عن / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ZUHAYR_MUAWIYAH` > `NAR_AHMAD_YUNUS` > `NAR_IBRAHIM_SHARIK` > `NAR_QATII` > `COL_KHALLAL_AMALI`
+- **Edge-by-Edge Proof:**
+  - `COL_KHALLAL_AMALI` <- `NAR_QATII` (`ثنا (إملاء)`): Abu Muhammad al-Khallal (al-Majalis al-'Asharah) from Abu Bakr al-Qati'i, on the page above.
+  - `NAR_QATII` <- `NAR_IBRAHIM_SHARIK` (`ثنا`): Abu Bakr al-Qati'i from Ibrahim ibn Sharik al-Asadi, on the page above.
+  - `NAR_IBRAHIM_SHARIK` <- `NAR_AHMAD_YUNUS` (`[بن] (printed in place of a transmission term)`): Ibrahim ibn Sharik al-Asadi from Ahmad ibn 'Abd Allah ibn Yunus, on the page above.
+  - `NAR_AHMAD_YUNUS` <- `NAR_ZUHAYR_MUAWIYAH` (`ثنا`): Ahmad ibn 'Abd Allah ibn Yunus from Zuhayr ibn Mu'awiyah, on the page above.
+  - `NAR_ZUHAYR_MUAWIYAH` <- `NAR_YAHYA_ANSARI` (`عن`): Zuhayr ibn Mu'awiyah from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Printing or copying slip: the page runs two men into one, `إبراهيم بن شريك بن الفضل الأسدي بن أحمد بن عبد الله بن يونس`. They are separate: al-Khatib, Tarikh Baghdad (book 736, page_id 3540, 7/8 #3090), has `إبراهيم بن شريك بن الفضل بن خالد بن خليد، أبو إسحاق الأسدي الكوفي` who `حدث بها عن أحمد بن يونس`, and at page_id 1766 (4/144) prints him saying `حدثنا أبو عبد الله أحمد بن عبد الله بن يونس اليربوعي`. The exact term of this one link is lost on the page. [Needs Primary Verification]
+  - The page opens with the date of the dictation: Friday, seven nights before the end of Sha'ban 438, in Jami' al-Mansur.
+- **Status after the rijal pass:** The link Ibrahim ibn Sharik from Ahmad ibn Yunus is confirmed by the rijal pass (`book_id: 10906`, `page_id: 8825`). Only the lost transmission term stays open. See `NAR_IBRAHIM_SHARIK`.
+
+## R113: Musnad al-Shihab #1 (1/35)
+- **Collection:** Musnad al-Shihab by al-Quda'i (مسند الشهاب للقضاعي)
+- **Turath Book ID:** `13163`
+- **Page ID:** `3`
+- **Turath URL:** https://app.turath.io/book/13163?page=3
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو مُحَمَّدٍ عَبْدُ الرَّحْمَنِ بْنِ عُمَرَ بْنِ مُحَمَّدِ بْنِ سَعِيدِ بْنِ إِسْحَاقَ بْنِ إِبْرَاهِيمَ بْنِ يَعْقُوبَ التُّجِيبِيُّ، أبنا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ زِيَادٍ، ثنا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ الدَّقِيقِيُّ، ثنا يَزِيدُ بْنُ هَارُونَ، أبنا يَحْيَى بْنُ سَعِيدٍ أَنَّ مُحَمَّدًا هُوَ ابْنُ إِبْرَاهِيمَ التَّيْمِيُّ أَخْبَرَهُ أَنَّهُ، سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁ يَقُولُ عَلَى الْمِنْبَرِ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ
+- **Verbatim Arabic Matn:** الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أبنا / ثنا / ثنا / أبنا / أن ... أخبره / سمع / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_MUH_ABD_MALIK_DAQIQI` > `NAR_IBN_ARABI` > `NAR_IBN_NAHHAS_TUJIBI` > `COL_QUDAI`
+- **Edge-by-Edge Proof:**
+  - `COL_QUDAI` <- `NAR_IBN_NAHHAS_TUJIBI` (`أخبرنا`): al-Quda'i (Musnad al-Shihab) from Ibn al-Nahhas al-Tujibi, on the page above.
+  - `NAR_IBN_NAHHAS_TUJIBI` <- `NAR_IBN_ARABI` (`أبنا`): Ibn al-Nahhas al-Tujibi from Abu Sa'id Ibn al-A'rabi, on the page above.
+  - `NAR_IBN_ARABI` <- `NAR_MUH_ABD_MALIK_DAQIQI` (`ثنا`): Abu Sa'id Ibn al-A'rabi from Muhammad ibn 'Abd al-Malik al-Daqiqi, on the page above.
+  - `NAR_MUH_ABD_MALIK_DAQIQI` <- `NAR_YAZID_HARUN` (`ثنا`): Muhammad ibn 'Abd al-Malik al-Daqiqi from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`أبنا`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أن ... أخبره`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - `أحمد بن محمد بن زياد` is Abu Sa'id Ibn al-A'rabi: the same book, #4 (page_id 8, 1/38), prints `أبو سعيد أحمد بن محمد بن زياد` from the same shaykh.
+  - The matn opens `الأعمال بالنيات`, without `إنما`.
+  - al-Quda'i's comment on the page: "هَذَا حَدِيثٌ صَحِيحٌ أَخْرَجَهُ الْبُخَارِيُّ، عَنِ الْقَعْنَبِيِّ، عَنْ مَالِكٍ".
+
+## R114: Fawa'id of al-Bahiri, part 7, #116 (1/116)
+- **Collection:** al-Sabi' min Fawa'id Abi 'Uthman al-Bahiri (السابع من فوائد أبي عثمان البحيري)
+- **Turath Book ID:** `29960`
+- **Page ID:** `116`
+- **Turath URL:** https://app.turath.io/book/29960?page=116
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو عَلِيٍّ زَاهِرُ بْنُ أَحْمَدَ، نا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ الْحَسَنِ الْبَلْخِيُّ، ثنا عَبْدُ اللَّهِ بْنُ هَاشِمٍ، نا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، عَنْ يَحْيَى بْنِ سَعِيدٍ الأَنْصَارِيِّ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / نا / ثنا / نا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAHYA_QATTAN` > `NAR_ABDULLAH_HASHIM_TUSI` > `NAR_AHMAD_MUH_BALKHI` > `NAR_ZAHIR_AHMAD` > `COL_BAHIRI`
+- **Edge-by-Edge Proof:**
+  - `COL_BAHIRI` <- `NAR_ZAHIR_AHMAD` (`أخبرنا`): Abu 'Uthman al-Bahiri (Fawa'id, part 7) from Abu 'Ali Zahir ibn Ahmad al-Sarakhsi, on the page above.
+  - `NAR_ZAHIR_AHMAD` <- `NAR_AHMAD_MUH_BALKHI` (`نا`): Abu 'Ali Zahir ibn Ahmad al-Sarakhsi from Ahmad ibn Muhammad ibn al-Hasan al-Balkhi, on the page above.
+  - `NAR_AHMAD_MUH_BALKHI` <- `NAR_ABDULLAH_HASHIM_TUSI` (`ثنا`): Ahmad ibn Muhammad ibn al-Hasan al-Balkhi from 'Abd Allah ibn Hashim al-Tusi, on the page above.
+  - `NAR_ABDULLAH_HASHIM_TUSI` <- `NAR_YAHYA_QATTAN` (`نا`): 'Abd Allah ibn Hashim al-Tusi from Yahya ibn Sa'id al-Qattan, on the page above.
+  - `NAR_YAHYA_QATTAN` <- `NAR_YAHYA_ANSARI` (`عن`): Yahya ibn Sa'id al-Qattan from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Both men named Yahya ibn Sa'id are written out: `يحيى بن سعيد القطان، عن يحيى بن سعيد الأنصاري`.
+  - `أحمد بن محمد بن الحسن البلخي` may be Abu Bakr al-Dhahabi of Naysabur, `أحمد بن محمد بن حسن بن أبي حمزة البلخي`, in al-Dhahabi, Tarikh al-Islam (book 35100, page_id 7274, 7/278), who is criticised there: "قال الحاكم: وقع إلي من كتبه بخطه وفيها عجائب". That entry names neither 'Abd Allah ibn Hashim nor Zahir ibn Ahmad, so the identity is not settled and the criticism is not transferred to him. [Needs Primary Verification]
+- **Status after the rijal pass:** Identity strongly supported by the rijal pass: #136 of the same booklet (`book_id: 29960`, `page_id: 136`) prints `أبو بكر أحمد بن محمد بن الحسن بن أبي حمزة البلخي`. He is criticised, so the lower strand is weak. See `NAR_AHMAD_MUH_BALKHI`.
+
+## R115: Fawa'id of al-Bahiri, part 7, #140 (1/140)
+- **Collection:** al-Sabi' min Fawa'id Abi 'Uthman al-Bahiri (السابع من فوائد أبي عثمان البحيري)
+- **Turath Book ID:** `29960`
+- **Page ID:** `140`
+- **Turath URL:** https://app.turath.io/book/29960?page=140
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو الْحُسَيْنِ الْخَفَّافُ، أنبا أَبُو نُعَيْمٍ عَبْدُ الْمَلِكِ بْنُ مُحَمَّدٍ، ثنا الرَّبِيعُ بْنُ سُلَيْمَانَ، أنبا ابْنُ وَهْبٍ، أنبا مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ، يَقُولُ
+- **Verbatim Arabic Matn:** إِنَّمَا الأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لامْرِئٍ مَا نَوَى. الْحَدِيثَ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أنبا / ثنا / أنبا / أنبا / عن / عن / سمع / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_IBN_WAHB` > `NAR_RABI_SULAYMAN_MURADI` > `NAR_ABD_MALIK_MUH_JURJANI` > `NAR_ABU_HUSAYN_KHAFFAF` > `COL_BAHIRI`
+- **Edge-by-Edge Proof:**
+  - `COL_BAHIRI` <- `NAR_ABU_HUSAYN_KHAFFAF` (`أخبرنا`): Abu 'Uthman al-Bahiri (Fawa'id, part 7) from Abu al-Husayn al-Khaffaf, on the page above.
+  - `NAR_ABU_HUSAYN_KHAFFAF` <- `NAR_ABD_MALIK_MUH_JURJANI` (`أنبا`): Abu al-Husayn al-Khaffaf from Abu Nu'aym 'Abd al-Malik ibn Muhammad al-Jurjani, on the page above.
+  - `NAR_ABD_MALIK_MUH_JURJANI` <- `NAR_RABI_SULAYMAN_MURADI` (`ثنا`): Abu Nu'aym 'Abd al-Malik ibn Muhammad al-Jurjani from al-Rabi' ibn Sulayman al-Muradi, on the page above.
+  - `NAR_RABI_SULAYMAN_MURADI` <- `NAR_IBN_WAHB` (`أنبا`): al-Rabi' ibn Sulayman al-Muradi from 'Abd Allah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_MALIK` (`أنبا`): 'Abd Allah ibn Wahb from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The page quotes only the opening of the matn and closes with `الحديث`.
+  - al-Khaffaf's full name is printed in #82 of the same book (page_id 82): `أبو الحسين أحمد بن محمد بن أحمد بن عمر الخفاف`, from the same `أبو نعيم عبد الملك بن محمد`.
+
+## R116: Majlis min Amali al-Batarqani #1 (1/1)
+- **Collection:** Majlis min Amali Abi Bakr al-Batarqani (مجلس من أمالي الباطرقاني)
+- **Turath Book ID:** `21664`
+- **Page ID:** `3`
+- **Turath URL:** https://app.turath.io/book/21664?page=3
+- **Verbatim Arabic Chain:** ثنا أبو عبد الله محمد بن أحمد بن يوصف البيع سنة سبع وثمانين وثلاثمائة قال ثنا إبراهيم بن السندي بن علي الفرساني قال ثنا الزبير بن بكار قال ثنا أبو ضمرة أنس بن عياض عن يحيى بن سعيد قال اخبرني محمد بن إبراهيم التيمي أنه سيمع علقمة بن وقاص يقول سمعت عمر بن الخطاب يقول سمعت رسول الله ﷺ يقول
+- **Verbatim Arabic Matn:** إنما الأعمال بالنيات وإنما لإمريء ما نوى فمن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله ومن كانت هجرته إلى دنيا يصيبها أبو امرأة يتزوجها فهجرته إلى ما هاجر إليه
+- **Transmission Terms (`صيغ الأداء`):** ثنا / ثنا / ثنا / ثنا / عن / أخبرني / سمع / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ANAS_IYAD` > `NAR_ZUBAYR_BAKKAR` > `NAR_IBRAHIM_SINDI` > `NAR_MUH_AHMAD_YUSUF_BAYYI` > `COL_BATARQANI`
+- **Edge-by-Edge Proof:**
+  - `COL_BATARQANI` <- `NAR_MUH_AHMAD_YUSUF_BAYYI` (`ثنا`): Abu Bakr al-Batarqani (dictation session) from Muhammad ibn Ahmad ibn Yusuf al-Bayyi', on the page above.
+  - `NAR_MUH_AHMAD_YUSUF_BAYYI` <- `NAR_IBRAHIM_SINDI` (`ثنا`): Muhammad ibn Ahmad ibn Yusuf al-Bayyi' from Ibrahim ibn al-Sindi ibn 'Ali, on the page above.
+  - `NAR_IBRAHIM_SINDI` <- `NAR_ZUBAYR_BAKKAR` (`ثنا`): Ibrahim ibn al-Sindi ibn 'Ali from al-Zubayr ibn Bakkar, on the page above.
+  - `NAR_ZUBAYR_BAKKAR` <- `NAR_ANAS_IYAD` (`ثنا`): al-Zubayr ibn Bakkar from Abu Damrah Anas ibn 'Iyad, on the page above.
+  - `NAR_ANAS_IYAD` <- `NAR_YAHYA_ANSARI` (`عن`): Abu Damrah Anas ibn 'Iyad from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبرني`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The quotation starts at al-Batarqani's own words. Before it the page gives the later transmission of the booklet: Yusuf ibn Hibat Allah ibn al-Tufayl, from Ahmad ibn Mas'ud al-Naqid, from Abu Bakr Muhammad ibn Abi Nasr, from al-Batarqani `إملاء في شهر رمضان سنة ثمان وخمسين وأربع مائة`. These men are not chain links here.
+  - Slips of the transcription, quoted as printed: `يوصف` for `يوسف`, `سيمع` for `سمع`, `أبو امرأة` for `أو امرأة`. The folio marker inside the last sentence was left out.
+  - The page gives al-Bayyi' a hearing date: `سنة سبع وثمانين وثلاثمائة`. No separate biography was found for him in the editions consulted. [Needs Primary Verification]
+  - Ibrahim ibn al-Sindi: al-Dhahabi, Tarikh al-Islam (book 35100, page_id 7257, 7/261 #88), lists `إبراهيم بن السندي بن علي بن بهرام، أبو إسحاق الأصبهاني`. The title `الفرساني` is printed only on this page. Ibn 'Asakir (book 71, page_id 928, 3/53) has another report by `إبراهيم بن السندي` from `الزبير بن بكار`.
+
+## R117: Tarikh Baghdad 10/472 (entry of Dirar ibn Rafi', #4850)
+- **Collection:** Tarikh Baghdad by al-Khatib al-Baghdadi (تاريخ بغداد)
+- **Turath Book ID:** `736`
+- **Page ID:** `5895`
+- **Turath URL:** https://app.turath.io/book/736?page=5895
+- **Verbatim Arabic Chain:** أخبرنا أبو العلاء محمد بن علي بن أحمد، قال: حدثنا أبو عمرو ضرار بن رافع بن ضرار بن رافع بن عصم بن بلال الضبي الهروي قدم علينا بغداد، قال: حدثنا عبد الرحمن بن أحمد المروزي المعروف بابن علك، قال: حدثنا عبدان بن عيسى المروزي، قال: حدثنا بندار، قال: حدثنا يحيى بن سعيد القطان، عن يحيى بن سعيد الأنصاري، عن محمد بن إبراهيم، عن علقمة بن وقاص، عن عمر بن الخطاب قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** إنما الأعمال بالنيات. الحديث.
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / حدثنا / حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAHYA_QATTAN` > `NAR_BUNDAR` > `NAR_ABDAN_ISA` > `NAR_IBN_ALLAK` > `NAR_DIRAR_RAFI` > `NAR_ABU_ALA_WASITI` > `COL_TARIKH_BAGHDAD`
+- **Edge-by-Edge Proof:**
+  - `COL_TARIKH_BAGHDAD` <- `NAR_ABU_ALA_WASITI` (`أخبرنا`): al-Khatib al-Baghdadi (Tarikh Baghdad) from Abu al-'Ala' Muhammad ibn 'Ali al-Wasiti, on the page above.
+  - `NAR_ABU_ALA_WASITI` <- `NAR_DIRAR_RAFI` (`حدثنا`): Abu al-'Ala' Muhammad ibn 'Ali al-Wasiti from Dirar ibn Rafi' al-Dabbi al-Harawi, on the page above.
+  - `NAR_DIRAR_RAFI` <- `NAR_IBN_ALLAK` (`حدثنا`): Dirar ibn Rafi' al-Dabbi al-Harawi from 'Abd al-Rahman ibn Ahmad al-Marwazi (Ibn 'Allak), on the page above.
+  - `NAR_IBN_ALLAK` <- `NAR_ABDAN_ISA` (`حدثنا`): 'Abd al-Rahman ibn Ahmad al-Marwazi (Ibn 'Allak) from 'Abdan ibn 'Isa al-Marwazi, on the page above.
+  - `NAR_ABDAN_ISA` <- `NAR_BUNDAR` (`حدثنا`): 'Abdan ibn 'Isa al-Marwazi from Muhammad ibn Bashshar Bundar, on the page above.
+  - `NAR_BUNDAR` <- `NAR_YAHYA_QATTAN` (`حدثنا`): Muhammad ibn Bashshar Bundar from Yahya ibn Sa'id al-Qattan, on the page above.
+  - `NAR_YAHYA_QATTAN` <- `NAR_YAHYA_ANSARI` (`عن`): Yahya ibn Sa'id al-Qattan from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Both men named Yahya ibn Sa'id are written out on the page. The page quotes only the opening of the matn and closes with `الحديث`.
+  - Weak lower strand: al-Khatib criticises his own shaykh Abu al-'Ala' in Tarikh Baghdad (page_id 1785, 4/163; entry #1358 at page_id 1784): "ورأيت لأبي العلاء أصولا عتقا سماعه فيها صحيح وأصولا مضطربة". This strand shows circulation; it is not used as independent support.
+  - `عبدان بن عيسى المروزي` occurs only on this page in Tarikh Baghdad (736), and was not found in Tarikh Dimashq (71) or Tarikh al-Islam (35100). He is not identified with any other 'Abdan. [Needs Primary Verification]
+- **Status after the rijal pass:** The rijal pass found a probable identity for 'Abdan (Ibn Muhammad ibn 'Isa, d. 293 AH) but no proof, and no biography of Ibn 'Allak. See `NAR_ABDAN_ISA` and `NAR_IBN_ALLAK`.
+
+## R118: Tarikh Baghdad 5/403 to 404 (entry of Ahmad ibn 'Abd al-Rahman al-Saqati, #2239)
+- **Collection:** Tarikh Baghdad by al-Khatib al-Baghdadi (تاريخ بغداد)
+- **Turath Book ID:** `736`
+- **Page ID:** `2726`
+- **Turath URL:** https://app.turath.io/book/736?page=2726
+- **Verbatim Arabic Chain:** أخبرنا القاضي أبو عبد الله الحسين بن علي الصيمري، قال: حدثنا أبو بكر محمد بن أحمد المفيد بجرجرايا، قال: حدثنا أبو العباس أحمد بن عبد الرحمن السقطي ببغداد في محلة الواسطيين سنة خمس وتسعين ومائتين، قال: حدثنا يزيد بن هارون، قال: حدثنا يحيى بن سعيد الأنصاري، عن محمد بن إبراهيم التيمي، عن علقمة بن وقاص الليثي، قال: سمعت عمر بن الخطاب على المنبر يقول: سمعت النبي ﷺ يقول
+- **Verbatim Arabic Matn:** إنما الأعمال بالنيات، [736:2727] وإنما لامرئ ما نوى، فمن كانت هجرته إلى الله وإلى رسوله، فهجرته إلى الله وإلى رسوله، ومن كانت هجرته لدنيا يصيبها أو امرأة يتزوجها، فهجرته إلى ما هاجر إليه.
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / حدثنا / حدثنا / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_AHMAD_ABD_RAHMAN_SAQATI` > `NAR_MUFID_JARJARAI` > `NAR_SAYMARI` > `COL_TARIKH_BAGHDAD`
+- **Edge-by-Edge Proof:**
+  - `COL_TARIKH_BAGHDAD` <- `NAR_SAYMARI` (`أخبرنا`): al-Khatib al-Baghdadi (Tarikh Baghdad) from al-Husayn ibn 'Ali al-Saymari, on the page above.
+  - `NAR_SAYMARI` <- `NAR_MUFID_JARJARAI` (`حدثنا`): al-Husayn ibn 'Ali al-Saymari from Abu Bakr al-Mufid al-Jarjara'i, on the page above.
+  - `NAR_MUFID_JARJARAI` <- `NAR_AHMAD_ABD_RAHMAN_SAQATI` (`حدثنا`): Abu Bakr al-Mufid al-Jarjara'i from Ahmad ibn 'Abd al-Rahman al-Saqati, on the page above.
+  - `NAR_AHMAD_ABD_RAHMAN_SAQATI` <- `NAR_YAZID_HARUN` (`حدثنا`): Ahmad ibn 'Abd al-Rahman al-Saqati from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`حدثنا`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The matn runs over to page_id 2727 (5/404); `[736:2727]` marks the page turn.
+  - Weak strand, by al-Khatib's own verdict on page_id 2727 (5/404): "قد ذكرنا فيما تقدم من أخبار المفيد أن أحمد بن عبد الرحمن ممن تفرد هو بالرواية عنه، وليس بمعروف عند أهل النقل". Earlier, page_id 492 (2/205): "ولا أعلم أحدا من البغداديين ولا غيرهم عرف أحمد بن عبد الرحمن السقطي هذا، ولا روى عنه سوى المفيد". On al-Mufid, page_id 493 (2/206), al-Barqani: "ليس بحجة".
+  - Contrary report, same page_id 492: al-Daraqutni is quoted as saying "قد حدثنا عنه جماعة، عن يزيد بن هارون"; al-Khatib doubts that report because of its transmitter Ibn Mamajjah (`ابن ممجة`). He also says there: "وأكثر أحاديث السقطي عن يزيد صحاح ومشاهير".
+  - al-Mufid reports hearing al-Saqati in 295 when he himself was 11 and al-Saqati was 105 (page_id 2727). The strand is disclosed as weak and adds no independent support; the Yazid path itself is established by other routes.
+
+## R119: al-Khila'iyyat #806 (2/147)
+- **Collection:** al-Fawa'id al-Muntaqah al-Hisan by al-Khila'i (الفوائد المنتقاة الحسان للخلعي، الخلعيات)
+- **Turath Book ID:** `10835`
+- **Page ID:** `648`
+- **Turath URL:** https://app.turath.io/book/10835?page=648
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أبو مُحَمَّد إسماعيل بن عمر بن إسماعيل بن راشد المقريء، قراءة عليه وأنا أسمع قال: أَخْبَرَنَا أبو القاسم الْحَسَن بن عبد الله بن أَحْمَد بن عبد الله بن مُحَمَّد القرشي بانتقاء أبي الْحَسَن الدارقطني، قال: حَدَّثَنَا أبو بكر مُحَمَّد بن زبان الحضرمي، قال: حَدَّثَنَا مُحَمَّد بن رمح، قال: أَخْبَرَنَا الليث بن سعد عن يحيى بن سعيد عن مُحَمَّد بن إبراهيم بن الحارث عن علقمة بن وقاص الليثي عن عمر بن الخطاب، ﵁، أنه قال: سمعت رسول الله ﷺ يقول
+- **Verbatim Arabic Matn:** الأعمال بالنية وإنما لإمريء ما نوى فمن هاجر إلى الله ورسوله فقد هاجر إلى الله ورسوله، ومن هاجر لدنيا يصيبها أو امرأة يتزوجها فهجرته لما هاجر له.
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا (قراءة عليه) / أخبرنا / حدثنا / حدثنا / أخبرنا / عن / عن / عن / عن / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_LAYTH` > `NAR_MUH_RUMH` > `NAR_MUH_ZABBAN` > `NAR_HASAN_ABDULLAH_QURASHI` > `NAR_ISMAIL_AMR_HADDAD` > `COL_KHILAI`
+- **Edge-by-Edge Proof:**
+  - `COL_KHILAI` <- `NAR_ISMAIL_AMR_HADDAD` (`أخبرنا (قراءة عليه)`): al-Khila'i (al-Khila'iyyat) from Isma'il ibn 'Amr (printed 'Umar here) ibn Isma'il ibn Rashid al-Muqri', on the page above.
+  - `NAR_ISMAIL_AMR_HADDAD` <- `NAR_HASAN_ABDULLAH_QURASHI` (`أخبرنا`): Isma'il ibn 'Amr (printed 'Umar here) ibn Isma'il ibn Rashid al-Muqri' from al-Hasan ibn 'Abd Allah al-Qurashi, on the page above.
+  - `NAR_HASAN_ABDULLAH_QURASHI` <- `NAR_MUH_ZABBAN` (`حدثنا`): al-Hasan ibn 'Abd Allah al-Qurashi from Abu Bakr Muhammad ibn Zabban al-Hadrami, on the page above.
+  - `NAR_MUH_ZABBAN` <- `NAR_MUH_RUMH` (`حدثنا`): Abu Bakr Muhammad ibn Zabban al-Hadrami from Muhammad ibn Rumh, on the page above.
+  - `NAR_MUH_RUMH` <- `NAR_LAYTH` (`أخبرنا`): Muhammad ibn Rumh from al-Layth ibn Sa'd, on the page above.
+  - `NAR_LAYTH` <- `NAR_YAHYA_ANSARI` (`عن`): al-Layth ibn Sa'd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The shaykh is printed `إسماعيل بن عمر` here, but the same book prints `أبو محمد إسماعيل بن عمرو بن إسماعيل بن راشد المقرىء` in #70, #71, #139 and #142 (page_id 52, 53, 102, 104), and al-Dhahabi, Tarikh al-Islam (book 35100, page_id 9195 to 9196, 9/458 to 459 #298), has `إسماعيل بن عمرو بن إسماعيل بن راشد، أبو محمد المصري المقرئ الحداد` with "روى عنه القاضي أبو الحسن الخلعي". The ID follows `عمرو`; the quotation keeps the printed form.
+  - Matn variant: `فمن هاجر إلى الله ورسوله فقد هاجر إلى الله ورسوله` and `فهجرته لما هاجر له`, with verbs in place of the usual nouns, and no opening `إنما`.
+  - The page says the reading was selected by al-Daraqutni: `بانتقاء أبي الحسن الدارقطني`. The manuscript folio marker inside the shaykh's name was left out.
+  - No separate biography was found for `الحسن بن عبد الله بن أحمد بن عبد الله بن محمد القرشي` in Tarikh al-Islam (35100). [Needs Primary Verification]
+- **Status after the rijal pass:** Closed by the rijal pass. The name is al-Husayn (`الحسين`) ibn 'Abd Allah al-Qurashi, d. 373 AH; `الحسن` is a misprint (`book_id: 130963`, `page_id: 48`; and `book_id: 10835`, `page_id: 143`). This replaces the note above that no biography was found. See `NAR_HASAN_ABDULLAH_QURASHI`.
+
+## R120: al-Sunan al-Kubra #181 (1/68)
+- **Collection:** al-Sunan al-Kubra by al-Bayhaqi (السنن الكبرى للبيهقي)
+- **Turath Book ID:** `7861`
+- **Page ID:** `210`
+- **Turath URL:** https://app.turath.io/book/7861?page=210
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو طَاهِرٍ مُحَمَّدُ بْنُ مُحَمَّدِ بْنِ مُحَمَّشٍ الْفَقِيهُ، أنا أَبُو طَاهِرٍ مُحَمَّدُ بْنُ الْحُسَيْنِ الْمَجْدَ آبَادِيُّ، نا عُثْمَانُ بْنُ سَعِيدٍ، نا مُحَمَّدُ بْنُ كَثِيرٍ، ثنا سُفْيَانُ هُوَ الثَّوْرِيُّ، ثنا يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَاصٍ اللَّيْثِيِّ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁، يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أنا / نا / نا / ثنا / ثنا / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_THAWRI` > `NAR_MUH_KATHIR_ABDI` > `NAR_UTHMAN_SAID_DARIMI` > `NAR_MAJDABADHI` > `NAR_IBN_MAHMISH` > `COL_BAYHAQI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_IBN_MAHMISH` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Kubra) from Abu Tahir Muhammad ibn Muhammad ibn Mahmish, on the page above.
+  - `NAR_IBN_MAHMISH` <- `NAR_MAJDABADHI` (`أنا`): Abu Tahir Muhammad ibn Muhammad ibn Mahmish from Abu Tahir Muhammad ibn al-Hasan al-Muhammadabadhi, on the page above.
+  - `NAR_MAJDABADHI` <- `NAR_UTHMAN_SAID_DARIMI` (`نا`): Abu Tahir Muhammad ibn al-Hasan al-Muhammadabadhi from 'Uthman ibn Sa'id al-Darimi, on the page above.
+  - `NAR_UTHMAN_SAID_DARIMI` <- `NAR_MUH_KATHIR_ABDI` (`نا`): 'Uthman ibn Sa'id al-Darimi from Muhammad ibn Kathir al-'Abdi, on the page above.
+  - `NAR_MUH_KATHIR_ABDI` <- `NAR_SUFYAN_THAWRI` (`ثنا`): Muhammad ibn Kathir al-'Abdi from Sufyan al-Thawri, on the page above.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_YAHYA_ANSARI` (`ثنا`): Sufyan al-Thawri from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The matn is complete on this page. The next page (7861:211) is not a continuation: it holds a separate chain, #182, `أبو عبد الله الحافظ، أبو عبد الله محمد بن يعقوب، يحيى بن محمد بن يحيى، أبو الربيع الزهراني، حماد`, with the matn given as `بمثله` plus the opening `أيها الناس`. That chain has no route number in this group.
+  - Name of the second shaykh: this page prints `أبو طاهر محمد بن الحسين المجد آبادي`, while the same edition prints `أبو طاهر محمد بن الحسن المحمد آبادي` at #2288 (7861:2603, printed 2/33), also from `أبو طاهر الفقيه`. Siyar A'lam al-Nubala' gives `أبو طاهر محمد بن الحسن بن محمد النيسابوري المحمداباذي` (10906:9600, printed 15/329) and says Muhammadabadh is a quarter. The planned ID `NAR_MAJDABADHI` is kept, but the display name should be al-Muhammadabadhi, with the printed reading recorded as a probable misprint.
+  - `عثمان بن سعيد` is al-Darimi: the same edition prints `أبو طاهر ... ثنا عثمان بن سعيد الدارمي` at 7861:117 and 7861:185.
+  - `سفيان هو الثوري` is printed in the isnad itself. Al-Bayhaqi adds (7861:211) that al-Bukhari has it from Muhammad ibn Kathir from al-Thawri.
+- **Status after the rijal pass:** The rijal pass confirms al-Muhammadabadhi (`المحمداباذي`) against the printed `المجد آبادي`, and `الحسن` against `الحسين` (`book_id: 10906`, `page_id: 9600`; `book_id: 1660`, `page_id: 2405`). No manuscript was checked. See `NAR_MAJDABADHI`.
+
+## R121: al-Sunan al-Kubra #1031, path 1 (1/330)
+- **Collection:** al-Sunan al-Kubra by al-Bayhaqi (السنن الكبرى للبيهقي)
+- **Turath Book ID:** `7861`
+- **Page ID:** `1203`
+- **Turath URL:** https://app.turath.io/book/7861?page=1203
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو مُحَمَّدٍ الْحَسَنُ بْنُ عَلِيٍّ الْمُزَكِّي، ثنا أَبُو عُثْمَانَ الْبَصْرِيُّ، ثنا مُحَمَّدُ بْنُ عَبْدِ الْوَهَّابِ، ثنا سُلَيْمَانُ بْنُ حَرْبٍ الْوَاشِحِيُّ، ثنا أَبُو أَيُّوبَ، ثنا حَمَّادُ بْنُ زَيْدٍ [...] عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** أَيُّهَا النَّاسُ إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / ثنا / ثنا / عن / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAMMAD_ZAYD` > `NAR_SULAYMAN_HARB` > `NAR_MUH_ABD_WAHHAB_FARRA` > `NAR_ABU_UTHMAN_BASRI` > `NAR_HASAN_ALI_MUAMMAL` > `COL_BAYHAQI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_HASAN_ALI_MUAMMAL` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Kubra) from Abu Muhammad al-Hasan ibn 'Ali al-Muzakki, on the page above.
+  - `NAR_HASAN_ALI_MUAMMAL` <- `NAR_ABU_UTHMAN_BASRI` (`ثنا`): Abu Muhammad al-Hasan ibn 'Ali al-Muzakki from Abu 'Uthman 'Amr ibn 'Abd Allah al-Basri, on the page above.
+  - `NAR_ABU_UTHMAN_BASRI` <- `NAR_MUH_ABD_WAHHAB_FARRA` (`ثنا`): Abu 'Uthman 'Amr ibn 'Abd Allah al-Basri from Muhammad ibn 'Abd al-Wahhab al-Farra', on the page above.
+  - `NAR_MUH_ABD_WAHHAB_FARRA` <- `NAR_SULAYMAN_HARB` (`ثنا`): Muhammad ibn 'Abd al-Wahhab al-Farra' from Sulayman ibn Harb al-Washihi, on the page above.
+  - `NAR_SULAYMAN_HARB` <- `NAR_HAMMAD_ZAYD` (`ثنا`): Sulayman ibn Harb al-Washihi from Hammad ibn Zayd, on the page above.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`عن`): Hammad ibn Zayd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad entry as R122, R123 and R124: the four paths meet at Hammad ibn Zayd. The elision `[...]` marks the text of the other three paths.
+  - Al-Bayhaqi closes the isnad with `رواه البخاري في الصحيح عن مسدد. ورواه مسلم عن أبي الربيع ليس في حديث سليمان بن حرب أيها الناس والباقي سواء`. So the opening `أيها الناس` in the printed matn does not belong to this path; the rest of the wording does.
+  - The page prints `ثنا سليمان بن حرب الواشحي، ثنا أبو أيوب، ثنا حماد بن زيد`. Abu Ayyub is the kunyah of Sulayman ibn Harb himself (Siyar 10906:6579, printed 10/330: `أبو أيوب الواشحي الأزدي البصري`), and the same edition has him directly from Hammad ibn Zayd in many places (for example 7861:369, 7861:1759, 7861:2214). A full text search of the edition finds `أبو أيوب ثنا حماد` only here. The extra `ثنا` is therefore read as a printing or copying slip, and no separate narrator is entered. No manuscript was checked. [Needs Primary Verification]
+  - First shaykh: `أبو محمد الحسن بن علي المزكي` is identified as al-Hasan ibn 'Ali ibn al-Mu'ammal al-Masarjisi, because the edition repeatedly prints `أبو محمد الحسن بن علي بن المؤمل ... أبو عثمان عمرو بن عبد الله البصري ... محمد بن عبد الوهاب` (for example 7861:583, printed 1/164, and 7861:1256). Those pages also give the full name of Abu 'Uthman al-Basri. He is not `عمرو بن مرزوق`, who shares the kunyah and city.
+
+## R122: al-Sunan al-Kubra #1031, path 2 (1/330)
+- **Collection:** al-Sunan al-Kubra by al-Bayhaqi (السنن الكبرى للبيهقي)
+- **Turath Book ID:** `7861`
+- **Page ID:** `1203`
+- **Turath URL:** https://app.turath.io/book/7861?page=1203
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو الْحَسَنِ عَلِيُّ بْنُ مُحَمَّدِ بْنِ عَلِيٍّ الْحَافِظُ الْمِهْرَجَانِيُّ، وَأَبُو الْحَسَنِ عَلِيُّ بْنُ مُحَمَّدِ بْنِ عَلِيٍّ الْمُقْرِئُ، قَالَا: ثنا الْحَسَنُ بْنُ مُحَمَّدِ بْنِ إِسْحَاقَ، ثنا يُوسُفُ بْنُ يَعْقُوبَ الْقَاضِي، ثنا أَبُو الرَّبِيعِ، وَمُحَمَّدُ بْنُ أَبِي بَكْرٍ، وَمُسَدَّدٌ، قَالُوا: ثنا حَمَّادُ بْنُ زَيْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** أَيُّهَا النَّاسُ إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / ثنا / ثنا / عن / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAMMAD_ZAYD` > `NAR_ABU_RABI_ATAKI` > `NAR_YUSUF_QADI` > `NAR_HASAN_MUH_ISHAQ` > `NAR_IBN_SAQQA_MIHRAJANI` > `COL_BAYHAQI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_IBN_SAQQA_MIHRAJANI` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Kubra) from 'Ali ibn Muhammad ibn 'Ali al-Mihrajani, Ibn al-Saqqa', on the page above.
+  - `NAR_IBN_SAQQA_MIHRAJANI` <- `NAR_HASAN_MUH_ISHAQ` (`ثنا`): 'Ali ibn Muhammad ibn 'Ali al-Mihrajani, Ibn al-Saqqa' from al-Hasan ibn Muhammad ibn Ishaq al-Isfarayini, on the page above.
+  - `NAR_HASAN_MUH_ISHAQ` <- `NAR_YUSUF_QADI` (`ثنا`): al-Hasan ibn Muhammad ibn Ishaq al-Isfarayini from Yusuf ibn Ya'qub al-Qadi, on the page above.
+  - `NAR_YUSUF_QADI` <- `NAR_ABU_RABI_ATAKI` (`ثنا`): Yusuf ibn Ya'qub al-Qadi from Abu al-Rabi' al-Zahrani, on the page above.
+  - `NAR_ABU_RABI_ATAKI` <- `NAR_HAMMAD_ZAYD` (`ثنا`): Abu al-Rabi' al-Zahrani from Hammad ibn Zayd, on the page above.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`عن`): Hammad ibn Zayd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R121, R123 and R124. Yusuf al-Qadi names three teachers together (`أبو الربيع، ومحمد بن أبي بكر، ومسدد، قالوا`); this route follows `أبو الربيع`.
+  - `أبو الربيع` is al-Zahrani: the edition prints `يوسف بن يعقوب القاضي، ثنا أبو الربيع الزهراني` at 7861:1599.
+  - The first shaykh is paired: `أبو الحسن علي بن محمد بن علي الحافظ المهرجاني` and `أبو الحسن علي بن محمد بن علي المقرئ`, both from al-Hasan ibn Muhammad ibn Ishaq. Only the first is in the chain. He is Ibn al-Saqqa': the edition prints `علي بن محمد بن علي المهرجاني ابن السقاء` at 7861:5264 (printed 2/706), and Ma'rifat al-Sunan 2863:185 (#587) prints `علي بن محمد بن علي الإسفراييني، المعروف بابن السقاء` in this same isnad.
+  - The same three way isnad is in Ma'rifat al-Sunan wa al-Athar 2863:185 (printed 1/261, #587), with `إنما الأعمال بالنية` where the Kubra prints `إنما الأعمال بالنيات`. It is the same path, not a further witness.
+  - Al-Bayhaqi closes the isnad with `رواه البخاري في الصحيح عن مسدد. ورواه مسلم عن أبي الربيع ليس في حديث سليمان بن حرب أيها الناس والباقي سواء`. The opening `أيها الناس` therefore belongs to the paths of Yusuf al-Qadi.
+
+## R123: al-Sunan al-Kubra #1031, path 3 (1/330)
+- **Collection:** al-Sunan al-Kubra by al-Bayhaqi (السنن الكبرى للبيهقي)
+- **Turath Book ID:** `7861`
+- **Page ID:** `1203`
+- **Turath URL:** https://app.turath.io/book/7861?page=1203
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو الْحَسَنِ عَلِيُّ بْنُ مُحَمَّدِ بْنِ عَلِيٍّ الْحَافِظُ الْمِهْرَجَانِيُّ، وَأَبُو الْحَسَنِ عَلِيُّ بْنُ مُحَمَّدِ بْنِ عَلِيٍّ الْمُقْرِئُ، قَالَا: ثنا الْحَسَنُ بْنُ مُحَمَّدِ بْنِ إِسْحَاقَ، ثنا يُوسُفُ بْنُ يَعْقُوبَ الْقَاضِي، ثنا أَبُو الرَّبِيعِ، وَمُحَمَّدُ بْنُ أَبِي بَكْرٍ، وَمُسَدَّدٌ، قَالُوا: ثنا حَمَّادُ بْنُ زَيْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** أَيُّهَا النَّاسُ إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / ثنا / ثنا / عن / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAMMAD_ZAYD` > `NAR_MUH_ABI_BAKR_MUQADDAMI` > `NAR_YUSUF_QADI` > `NAR_HASAN_MUH_ISHAQ` > `NAR_IBN_SAQQA_MIHRAJANI` > `COL_BAYHAQI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_IBN_SAQQA_MIHRAJANI` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Kubra) from 'Ali ibn Muhammad ibn 'Ali al-Mihrajani, Ibn al-Saqqa', on the page above.
+  - `NAR_IBN_SAQQA_MIHRAJANI` <- `NAR_HASAN_MUH_ISHAQ` (`ثنا`): 'Ali ibn Muhammad ibn 'Ali al-Mihrajani, Ibn al-Saqqa' from al-Hasan ibn Muhammad ibn Ishaq al-Isfarayini, on the page above.
+  - `NAR_HASAN_MUH_ISHAQ` <- `NAR_YUSUF_QADI` (`ثنا`): al-Hasan ibn Muhammad ibn Ishaq al-Isfarayini from Yusuf ibn Ya'qub al-Qadi, on the page above.
+  - `NAR_YUSUF_QADI` <- `NAR_MUH_ABI_BAKR_MUQADDAMI` (`ثنا`): Yusuf ibn Ya'qub al-Qadi from Muhammad ibn Abi Bakr al-Muqaddami, on the page above.
+  - `NAR_MUH_ABI_BAKR_MUQADDAMI` <- `NAR_HAMMAD_ZAYD` (`ثنا`): Muhammad ibn Abi Bakr al-Muqaddami from Hammad ibn Zayd, on the page above.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`عن`): Hammad ibn Zayd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R121, R122 and R124. Yusuf al-Qadi names three teachers together (`أبو الربيع، ومحمد بن أبي بكر، ومسدد، قالوا`); this route follows `محمد بن أبي بكر`.
+  - `محمد بن أبي بكر` is al-Muqaddami: the edition prints `الحسن بن محمد بن إسحاق هو الإسفراييني، ثنا يوسف بن يعقوب القاضي، ثنا محمد بن أبي بكر المقدمي` at 7861:3442 (printed 2/265).
+  - The first shaykh is paired: `أبو الحسن علي بن محمد بن علي الحافظ المهرجاني` and `أبو الحسن علي بن محمد بن علي المقرئ`, both from al-Hasan ibn Muhammad ibn Ishaq. Only the first is in the chain. He is Ibn al-Saqqa': the edition prints `علي بن محمد بن علي المهرجاني ابن السقاء` at 7861:5264 (printed 2/706), and Ma'rifat al-Sunan 2863:185 (#587) prints `علي بن محمد بن علي الإسفراييني، المعروف بابن السقاء` in this same isnad.
+  - The same three way isnad is in Ma'rifat al-Sunan wa al-Athar 2863:185 (printed 1/261, #587), with `إنما الأعمال بالنية` where the Kubra prints `إنما الأعمال بالنيات`. It is the same path, not a further witness.
+  - Al-Bayhaqi closes the isnad with `رواه البخاري في الصحيح عن مسدد. ورواه مسلم عن أبي الربيع ليس في حديث سليمان بن حرب أيها الناس والباقي سواء`. The opening `أيها الناس` therefore belongs to the paths of Yusuf al-Qadi.
+
+## R124: al-Sunan al-Kubra #1031, path 4 (1/330)
+- **Collection:** al-Sunan al-Kubra by al-Bayhaqi (السنن الكبرى للبيهقي)
+- **Turath Book ID:** `7861`
+- **Page ID:** `1203`
+- **Turath URL:** https://app.turath.io/book/7861?page=1203
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو الْحَسَنِ عَلِيُّ بْنُ مُحَمَّدِ بْنِ عَلِيٍّ الْحَافِظُ الْمِهْرَجَانِيُّ، وَأَبُو الْحَسَنِ عَلِيُّ بْنُ مُحَمَّدِ بْنِ عَلِيٍّ الْمُقْرِئُ، قَالَا: ثنا الْحَسَنُ بْنُ مُحَمَّدِ بْنِ إِسْحَاقَ، ثنا يُوسُفُ بْنُ يَعْقُوبَ الْقَاضِي، ثنا أَبُو الرَّبِيعِ، وَمُحَمَّدُ بْنُ أَبِي بَكْرٍ، وَمُسَدَّدٌ، قَالُوا: ثنا حَمَّادُ بْنُ زَيْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** أَيُّهَا النَّاسُ إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / ثنا / ثنا / عن / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAMMAD_ZAYD` > `NAR_MUSADDAD` > `NAR_YUSUF_QADI` > `NAR_HASAN_MUH_ISHAQ` > `NAR_IBN_SAQQA_MIHRAJANI` > `COL_BAYHAQI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_IBN_SAQQA_MIHRAJANI` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Kubra) from 'Ali ibn Muhammad ibn 'Ali al-Mihrajani, Ibn al-Saqqa', on the page above.
+  - `NAR_IBN_SAQQA_MIHRAJANI` <- `NAR_HASAN_MUH_ISHAQ` (`ثنا`): 'Ali ibn Muhammad ibn 'Ali al-Mihrajani, Ibn al-Saqqa' from al-Hasan ibn Muhammad ibn Ishaq al-Isfarayini, on the page above.
+  - `NAR_HASAN_MUH_ISHAQ` <- `NAR_YUSUF_QADI` (`ثنا`): al-Hasan ibn Muhammad ibn Ishaq al-Isfarayini from Yusuf ibn Ya'qub al-Qadi, on the page above.
+  - `NAR_YUSUF_QADI` <- `NAR_MUSADDAD` (`ثنا`): Yusuf ibn Ya'qub al-Qadi from Musaddad ibn Musarhad, on the page above.
+  - `NAR_MUSADDAD` <- `NAR_HAMMAD_ZAYD` (`ثنا`): Musaddad ibn Musarhad from Hammad ibn Zayd, on the page above.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`عن`): Hammad ibn Zayd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad as R121, R122 and R123. Yusuf al-Qadi names three teachers together (`أبو الربيع، ومحمد بن أبي بكر، ومسدد، قالوا`); this route follows `مسدد`.
+  - `مسدد` is Musaddad ibn Musarhad, whom al-Bayhaqi names here as al-Bukhari's own shaykh for this Hadith.
+  - The first shaykh is paired: `أبو الحسن علي بن محمد بن علي الحافظ المهرجاني` and `أبو الحسن علي بن محمد بن علي المقرئ`, both from al-Hasan ibn Muhammad ibn Ishaq. Only the first is in the chain. He is Ibn al-Saqqa': the edition prints `علي بن محمد بن علي المهرجاني ابن السقاء` at 7861:5264 (printed 2/706), and Ma'rifat al-Sunan 2863:185 (#587) prints `علي بن محمد بن علي الإسفراييني، المعروف بابن السقاء` in this same isnad.
+  - The same three way isnad is in Ma'rifat al-Sunan wa al-Athar 2863:185 (printed 1/261, #587), with `إنما الأعمال بالنية` where the Kubra prints `إنما الأعمال بالنيات`. It is the same path, not a further witness.
+  - Al-Bayhaqi closes the isnad with `رواه البخاري في الصحيح عن مسدد. ورواه مسلم عن أبي الربيع ليس في حديث سليمان بن حرب أيها الناس والباقي سواء`. The opening `أيها الناس` therefore belongs to the paths of Yusuf al-Qadi.
+
+## R125: al-Sunan al-Kubra #1422 (1/445)
+- **Collection:** al-Sunan al-Kubra by al-Bayhaqi (السنن الكبرى للبيهقي)
+- **Turath Book ID:** `7861`
+- **Page ID:** `1628`
+- **Turath URL:** https://app.turath.io/book/7861?page=1628
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو عَبْدِ اللهِ الْحَافِظُ، وَأَبُو زَكَرِيَّا يَحْيَى بْنُ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ يَحْيَى وَأَبُو عَبْدِ الرَّحْمَنِ السُّلَمِيُّ قَالُوا: ثنا أَبُو الْعَبَّاسِ مُحَمَّدُ بْنُ يَعْقُوبَ، ثنا إِبْرَاهِيمُ بْنُ عَبْدِ اللهِ السَّعْدِيُّ، ثنا يَزِيدُ بْنُ هَارُونَ، أنبأ يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى؛ فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / ثنا / أنبأ / عن / سمع / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_IBRAHIM_ABDULLAH_SADI` > `NAR_ASAMM` > `NAR_HAKIM` > `COL_BAYHAQI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_HAKIM` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Kubra) from Abu 'Abd Allah al-Hakim, on the page above.
+  - `NAR_HAKIM` <- `NAR_ASAMM` (`ثنا`): Abu 'Abd Allah al-Hakim from Abu al-'Abbas Muhammad ibn Ya'qub al-Asamm, on the page above.
+  - `NAR_ASAMM` <- `NAR_IBRAHIM_ABDULLAH_SADI` (`ثنا`): Abu al-'Abbas Muhammad ibn Ya'qub al-Asamm from Ibrahim ibn 'Abd Allah al-Sa'di, on the page above.
+  - `NAR_IBRAHIM_ABDULLAH_SADI` <- `NAR_YAZID_HARUN` (`ثنا`): Ibrahim ibn 'Abd Allah al-Sa'di from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`أنبأ`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Three shaykhs are named together (`أبو عبد الله الحافظ`, `أبو زكريا يحيى بن إبراهيم بن محمد بن يحيى` and `أبو عبد الرحمن السلمي`, `قالوا`). Only the first, al-Hakim, is in the chain.
+  - The page prints `أبو العباس محمد بن يعقوب`, which is al-Asamm. Al-Bayhaqi has nearly the same isnad at #2254 (7861:2561, printed 2/22), again from al-Hakim, al-Sulami and Abu Zakariyya, but there through `أبو عبد الله محمد بن يعقوب الشيباني`, that is Ibn al-Akhram; al-Sunan al-Saghir #2 (12415:3) also has Ibn al-Akhram. Siyar lists Ibn al-Akhram among the students of Ibrahim al-Sa'di (10906:8163, printed 13/44) and its notice of al-Asamm (10906:9724, printed 15/453) does not list al-Sa'di. The pairing of al-Asamm with an `إبراهيم بن عبد الله` does recur at 7861:930 and 7861:9029, so the printed reading is kept, but a slip between two contemporaries with the same name and father is possible. [Needs Primary Verification]
+  - The matn has `وإنما لكل امرئ ما نوى`. Al-Bayhaqi adds that Muslim has it from Ibn Numayr from Yazid ibn Harun.
+- **Status after the rijal pass:** Still open. The rijal pass found no entry that links al-Asamm and al-Sa'di; the pairing with `أبو العباس` occurs 3 times in the Kubra against 62 times with `أبو عبد الله`, and the known student of al-Sa'di is Ibn al-Akhram (`book_id: 10906`, `page_id: 8163`). See `NAR_ASAMM` and R149.
+  - Audit note (2026-12-24): *al-Sunan al-Kubra* `#59` (`https://app.turath.io/book/7861?page=74`) proves al-Hakim transmits `إبراهيم بن عبد الله السعدي <- يزيد بن هارون` through `أبو عبد الله محمد بن يعقوب الحافظ` (Ibn al-Akhram), reinforcing that `#1422`'s printed `أبو العباس محمد بن يعقوب` (al-Asamm) is a probable slip; co-narrators `أبو زكريا يحيى بن إبراهيم` and `أبو عبد الرحمن السلمي` stand beside al-Hakim [Needs Primary Verification].
+## R126: al-Sunan al-Kubra #8108 (4/396)
+- **Collection:** al-Sunan al-Kubra by al-Bayhaqi (السنن الكبرى للبيهقي)
+- **Turath Book ID:** `7861`
+- **Page ID:** `9389`
+- **Turath URL:** https://app.turath.io/book/7861?page=9389
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو الْحَسَنِ عَلِيُّ بْنُ أَحْمَدَ بْنِ عَبْدَانَ، أنبأ أَحْمَدُ بْنُ عُبَيْدٍ الصَّفَّارُ، ثنا إِبْرَاهِيمُ بْنُ عَبْدِ اللهِ، ثنا الْقَعْنَبِيُّ، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ ﵁، قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
+- **Verbatim Arabic Matn:** الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ ﷿ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أنبأ / ثنا / ثنا / عن / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_QANABI` > `NAR_ABU_MUSLIM_KAJJI` > `NAR_AHMAD_UBAYD_SAFFAR` > `NAR_IBN_ABDAN` > `COL_BAYHAQI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_IBN_ABDAN` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Kubra) from 'Ali ibn Ahmad ibn 'Abdan, on the page above.
+  - `NAR_IBN_ABDAN` <- `NAR_AHMAD_UBAYD_SAFFAR` (`أنبأ`): 'Ali ibn Ahmad ibn 'Abdan from Ahmad ibn 'Ubayd al-Saffar, on the page above.
+  - `NAR_AHMAD_UBAYD_SAFFAR` <- `NAR_ABU_MUSLIM_KAJJI` (`ثنا`): Ahmad ibn 'Ubayd al-Saffar from Ibrahim ibn 'Abd Allah (Abu Muslim al-Kajji), on the page above.
+  - `NAR_ABU_MUSLIM_KAJJI` <- `NAR_QANABI` (`ثنا`): Ibrahim ibn 'Abd Allah (Abu Muslim al-Kajji) from 'Abd Allah ibn Maslamah al-Qa'nabi, on the page above.
+  - `NAR_QANABI` <- `NAR_MALIK` (`عن`): 'Abd Allah ibn Maslamah al-Qa'nabi from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - `إبراهيم بن عبد الله` is identified as Abu Muslim al-Kajji, not Ibrahim ibn 'Abd Allah al-Sa'di. The edition prints `أحمد بن عبيد الصفار، ثنا أبو مسلم، ثنا القعنبي` at 7861:14808 (printed 6/528) and `أحمد بن عبيد الصفار، ثنا أبو مسلم إبراهيم بن عبد الله` at 7861:1864 (printed 1/517). Tarikh Baghdad (736:3568, printed 7/36) names al-Qa'nabi among the teachers of `إبراهيم بن عبد الله بن مسلم ... أبو مسلم البصري المعروف بالكجي`.
+  - The matn opens `الأعمال بالنية` without `إنما`. All links from Malik to 'Umar are `عن`.
+  - The same path is printed again as the first path of #12907 (7861:14852, printed 6/538), beside R127. It is not counted twice.
+
+## R127: al-Sunan al-Kubra #12907, path 2 (6/538)
+- **Collection:** al-Sunan al-Kubra by al-Bayhaqi (السنن الكبرى للبيهقي)
+- **Turath Book ID:** `7861`
+- **Page ID:** `14852`
+- **Turath URL:** https://app.turath.io/book/7861?page=14852
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو عَبْدِ اللهِ الْحَافِظُ، أنبأ أَبُو عَبْدِ اللهِ مُحَمَّدُ بْنُ عَبْدِ اللهِ الصَّفَّارُ، ثنا إِسْمَاعِيلُ بْنُ إِسْحَاقَ الْقَاضِي، ثنا عَبْدُ اللهِ بْنُ مَسْلَمَةَ، ثنا مَالِكُ بْنُ أَنَسٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ ﵁ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أنبأ / ثنا / ثنا / ثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_QANABI` > `NAR_ISMAIL_QADI` > `NAR_SAFFAR_ASBAHANI` > `NAR_HAKIM` > `COL_BAYHAQI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_HAKIM` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Kubra) from Abu 'Abd Allah al-Hakim, on the page above.
+  - `NAR_HAKIM` <- `NAR_SAFFAR_ASBAHANI` (`أنبأ`): Abu 'Abd Allah al-Hakim from Muhammad ibn 'Abd Allah al-Saffar al-Asbahani, on the page above.
+  - `NAR_SAFFAR_ASBAHANI` <- `NAR_ISMAIL_QADI` (`ثنا`): Muhammad ibn 'Abd Allah al-Saffar al-Asbahani from Isma'il ibn Ishaq al-Qadi, on the page above.
+  - `NAR_ISMAIL_QADI` <- `NAR_QANABI` (`ثنا`): Isma'il ibn Ishaq al-Qadi from 'Abd Allah ibn Maslamah al-Qa'nabi, on the page above.
+  - `NAR_QANABI` <- `NAR_MALIK` (`ثنا`): 'Abd Allah ibn Maslamah al-Qa'nabi from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The page joins two paths with `ح`, which meet at Malik through al-Qa'nabi. Path 1 (`علي بن أحمد بن عبدان، أحمد بن عبيد الصفار، إبراهيم بن عبد الله، القعنبي`) is exactly the path of R126, so it has no number of its own. The number sits at the foot of printed 6/538; the second path falls on 6/539.
+  - The same isnad is repeated in Shu'ab al-Iman #6837 (748:2311, printed 5/336) and al-Adab #820 (8203:1123, printed 1/331), both with `إنما الأعمال بالنية`. These are the same path, not further witnesses.
+  - Two men called al-Saffar occur on this page: `أحمد بن عبيد الصفار` (path 1) and `أبو عبد الله محمد بن عبد الله الصفار` (this path).
+
+## R128: al-Sunan al-Kubra #8992 (5/60)
+- **Collection:** al-Sunan al-Kubra by al-Bayhaqi (السنن الكبرى للبيهقي)
+- **Turath Book ID:** `7861`
+- **Page ID:** `10391`
+- **Turath URL:** https://app.turath.io/book/7861?page=10391
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو الْحَسَنِ عَلِيُّ بْنُ أَحْمَدَ بْنِ عَبْدَانَ، أنبأ أَحْمَدُ بْنُ عُبَيْدٍ الصَّفَّارُ، ثنا الْحَارِثُ بْنُ أَبِي أُسَامَةَ التَّمِيمِيُّ، ثنا يَزِيدُ بْنُ هَارُونَ، أنبأ يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ أَخْبَرَهُ أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ، يَقُولُ: إِنَّهُ سَمِعَ عُمَرَ بْنَ الْخَطَّابِ ﵁ يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ ﷿، فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أنبأ / ثنا / ثنا / أنبأ / عن ... أخبره / سمع / سمع / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_HARITH_ABI_USAMAH` > `NAR_AHMAD_UBAYD_SAFFAR` > `NAR_IBN_ABDAN` > `COL_BAYHAQI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_IBN_ABDAN` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Kubra) from 'Ali ibn Ahmad ibn 'Abdan, on the page above.
+  - `NAR_IBN_ABDAN` <- `NAR_AHMAD_UBAYD_SAFFAR` (`أنبأ`): 'Ali ibn Ahmad ibn 'Abdan from Ahmad ibn 'Ubayd al-Saffar, on the page above.
+  - `NAR_AHMAD_UBAYD_SAFFAR` <- `NAR_HARITH_ABI_USAMAH` (`ثنا`): Ahmad ibn 'Ubayd al-Saffar from al-Harith ibn Abi Usamah al-Tamimi, on the page above.
+  - `NAR_HARITH_ABI_USAMAH` <- `NAR_YAZID_HARUN` (`ثنا`): al-Harith ibn Abi Usamah al-Tamimi from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`أنبأ`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن ... أخبره`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمع`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - In this printing the first clause reads `فمن كانت هجرته إلى الله ﷿، فهجرته إلى الله ورسوله`, without `ورسوله` in the condition. Al-Arba'un al-Sughra #35 (12992:48, printed 1/77) has the same isnad with `إلى الله ورسوله` in both places, so the short form looks like an omission in this copy.
+  - The edition prints `عن محمد بن إبراهيم أخبره أنه سمع علقمة`, so Yahya's link has both `عن` and `أخبره`.
+
+## R129: al-Sunan al-Kubra #14996, path 1 (7/558)
+- **Collection:** al-Sunan al-Kubra by al-Bayhaqi (السنن الكبرى للبيهقي)
+- **Turath Book ID:** `7861`
+- **Page ID:** `17210`
+- **Turath URL:** https://app.turath.io/book/7861?page=17210
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو عَبْدِ اللهِ الْحَافِظُ، أنا أَبُو بَكْرٍ أَحْمَدُ بْنُ الْحَسَنِ الْفَقِيهُ بِبَغْدَادَ نا الْحَسَنُ بْنُ مُكْرَمٍ الْبَزَّازُ، نا يَزِيدُ بْنُ هَارُونَ، أنا يَحْيَى بْنُ سَعِيدٍ [...] أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ التَّيْمِيُّ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁ عَلَى الْمِنْبَرِ يُخْبِرُ بِذَلِكَ عَنْ رَسُولِ اللهِ ﷺ قَالَ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَأَنَّ لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أنا / نا / نا / أنا / أخبرني / سمع / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_HASAN_MUKRAM` > `NAR_AHMAD_SALMAN_NAJJAD` > `NAR_HAKIM` > `COL_BAYHAQI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_HAKIM` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Kubra) from Abu 'Abd Allah al-Hakim, on the page above.
+  - `NAR_HAKIM` <- `NAR_AHMAD_SALMAN_NAJJAD` (`أنا`): Abu 'Abd Allah al-Hakim from Abu Bakr Ahmad ibn Salman ibn al-Hasan al-Najjad, on the page above.
+  - `NAR_AHMAD_SALMAN_NAJJAD` <- `NAR_HASAN_MUKRAM` (`نا`): Abu Bakr Ahmad ibn Salman ibn al-Hasan al-Najjad from al-Hasan ibn Mukram al-Bazzaz, on the page above.
+  - `NAR_HASAN_MUKRAM` <- `NAR_YAZID_HARUN` (`نا`): al-Hasan ibn Mukram al-Bazzaz from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`أنا`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبرني`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad entry as R130: the two paths are joined by `ح` at Yahya ibn Sa'id. The elision `[...]` marks the text of the other path. The terms after Yahya (`أخبرني` and so on) are printed once, in the wording that follows R130.
+  - The page prints `أبو بكر أحمد بن الحسن الفقيه ببغداد`. He is identified as Abu Bakr Ahmad ibn Salman ibn al-Hasan al-Najjad: al-Hakim himself prints `أبو بكر أحمد بن سلمان بن الحسن الفقيه ببغداد، ثنا الحسن بن مكرم` in al-Mustadrak #2524 (2266:2615, printed 2/120), the Kubra has `أحمد بن سلمان الفقيه ببغداد ثنا الحسن بن مكرم` at 7861:3804 (printed 2/356), and Tarikh Baghdad lists `أحمد بن سلمان النجاد` among the students of al-Hasan ibn Mukram (736:4641, printed 8/468). The father's name `سلمان` has dropped from this printing.
+  - The matn is printed once for both paths, after the last one, with no statement of whose wording it is. It has `وأن لكل امرئ ما نوى` and `ينكحها`.
+
+## R130: al-Sunan al-Kubra #14996, path 2 (7/558)
+- **Collection:** al-Sunan al-Kubra by al-Bayhaqi (السنن الكبرى للبيهقي)
+- **Turath Book ID:** `7861`
+- **Page ID:** `17210`
+- **Turath URL:** https://app.turath.io/book/7861?page=17210
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو عَبْدِ اللهِ، نا أَبُو بَكْرِ أَحْمَدُ بْنُ إِسْحَاقَ بْنِ أَيُّوبَ الْفَقِيهُ، أنا بِشْرُ بْنُ مُوسَى، نا الْحُمَيْدِيُّ، نا سُفْيَانُ، نا يَحْيَى بْنُ سَعِيدٍ، أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ التَّيْمِيُّ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁ عَلَى الْمِنْبَرِ يُخْبِرُ بِذَلِكَ عَنْ رَسُولِ اللهِ ﷺ قَالَ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَأَنَّ لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / نا / أنا / نا / نا / نا / أخبرني / سمع / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_UYAYNAH` > `NAR_HUMAYDI` > `NAR_BISHR_MUSA` > `NAR_AHMAD_ISHAQ_SIBGHI` > `NAR_HAKIM` > `COL_BAYHAQI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_HAKIM` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Kubra) from Abu 'Abd Allah al-Hakim, on the page above.
+  - `NAR_HAKIM` <- `NAR_AHMAD_ISHAQ_SIBGHI` (`نا`): Abu 'Abd Allah al-Hakim from Abu Bakr Ahmad ibn Ishaq ibn Ayyub al-Sibghi, on the page above.
+  - `NAR_AHMAD_ISHAQ_SIBGHI` <- `NAR_BISHR_MUSA` (`أنا`): Abu Bakr Ahmad ibn Ishaq ibn Ayyub al-Sibghi from Bishr ibn Musa al-Asadi, on the page above.
+  - `NAR_BISHR_MUSA` <- `NAR_HUMAYDI` (`نا`): Bishr ibn Musa al-Asadi from 'Abd Allah ibn al-Zubayr al-Humaydi, on the page above.
+  - `NAR_HUMAYDI` <- `NAR_SUFYAN_UYAYNAH` (`نا`): 'Abd Allah ibn al-Zubayr al-Humaydi from Sufyan ibn 'Uyaynah, on the page above.
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_YAHYA_ANSARI` (`نا`): Sufyan ibn 'Uyaynah from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أخبرني`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same isnad entry as R129. `أبو عبد الله` is al-Hakim, named in full as `أبو عبد الله الحافظ` in the first path.
+  - `سفيان` is Ibn 'Uyaynah: al-Bayhaqi adds on this page that al-Bukhari has it `عن الحميدي` and Muslim `عن ابن أبي عمر عن سفيان`, and al-Humaydi's own route from him is R2.
+  - `أبو بكر أحمد بن إسحاق بن أيوب الفقيه` is the shaykh of al-Hakim known as al-Sibghi. The same segment (`أحمد بن إسحاق بن أيوب الفقيه، ثنا بشر بن موسى، ثنا الحميدي، ثنا سفيان`) is in al-Mustadrak #1346 (2266:1359, printed 1/518).
+  - The matn is printed once for both paths, after the last one, with no statement of whose wording it is. It has `وأن لكل امرئ ما نوى` and `ينكحها`.
+
+## R131: al-Sunan al-Saghir #1 (1/7)
+- **Collection:** al-Sunan al-Saghir by al-Bayhaqi (السنن الصغير للبيهقي)
+- **Turath Book ID:** `12415`
+- **Page ID:** `3`
+- **Turath URL:** https://app.turath.io/book/12415?page=3
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ الْحَافِظُ وَأَبُو زَكَرِيَّا يَحْيَى بْنُ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ يَحْيَى الْمُزَكِّي قَالَا: نا أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ يَعْقُوبَ الشَّيْبَانِيُّ، أنا أَبُو أَحْمَدَ مُحَمَّدُ بْنُ عَبْدِ الْوَهَّابِ الْفَرَّاءُ، نا جَعْفَرُ بْنُ عَوْنٍ، أنا يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، قَالَ: سَمِعْتُ عُمَرَ، ﵁ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لِامْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / نا / أنا / نا / أنا / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_JAFAR_AWN` > `NAR_MUH_ABD_WAHHAB_FARRA` > `NAR_IBN_AKHRAM` > `NAR_HAKIM` > `COL_BAYHAQI_SAGHIR`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_SAGHIR` <- `NAR_HAKIM` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Saghir) from Abu 'Abd Allah al-Hakim, on the page above.
+  - `NAR_HAKIM` <- `NAR_IBN_AKHRAM` (`نا`): Abu 'Abd Allah al-Hakim from Abu 'Abd Allah Muhammad ibn Ya'qub al-Shaybani, Ibn al-Akhram, on the page above.
+  - `NAR_IBN_AKHRAM` <- `NAR_MUH_ABD_WAHHAB_FARRA` (`أنا`): Abu 'Abd Allah Muhammad ibn Ya'qub al-Shaybani, Ibn al-Akhram from Muhammad ibn 'Abd al-Wahhab al-Farra', on the page above.
+  - `NAR_MUH_ABD_WAHHAB_FARRA` <- `NAR_JAFAR_AWN` (`نا`): Muhammad ibn 'Abd al-Wahhab al-Farra' from Ja'far ibn 'Awn, on the page above.
+  - `NAR_JAFAR_AWN` <- `NAR_YAHYA_ANSARI` (`أنا`): Ja'far ibn 'Awn from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The first shaykh is paired: al-Hakim and `أبو زكريا يحيى بن إبراهيم بن محمد بن يحيى المزكي` (`قالا`). Only al-Hakim is in the chain.
+  - `أبو عبد الله محمد بن يعقوب الشيباني` is Ibn al-Akhram, not Abu al-'Abbas al-Asamm of R125, although both are Muhammad ibn Ya'qub of Naysabur and both are shaykhs of al-Hakim. The segment `محمد بن يعقوب الشيباني، ثنا محمد بن عبد الوهاب الفراء، أنبأ جعفر بن عون` recurs in al-Mustadrak #880 (2266:889, printed 1/367).
+  - The next entry on the page, #2, has Ibn al-Akhram, Ibrahim ibn 'Abd Allah al-Sa'di, Yazid ibn Harun, Yahya with `بمثله`. It has no route number in this group (compare the note on R125).
+  - Al-Bayhaqi opens the book with this Hadith and explains the choice on the next page (12415:4), quoting 'Abd al-Rahman ibn Mahdi that whoever writes a book should begin with it.
+
+## R132: Hilyat al-Awliya' (6/342), rejected route from Abu Sa'id
+- **Collection:** Hilyat al-Awliya' by Abu Nu'aym al-Asbahani (حلية الأولياء وطبقات الأصفياء)
+- **Turath Book ID:** `10495`
+- **Page ID:** `2262`
+- **Turath URL:** https://app.turath.io/book/10495?page=2262
+- **Verbatim Arabic Chain:** حدثنا أبو بكر الطلحي ثنا عبد الله بن يحيى بن معاوية ثنا عبد الله بن إبراهيم بن عبد الرحمن البارودي ثنا نوح بن حبيب القومسي ثنا عبد المجيد بن عبد العزيز بن أبي رواد عن مالك بن أنس عن زيد بن أسلم عن عطاء بن يسار عن أبي سعيد الخدري قال قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** إنما الأعمال بالنيات ولكل امرئ ما نوى، فمن كانت هجرته إلى دنيا يصيبها، أو امرأة ينكحها، فهجرته إلى ما هاجر إليه
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / ثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_ABU_SAID` > `NAR_ATA_YASAR` > `NAR_ZAYD_ASLAM` > `NAR_MALIK` > `NAR_ABD_MAJID_RAWWAD` > `NAR_NUH_HABIB` > `NAR_ABDULLAH_IBRAHIM_BARUDI` > `NAR_ABU_BAKR_TALHI` > `COL_HILYAH`
+- **Edge-by-Edge Proof:**
+  - `COL_HILYAH` <- `NAR_ABU_BAKR_TALHI` (`حدثنا`): Abu Nu'aym al-Asbahani (Hilyat al-Awliya') from Abu Bakr al-Talhi ('Abd Allah ibn Yahya ibn Mu'awiyah), on the page above.
+  - `NAR_ABU_BAKR_TALHI` <- `NAR_ABDULLAH_IBRAHIM_BARUDI` (`ثنا`): Abu Bakr al-Talhi ('Abd Allah ibn Yahya ibn Mu'awiyah) from 'Abd Allah ibn Ibrahim ibn 'Abd al-Rahman al-Barudi, on the page above.
+  - `NAR_ABDULLAH_IBRAHIM_BARUDI` <- `NAR_NUH_HABIB` (`ثنا`): 'Abd Allah ibn Ibrahim ibn 'Abd al-Rahman al-Barudi from Nuh ibn Habib al-Qumisi, on the page above.
+  - `NAR_NUH_HABIB` <- `NAR_ABD_MAJID_RAWWAD` (`ثنا`): Nuh ibn Habib al-Qumisi from 'Abd al-Majid ibn 'Abd al-'Aziz ibn Abi Rawwad, on the page above.
+  - `NAR_ABD_MAJID_RAWWAD` <- `NAR_MALIK` (`عن`): 'Abd al-Majid ibn 'Abd al-'Aziz ibn Abi Rawwad from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_ZAYD_ASLAM` (`عن`): Malik ibn Anas from Zayd ibn Aslam, on the page above.
+  - `NAR_ZAYD_ASLAM` <- `NAR_ATA_YASAR` (`عن`): Zayd ibn Aslam from 'Ata' ibn Yasar, on the page above.
+  - `NAR_ATA_YASAR` <- `COMP_ABU_SAID` (`عن`): 'Ata' ibn Yasar from Abu Sa'id al-Khudri, on the page above.
+  - `COMP_ABU_SAID` <- `PROPHET` (`قال`): Abu Sa'id al-Khudri from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Defective route: disclosed defective route; not a corroboration.** It does not raise the count of authentic Companions (1 of 1).
+  - Verdict on the same page: `غريب من حديث مالك عن زيد تفرد به عبد المجيد، ومشهوره وصحيحه ما في الموطأ مالك عن يحيى بن سعيد`.
+  - Verdict of Abu Hatim (al-'Ilal, 1350:890, printed 2/264 #362), asked about this very isnad from Nuh ibn Habib: `هَذَا حديثٌ باطلٌ ليس له أصلٌ؛ إِنَّمَا هُوَ: مالكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إبراهيم التَّيْمِيِّ، عن عَلْقَمةَ ابن وَقَّاص، عَنْ عُمَرَ، عَنِ النبيِّ (ص)`.
+  - Verdict of al-Daraqutni (al-'Ilal, 9082:495, printed 2/193 #213): `فَرَوَاهُ عَبْدُ الْمَجِيدِ بْنُ عَبْدِ الْعَزِيزِ بْنِ أَبِي رَوَّادٍ، عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، وَلَمْ يُتَابَعْ عَلَيْهِ`; and at 9082:3992 (printed 11/253 #2269), after the version of Malik's students from Yahya ibn Sa'id: `وَهُوَ الصَّحِيحُ`.
+  - Verdict of al-Khalili (al-Irshad, 12993:14, printed 1/166 to 167): `وَهُوَ غَيْرُ مَحْفُوظٍ مِنْ حَدِيثِ زَيْدِ بْنِ أَسْلَمَ بِوَجْهٍ، فَهَذَا مِمَّا أَخْطَأَ فِيهِ الثِّقَةُ عَنِ الثِّقَةِ`. He names two students of 'Abd al-Majid, Nuh and Ibrahim ibn 'Atiq, so he places the slip on 'Abd al-Majid.
+  - One person printed twice. The page has `أبو بكر الطلحي ثنا عبد الله بن يحيى بن معاوية`, as if two men. Abu Bakr al-Talhi is himself 'Abd Allah ibn Yahya ibn Mu'awiyah: Abu Nu'aym says `حدثنا أبو بكر عبد الله بن يحيى بن معاوية الطلحي` at 10495:2825 (8/121) and 10495:2629 (7/318), and Tarikh al-Islam lists him under that name with Abu Nu'aym as his student (12397:12697, printed 26/210). The same doubling is printed at 10495:2746 (8/42). The chain therefore has one node, `NAR_ABU_BAKR_TALHI`; the extra `ثنا` is a copyist or printing slip by this evidence, not by an editor's note. [Needs Primary Verification]
+  - 'Abd Allah ibn Ibrahim ibn 'Abd al-Rahman al-Barudi: no biography found on Turath; identity rests on this isnad only. [Needs Primary Verification]
+  - The matn on this page lacks the clause on emigration to Allah and His Messenger.
+- **Status after the rijal pass:** Closed: Abu Bakr al-Talhi is one man. Al-Zayla'i quotes the same isnad without the extra `ثنا` (`book_id: 11428`, `page_id: 336`). Corrected: the nisbah is `الباوردي` (al-Bawardi), not the printed `البارودي` (`book_id: 3722`, `page_id: 16107`). Still open: he has no biography. See `NAR_ABU_BAKR_TALHI` and `NAR_ABDULLAH_IBRAHIM_BARUDI`.
+
+## R133: Musnad al-Shihab #1173 (2/196), rejected route from Abu Sa'id
+- **Collection:** Musnad al-Shihab by al-Quda'i (مسند الشهاب)
+- **Turath Book ID:** `13163`
+- **Page ID:** `1781`
+- **Turath URL:** https://app.turath.io/book/13163?page=1781
+- **Verbatim Arabic Chain:** أنا ذُو النُّونِ بْنُ أَحْمَدَ الْعَطَّارُ، نا أَبُو الْفَضْلِ، أَحْمَدُ بْنُ أَبِي عِمْرَانَ الْهَرَوِيُّ بِمَكَّةَ، نا أَبُو حَامِدٍ، أَحْمَدُ بْنُ مُحَمَّدٍ الْقَنَادِكِيُّ الْهَرَوِيُّ بِهَرَاةَ، نا الْحَسَنُ بْنُ سُفْيَانَ، نا نُوحُ بْنُ حَبِيبٍ، نا عَبْدُ الْمَجِيدِ بْنُ عَبْدِ الْعَزِيزِ، نا مَالِكُ بْنُ أَنَسٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَلِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أنا / نا / نا / نا / نا / نا / نا / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_ABU_SAID` > `NAR_ATA_YASAR` > `NAR_ZAYD_ASLAM` > `NAR_MALIK` > `NAR_ABD_MAJID_RAWWAD` > `NAR_NUH_HABIB` > `NAR_HASAN_SUFYAN` > `NAR_ABU_HAMID_QANADIKI` > `NAR_AHMAD_ABI_IMRAN_HARAWI` > `NAR_DHU_NUN_ATTAR` > `COL_QUDAI`
+- **Edge-by-Edge Proof:**
+  - `COL_QUDAI` <- `NAR_DHU_NUN_ATTAR` (`أنا`): al-Quda'i (Musnad al-Shihab) from Dhu al-Nun ibn Ahmad al-'Attar, on the page above.
+  - `NAR_DHU_NUN_ATTAR` <- `NAR_AHMAD_ABI_IMRAN_HARAWI` (`نا`): Dhu al-Nun ibn Ahmad al-'Attar from Abu al-Fadl Ahmad ibn Abi 'Imran al-Harawi, on the page above.
+  - `NAR_AHMAD_ABI_IMRAN_HARAWI` <- `NAR_ABU_HAMID_QANADIKI` (`نا`): Abu al-Fadl Ahmad ibn Abi 'Imran al-Harawi from Abu Hamid Ahmad ibn Muhammad al-Qanadiki al-Harawi, on the page above.
+  - `NAR_ABU_HAMID_QANADIKI` <- `NAR_HASAN_SUFYAN` (`نا`): Abu Hamid Ahmad ibn Muhammad al-Qanadiki al-Harawi from al-Hasan ibn Sufyan al-Nasawi, on the page above.
+  - `NAR_HASAN_SUFYAN` <- `NAR_NUH_HABIB` (`نا`): al-Hasan ibn Sufyan al-Nasawi from Nuh ibn Habib al-Qumisi, on the page above.
+  - `NAR_NUH_HABIB` <- `NAR_ABD_MAJID_RAWWAD` (`نا`): Nuh ibn Habib al-Qumisi from 'Abd al-Majid ibn 'Abd al-'Aziz ibn Abi Rawwad, on the page above.
+  - `NAR_ABD_MAJID_RAWWAD` <- `NAR_MALIK` (`نا`): 'Abd al-Majid ibn 'Abd al-'Aziz ibn Abi Rawwad from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_ZAYD_ASLAM` (`عن`): Malik ibn Anas from Zayd ibn Aslam, on the page above.
+  - `NAR_ZAYD_ASLAM` <- `NAR_ATA_YASAR` (`عن`): Zayd ibn Aslam from 'Ata' ibn Yasar, on the page above.
+  - `NAR_ATA_YASAR` <- `COMP_ABU_SAID` (`عن`): 'Ata' ibn Yasar from Abu Sa'id al-Khudri, on the page above.
+  - `COMP_ABU_SAID` <- `PROPHET` (`قال`): Abu Sa'id al-Khudri from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Defective route: disclosed defective route; not a corroboration.** It does not raise the count of authentic Companions (1 of 1).
+  - The full verdicts of Abu Hatim (1350:890, `هَذَا حديثٌ باطلٌ ليس له أصلٌ`) and al-Daraqutni (9082:495, `وَلَمْ يُتَابَعْ عَلَيْهِ`) are quoted under R132 and apply here.
+  - Ibn 'Asakir has the same path from al-Hasan ibn Sufyan (71:28760, printed 62/235: Muhammad ibn al-Fadl and Hibat Allah ibn Sahl, from Sa'id ibn Muhammad al-Bahiri, from Abu 'Amr ibn Hamdan, from al-Hasan ibn Sufyan, from Nuh). His verdict at 71:28761 (printed 62/236): `هذا حديث غريب والمحفوظ حديث مالك عن يحيى بن سعيد عن محمد بن إبراهيم عن علقمة بن أبي وقاص عن عمر`. That copy is named here and is not a separate route.
+  - The same page of Ibn 'Asakir lists al-Hasan ibn Sufyan al-Nasawi and Musa ibn Harun al-Hammal among the students of Nuh ibn Habib.
+  - Ahmad ibn Abi 'Imran al-Harawi is the ascetic resident of Makkah (Siyar 10906:10522, printed 17/111, `المجاور، شيخ الحرم`), matching `بمكة` in this isnad.
+  - Abu Hamid al-Qanadiki: no biography found on Turath. Dhu al-Nun ibn Ahmad al-'Attar may be the Dhu al-Nun ibn Ahmad ibn Muhammad, Abu al-Fayd al-Misri, printed `العصار`, of Tarikh al-Islam (12397:14703, printed 30/150); the surname differs, so they are not joined. [Needs Primary Verification]
+- **Status after the rijal pass:** Narrowed: Dhu al-Nun is probably `ذو النون بن أحمد بن محمد، أبو الفيض المصري العصار`; al-Quda'i prints both surnames for one shaykh (`book_id: 13163`, `page_id: 1989`). The join is an inference [Needs Primary Verification]. Al-Qanadiki is still without a biography. See `NAR_DHU_NUN_ATTAR` and `NAR_ABU_HAMID_QANADIKI`.
+
+## R134: al-Irshad #28 (1/233), rejected route from Abu Sa'id
+- **Collection:** al-Irshad fi Ma'rifat 'Ulama' al-Hadith by al-Khalili (الإرشاد في معرفة علماء الحديث)
+- **Turath Book ID:** `12993`
+- **Page ID:** `98`
+- **Turath URL:** https://app.turath.io/book/12993?page=98
+- **Verbatim Arabic Chain:** أَخْبَرَنَا مُحَمَّدُ بْنُ إِسْحَاقَ الْكَيْسَانِيُّ، حَدَّثَنَا أَبِي، وَأَحْمَدُ بْنُ الْهَيْثَمِ الْيَمَانِيُّ، وَعَلِيُّ بْنُ مَهْرَوَيْهِ، قَالُوا: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْحَاقَ الصَّغَانِيُّ، حَدَّثَنَا نُوحُ بْنُ أَبِي حَبِيبٍ، وَكَانَ ثَبْتًا، حَدَّثَنَا عَبْدُ الْمَجِيدِ بْنُ عَبْدِ الْعَزِيزِ بْنِ أَبِي رَوَّادٍ، حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: قَالَ النَّبِيُّ ﷺ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / حدثنا / حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_ABU_SAID` > `NAR_ATA_YASAR` > `NAR_ZAYD_ASLAM` > `NAR_MALIK` > `NAR_ABD_MAJID_RAWWAD` > `NAR_NUH_HABIB` > `NAR_SAGHANI` > `NAR_ISHAQ_KAYSANI` > `NAR_MUH_ISHAQ_KAYSANI` > `COL_IRSHAD_KHALILI`
+- **Edge-by-Edge Proof:**
+  - `COL_IRSHAD_KHALILI` <- `NAR_MUH_ISHAQ_KAYSANI` (`أخبرنا`): Abu Ya'la al-Khalili (al-Irshad) from Muhammad ibn Ishaq al-Kaysani, on the page above.
+  - `NAR_MUH_ISHAQ_KAYSANI` <- `NAR_ISHAQ_KAYSANI` (`حدثنا`): Muhammad ibn Ishaq al-Kaysani from Ishaq ibn Muhammad al-Kaysani, on the page above.
+  - `NAR_ISHAQ_KAYSANI` <- `NAR_SAGHANI` (`حدثنا`): Ishaq ibn Muhammad al-Kaysani from Muhammad ibn Ishaq al-Saghani, on the page above.
+  - `NAR_SAGHANI` <- `NAR_NUH_HABIB` (`حدثنا`): Muhammad ibn Ishaq al-Saghani from Nuh ibn Habib al-Qumisi, on the page above.
+  - `NAR_NUH_HABIB` <- `NAR_ABD_MAJID_RAWWAD` (`حدثنا`): Nuh ibn Habib al-Qumisi from 'Abd al-Majid ibn 'Abd al-'Aziz ibn Abi Rawwad, on the page above.
+  - `NAR_ABD_MAJID_RAWWAD` <- `NAR_MALIK` (`حدثنا`): 'Abd al-Majid ibn 'Abd al-'Aziz ibn Abi Rawwad from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_ZAYD_ASLAM` (`عن`): Malik ibn Anas from Zayd ibn Aslam, on the page above.
+  - `NAR_ZAYD_ASLAM` <- `NAR_ATA_YASAR` (`عن`): Zayd ibn Aslam from 'Ata' ibn Yasar, on the page above.
+  - `NAR_ATA_YASAR` <- `COMP_ABU_SAID` (`عن`): 'Ata' ibn Yasar from Abu Sa'id al-Khudri, on the page above.
+  - `COMP_ABU_SAID` <- `PROPHET` (`قال`): Abu Sa'id al-Khudri from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Defective route: disclosed defective route; not a corroboration.** It does not raise the count of authentic Companions (1 of 1).
+  - Verdict of the compiler himself, in the lines that introduce this isnad (12993:97, printed 1/233): `عَبْدُ الْمَجِيدِ بْنُ عَبْدِ الْعَزِيزِ بْنِ أَبِي رَوَّادٍ ثِقَةٌ، لَكِنَّهُ أَخْطَأَ فِي أَحَادِيثَ`; and at 12993:14 (printed 1/166 to 167): `وَهُوَ غَيْرُ مَحْفُوظٍ مِنْ حَدِيثِ زَيْدِ بْنِ أَسْلَمَ بِوَجْهٍ، فَهَذَا مِمَّا أَخْطَأَ فِيهِ الثِّقَةُ عَنِ الثِّقَةِ`.
+  - The full verdicts of Abu Hatim (1350:890, `هَذَا حديثٌ باطلٌ ليس له أصلٌ`) and al-Daraqutni (9082:495, `وَلَمْ يُتَابَعْ عَلَيْهِ`) are quoted under R132 and apply here.
+  - Three shaykhs of al-Kaysani are named together (`أبي`, `أحمد بن الهيثم اليماني`, `علي بن مهرويه`, `قالوا`). Only the first, his father, is in the chain. The father is named `إسحاق بن محمد الكيساني` at 12993:135 and 12993:359.
+  - The page prints `نوح بن أبي حبيب`, and so does 12993:14. The other sources have Nuh ibn Habib, with the same shaykh and the same Hadith.
+  - Only the opening words of the matn are given.
+
+## R135: A'lam al-Hadith (1/111), rejected route from Abu Sa'id
+- **Collection:** A'lam al-Hadith, commentary on Sahih al-Bukhari, by al-Khattabi (أعلام الحديث)
+- **Turath Book ID:** `16946`
+- **Page ID:** `15`
+- **Turath URL:** https://app.turath.io/book/16946?page=15
+- **Verbatim Arabic Chain:** حدثنا إبراهيم بن فراس، قال: حدثناه موسى بن هارون قال: حدثنا نوح بن حبيب قال: حدثنا عبد المجيد بن عبد العزيز بن أبي رواد قال: حدثنا مالك بن أنس، عن زيد بن أسلم، عن عطاء بن يسار، عن أبي سعيد الخدري قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** إنما الأعمال بالنية ولكل امرئ ما نوى
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثناه / حدثنا / حدثنا / حدثنا / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_ABU_SAID` > `NAR_ATA_YASAR` > `NAR_ZAYD_ASLAM` > `NAR_MALIK` > `NAR_ABD_MAJID_RAWWAD` > `NAR_NUH_HABIB` > `NAR_MUSA_HARUN` > `NAR_IBRAHIM_FIRAS` > `COL_ALAM_HADITH_KHATTABI`
+- **Edge-by-Edge Proof:**
+  - `COL_ALAM_HADITH_KHATTABI` <- `NAR_IBRAHIM_FIRAS` (`حدثنا`): Abu Sulayman al-Khattabi (A'lam al-Hadith) from Ibrahim ibn Firas, on the page above.
+  - `NAR_IBRAHIM_FIRAS` <- `NAR_MUSA_HARUN` (`حدثناه`): Ibrahim ibn Firas from Musa ibn Harun al-Hammal, on the page above.
+  - `NAR_MUSA_HARUN` <- `NAR_NUH_HABIB` (`حدثنا`): Musa ibn Harun al-Hammal from Nuh ibn Habib al-Qumisi, on the page above.
+  - `NAR_NUH_HABIB` <- `NAR_ABD_MAJID_RAWWAD` (`حدثنا`): Nuh ibn Habib al-Qumisi from 'Abd al-Majid ibn 'Abd al-'Aziz ibn Abi Rawwad, on the page above.
+  - `NAR_ABD_MAJID_RAWWAD` <- `NAR_MALIK` (`حدثنا`): 'Abd al-Majid ibn 'Abd al-'Aziz ibn Abi Rawwad from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_ZAYD_ASLAM` (`عن`): Malik ibn Anas from Zayd ibn Aslam, on the page above.
+  - `NAR_ZAYD_ASLAM` <- `NAR_ATA_YASAR` (`عن`): Zayd ibn Aslam from 'Ata' ibn Yasar, on the page above.
+  - `NAR_ATA_YASAR` <- `COMP_ABU_SAID` (`عن`): 'Ata' ibn Yasar from Abu Sa'id al-Khudri, on the page above.
+  - `COMP_ABU_SAID` <- `PROPHET` (`قال`): Abu Sa'id al-Khudri from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Defective route: disclosed defective route; not a corroboration.** It does not raise the count of authentic Companions (1 of 1).
+  - Source upgraded. The plan had this chain only as a quotation by al-Qutb al-Halabi (653:19 to 20, printed 1/320 to 321). It is printed in al-Khattabi's own book (16946:15), so the chain is primary and ends at `COL_ALAM_HADITH_KHATTABI`. The two texts agree in names and order.
+  - Verdict of al-Khattabi on the same page: `وهذا عند أهل المعرفة بالحديث مقلوب، وإنما هو إسناد حديث آخر ألصق به هذا المتن. ويقال: إن الغلط إنما جاء فيه من قبل نوح بن حبيب البذشي`. On the page before (16946:14, printed 1/110): `ولا أعلم خلافا بين أهل الحديث في أن هذا الخبر لم يصح مسندا عن النبي ﷺ إلا من رواية عمر بن الخطاب`.
+  - Al-Qutb al-Halabi disagrees on who slipped (653:20, printed 1/321), since 'Ali ibn al-Hasan al-Dhuhli also has it from 'Abd al-Majid: `فانتفى أن يكون الغلط من نوحٍ؛ لأنَّ نوحًا، وعلي بن الحسن الذهلي روياه عن عبد المجيد`, and `والظاهر أنَّ الغلط من شيخهما عبد المجيد؟!`. Both agree that the route is an error.
+  - The full verdicts of Abu Hatim (1350:890, `هَذَا حديثٌ باطلٌ ليس له أصلٌ`) and al-Daraqutni (9082:495, `وَلَمْ يُتَابَعْ عَلَيْهِ`) are quoted under R132 and apply here.
+  - Ibrahim ibn Firas may be Abu Ishaq Ibrahim ibn Ahmad ibn Firas al-'Abqasi al-Makki of Tarikh al-Islam (12397:12308, printed 25/294); the isnad gives no more than `إبراهيم بن فراس`. [Needs Primary Verification]
+  - The page continues `فذكر نحوا من حديث عمر`, so the matn is an opening only.
+- **Status after the rijal pass:** Closed: Ibrahim ibn Firas is Ibrahim ibn Ahmad ibn Firas al-'Abqasi of Makkah (`book_id: 7861`, `page_id: 3229`; `book_id: 12750`, `page_id: 582`). See `NAR_IBRAHIM_FIRAS`.
+
+## R136: Tarikh Dimashq (7/219), rejected route from Anas
+- **Collection:** Tarikh Dimashq by Ibn 'Asakir (تاريخ دمشق)
+- **Turath Book ID:** `71`
+- **Page ID:** `2940`
+- **Turath URL:** https://app.turath.io/book/71?page=2940
+- **Verbatim Arabic Chain:** أخبرنا أبو النضر عبد الرحمن بن عبد الجبار بن عثمان وأبو الحسن محمد بن علي بن محمد بن الطبيب وأخته حرة وأبو القاسم عبد الرشيد بن أسعد بن إسماعيل وأبو طالب المطهر بن يعلى بن عوض العلوي بهراة وأبو الرضا أسعد بن محمد بن أبي عاصم الماليني بأوبرة قرية من قرى مالين قالوا أنا الفقيه أبو عبد الله محمد بن علي بن محمد العميري الهروي أنا أبو منصور محمد بن جبريل بن ماح الفقيه أنا أبو الطيب محمد بن أحمد بن حمدون بنيسابور أنا إبراهيم بن محمود نا أبو هبيرة محمد بن الوليد الدمشقي نا أبو مسهر نا يزيد بن السمط نا الأوزاعي عن يحيى بن سعيد عن محمد بن إبراهيم عن أنس بن مالك أن النبي (ﷺ) قال
+- **Verbatim Arabic Matn:** إنما الأعمال بالنيات ولكل أمرئ ما نوى فمن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله ومن كانت هجرته إلى امرأة ينكحها أو دنيا يصيبها فهجرته إلى ما هاجر إليه
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أنا / أنا / أنا / أنا / نا / نا / نا / نا / عن / عن / عن / أن (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_ANAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_AWZAI` > `NAR_YAZID_SIMT` > `NAR_ABU_MUSHIR` > `NAR_ABU_HUBAYRAH_DIMASHQI` > `NAR_IBRAHIM_MAHMUD_NAYSABURI` > `NAR_ABU_TAYYIB_HAMDUN` > `NAR_MUH_JIBRIL_MAH` > `NAR_UMAYRI_HARAWI` > `NAR_ABU_NADR_FAMI` > `COL_TARIKH_DIMASHQ`
+- **Edge-by-Edge Proof:**
+  - `COL_TARIKH_DIMASHQ` <- `NAR_ABU_NADR_FAMI` (`أخبرنا`): Ibn 'Asakir (Tarikh Dimashq) from Abu al-Nadr 'Abd al-Rahman ibn 'Abd al-Jabbar al-Fami, on the page above.
+  - `NAR_ABU_NADR_FAMI` <- `NAR_UMAYRI_HARAWI` (`أنا`): Abu al-Nadr 'Abd al-Rahman ibn 'Abd al-Jabbar al-Fami from Abu 'Abd Allah Muhammad ibn 'Ali al-'Umayri al-Harawi, on the page above.
+  - `NAR_UMAYRI_HARAWI` <- `NAR_MUH_JIBRIL_MAH` (`أنا`): Abu 'Abd Allah Muhammad ibn 'Ali al-'Umayri al-Harawi from Abu Mansur Muhammad ibn Jibril ibn Mah, on the page above.
+  - `NAR_MUH_JIBRIL_MAH` <- `NAR_ABU_TAYYIB_HAMDUN` (`أنا`): Abu Mansur Muhammad ibn Jibril ibn Mah from Abu al-Tayyib Muhammad ibn Ahmad ibn Hamdun, on the page above.
+  - `NAR_ABU_TAYYIB_HAMDUN` <- `NAR_IBRAHIM_MAHMUD_NAYSABURI` (`أنا`): Abu al-Tayyib Muhammad ibn Ahmad ibn Hamdun from Ibrahim ibn Mahmud ibn Hamzah al-Naysaburi, on the page above.
+  - `NAR_IBRAHIM_MAHMUD_NAYSABURI` <- `NAR_ABU_HUBAYRAH_DIMASHQI` (`نا`): Ibrahim ibn Mahmud ibn Hamzah al-Naysaburi from Abu Hubayrah Muhammad ibn al-Walid al-Dimashqi, on the page above.
+  - `NAR_ABU_HUBAYRAH_DIMASHQI` <- `NAR_ABU_MUSHIR` (`نا`): Abu Hubayrah Muhammad ibn al-Walid al-Dimashqi from Abu Mushir 'Abd al-A'la ibn Mushir, on the page above.
+  - `NAR_ABU_MUSHIR` <- `NAR_YAZID_SIMT` (`نا`): Abu Mushir 'Abd al-A'la ibn Mushir from Yazid ibn al-Simt, on the page above.
+  - `NAR_YAZID_SIMT` <- `NAR_AWZAI` (`نا`): Yazid ibn al-Simt from 'Abd al-Rahman ibn 'Amr al-Awza'i, on the page above.
+  - `NAR_AWZAI` <- `NAR_YAHYA_ANSARI` (`عن`): 'Abd al-Rahman ibn 'Amr al-Awza'i from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `COMP_ANAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from Anas ibn Malik, on the page above.
+  - `COMP_ANAS` <- `PROPHET` (`أن`): Anas ibn Malik from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Defective route: disclosed defective route; not a corroboration.** It does not raise the count of authentic Companions (1 of 1).
+  - Verdict of the compiler on the same page: `المحفوظ حديث محمد بن إبراهيم عن علقمة بن وقاص عن عمر وهذا غريب جدا`. The slip replaces 'Alqamah from 'Umar with Anas; the Common Link, Yahya ibn Sa'id, is unchanged.
+  - Ibn Hajar (Muwafaqat al-Khubr al-Khabar, 18611:716, printed 2/246): `وحديث أنس أخرجه ابن عساكر في أماليه وفي سنده ضعف`.
+  - Six shaykhs of Ibn 'Asakir are named together (`أبو النضر`, `أبو الحسن محمد بن علي`, his sister `حرة`, `أبو القاسم عبد الرشيد`, `أبو طالب المطهر`, `أبو الرضا أسعد`, `قالوا`). Only the first is in the chain; he is al-Fami, a student of al-'Umayri (Siyar 10906:12626, printed 20/298, prints `محمد بن علي العمري`; 10906:11766, printed 19/70, lists him among the students of al-'Umayri).
+  - Links confirmed outside this isnad: Yazid ibn al-Simt from al-Awza'i, and Abu Mushir from Yazid (Tahdhib al-Kamal 3722:17264, printed 32/149); Ibrahim ibn Mahmud from Abu Hubayrah (71:2939); Abu al-Tayyib ibn Hamdun from Ibrahim (71:2940 and Siyar 10906:8784, printed 14/79); al-'Umayri from Ibn Mah (Tarikh al-Islam 12397:16041, printed 33/315).
+
+## R137: al-Hakim, Tarikh Naysabur, quoted by Ibn Hajar (2/248), rejected route from Hazzal
+- **Collection:** Tarikh Naysabur by al-Hakim (تاريخ نيسابور), quoted in Muwafaqat al-Khubr al-Khabar by Ibn Hajar (موافقة الخبر الخبر)
+- **Turath Book ID:** `18611`
+- **Page ID:** `718`
+- **Turath URL:** https://app.turath.io/book/18611?page=718
+- **Verbatim Arabic Chain:** [الحاكم] في ترجمة أبي بكر محمد بن أحمد بن بالويه من روايته عن محمد بن يونس عن روح بن عبادة عن شعبة ... وبه إلى شعبة عن محمد بن المنكدر عن ابن هزال عن أبيه عن النبي ﷺ قال
+- **Verbatim Arabic Matn:** فذكر مثله (the wording is not printed; Ibn Hajar refers back to the well known matn)
+- **Transmission Terms (`صيغ الأداء`):** عن / عن / عن / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_HAZZAL` > `NAR_IBN_HAZZAL` > `NAR_IBN_MUNKADIR` > `NAR_SHUBAH` > `NAR_RAWH_UBADAH` > `NAR_KUDAYMI` > `NAR_IBN_BALUYAH` > `NAR_HAKIM`
+- **Edge-by-Edge Proof:**
+  - `NAR_HAKIM` <- `NAR_IBN_BALUYAH` (`عن`): Abu 'Abd Allah al-Hakim from Abu Bakr Muhammad ibn Ahmad ibn Baluyah, in Ibn Hajar's quotation on the page above.
+  - `NAR_IBN_BALUYAH` <- `NAR_KUDAYMI` (`عن`): Abu Bakr Muhammad ibn Ahmad ibn Baluyah from Muhammad ibn Yunus al-Kudaymi, in Ibn Hajar's quotation on the page above.
+  - `NAR_KUDAYMI` <- `NAR_RAWH_UBADAH` (`عن`): Muhammad ibn Yunus al-Kudaymi from Rawh ibn 'Ubadah, in Ibn Hajar's quotation on the page above.
+  - `NAR_RAWH_UBADAH` <- `NAR_SHUBAH` (`عن`): Rawh ibn 'Ubadah from Shu'bah ibn al-Hajjaj, in Ibn Hajar's quotation on the page above.
+  - `NAR_SHUBAH` <- `NAR_IBN_MUNKADIR` (`عن`): Shu'bah ibn al-Hajjaj from Muhammad ibn al-Munkadir, in Ibn Hajar's quotation on the page above.
+  - `NAR_IBN_MUNKADIR` <- `NAR_IBN_HAZZAL` (`عن`): Muhammad ibn al-Munkadir from Ibn Hazzal (identified by Ibn Hajar as Nu'aym), in Ibn Hajar's quotation on the page above.
+  - `NAR_IBN_HAZZAL` <- `COMP_HAZZAL` (`عن`): Ibn Hazzal (identified by Ibn Hajar as Nu'aym) from Hazzal ibn Yazid al-Aslami, in Ibn Hajar's quotation on the page above.
+  - `COMP_HAZZAL` <- `PROPHET` (`قال`): Hazzal ibn Yazid al-Aslami from Prophet Muhammad ﷺ, in Ibn Hajar's quotation on the page above.
+- **Notes:**
+  - **Defective route: disclosed defective route; not a corroboration.** It does not raise the count of authentic Companions (1 of 1).
+  - Secondhand chain. Tarikh Naysabur is not on the page cited; the chain is known here only from Ibn Hajar's quotation, and from the editors of al-Tawdih who cite the same place (13252:578, printed 2/161, footnote 1). The words in square brackets are supplied and `...` marks skipped text. [Needs Primary Verification]
+  - Verdict of al-Hakim's teacher Abu 'Ali al-Hafiz, on the same page: `قال الحاكم: ذكرته لأبي علي الحافظ فأنكره جدا وقال لي: قل لأبي بكر لا يحدث به بعد هذا`.
+  - Verdict of Ibn Hajar, on the same page: `محمد بن يونس شيخه هو الكديمي، وهو معروف بالضعف، والمحفوظ بالسند المذكور قصة ماعز، فلعله دخل عليه حديث في حديث. وهزال هو ابن يزيد الأسلمي وهو صحابي معروف، واسم ابنه نعيم، وهو مختلف في صحبته`.
+  - On al-Kudaymi, al-Dhahabi (Mizan 1692:2104, printed 4/74 #8353) opens with `أحد المتروكين` and reports from Ibn 'Adi `قد اتهم الكديمي بالوضع`; al-Daraqutni (1692:2105, printed 4/75): `يتهم بوضع الحديث`.
+  - Al-Hakim first gives the same lower isnad with the sound ending, Shu'bah from Yahya ibn Sa'id `بالسند المعروف`. Only the second ending, to Hazzal, is this route.
+  - The usual text with the ending Ibn al-Munkadir from Ibn Hazzal from his father is the account of Ma'iz (Tahdhib al-Kamal 3722:18598, printed 34/481), which supports Ibn Hajar's explanation. That entry keeps `ابن هزال` and Nu'aym ibn Hazzal in separate lines, so the name Nu'aym is Ibn Hajar's identification. [Needs Primary Verification]
+  - The link of Ibn Baluyah to al-Kudaymi, and of al-Hakim to Ibn Baluyah, is in Siyar (10906:9690, printed 15/419).
+- **Status after the rijal pass:** Still open. The name of Ibn Hazzal is not settled: Nu'aym by Ibn Hajar, or his grandson Yazid ibn Nu'aym by another view (`book_id: 8609`, `page_id: 627`). See `NAR_IBN_HAZZAL`.
+
+## R138: al-Kamil #656 (4/44), rejected stem from 'Umar
+- **Collection:** al-Kamil fi Du'afa' al-Rijal by Ibn 'Adi (الكامل في ضعفاء الرجال)
+- **Turath Book ID:** `12579`
+- **Page ID:** `1624`
+- **Turath URL:** https://app.turath.io/book/12579?page=1624
+- **Verbatim Arabic Chain:** حَدَّثَنَا الْحَسَنُ بْنُ عَلِيِّ بْنِ الحسين بن الحارث الهمذاني، حَدَّثَنا مُحَمد بْنُ عُبَيد الْهَمَذَانِيُّ، حَدَّثَنا الربيع بْن زياد أبو عَمْرو الضَّبِّيُّ عَنْ مُحَمد بْنِ عَمْرو عَنْ مُحَمد بْنِ إِبْرَاهِيمَ التَّيْمِيِّ عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ عَنْ عُمَر بْنِ الْخَطَّابِ عَنِ النَّبِيِّ ﷺ قَال
+- **Verbatim Arabic Matn:** إنما الأعمال بالنية وإنما لامريء مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَإِلَى رَسُولِهِ، ومَنْ كَانَتْ هجرته لدينا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن / عن / عن (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_MUH_AMR_ALQAMAH` > `NAR_RABI_ZIYAD_DABBI` > `NAR_MUH_UBAYD_HAMDANI` > `NAR_HASAN_ALI_ABI_HINNA` > `COL_KAMIL_IBN_ADI`
+- **Edge-by-Edge Proof:**
+  - `COL_KAMIL_IBN_ADI` <- `NAR_HASAN_ALI_ABI_HINNA` (`حدثنا`): Ibn 'Adi (al-Kamil) from al-Hasan ibn 'Ali ibn Abi al-Hinna' al-Hamadhani, on the page above.
+  - `NAR_HASAN_ALI_ABI_HINNA` <- `NAR_MUH_UBAYD_HAMDANI` (`حدثنا`): al-Hasan ibn 'Ali ibn Abi al-Hinna' al-Hamadhani from Muhammad ibn 'Ubayd al-Asadi al-Hamadhani, on the page above.
+  - `NAR_MUH_UBAYD_HAMDANI` <- `NAR_RABI_ZIYAD_DABBI` (`حدثنا`): Muhammad ibn 'Ubayd al-Asadi al-Hamadhani from al-Rabi' ibn Ziyad al-Dabbi, on the page above.
+  - `NAR_RABI_ZIYAD_DABBI` <- `NAR_MUH_AMR_ALQAMAH` (`عن`): al-Rabi' ibn Ziyad al-Dabbi from Muhammad ibn 'Amr ibn 'Alqamah al-Laythi, on the page above.
+  - `NAR_MUH_AMR_ALQAMAH` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Muhammad ibn 'Amr ibn 'Alqamah al-Laythi from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Defective route: disclosed defective route; not a corroboration.** It does not raise the count of authentic Companions (1 of 1). The Companion is 'Umar, but the stem is wrong: Muhammad ibn 'Amr stands where Yahya ibn Sa'id belongs, so this is not a real parallel to the Common Link.
+  - Verdict of the compiler, running across two pages (12579:1624 to 1625, printed 4/44 to 45): `قال ابنُ عَدِي وهذا لا أصل فيه يَحْيى بْن سَعِيد الأنصاري عن مُحَمد بن إبراهيم وقد رواه، عَن يَحْيى أئمة الناس وأما عن مُحَمد بْن عَمْرو عَنْ مُحَمد بْنِ إِبْرَاهِيمَ لم يروه عنه غير الربيع بْن زياد`.
+  - Verdict of al-Daraqutni (al-'Ilal, 9082:495, printed 2/193 #213): `وَإِنَّمَا رَوَاهُ عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ عَلْقَمَةَ الرَّبِيعُ بْنُ زِيَادٍ الْهَمْدَانِيُّ وَحْدَهُ، وَلَمْ يُتَابَعْ عَلَيْهِ إِلَّا مِنْ رِوَايَةِ سَهْلِ بْنِ صُقَيْرٍ عَنْ هَؤُلَاءِ الثَّلَاثَةِ، وَقَدْ وَهِمَ عَلَيْهِ فِيهِ. وَالصَّحِيحُ حَدِيثُ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ`.
+  - Verdict of Ibn Hajar (Lisan al-Mizan, 36357:1714, printed 3/447 #3116): `وهو من غرائبه. والظاهر أنه إنما سمعه من يحيى بن سعيد، فحدَّث به عن محمد بن إبراهيم على سبيل الخطأ`.
+  - The shaykh is printed `الحسن بن علي بن الحسين بن الحارث الهمذاني`. Tarikh al-Islam (12397:11799 to 11800, printed 24/104 to 105 #76) gives this same lineage to the man known as Ibn Abi al-Hinna', a student of Muhammad ibn 'Ubayd al-Asadi. He is therefore the shaykh in R140, and one ID is used.
+  - The page prints `لدينا` for `لدنيا` and `لامريء` for `لامرئ`; the text is kept as printed.
+
+## R139: al-Thiqat (6/298 to 299), rejected stem from 'Umar
+- **Collection:** al-Thiqat by Ibn Hibban (الثقات)
+- **Turath Book ID:** `5816`
+- **Page ID:** `2410`
+- **Turath URL:** https://app.turath.io/book/5816?page=2410
+- **Verbatim Arabic Chain:** حَدَّثَنَا عَلِيُّ بْنُ أَحْمَدَ بْنِ سَعِيدٍ بِهَمْدَانَ قَالَ ثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ الأَسَدِيُّ قَالَ ثَنَا الرَّبِيعُ بْنُ زِيَادٍ عَنْ مُحَمَّدِ بْنِ عَمْرٍو اللَّيْثِيِّ عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ قَالَ سَمِعْتُ عُمَرَ يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ عَلَى هَذَا الْمِنْبَرِ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَال بِالنِّيَّاتِ وَإِنَّمَا لامرئ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ لله وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجر إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / عن / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_MUH_AMR_ALQAMAH` > `NAR_RABI_ZIYAD_DABBI` > `NAR_MUH_UBAYD_HAMDANI` > `NAR_ALI_AHMAD_SAID_HAMADHANI` > `COL_THIQAT_IBN_HIBBAN`
+- **Edge-by-Edge Proof:**
+  - `COL_THIQAT_IBN_HIBBAN` <- `NAR_ALI_AHMAD_SAID_HAMADHANI` (`حدثنا`): Ibn Hibban (al-Thiqat) from 'Ali ibn Ahmad ibn Sa'id (heard at Hamadhan), on the page above.
+  - `NAR_ALI_AHMAD_SAID_HAMADHANI` <- `NAR_MUH_UBAYD_HAMDANI` (`ثنا`): 'Ali ibn Ahmad ibn Sa'id (heard at Hamadhan) from Muhammad ibn 'Ubayd al-Asadi al-Hamadhani, on the page above.
+  - `NAR_MUH_UBAYD_HAMDANI` <- `NAR_RABI_ZIYAD_DABBI` (`ثنا`): Muhammad ibn 'Ubayd al-Asadi al-Hamadhani from al-Rabi' ibn Ziyad al-Dabbi, on the page above.
+  - `NAR_RABI_ZIYAD_DABBI` <- `NAR_MUH_AMR_ALQAMAH` (`عن`): al-Rabi' ibn Ziyad al-Dabbi from Muhammad ibn 'Amr ibn 'Alqamah al-Laythi, on the page above.
+  - `NAR_MUH_AMR_ALQAMAH` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Muhammad ibn 'Amr ibn 'Alqamah al-Laythi from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Defective route: disclosed defective route; not a corroboration.** It does not raise the count of authentic Companions (1 of 1). The Companion is 'Umar, but the stem is wrong (see R138).
+  - Remark of the compiler in the entry of al-Rabi' ibn Ziyad on the same page: `يغرب`, followed by this Hadith as the example.
+  - Verdict of Ibn Hajar, who cites this very entry (Lisan al-Mizan, 36357:1714, printed 3/447 #3116): `وهو من غرائبه. والظاهر أنه إنما سمعه من يحيى بن سعيد، فحدَّث به عن محمد بن إبراهيم على سبيل الخطأ`.
+  - al-Daraqutni (al-'Ilal, 9082:495, printed 2/193 #213) gives the same verdict, quoted under R138: `الرَّبِيعُ بْنُ زِيَادٍ الْهَمْدَانِيُّ وَحْدَهُ، وَلَمْ يُتَابَعْ عَلَيْهِ`.
+  - The matn runs over the page break to page_id 2411 (printed 6/299).
+  - 'Ali ibn Ahmad ibn Sa'id, heard at Hamadhan, has no biography found on Turath under this lineage. He is not the Andalusian Ibn Hazm (`علي بن أحمد بن سعيد بن حزم`), who lived later. [Needs Primary Verification]
+  - Audit note (2026-12-24): Printed introduction on `5816:2410` attaches `يقول على هذا المنبر` to the Prophet ﷺ (apparent transmission or edition slip).
+## R140: al-Irshad (2/631), rejected stem from 'Umar
+- **Collection:** al-Irshad fi Ma'rifat 'Ulama' al-Hadith by al-Khalili (الإرشاد في معرفة علماء الحديث)
+- **Turath Book ID:** `12993`
+- **Page ID:** `622`
+- **Turath URL:** https://app.turath.io/book/12993?page=622
+- **Verbatim Arabic Chain:** حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ مُحَمَّدِ بْنِ خَيْرَانَ الشَّيْبَانِيُّ بِهَمَذَانَ، حَدَّثَنَا الْحَسَنُ بْنُ عَلِيِّ بْنِ أَبِي الْحِنَّا التَّمِيمِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ الْأَسَدِيُّ، حَدَّثَنَا الرَّبِيعُ بْنُ زِيَادٍ الضَّبِّيُّ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى
+- **Transmission Terms (`صيغ الأداء`):** حدثني / حدثنا / حدثنا / حدثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_MUH_AMR_ALQAMAH` > `NAR_RABI_ZIYAD_DABBI` > `NAR_MUH_UBAYD_HAMDANI` > `NAR_HASAN_ALI_ABI_HINNA` > `NAR_IBN_KHAYRAN` > `COL_IRSHAD_KHALILI`
+- **Edge-by-Edge Proof:**
+  - `COL_IRSHAD_KHALILI` <- `NAR_IBN_KHAYRAN` (`حدثني`): Abu Ya'la al-Khalili (al-Irshad) from 'Abd al-Rahman ibn Muhammad ibn Khayran al-Shaybani, on the page above.
+  - `NAR_IBN_KHAYRAN` <- `NAR_HASAN_ALI_ABI_HINNA` (`حدثنا`): 'Abd al-Rahman ibn Muhammad ibn Khayran al-Shaybani from al-Hasan ibn 'Ali ibn Abi al-Hinna' al-Hamadhani, on the page above.
+  - `NAR_HASAN_ALI_ABI_HINNA` <- `NAR_MUH_UBAYD_HAMDANI` (`حدثنا`): al-Hasan ibn 'Ali ibn Abi al-Hinna' al-Hamadhani from Muhammad ibn 'Ubayd al-Asadi al-Hamadhani, on the page above.
+  - `NAR_MUH_UBAYD_HAMDANI` <- `NAR_RABI_ZIYAD_DABBI` (`حدثنا`): Muhammad ibn 'Ubayd al-Asadi al-Hamadhani from al-Rabi' ibn Ziyad al-Dabbi, on the page above.
+  - `NAR_RABI_ZIYAD_DABBI` <- `NAR_MUH_AMR_ALQAMAH` (`عن`): al-Rabi' ibn Ziyad al-Dabbi from Muhammad ibn 'Amr ibn 'Alqamah al-Laythi, on the page above.
+  - `NAR_MUH_AMR_ALQAMAH` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Muhammad ibn 'Amr ibn 'Alqamah al-Laythi from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **Defective route: disclosed defective route; not a corroboration.** It does not raise the count of authentic Companions (1 of 1). The Companion is 'Umar, but the stem is wrong (see R138).
+  - Verdict of the compiler on the same page: he opens with `وَمِنْ غَرَائِبِ حَدِيثِهِ` and closes with `تَفَرَّدَ بِهِ الرَّبِيعُ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ عَلْقَمَةَ. وَالْمَحْفُوظُ هَذَا مِنْ حَدِيثِ يَحْيَى بْنِ سَعِيدٍ الْأَنْصَارِيِّ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ`.
+  - al-Daraqutni (al-'Ilal, 9082:495, printed 2/193 #213) gives the same verdict, quoted under R138: `الرَّبِيعُ بْنُ زِيَادٍ الْهَمْدَانِيُّ وَحْدَهُ، وَلَمْ يُتَابَعْ عَلَيْهِ`.
+  - Al-Khalili also says of al-Rabi' (12993:621): `وَلَهُ أَحَادِيثُ يَتَفَرَّدُ بِهَا قَالَ الْعُلَمَاءُ: إِنَّ مَحَلَّهُ الصِّدْقُ`. The death years printed there for al-Rabi' (246 or 248) do not fit a man who heard from Yahya ibn Sa'id al-Ansari and al-A'mash. [Needs Primary Verification]
+  - Muhammad ibn 'Ubayd al-Asadi here is `محمد بن عبيد بن عبد الملك` (12993:636, printed 2/637, and Tahdhib al-Kamal 3722:13812 to 13813, which lists al-Rabi' ibn Ziyad al-Dabbi among his teachers). `عبد الرحمن بن محمد بن خيران` has an entry in Tarikh al-Islam (12397:13346, printed 27/200).
+
+## R141: al-Majruhin (1/173)
+- **Audit Status:** `rejected` (disclosed defective route, never counted as support).
+- **Collection:** al-Majruhin by Ibn Hibban (المجروحين لابن حبان ت حمدي), entry 91, Abu Bishr al-Marwazi
+- **Turath Book ID:** `151099`
+- **Page ID:** `163`
+- **Turath URL:** https://app.turath.io/book/151099?page=163
+- **Verbatim Arabic Chain:** [فحدثنا أبو بشر، 1/172] وقال: حدثنا أبي وعمي، قالا: حدثنا أبي، قال: حدثنا عثمان بن جبلة بن أبي رواد، عن شعبة، عن يحيى بن سعيد، عن محمد بن إبراهيم، عن علقمة بن وقاص، عن عمر بن الخطاب، قال: قال رسول الله -ﷺ-:
+- **Verbatim Arabic Matn:** "الأَعْمَال بِالنِّيَّةِ وَلِكُلِّ امرِىءٍ مَا نَوَى" الحديث [the source stops here]
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / حدثنا / عن / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SHUBAH` > `NAR_UTHMAN_JABALAH` > `NAR_AMR_MUSAB_MARWAZI` > `NAR_MUH_AMR_MARWAZI` > `NAR_ABU_BISHR_MARWAZI` > `COL_MAJRUHIN`
+- **Edge-by-Edge Proof:**
+  - `COL_MAJRUHIN` <- `NAR_ABU_BISHR_MARWAZI` (`حدثنا`): Ibn Hibban (al-Majruhin) from Abu Bishr Ahmad ibn Muhammad al-Marwazi, on the page above.
+  - `NAR_ABU_BISHR_MARWAZI` <- `NAR_MUH_AMR_MARWAZI` (`حدثنا`): Abu Bishr Ahmad ibn Muhammad al-Marwazi from Abu Bishr's father (Muhammad ibn 'Amr ibn Mus'ab), on the page above.
+  - `NAR_MUH_AMR_MARWAZI` <- `NAR_AMR_MUSAB_MARWAZI` (`حدثنا`): Abu Bishr's father (Muhammad ibn 'Amr ibn Mus'ab) from Abu Bishr's grandfather ('Amr ibn Mus'ab ibn Bishr), on the page above.
+  - `NAR_AMR_MUSAB_MARWAZI` <- `NAR_UTHMAN_JABALAH` (`حدثنا`): Abu Bishr's grandfather ('Amr ibn Mus'ab ibn Bishr) from 'Uthman ibn Jabalah ibn Abi Rawwad, on the page above.
+  - `NAR_UTHMAN_JABALAH` <- `NAR_SHUBAH` (`عن`): 'Uthman ibn Jabalah ibn Abi Rawwad from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_YAHYA_ANSARI` (`عن`): Shu'bah ibn al-Hajjaj from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Disclosed defective route; not a corroboration.
+  - **Critic, Ibn Hibban, opening verdict** (1/171, https://app.turath.io/book/151099?page=161): `كان ممن يضع المتون للآثار، ويقلب الأسانيد للأخبار، حتى غلب قلبه أخبار الثقات، وروايته عن الأثبات بالطامات على مستقيم حديثه، فاستحق الترك`
+  - **Critic, Ibn Hibban, closing verdict on this very set of reports** (1/178, https://app.turath.io/book/151099?page=168): `وهذه الأحاديث التي ذكرناها أكثرها مقلوبة ومعمولة، عمدت يداه`. The words `أكثرها` (most of them) mean the verdict is on the set, not a separate ruling on this one isnad.
+  - **Critic, al-Daraqutni, in Tarikh Baghdad** (6/239, https://app.turath.io/book/736?page=3148): `كان مُجردا في السنة، وفي الرد على أهل البدع، وكان حافظا عذب اللسان، ولكنه كان يضع الأحاديث، عن أبيه، عن جده، وعن غيرهم، متروك يكذب`. The path here is exactly from his father, from his grandfather.
+  - The same page ends the report with `قال عثمان: فسألت عنه شعبة أخيرًا فلم يحفظه`: even inside the report, Shu'bah does not confirm it.
+  - Start of the chain: `أبو بشر` is named once at 1/172 (`فحدثنا أبو بشر`, page_id 162), and every later report opens with `وقال`. The bracketed words are therefore supplied from page_id 162.
+  - Paired shaykhs: Abu Bishr names `أبي وعمي` (his father and his uncle), both from `أبي`, that is, Abu Bishr's grandfather. One route is kept through the father. The uncle is not named on the page.
+  - Names of the father and grandfather: the page gives only the kinship words. The full lineage `أحمد بن محمد بن عمرو بن مصعب بن بشر بن فضالة` is in Tarikh Baghdad (6/238, https://app.turath.io/book/736?page=3147) and Lisan al-Mizan (1/642, https://app.turath.io/book/36357?page=638), which gives his death as 323 AH. Ibn Hibban's heading shortens it to `أحمد بن محمد بن بشر بن فضالة`. Reading the father as Muhammad ibn 'Amr and the grandfather as 'Amr ibn Mus'ab is an inference from that lineage. [Needs Primary Verification]
+  - The plan listed one unnamed forger and one `my father`; the page proves two generations above him, and both now have IDs.
+  - 'Uthman ibn Jabalah as a student of Shu'bah is confirmed in Tahdhib al-Kamal (19/345, https://app.turath.io/book/3722?page=9920). The fault is laid on Abu Bishr, not on him.
+  - No term of hearing is printed between 'Umar and the Prophet ﷺ other than `قال: قال رسول الله`.
+- **Status after the rijal pass:** Still open. The grandfather may be 'Amr ibn Mus'ab or Mus'ab ibn Bishr; al-Khalili's criticism (`book_id: 12993`, `page_id: 1172`) is on Mus'ab and is not moved. See `NAR_AMR_MUSAB_MARWAZI`.
+
+## R142: Amali Ibn Bishran #1617 (1/327)
+- **Audit Status:** `rejected` (disclosed defective route, never counted as support).
+- **Collection:** Amali Ibn Bishran, part 2 (أمالي ابن بشران، الجزء الثاني)
+- **Turath Book ID:** `12842`
+- **Page ID:** `301`
+- **Turath URL:** https://app.turath.io/book/12842?page=301
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو بَكْرٍ: مُحَمَّدُ بْنُ عَبْدِ اللَّهِ الشَّافِعِيُّ، ثنا إِبْرَاهِيمُ بْنُ مُحَمَّدِ بْنِ إِسْمَاعِيلَ الْمِسْمَعِيُّ، ثنا عَمْرُو بْنُ مَرْزُوقٍ، أبنا شُعْبَةُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ، ﷺ، يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / أبنا / عن / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SHUBAH` > `NAR_AMR_MARZUQ` > `NAR_IBRAHIM_MISMAI` > `NAR_ABU_BAKR_SHAFII` > `COL_IBN_BISHRAN`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_BISHRAN` <- `NAR_ABU_BAKR_SHAFII` (`أخبرنا`): Abu al-Qasim Ibn Bishran (al-Amali) from Abu Bakr Muhammad ibn 'Abd Allah al-Shafi'i, on the page above.
+  - `NAR_ABU_BAKR_SHAFII` <- `NAR_IBRAHIM_MISMAI` (`ثنا`): Abu Bakr Muhammad ibn 'Abd Allah al-Shafi'i from Ibrahim ibn Muhammad ibn Isma'il al-Misma'i, on the page above.
+  - `NAR_IBRAHIM_MISMAI` <- `NAR_AMR_MARZUQ` (`ثنا`): Ibrahim ibn Muhammad ibn Isma'il al-Misma'i from 'Amr ibn Marzuq, on the page above.
+  - `NAR_AMR_MARZUQ` <- `NAR_SHUBAH` (`أبنا`): 'Amr ibn Marzuq from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_YAHYA_ANSARI` (`عن`): Shu'bah ibn al-Hajjaj from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Disclosed defective route; not a corroboration.
+  - **Critic, al-Khatib al-Baghdadi** (7/84, https://app.turath.io/book/736?page=3616): `هكذا رواه المسمعي، عن عمرو بن مرزوق، عن شعبة. وقيل: إن أبا العباس الكديمي وجعفر بن محمد الزيادي تابعاه عليه فروياه عن عمرو هكذا، وهو غلط لأن عمرا إنما رواه عن زهير بن معاوية، عن يحيى بن سعيد لا عن شعبة.` So the right teacher is Zuhayr ibn Mu'awiyah (`NAR_ZUHAYR_MUAWIYAH`), and Shu'bah is an error in this strand.
+  - **Narrator at fault, al-Misma'i**: al-Khatib reports (7/83, https://app.turath.io/book/736?page=3615) `وذكره الدارقطني فقال: ضعيف`.
+  - Al-Khatib also mentions with `وقيل` (it is said) that al-Kudaymi and Ja'far ibn Muhammad al-Ziyadi followed al-Misma'i. He gives no isnad for either, so no route is counted for them.
+  - The compiler is Abu al-Qasim 'Abd al-Malik ibn Muhammad ibn Bishran, d. 430 AH (Tarikh Baghdad 12/188 to 12/189, page_ids 6719 and 6720), not his brother Abu al-Husayn 'Ali.
+  - `أبو بكر محمد بن عبد الله الشافعي` is Abu Bakr al-Bazzaz, author of al-Ghaylaniyyat, not Imam al-Shafi'i.
+  - This matn is the fullest text of the Shu'bah strand, together with R143. R142 to R144 are one strand: all three meet at al-Misma'i.
+
+## R143: Juz' min Hadith al-Ni'ali #2 (1/3)
+- **Audit Status:** `rejected` (disclosed defective route, never counted as support).
+- **Collection:** Juz' of Abu al-Hasan al-Ni'ali (جزء من حديث النعالي)
+- **Turath Book ID:** `29746`
+- **Page ID:** `3`
+- **Turath URL:** https://app.turath.io/book/29746?page=3
+- **Verbatim Arabic Chain:** حَدَّثَنَا مُحَمَّدٌ، ثنا إِبْرَاهِيمُ بْنُ مُحَمَّدٍ الْمِسْمَعِيُّ، ثنا عَمْرُو بْنُ مَرْزُوقٍ، ثنا شُعْبَةُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ:
+- **Verbatim Arabic Matn:** إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / ثنا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SHUBAH` > `NAR_AMR_MARZUQ` > `NAR_IBRAHIM_MISMAI` > `NAR_ABU_BAKR_SHAFII` > `COL_NIALI`
+- **Edge-by-Edge Proof:**
+  - `COL_NIALI` <- `NAR_ABU_BAKR_SHAFII` (`حدثنا`): Abu al-Hasan al-Ni'ali (his Juz') from Abu Bakr Muhammad ibn 'Abd Allah al-Shafi'i, on the page above.
+  - `NAR_ABU_BAKR_SHAFII` <- `NAR_IBRAHIM_MISMAI` (`ثنا`): Abu Bakr Muhammad ibn 'Abd Allah al-Shafi'i from Ibrahim ibn Muhammad ibn Isma'il al-Misma'i, on the page above.
+  - `NAR_IBRAHIM_MISMAI` <- `NAR_AMR_MARZUQ` (`ثنا`): Ibrahim ibn Muhammad ibn Isma'il al-Misma'i from 'Amr ibn Marzuq, on the page above.
+  - `NAR_AMR_MARZUQ` <- `NAR_SHUBAH` (`ثنا`): 'Amr ibn Marzuq from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_YAHYA_ANSARI` (`عن`): Shu'bah ibn al-Hajjaj from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Disclosed defective route; not a corroboration.
+  - **Critic, al-Khatib al-Baghdadi** (7/84, https://app.turath.io/book/736?page=3616): `هكذا رواه المسمعي، عن عمرو بن مرزوق، عن شعبة. وقيل: إن أبا العباس الكديمي وجعفر بن محمد الزيادي تابعاه عليه فروياه عن عمرو هكذا، وهو غلط لأن عمرا إنما رواه عن زهير بن معاوية، عن يحيى بن سعيد لا عن شعبة.` So the right teacher is Zuhayr ibn Mu'awiyah (`NAR_ZUHAYR_MUAWIYAH`), and Shu'bah is an error in this strand.
+  - **Narrator at fault, al-Misma'i**: al-Khatib reports (7/83, https://app.turath.io/book/736?page=3615) `وذكره الدارقطني فقال: ضعيف`.
+  - Al-Khatib also mentions with `وقيل` (it is said) that al-Kudaymi and Ja'far ibn Muhammad al-Ziyadi followed al-Misma'i. He gives no isnad for either, so no route is counted for them.
+  - `محمد` is printed without lineage in this item. Item 1 of the same Juz' names him `محمد بن عبد الله بن إبراهيم الشافعي` (1/2, https://app.turath.io/book/29746?page=2), and al-Khatib quotes this isnad from al-Ni'ali with the full name `محمد بن عبد الله بن إبراهيم الشافعي` (7/83, https://app.turath.io/book/736?page=3615).
+  - The compiler is Muhammad ibn Talhah al-Ni'ali, d. 413 AH; al-Khatib wrote from him and criticises him in his entry (3/371, https://app.turath.io/book/736?page=1285: `شيخ كان يكتب معنا الحديث إلى أن مات، ويتتبع الغرائب والمناكير`).
+  - The later copyists of the Juz' (his grandson al-Husayn ibn Ahmad, then Ahmad ibn al-Muqarrib, page_id 1) are transmitters of the book and are not in the chain.
+  - The same item on this page prints two more isnads, al-Qa'nabi from Sulayman ibn Bilal, and Muhammad ibn Kathir from Sufyan al-Thawri. They are not from Shu'bah and have no route number in this group. The second prints `محمد بن إبراهيم الليثي` for al-Taymi.
+
+## R144: Tarikh Baghdad (7/83 to 84), path of al-Saffar
+- **Audit Status:** `rejected` (disclosed defective route, never counted as support).
+- **Collection:** Tarikh Baghdad by al-Khatib al-Baghdadi (تاريخ بغداد ت بشار), entry 3143, al-Misma'i
+- **Turath Book ID:** `736`
+- **Page ID:** `3616` (chain opens on `3615`)
+- **Turath URL:** https://app.turath.io/book/736?page=3616
+- **Verbatim Arabic Chain:** أخبرنا أبو سعيد محمد بن موسى بن الفضل الصيرفي بنيسابور، قال: أخبرنا أبو عبد الله محمد بن عبد الله الصفار الأصبهاني، قال: حدثنا إبراهيم بن محمد بن إسماعيل أبو إسحاق المسمعي البصري ببغداد [...] قال: حدثنا عمرو ابن مرزوق، قال: حدثنا شعبة، عن يحيى بن سعيد، عن محمد بن إبراهيم التيمي، عن علقمة بن وقاص الليثي قال: سمعت عمر بن الخطاب يقول: سمعت رسول الله ﷺ يقول:
+- **Verbatim Arabic Matn:** إنما الأعمال بالنية وذكر الحديث.
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أخبرنا / حدثنا / حدثنا / حدثنا / عن / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SHUBAH` > `NAR_AMR_MARZUQ` > `NAR_IBRAHIM_MISMAI` > `NAR_SAFFAR_ASBAHANI` > `NAR_ABU_SAID_SAYRAFI` > `COL_TARIKH_BAGHDAD`
+- **Edge-by-Edge Proof:**
+  - `COL_TARIKH_BAGHDAD` <- `NAR_ABU_SAID_SAYRAFI` (`أخبرنا`): al-Khatib al-Baghdadi (Tarikh Baghdad) from Abu Sa'id Muhammad ibn Musa al-Sayrafi, on the page above.
+  - `NAR_ABU_SAID_SAYRAFI` <- `NAR_SAFFAR_ASBAHANI` (`أخبرنا`): Abu Sa'id Muhammad ibn Musa al-Sayrafi from Abu 'Abd Allah Muhammad ibn 'Abd Allah al-Saffar al-Asbahani, on the page above.
+  - `NAR_SAFFAR_ASBAHANI` <- `NAR_IBRAHIM_MISMAI` (`حدثنا`): Abu 'Abd Allah Muhammad ibn 'Abd Allah al-Saffar al-Asbahani from Ibrahim ibn Muhammad ibn Isma'il al-Misma'i, on the page above.
+  - `NAR_IBRAHIM_MISMAI` <- `NAR_AMR_MARZUQ` (`حدثنا`): Ibrahim ibn Muhammad ibn Isma'il al-Misma'i from 'Amr ibn Marzuq, on the page above.
+  - `NAR_AMR_MARZUQ` <- `NAR_SHUBAH` (`حدثنا`): 'Amr ibn Marzuq from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_YAHYA_ANSARI` (`عن`): Shu'bah ibn al-Hajjaj from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Disclosed defective route; not a corroboration.
+  - **Critic, al-Khatib al-Baghdadi** (7/84, https://app.turath.io/book/736?page=3616): `هكذا رواه المسمعي، عن عمرو بن مرزوق، عن شعبة. وقيل: إن أبا العباس الكديمي وجعفر بن محمد الزيادي تابعاه عليه فروياه عن عمرو هكذا، وهو غلط لأن عمرا إنما رواه عن زهير بن معاوية، عن يحيى بن سعيد لا عن شعبة.` So the right teacher is Zuhayr ibn Mu'awiyah (`NAR_ZUHAYR_MUAWIYAH`), and Shu'bah is an error in this strand.
+  - **Narrator at fault, al-Misma'i**: al-Khatib reports (7/83, https://app.turath.io/book/736?page=3615) `وذكره الدارقطني فقال: ضعيف`.
+  - Al-Khatib also mentions with `وقيل` (it is said) that al-Kudaymi and Ja'far ibn Muhammad al-Ziyadi followed al-Misma'i. He gives no isnad for either, so no route is counted for them.
+  - The chain starts on page_id 3615 (7/83) and ends on page_id 3616 (7/84). The bracket marks the second path that al-Khatib joins here: al-Ni'ali from Abu Bakr al-Shafi'i from al-Misma'i, which is the isnad of R143, so it has no separate number.
+  - The matn is shortened by al-Khatib himself (`وذكر الحديث`).
+  - Abu Sa'id al-Sayrafi is Muhammad ibn Musa ibn al-Fadl ibn Shadhan, called trustworthy in Siyar A'lam al-Nubala' (17/350, https://app.turath.io/book/10906?page=10761).
+
+## R145: Tarikh Dimashq (41/316)
+- **Audit Status:** `suspect` (not counted). No route-wide critic ruling found. Ibn 'Asakir notes Ibn Kurnayb was called a liar who fabricated (`71:18776`); Ibn Ma'in said `لا شيء` on Muhammad ibn Ziyad (`1692:1903`), Abu Hatim quoted him denying hearing from Sharqi (`2170:3176`), Ibn Hibban listed him in *al-Thiqat* saying `يخطئ ويهم` (`36357:3721`), and al-Bukhari and Muslim affirmed hearing; al-Dhahabi noted Sharqi has `مناكير` (`1692:935`). Printed `الأنسي` (`البلخي` on `71:18774`) and `شرقي بن قطام` [Needs Primary Verification].
+- **Collection:** Tarikh Dimashq by Ibn 'Asakir (تاريخ دمشق لابن عساكر), entry of 'Ali ibn al-Hasan ibn Ja'far
+- **Turath Book ID:** `71`
+- **Page ID:** `18775`
+- **Turath URL:** https://app.turath.io/book/71?page=18775
+- **Verbatim Arabic Chain:** أخبرنا (١) أبو المعالي عبد الله بن أحمد بن محمد الحلواني أنا أبو بكر بن خلف أنا الحاكم أبو عبد الله ثنا أبو الحسين علي بن الحسين (٢) بن جعفر الرصافي ببغداد أنا أبو علي محمد بن هارون بن شعيب الأنسي نا أحمد بن محمد بن الصلت الضرير بمصر نا محمد بن زياد الكلبي نا شرقي بن قطام (٣) عن يحيى بن سعيد عن محمد بن إبراهيم التيمي عن علقمة بن وقاص عن عمر بن الخطاب قال قال رسول الله (ﷺ)
+- **Verbatim Arabic Matn:** إنما الأعمال بالنيات [٨٢٨٠] وذكر الحديث
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أنا / أنا / ثنا / أنا / نا / نا / نا / عن / عن / عن / عن / قال (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SHARQI_QUTAMI` > `NAR_MUH_ZIYAD_KALBI` > `NAR_AHMAD_MUH_SALT` > `NAR_MUH_HARUN_ANSARI` > `NAR_IBN_KURNAYB` > `NAR_HAKIM` > `NAR_IBN_KHALAF_SHIRAZI` > `NAR_ABU_MAALI_HULWANI` > `COL_TARIKH_DIMASHQ`
+- **Edge-by-Edge Proof:**
+  - `COL_TARIKH_DIMASHQ` <- `NAR_ABU_MAALI_HULWANI` (`أخبرنا`): Ibn 'Asakir (Tarikh Dimashq) from Abu al-Ma'ali 'Abd Allah ibn Ahmad al-Hulwani, on the page above.
+  - `NAR_ABU_MAALI_HULWANI` <- `NAR_IBN_KHALAF_SHIRAZI` (`أنا`): Abu al-Ma'ali 'Abd Allah ibn Ahmad al-Hulwani from Abu Bakr ibn Khalaf al-Shirazi, on the page above.
+  - `NAR_IBN_KHALAF_SHIRAZI` <- `NAR_HAKIM` (`أنا`): Abu Bakr ibn Khalaf al-Shirazi from Abu 'Abd Allah al-Hakim, on the page above.
+  - `NAR_HAKIM` <- `NAR_IBN_KURNAYB` (`ثنا`): Abu 'Abd Allah al-Hakim from Abu al-Husayn 'Ali ibn al-Hasan ibn Ja'far, Ibn al-'Attar, on the page above.
+  - `NAR_IBN_KURNAYB` <- `NAR_MUH_HARUN_ANSARI` (`أنا`): Abu al-Husayn 'Ali ibn al-Hasan ibn Ja'far, Ibn al-'Attar from Abu 'Ali Muhammad ibn Harun ibn Shu'ayb, on the page above.
+  - `NAR_MUH_HARUN_ANSARI` <- `NAR_AHMAD_MUH_SALT` (`نا`): Abu 'Ali Muhammad ibn Harun ibn Shu'ayb from Ahmad ibn Muhammad ibn al-Salt al-Darir, on the page above.
+  - `NAR_AHMAD_MUH_SALT` <- `NAR_MUH_ZIYAD_KALBI` (`نا`): Ahmad ibn Muhammad ibn al-Salt al-Darir from Muhammad ibn Ziyad ibn Zabbar al-Kalbi, on the page above.
+  - `NAR_MUH_ZIYAD_KALBI` <- `NAR_SHARQI_QUTAMI` (`نا`): Muhammad ibn Ziyad ibn Zabbar al-Kalbi from Sharqi ibn al-Qutami, on the page above.
+  - `NAR_SHARQI_QUTAMI` <- `NAR_YAHYA_ANSARI` (`عن`): Sharqi ibn al-Qutami from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Disclosed defective route; not a corroboration.
+  - **Critic of the shaykh, al-Khatib, quoted by Ibn 'Asakir right after the Hadith** (41/316): `وكان يتعاطى المعرفة والحفظ وكان ضعيفا`.
+  - **Critic, Abu Bakr al-Dawudi, quoted by Ibn 'Asakir** (41/317, https://app.turath.io/book/71?page=18776): `كان عندنا بالمخرم وكان من أحفظ الناس لمغازي رسول الله (ﷺ) يسردها من حفظه إلا أنه كان كذابا يدعي ما لم يسمع ويضع الحديث`. The same words are in Tarikh Baghdad (13/320, https://app.turath.io/book/736?page=7363), where Ibn Abi al-Fawaris adds `وكان مخلطا في الحديث`.
+  - **Critic of Sharqi, Ibn 'Adi** (5/56, https://app.turath.io/book/12579?page=2179): `وليس لشرقي هذا من الحديث إلا قدر عشرة أو نحوه وفي بعض ما رواه مناكير`. Mizan al-I'tidal (2/268, https://app.turath.io/book/1692?page=935) adds `ضعفه زكريا الساجي`.
+  - **Critic of Muhammad ibn Ziyad, Yahya ibn Ma'in** (Tarikh Baghdad 3/201, https://app.turath.io/book/736?page=1115): `لا شيء`. **Critic of Muhammad ibn Harun, 'Abd al-'Aziz al-Kattani** (Mizan 4/57, https://app.turath.io/book/1692?page=2087): `كان يتهم`.
+  - No critic was found who rules on this isnad as a whole. It is rejected because of the four narrators above, and that limit should be stated with the route.
+  - Name on the page: `علي بن الحسين بن جعفر`. Ibn 'Asakir corrects it himself: `كذا في الأصل والصواب ابن الحسن بن جعفر والله أعلم`. The ID follows his correction.
+  - `أحمد بن محمد بن الصلت الضرير بمصر` is Abu 'Abd Allah al-Darir (Tarikh Baghdad 6/174, https://app.turath.io/book/736?page=3083: `نزل مصر، وحدث بها عن محمد بن زياد بن زبار الكلبي`). He is not the forger Abu al-'Abbas Ahmad ibn Muhammad ibn al-Salt ibn al-Mughallis al-Himmani of Majruhin entry 87.
+  - `الأنسي` is an attribution to Anas ibn Malik: Tarikh al-Islam (35100, page_id 7970, 8/62) says this Muhammad ibn Harun is of the children of Anas ibn Malik. Mizan calls him al-Ansari al-Dimashqi, d. 353 AH.
+  - `محمد بن زياد الكلبي` is Ibn Zabbar, not the philologist Muhammad ibn Ziyad Ibn al-A'rabi, whose entry follows his in Tarikh Baghdad.
+  - `شرقي بن قطام` is printed without the final letter; the manuscript has a doubt mark over it (editor's note 3). All biographies print `قطامي` or `القطامي`.
+  - This is the only route found for Sharqi in this folio, and the full matn is not given (`وذكر الحديث`).
+- **Status after the rijal pass:** Added by the rijal pass: Abu Hatim has Muhammad ibn Ziyad say `رأيت شرقي بن قطامي ولم اسمع منه` (`book_id: 2170`, `page_id: 3176`), against `سمع شرقي بن قطامي` from al-Bukhari and Muslim (`book_id: 71`, `page_id: 24420`). No entry names Yahya ibn Sa'id al-Ansari as a teacher of Sharqi [Needs Primary Verification].
+
+## R147: al-Irshad (1/457)
+- **Audit Status:** `suspect` (not counted; probable break below al-Awza'i per al-Khalili, `12993:347`).
+- **Collection:** al-Irshad by Abu Ya'la al-Khalili (الإرشاد في معرفة علماء الحديث للخليلي)
+- **Turath Book ID:** `12993`
+- **Page ID:** `347`
+- **Turath URL:** https://app.turath.io/book/12993?page=347
+- **Verbatim Arabic Chain:** حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدِ بْنِ يَعْقُوبَ الْمَرْزِيُّ بِالرِّيِّ، حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ أَبِي سَعْدَانَ الْحَافِظُ الْبَغْدَادِيُّ بِالرِّيِّ، حَدَّثَنَا الْحُسَيْنُ بْنُ الْهَيْثَمِ، حَدَّثَنَا أَحْمَدُ بْنُ أَبِي الْحَوَارِيُّ، حَدَّثَنَا مَرْوَانُ بْنُ مُحَمَّدٍ، عَنِ الْأَوْزَاعِيِّ قَالَ: قَالَ لِي عَبْدُ اللَّهِ بْنُ عَلِيِّ بْنِ عَبْدِ اللَّهِ بْنِ الْعَبَّاسِ، وَدَعَانِي: يَا أَبَا عَمْرٍو: مَا تَقُولُ فِي مَخْرَجِنَا هَذَا؟ فَقُلْتُ: أَيُّهَا الْأَمِيرُ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْأَنْصَارِيُّ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، عَلَى الْمِنْبَرِ يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ وَلِكُلِّ امْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَذَكَرَهُ [the source stops here]
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / حدثنا / حدثنا / عن / حدثنا / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_AWZAI` > `NAR_MARWAN_MUH_TATARI` > `NAR_AHMAD_ABI_HAWARI` > `NAR_HUSAYN_HAYTHAM` > `NAR_IBN_ABI_SADAN` > `NAR_ALI_MUH_MARWAZI` > `COL_IRSHAD_KHALILI`
+- **Edge-by-Edge Proof:**
+  - `COL_IRSHAD_KHALILI` <- `NAR_ALI_MUH_MARWAZI` (`حدثنا`): Abu Ya'la al-Khalili (al-Irshad) from 'Ali ibn Muhammad ibn Ya'qub al-Marwazi, on the page above.
+  - `NAR_ALI_MUH_MARWAZI` <- `NAR_IBN_ABI_SADAN` (`حدثنا`): 'Ali ibn Muhammad ibn Ya'qub al-Marwazi from Ahmad ibn Muhammad ibn Abi Sa'dan al-Baghdadi, on the page above.
+  - `NAR_IBN_ABI_SADAN` <- `NAR_HUSAYN_HAYTHAM` (`حدثنا`): Ahmad ibn Muhammad ibn Abi Sa'dan al-Baghdadi from al-Husayn ibn al-Haytham, on the page above.
+  - `NAR_HUSAYN_HAYTHAM` <- `NAR_AHMAD_ABI_HAWARI` (`حدثنا`): al-Husayn ibn al-Haytham from Ahmad ibn Abi al-Hawari, on the page above.
+  - `NAR_AHMAD_ABI_HAWARI` <- `NAR_MARWAN_MUH_TATARI` (`حدثنا`): Ahmad ibn Abi al-Hawari from Marwan ibn Muhammad al-Tatari, on the page above.
+  - `NAR_MARWAN_MUH_TATARI` <- `NAR_AWZAI` (`عن`): Marwan ibn Muhammad al-Tatari from al-Awza'i, on the page above.
+  - `NAR_AWZAI` <- `NAR_YAHYA_ANSARI` (`حدثنا`): al-Awza'i from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Disclosed defective route; not a corroboration.
+  - **Critic, al-Khalili, directly after the Hadith** (1/457, same page): `لَمْ يَسْمَعْهُ مِنَ الْأَوْزَاعِيُّ، وَإِنَّمَا أَرْسَلَهُ`. The natural reading is that Marwan ibn Muhammad did not hear it from al-Awza'i and passed it on with a gap. The page prints no subject for the verb and vowels al-Awza'i as `الْأَوْزَاعِيُّ`, so the reading is not certain. [Needs Primary Verification]
+  - The defect is a break between Marwan and al-Awza'i, where the page prints `عن`. It is not an error in the matn or in the trunk, so this route is milder than R141 to R146.
+  - **Effect on R108:** the same report, from Ahmad ibn Abi al-Hawari from Marwan `عن` al-Awza'i, is counted there from al-Jarh wa al-Ta'dil (1/213, https://app.turath.io/book/2170?page=240). Al-Khalili's remark applies to the same link and should be disclosed with R108.
+  - Setting: al-Awza'i answers the Abbasid commander 'Abd Allah ibn 'Ali, who asked about their revolt, by quoting this Hadith with his isnad.
+  - `علي بن محمد بن يعقوب المرزي` is printed `المروزي` elsewhere in the same book (page_ids 324, 355), and al-Khalili says of him (2/691, https://app.turath.io/book/12993?page=741): `صحيح الأصول والسماع`.
+  - `أحمد بن محمد بن أبي سعدان` is Abu Bakr al-Sufi, who lived in Rayy; al-Khatib names 'Ali ibn Muhammad al-Marwazi among his students (6/7, https://app.turath.io/book/736?page=2916).
+  - `الحسين بن الهيثم` is read as Abu al-Rabi' ibn Mahan al-Kisa'i al-Razi (Tarikh Baghdad 8/727, https://app.turath.io/book/736?page=4900; Tarikh Dimashq 14/350 to 14/352, page_ids 6384 to 6386), who heard from Hisham ibn 'Ammar in Damascus. His entries do not list Ahmad ibn Abi al-Hawari or Ibn Abi Sa'dan by name. [Needs Primary Verification]
+- **Status after the rijal pass:** Still open. Al-Husayn ibn al-Haytham is probable only, and neither of his two links is named in a biography. See `NAR_HUSAYN_HAYTHAM`.
+
+## R148: Ibn al-A'rabi, Mu'jam #652 (1/340)
+- **Collection:** Mu'jam Shuyukh Ibn al-A'rabi (معجم شيوخ ابن الأعرابي)
+- **Turath Book ID:** `21494`
+- **Page ID:** `638`
+- **Turath URL:** https://app.turath.io/book/21494?page=638
+- **Verbatim Arabic Chain:** نا مُحَمَّدٌ، نا يُونُسُ، نا ابْنُ وَهْبٍ، أَنَّ مَالِكًا، حَدَّثَهُ عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ، عَنِ النَّبِيِّ ﷺ
+- **Verbatim Arabic Matn:** مِثْلَهُ
+- **Transmission Terms (`صيغ الأداء`):** نا / نا / نا / أن ... حدثه / عن / عن / عن / عن / عن (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_IBN_WAHB` > `NAR_YUNUS_ABD_ALA` > `NAR_MUH_RABI_JIZI` > `NAR_IBN_ARABI`
+- **Edge-by-Edge Proof:**
+  - `NAR_IBN_ARABI` <- `NAR_MUH_RABI_JIZI` (`نا`): Abu Sa'id ibn al-A'rabi from Muhammad ibn al-Rabi' ibn Sulayman al-Jizi, on the page above.
+  - `NAR_MUH_RABI_JIZI` <- `NAR_YUNUS_ABD_ALA` (`نا`): Muhammad ibn al-Rabi' ibn Sulayman al-Jizi from Yunus ibn 'Abd al-A'la, on the page above.
+  - `NAR_YUNUS_ABD_ALA` <- `NAR_IBN_WAHB` (`نا`): Yunus ibn 'Abd al-A'la from 'Abd Allah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_MALIK` (`أن ... حدثه`): 'Abd Allah ibn Wahb from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): Malik ibn Anas from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The matn is not printed: the page has only `مثله`, which points back to #651 on the same page (R66), `إنما الأعمال بالنيات، ولكل امرئ ما نوى`. The wording of this path is therefore known only by reference and must not be quoted as its own text.
+  - The first shaykh is printed only as `محمد`. Entry #649 (21494:636, printed 1/337) opens the run with `نا محمد بن الربيع الجيزي`, and #650 to #652 continue with a bare `محمد`. #650 (21494:637) also has `نا محمد، حدثنا يونس`. The identity is by sequence, as in R66.
+  - `يونس` and `ابن وهب` are printed without lineage. They are read as Yunus ibn 'Abd al-A'la and 'Abd Allah ibn Wahb, both of Egypt, like al-Jizi. The page itself does not give the longer names.
+  - The chain ends at the compiler as `NAR_IBN_ARABI`, the same terminal as R66.
+
+## R149: al-Sunan al-Kubra #2254 (2/22)
+- **Collection:** al-Sunan al-Kubra by al-Bayhaqi (السنن الكبرى للبيهقي)
+- **Turath Book ID:** `7861`
+- **Page ID:** `2561`
+- **Turath URL:** https://app.turath.io/book/7861?page=2561
+- **Verbatim Arabic Chain:** أَخْبَرَنَا أَبُو عَبْدِ اللهِ الْحَافِظُ، وَأَبُو عَبْدِ الرَّحْمَنِ السُّلَمِيُّ، وَأَبُو زَكَرِيَّا بْنُ أَبِي إِسْحَاقَ الْمُزَكِّي، وَأَبُو الْقَاسِمِ عَبْدُ الرَّحْمَنِ بْنُ مُحَمَّدٍ السَّرَّاجُ قَالُوا: أنبأ أَبُو عَبْدِ اللهِ مُحَمَّدُ بْنُ يَعْقُوبَ الشَّيْبَانِيُّ، ثنا إِبْرَاهِيمُ بْنُ عَبْدِ اللهِ السَّعْدِيُّ، ثنا يَزِيدُ بْنُ هَارُونَ، أنبأ يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ يَقُولُ: سَمِعْتُ عُمَرَ يَقُولُ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ
+- **Verbatim Arabic Matn:** إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، فَهِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أنبأ / ثنا / ثنا / أنبأ / عن / سمع / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_IBRAHIM_ABDULLAH_SADI` > `NAR_IBN_AKHRAM` > `NAR_HAKIM` > `COL_BAYHAQI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_HAKIM` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Kubra) from Abu 'Abd Allah al-Hakim, on the page above.
+  - `NAR_HAKIM` <- `NAR_IBN_AKHRAM` (`أنبأ`): Abu 'Abd Allah al-Hakim from Abu 'Abd Allah Muhammad ibn Ya'qub al-Shaybani, Ibn al-Akhram, on the page above.
+  - `NAR_IBN_AKHRAM` <- `NAR_IBRAHIM_ABDULLAH_SADI` (`ثنا`): Abu 'Abd Allah Muhammad ibn Ya'qub al-Shaybani, Ibn al-Akhram from Ibrahim ibn 'Abd Allah al-Sa'di, on the page above.
+  - `NAR_IBRAHIM_ABDULLAH_SADI` <- `NAR_YAZID_HARUN` (`ثنا`): Ibrahim ibn 'Abd Allah al-Sa'di from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`أنبأ`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Route from 'Umar through the Common Link; not one of the rejected routes.
+  - Not a repeat of R125 (7861:1628, #1422). R125 prints `أبو العباس محمد بن يعقوب` (al-Asamm); this page prints `أبو عبد الله محمد بن يعقوب الشيباني` (Ibn al-Akhram). The two share every other link, so they are one path with two different middle men, or one path with a slip in R125 (see the note there).
+  - The same chain is al-Bayhaqi's al-Sunan al-Saghir #2 (12415:3, printed 1/8), given there from al-Hakim and Abu Zakariyya with `بِمِثْلِهِ` for the matn. It supports the reading Ibn al-Akhram and is not counted as a separate route.
+  - Four shaykhs are named together (`أبو عبد الله الحافظ`, `أبو عبد الرحمن السلمي`, `أبو زكريا بن أبي إسحاق المزكي`, `أبو القاسم عبد الرحمن بن محمد السراج`, `قالوا`). Only the first, al-Hakim, is in the chain.
+  - Al-Bayhaqi adds: `رَوَاهُ مُسْلِمٌ فِي الصَّحِيحِ، عَنِ ابْنِ نُمَيْرٍ، عَنْ يَزِيدَ بْنِ هَارُونَ، وَأَخْرَجَهُ الْبُخَارِيُّ مِنْ أَوْجُهٍ أُخَرَ، عَنْ يَحْيَى بْنِ سَعِيدٍ`.
+
+## R150: al-Sunan al-Kubra #182 (1/68)
+- **Collection:** al-Sunan al-Kubra by al-Bayhaqi (السنن الكبرى للبيهقي)
+- **Turath Book ID:** `7861`
+- **Page ID:** `211`
+- **Turath URL:** https://app.turath.io/book/7861?page=211
+- **Verbatim Arabic Chain:** وَأَخْبَرَنَا أَبُو عَبْدِ اللهِ الْحَافِظُ، ثنا أَبُو عَبْدِ اللهِ مُحَمَّدُ بْنُ يَعْقُوبَ، ثنا يَحْيَى بْنُ مُحَمَّدِ بْنِ يَحْيَى، ثنا أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، ثنا حَمَّادٌ، ثنا يَحْيَى بْنُ سَعِيدٍ
+- **Verbatim Arabic Matn:** فَذَكَرَهُ بِمِثْلِهِ إِلَّا أَنَّهُ قَالَ: " أَيُّهَا النَّاسُ إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / ثنا / ثنا / ثنا / ثنا / ثنا / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAMMAD_ZAYD` > `NAR_ABU_RABI_ATAKI` > `NAR_YAHYA_MUH_DHUHLI` > `NAR_IBN_AKHRAM` > `NAR_HAKIM` > `COL_BAYHAQI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_KUBRA` <- `NAR_HAKIM` (`أخبرنا`): Abu Bakr al-Bayhaqi (al-Sunan al-Kubra) from Abu 'Abd Allah al-Hakim, on the page above.
+  - `NAR_HAKIM` <- `NAR_IBN_AKHRAM` (`ثنا`): Abu 'Abd Allah al-Hakim from Abu 'Abd Allah Muhammad ibn Ya'qub al-Shaybani, Ibn al-Akhram, on the page above.
+  - `NAR_IBN_AKHRAM` <- `NAR_YAHYA_MUH_DHUHLI` (`ثنا`): Abu 'Abd Allah Muhammad ibn Ya'qub al-Shaybani, Ibn al-Akhram from Yahya ibn Muhammad ibn Yahya al-Dhuhli (Haykan), on the page above.
+  - `NAR_YAHYA_MUH_DHUHLI` <- `NAR_ABU_RABI_ATAKI` (`ثنا`): Yahya ibn Muhammad ibn Yahya al-Dhuhli (Haykan) from Abu al-Rabi' al-Zahrani, on the page above.
+  - `NAR_ABU_RABI_ATAKI` <- `NAR_HAMMAD_ZAYD` (`ثنا`): Abu al-Rabi' al-Zahrani from Hammad ibn Zayd, on the page above.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`ثنا`): Hammad ibn Zayd from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, from #181 on page_id 210, to which `فذكره بمثله` refers.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, from #181 on page_id 210, to which `فذكره بمثله` refers.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, from #181 on page_id 210, to which `فذكره بمثله` refers.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, from #181 on page_id 210, to which `فذكره بمثله` refers.
+- **Notes:**
+  - Stage 1 Batch 1A live check (`7861:211`): followed by printed remark `رَوَاهُ الْبُخَارِيُّ فِي الصَّحِيحِ، عَنْ مُحَمَّدِ بْنِ كَثِيرٍ، عَنِ الثَّوْرِيِّ، عَنْ مُسَدَّدٍ، عَنْ حَمَّادِ بْنِ زَيْدٍ.` (probable missing `و` before `عَنْ مُسَدَّدٍ` in print). `npv=true` remains open for `Yahya ibn Muhammad al-Dhuhli` hearing from `Abu al-Rabi' al-Zahrani`.
+  - Route from 'Umar through the Common Link; not one of the rejected routes. Not a repeat: no other route in the archive has Yahya ibn Muhammad ibn Yahya from Abu al-Rabi'. The other Bayhaqi route through Abu al-Rabi' goes by Yusuf al-Qadi.
+  - The page stops at Yahya ibn Sa'id with `فذكره بمثله`. The upper links are those of #181 on the page before (7861:210, printed 1/68): `يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَلْقَمَةَ بْنِ وَقَاصٍ اللَّيْثِيِّ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ﵁، يَقُولُ: سَمِعْتُ رَسُولَ اللهِ`. The last four transmission terms are taken from there.
+  - `أبو عبد الله محمد بن يعقوب` is Ibn al-Akhram: al-Hakim's other shaykh of that name, al-Asamm, has the kunyah Abu al-'Abbas, and Tarikh al-Islam lists `محمد بن يعقوب بن الأصرم` (so printed, for الأخرم) among the students of this Yahya (12397:10092, printed 20/198).
+  - `حماد` is Hammad ibn Zayd, named in al-Bayhaqi's remark on the same page: `رَوَاهُ الْبُخَارِيُّ فِي الصَّحِيحِ، عَنْ مُحَمَّدِ بْنِ كَثِيرٍ، عَنِ الثَّوْرِيِّ، عَنْ مُسَدَّدٍ، عَنْ حَمَّادِ بْنِ زَيْدٍ. وَرَوَاهُ مُسْلِمٌ عَنْ أَبِي الرَّبِيعِ`. The wording `عن الثوري، عن مسدد` is as printed; a `و` seems to have dropped before `عن مسدد`, since al-Bukhari has the Hadith from Musaddad from Hammad ibn Zayd in a separate isnad.
+  - Matn difference stated by al-Bayhaqi: this version opens with `أيها الناس`.
+- **Status after the rijal pass:** The man is confirmed by his student Ibn al-Akhram (`book_id: 10906`, `page_id: 7775`). His hearing from Abu al-Rabi' is not named in any checked entry and rests on `ثنا` in this isnad; the dates allow it. [Needs Primary Verification] See `NAR_YAHYA_MUH_DHUHLI`.
+
+## R151: Juz' min Hadith al-Ni'ali #1, path 1 (1/2)
+- **Collection:** Juz' of Abu al-Hasan al-Ni'ali (جزء من حديث النعالي)
+- **Turath Book ID:** `29746`
+- **Page ID:** `2`
+- **Turath URL:** https://app.turath.io/book/29746?page=2
+- **Verbatim Arabic Chain:** ثنا أَبُو بَكْرٍ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ إِبْرَاهِيمَ الشَّافِعِيُّ، ثَنَا عَبْدُ اللَّهِ بْنُ رَوْحٍ الْمَدَائِنِيُّ، أنبا يَزِيدُ بْنُ هَارُونَ، ثَنَا يَحْيَى بْنُ سَعِيدٍ الأَنْصَارِيُّ، أَنَّ مُحَمَّدَ بْنَ إِبْرَاهِيمَ، أَخْبَرَهُ أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ، يَقُولُ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ، يَقُولُ:
+- **Verbatim Arabic Matn:** الأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ
+- **Transmission Terms (`صيغ الأداء`):** ثنا / ثنا / أنبا / ثنا / أن + أخبره / سمع / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_YAZID_HARUN` > `NAR_ABDULLAH_RAWH_MADAINI` > `NAR_ABU_BAKR_SHAFII` > `COL_NIALI`
+- **Edge-by-Edge Proof:**
+  - `COL_NIALI` <- `NAR_ABU_BAKR_SHAFII` (`ثنا`): Abu al-Hasan al-Ni'ali (his Juz') from Abu Bakr Muhammad ibn 'Abd Allah al-Shafi'i, on the page above.
+  - `NAR_ABU_BAKR_SHAFII` <- `NAR_ABDULLAH_RAWH_MADAINI` (`ثنا`): Abu Bakr Muhammad ibn 'Abd Allah al-Shafi'i from 'Abd Allah ibn Rawh al-Mada'ini, on the page above.
+  - `NAR_ABDULLAH_RAWH_MADAINI` <- `NAR_YAZID_HARUN` (`أنبا`): 'Abd Allah ibn Rawh al-Mada'ini from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_YAHYA_ANSARI` (`ثنا`): Yazid ibn Harun from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`أن محمد بن إبراهيم أخبره`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`سمع`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Ordinary 'Umar route, with hearing or informing stated in every link.
+  - Not an exact repeat of R80, but dependent on it: the same shaykh (Abu Bakr al-Shafi'i) and the same teacher ('Abd Allah ibn Rawh). R80 ends in al-Shafi'i's own Ghaylaniyyat (https://app.turath.io/book/772?page=317); this route adds al-Ni'ali. It is not an independent witness for Yazid.
+  - Wording differs from R80. Here the matn opens `الأعمال بالنية` without `إنما`, has `أو امرأة`, ends `إلى ما هاجر` without `إليه`, and lacks `على المنبر`.
+  - The page opens with the riwayah of the book (al-Husayn ibn Ahmad from his grandfather Muhammad ibn Talhah, heard in 411 AH). It is left out of the quotation above, which starts at the compiler's own `ثنا`.
+  - The page gives the compiler's kunyah as `أبو الحسين`; the book's title data and al-Khatib (quoted at book 736 page_id 599) have `أبو الحسن`.
+  - The compiler is Muhammad ibn Talhah al-Ni'ali, d. 413 AH; see the compiler notes at R143 (al-Khatib's criticism, 3/371, https://app.turath.io/book/736?page=1285). The later transmitters of the Juz' are not in the chain.
+
+## R153: Juz' min Hadith al-Ni'ali #2, path 2 (1/3)
+- **Collection:** Juz' of Abu al-Hasan al-Ni'ali (جزء من حديث النعالي)
+- **Turath Book ID:** `29746`
+- **Page ID:** `3`
+- **Turath URL:** https://app.turath.io/book/29746?page=3
+- **Verbatim Arabic Chain:** حَدَّثَنَا مُحَمَّدٌ، ثنا مُعَاذُ بْنُ الْمُثَنَّى بْنِ مُعَاذٍ، ثنا الْقَعْنَبِيُّ، ثنا سُلَيْمَانُ بْنُ بِلالٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ. ح [shared upper isnad, printed once after the `ح`] عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ اللَّيْثِيِّ، عَنْ عَلْقَمَةَ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ، يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ الْحَدِيثَ [the source stops here]
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / ثنا / عن / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SULAYMAN_BILAL` > `NAR_QANABI` > `NAR_MUADH_MUTHANNA` > `NAR_ABU_BAKR_SHAFII` > `COL_NIALI`
+- **Edge-by-Edge Proof:**
+  - `COL_NIALI` <- `NAR_ABU_BAKR_SHAFII` (`حدثنا`): Abu al-Hasan al-Ni'ali (his Juz') from Abu Bakr Muhammad ibn 'Abd Allah al-Shafi'i, on the page above.
+  - `NAR_ABU_BAKR_SHAFII` <- `NAR_MUADH_MUTHANNA` (`ثنا`): Abu Bakr Muhammad ibn 'Abd Allah al-Shafi'i from Mu'adh ibn al-Muthanna ibn Mu'adh al-'Anbari, on the page above.
+  - `NAR_MUADH_MUTHANNA` <- `NAR_QANABI` (`ثنا`): Mu'adh ibn al-Muthanna ibn Mu'adh al-'Anbari from 'Abd Allah ibn Maslamah al-Qa'nabi, on the page above.
+  - `NAR_QANABI` <- `NAR_SULAYMAN_BILAL` (`ثنا`): 'Abd Allah ibn Maslamah al-Qa'nabi from Sulayman ibn Bilal, on the page above.
+  - `NAR_SULAYMAN_BILAL` <- `NAR_YAHYA_ANSARI` (`عن`): Sulayman ibn Bilal from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above, in the shared upper isnad printed after the `ح`.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above, in the shared upper isnad printed after the `ح`.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above, in the shared upper isnad printed after the `ح`.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above, in the shared upper isnad printed after the `ح`.
+- **Notes:**
+  - Same item and same `ح` switch as R154. The page stops this isnad at `عن يحيى بن سعيد` and joins it to the next one, so the upper links and the matn are shared. The wording may be that of al-Thawri's path; the page does not say.
+  - Second route for Sulayman ibn Bilal beside R79 (Ibn Mandah). In R79 al-Qa'nabi pairs him with Malik; here he is alone.
+  - Mu'adh is named by lineage on the page. Tarikh Baghdad gives his entry as `معاذ بن المثنى بن معاذ بن معاذ بن نصر بن حسان، أبو المثنى العنبري`, from al-Qa'nabi, to Abu Bakr al-Shafi'i, `وكان ثقة` (15/173, https://app.turath.io/book/736?page=8373), died 288 AH (15/174, https://app.turath.io/book/736?page=8374). Tahdhib al-Kamal lists him among al-Qa'nabi's students (16/139, https://app.turath.io/book/3722?page=8133).
+  - The page prints `محمد بن إبراهيم الليثي`. The man is the fixed trunk narrator al-Taymi; al-Laythi is the nisbah of 'Alqamah, so this looks like a slip in the copy or the edition.
+  - `محمد` is printed without lineage. Item 1 names him `محمد بن عبد الله بن إبراهيم الشافعي` (1/2, https://app.turath.io/book/29746?page=2), and this isnad continues from him.
+  - The compiler is Muhammad ibn Talhah al-Ni'ali, d. 413 AH; see the compiler notes at R143 (al-Khatib's criticism, 3/371, https://app.turath.io/book/736?page=1285). The later transmitters of the Juz' are not in the chain.
+
+## R154: Juz' min Hadith al-Ni'ali #2, path 3 (1/3)
+- **Collection:** Juz' of Abu al-Hasan al-Ni'ali (جزء من حديث النعالي)
+- **Turath Book ID:** `29746`
+- **Page ID:** `3`
+- **Turath URL:** https://app.turath.io/book/29746?page=3
+- **Verbatim Arabic Chain:** وَثنا مُحَمَّدٌ، ثنا إِبْرَاهِيمُ بْنُ عَبْدِ اللَّهِ الْبَصْرِيُّ، ثنا مُحَمَّدُ بْنُ كَثِيرٍ، أنا سُفْيَانُ الثَّوْرِيُّ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ اللَّيْثِيِّ، عَنْ عَلْقَمَةَ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ، يَقُولُ:
+- **Verbatim Arabic Matn:** إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ الْحَدِيثَ [the source stops here]
+- **Transmission Terms (`صيغ الأداء`):** ثنا / ثنا / ثنا / أنا / عن / عن / عن / سمعت / سمعت (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_SUFYAN_THAWRI` > `NAR_MUH_KATHIR_ABDI` > `NAR_ABU_MUSLIM_KAJJI` > `NAR_ABU_BAKR_SHAFII` > `COL_NIALI`
+- **Edge-by-Edge Proof:**
+  - `COL_NIALI` <- `NAR_ABU_BAKR_SHAFII` (`ثنا`): Abu al-Hasan al-Ni'ali (his Juz') from Abu Bakr Muhammad ibn 'Abd Allah al-Shafi'i, on the page above.
+  - `NAR_ABU_BAKR_SHAFII` <- `NAR_ABU_MUSLIM_KAJJI` (`ثنا`): Abu Bakr Muhammad ibn 'Abd Allah al-Shafi'i from Ibrahim ibn 'Abd Allah al-Basri (Abu Muslim al-Kajji), on the page above.
+  - `NAR_ABU_MUSLIM_KAJJI` <- `NAR_MUH_KATHIR_ABDI` (`ثنا`): Ibrahim ibn 'Abd Allah al-Basri (Abu Muslim al-Kajji) from Muhammad ibn Kathir al-'Abdi, on the page above.
+  - `NAR_MUH_KATHIR_ABDI` <- `NAR_SUFYAN_THAWRI` (`أنا`): Muhammad ibn Kathir al-'Abdi from Sufyan al-Thawri, on the page above.
+  - `NAR_SUFYAN_THAWRI` <- `NAR_YAHYA_ANSARI` (`عن`): Sufyan al-Thawri from Yahya ibn Sa'id al-Ansari, on the page above.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): Yahya ibn Sa'id al-Ansari from Muhammad ibn Ibrahim al-Taymi, on the page above.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): Muhammad ibn Ibrahim al-Taymi from 'Alqamah ibn Waqqas al-Laythi, on the page above.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`سمعت`): 'Alqamah ibn Waqqas al-Laythi from 'Umar ibn al-Khattab, on the page above.
+  - `COMP_UMAR` <- `PROPHET` (`سمعت`): 'Umar ibn al-Khattab from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Same item and same `ح` switch as R153.
+  - `إبراهيم بن عبد الله البصري` is Abu Muslim al-Kajji. Al-Shafi'i's own book prints `حدثنا أبو مسلم إبراهيم بن عبد الله البصري` (1/133, https://app.turath.io/book/772?page=82); al-Khatib lists `أبو بكر الشافعي` among al-Kajji's students (7/36, https://app.turath.io/book/736?page=3568); al-Mizzi lists `أبو مسلم إبراهيم بن عبد الله الكجي` among the students of Muhammad ibn Kathir al-'Abdi (26/335, https://app.turath.io/book/3722?page=14084). So `محمد بن كثير` is al-'Abdi, not al-Missisi.
+  - Another isnad with the same three men, al-Kajji from Ibn Kathir from al-Thawri, is at Tarikh Baghdad 4/431 (https://app.turath.io/book/736?page=2051), for a different Hadith.
+  - The page names `سفيان الثوري` in full. The matn is cut short by the source with `الحديث`.
+  - The page prints `محمد بن إبراهيم الليثي`. The man is the fixed trunk narrator al-Taymi; al-Laythi is the nisbah of 'Alqamah, so this looks like a slip in the copy or the edition.
+  - `محمد` is printed without lineage. Item 1 names him `محمد بن عبد الله بن إبراهيم الشافعي` (1/2, https://app.turath.io/book/29746?page=2), and this isnad continues from him.
+  - The compiler is Muhammad ibn Talhah al-Ni'ali, d. 413 AH; see the compiler notes at R143 (al-Khatib's criticism, 3/371, https://app.turath.io/book/736?page=1285). The later transmitters of the Juz' are not in the chain.
+---
+
+# Stage 1 Comprehensive Upgrade Addendum (Batches 1A, 1B, and 1C, 2026-12-26)
+
+> **Stage 1 Only:** Primary evidence gathered from Turath texts without assigning final Stage 2 grades, route statuses, or ICMA verdicts. Existing baseline preserved: `151` routes (`R1` to `R154`; legacy unused IDs: `R95`, `R146`, `R152`). New finalized sequential routes added below: `16` (`R155` to `R170`), bringing total documented routes to `167`.
+
+## R155: al-Sunan al-Kubra of al-Nasa'i #78, path 1 (Risalah 1/101)
+- **Provisional Batch ID:** `CAND-A1`
+- **Collection:** al-Sunan al-Kubra of al-Nasa'i (السنن الكبرى للنسائي)
+- **Turath Book ID:** `8361`
+- **Page ID:** `131`
+- **Turath URL:** https://app.turath.io/book/8361?page=131
+- **Verbatim Arabic Chain:** «٧٨ - أَخْبَرَنَا سُلَيْمَانُ بْنُ مَنْصُورٍ الْبَلْخِيُّ، قَالَ: حَدَّثَنَا عَبْدُ اللهِ بْنُ الْمُبَارَكِ، ... وَاللَّفْظُ لِابْنِ الْمُبَارَكِ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: قَالَ رَسُولُ اللهِ ﷺ:»
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَإِلَى رَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوِ امْرَأَةٍ يَنْكِحُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** `أخبرنا` / `حدثنا` / `عن` / `عن` / `عن` / `عن` / `قال` (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_IBN_MUBARAK` > `NAR_SULAYMAN_MANSUR_BALKHI` > `COL_NASAI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI_KUBRA` <- `NAR_SULAYMAN_MANSUR_BALKHI` (`أخبرنا`): printed on `8361:131`.
+  - `NAR_SULAYMAN_MANSUR_BALKHI` <- `NAR_IBN_MUBARAK` (`حدثنا`): printed on `8361:131`.
+  - `NAR_IBN_MUBARAK` <- `NAR_YAHYA_ANSARI` (`عن`): printed on `8361:131`.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): printed on `8361:131`.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): printed on `8361:131`.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): printed on `8361:131`.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): printed on `8361:131`.
+- **Notes:**
+  - Cross-collection parallel to `R17` (`1339 #75`), in a separate collection (`8361`, matching how `R30` is recorded) and using `حدثنا` instead of `أخبرنا` from Ibn al-Mubarak. Stage 2 ICMA must avoid double-counting against `R17`.
+  - Joined with `R156` via `وَاللَّفْظُ لِابْنِ الْمُبَارَكِ` (explicit wording attribution; no `ح` marker printed).
+  - All non-Prophet transmitters already exist in the Folio 02 registry.
+
+## R156: al-Sunan al-Kubra of al-Nasa'i #78, path 2 (Risalah 1/101)
+- **Provisional Batch ID:** `CAND-A2`
+- **Collection:** al-Sunan al-Kubra of al-Nasa'i (السنن الكبرى للنسائي)
+- **Turath Book ID:** `8361`
+- **Page ID:** `131`
+- **Turath URL:** https://app.turath.io/book/8361?page=131
+- **Verbatim Arabic Chain:** «وَأَخْبَرَنَا يَحْيَى بْنُ حَبِيبِ بْنِ عَرَبِيٍّ، قَالَ: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، ... عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: قَالَ رَسُولُ اللهِ ﷺ:»
+- **Verbatim Arabic Matn:** Not printed separately for this path (`text_stub`; `وَاللَّفْظُ لِابْنِ الْمُبَارَكِ` assigns the printed wording on `8361:131` to `R155`).
+- **Transmission Terms (`صيغ الأداء`):** `أخبرنا` / `حدثنا` / `عن` / `عن` / `عن` / `عن` / `قال` (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_HAMMAD_ZAYD` > `NAR_YAHYA_HABIB` > `COL_NASAI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI_KUBRA` <- `NAR_YAHYA_HABIB` (`أخبرنا`): printed on `8361:131`.
+  - `NAR_YAHYA_HABIB` <- `NAR_HAMMAD_ZAYD` (`حدثنا`): explicit audition printed on `8361:131`.
+  - `NAR_HAMMAD_ZAYD` <- `NAR_YAHYA_ANSARI` (`عن`): printed on `8361:131`.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): printed on `8361:131`.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): printed on `8361:131`.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): printed on `8361:131`.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): printed on `8361:131`.
+- **Notes:**
+  - Cross-collection parallel to `R27` (`1339 #75` path 1); `8361` prints explicit `حدثنا حماد بن زيد` instead of `عن حماد` in `1339:164`. Stage 2 ICMA must avoid double-counting against `R27`.
+
+## R157: al-Sunan al-Kubra of al-Nasa'i #4717 (Risalah 4/443)
+- **Provisional Batch ID:** `CAND-A3`
+- **Collection:** al-Sunan al-Kubra of al-Nasa'i (السنن الكبرى للنسائي)
+- **Turath Book ID:** `8361`
+- **Page ID:** `6627`
+- **Turath URL:** https://app.turath.io/book/8361?page=6627
+- **Verbatim Arabic Chain:** «٤٧١٧ - أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ: أَخْبَرَنَا سُلَيْمَانُ بْنُ حَيَّانَ، قَالَ: أَخْبَرَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، عَنِ النَّبِيِّ ﷺ قَالَ:»
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** `أخبرنا` / `أخبرنا` / `أخبرنا` / `عن` / `عن` / `عن` / `عن` (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_ABU_KHALID_AHMAR` > `NAR_ISHAQ_RAHUYAH` > `COL_NASAI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI_KUBRA` <- `NAR_ISHAQ_RAHUYAH` (`أخبرنا`): printed on `8361:6627`.
+  - `NAR_ISHAQ_RAHUYAH` <- `NAR_ABU_KHALID_AHMAR` (`أخبرنا`): printed on `8361:6627`.
+  - `NAR_ABU_KHALID_AHMAR` <- `NAR_YAHYA_ANSARI` (`أخبرنا`): printed on `8361:6627`.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): printed on `8361:6627`.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): printed on `8361:6627`.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): printed on `8361:6627`.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): printed on `8361:6627`.
+- **Notes:**
+  - Cross-collection parallel to `R18` (`1339 #3794`), with two textual differences: `أخبرنا يحيى بن سعيد` (vs. `حدثنا` in `1339`), `إلى دنيا يصيبها` (vs. `لدنيا يصيبها`), and `عن عمر بن الخطاب، عن النبي ﷺ` omitting `قال`. Stage 2 ICMA must avoid double-counting against `R18`.
+
+## R158: al-Sunan al-Kubra of al-Nasa'i #5601, path 1 (Risalah 5/267)
+- **Provisional Batch ID:** `CAND-A4`
+- **Collection:** al-Sunan al-Kubra of al-Nasa'i (السنن الكبرى للنسائي)
+- **Turath Book ID:** `8361`
+- **Page ID:** `7782`
+- **Turath URL:** https://app.turath.io/book/8361?page=7782
+- **Verbatim Arabic Chain:** «٥٦٠١ - أَخْبَرَنَا عَمْرُو بْنُ مَنْصُورٍ النَّسَائِيُّ، قَالَ: حَدَّثَنَا عَبْدُ اللهِ بْنُ مَسْلَمَةَ وهُوَ الْقَعْنَبِيُّ، قَالَ: حَدَّثَنَا مَالِكٌ، ... عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، ... قَالَ رَسُولُ اللهِ ﷺ:»
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ، وَإِنَّمَا لِامْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»
+- **Transmission Terms (`صيغ الأداء`):** `أخبرنا` / `حدثنا` / `حدثنا` / `عن` / `عن` / `عن` / `عن` / `قال` (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_QANABI` > `NAR_AMR_MANSUR_NASAI` > `COL_NASAI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI_KUBRA` <- `NAR_AMR_MANSUR_NASAI` (`أخبرنا`): printed on `8361:7782`.
+  - `NAR_AMR_MANSUR_NASAI` <- `NAR_QANABI` (`حدثنا`): printed on `8361:7782`.
+  - `NAR_QANABI` <- `NAR_MALIK` (`حدثنا`): printed on `8361:7782`.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): printed on `8361:7782`.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): printed on `8361:7782`.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): printed on `8361:7782`.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): printed on `8361:7782`.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): printed on `8361:7782`.
+- **Notes:**
+  - Cross-collection parallel to `R29` (`1339 #3437` path 1). `NAR_AMR_MANSUR_NASAI` death year is explicitly confirmed unrecorded by al-Dhahabi (`10906:8501`, 13/382, `#181`: `لم أقع له بتاريخ وفاة`). Stage 2 ICMA must avoid double-counting against `R29`.
+
+## R159: al-Sunan al-Kubra of al-Nasa'i #5601, path 2 (Risalah 5/267)
+- **Provisional Batch ID:** `CAND-A5`
+- **Collection:** al-Sunan al-Kubra of al-Nasa'i (السنن الكبرى للنسائي)
+- **Turath Book ID:** `8361`
+- **Page ID:** `7782`
+- **Turath URL:** https://app.turath.io/book/8361?page=7782
+- **Verbatim Arabic Chain:** «وَالْحَارِثُ بْنُ مِسْكِينٍ، قِرَاءَةً عَلَيْهِ وَأَنَا أَسْمَعُ، عَنِ ابْنِ الْقَاسِمِ، قَالَ: حَدَّثَنِي مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، ... وَفِي حَدِيثِ الْحَارِثِ أَنَّهُ سَمِعَ عُمَرَ يَقُولُ: قَالَ رَسُولُ اللهِ ﷺ:»
+- **Verbatim Arabic Matn:** Combined with `R158` on `8361:7782` (`text_stub`; no separate `وَاللَّفْظُ لِـ` attribution printed).
+- **Transmission Terms (`صيغ الأداء`):** `قراءة عليه وأنا أسمع` / `عن` / `حدثني` / `عن` / `عن` / `عن` / `أنه سمع` / `قال` (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_IBN_QASIM` > `NAR_HARITH_MISKIN` > `COL_NASAI_KUBRA`
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI_KUBRA` <- `NAR_HARITH_MISKIN` (`قراءة عليه وأنا أسمع`): printed on `8361:7782`.
+  - `NAR_HARITH_MISKIN` <- `NAR_IBN_QASIM` (`عن`): printed on `8361:7782`.
+  - `NAR_IBN_QASIM` <- `NAR_MALIK` (`حدثني`): printed on `8361:7782`.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): printed on `8361:7782`.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): printed on `8361:7782`.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): printed on `8361:7782`.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`أنه سمع`): printed on `8361:7782`.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): printed on `8361:7782`.
+- **Notes:**
+  - Cross-collection parallel to `R28` (`1339 #75` path 2) and `R160` (`1339 #3437` path 2). Preserves explicit wording note `وَفِي حَدِيثِ الْحَارِثِ أَنَّهُ سَمِعَ عُمَرَ يَقُولُ:` and uses `حدثني مالك` (matching `R28`, vs. `أخبرني مالك` in `R160`).
+
+## R160: Sunan al-Nasa'i (al-Sughra) #3437, path 2 (Risalah 6/298)
+- **Provisional Batch ID:** `CAND-A6`
+- **Collection:** Sunan al-Nasa'i (سنن النسائي الصغرى)
+- **Turath Book ID:** `1339`
+- **Page ID:** `2544`
+- **Turath URL:** https://app.turath.io/book/1339?page=2544
+- **Verbatim Arabic Chain:** «والحارثُ بنُ مسكين قراءةً عليه وأنا أسمع، عن ابنِ القاسم قال: أخبرني مالك، عن يحيى بن سعيد، عن محمدِ بن إبراهيم، عن علقمةَ بن وقَّاص ... وفي حديث الحارث: أنَّه سمع عُمَرَ يقول: قال رسولُ الله ﷺ:»
+- **Verbatim Arabic Matn:** Shared with `R29` on `1339:2544` (`text_stub`): «إنَّما الأعمالُ بالنِّيَّة، وإنَّما لامرئ ما نَوَى، فَمَنْ كانت هجرتُه إلى الله ورسولِه، فهجرتُه إلى الله ورسولِه، ومَنْ كانت هجرتُه لدنيا يُصِيبُها أو امرأةٍ يتزوَّجُها، فهجرتُه إلى ما هاجرَ إليه»
+- **Transmission Terms (`صيغ الأداء`):** `قراءة عليه وأنا أسمع` / `عن` / `أخبرني` / `عن` / `عن` / `عن` / `أنه سمع` / `قال` (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_YAHYA_ANSARI` > `NAR_MALIK` > `NAR_IBN_QASIM` > `NAR_HARITH_MISKIN` > `COL_NASAI`
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_HARITH_MISKIN` (`قراءة عليه وأنا أسمع`): printed on `1339:2544`.
+  - `NAR_HARITH_MISKIN` <- `NAR_IBN_QASIM` (`عن`): printed on `1339:2544`.
+  - `NAR_IBN_QASIM` <- `NAR_MALIK` (`أخبرني`): printed on `1339:2544`.
+  - `NAR_MALIK` <- `NAR_YAHYA_ANSARI` (`عن`): printed on `1339:2544`.
+  - `NAR_YAHYA_ANSARI` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): printed on `1339:2544`.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): printed on `1339:2544`.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`أنه سمع`): printed on `1339:2544`.
+  - `COMP_UMAR` <- `PROPHET` (`قال`): printed on `1339:2544`.
+- **Notes:**
+  - Second path inside `#3437` alongside `R29`, omitted in the initial Folio 02 extraction. Uses `أخبرني مالك` (vs. `حدثني مالك` in `R28` and `R159`) and preserves `وفي حديث الحارث: أنه سمع عمر يقول:`.
+  - Editor notes on `1339:2544` record manuscript variants `بالنيات` and `إلى الدنيا`; editor notes on `1339:2806` confirm `سليم بن حيان` in some prints is a scribal error for `سليمان بن حيان`.
+
+## R161: 'Ilal al-Daraqutni #213, Sahl ibn Suqayr via al-Darawardi (2/191 to 193)
+- **Provisional Batch ID:** `CAND-B1a`
+- **Collection:** 'Ilal al-Daraqutni (العلل الواردة في الأحاديث النبوية للدارقطني)
+- **Turath Book ID:** `9082`
+- **Page ID:** `494` (continued on `495`)
+- **Turath URL:** https://app.turath.io/book/9082?page=494
+- **Verbatim Arabic Chain:** «وَحَدَّثَ بِهَذَا الْحَدِيثَ شَيْخٌ مِنْ أَهْلِ الْجَزِيرَةِ يُقَالُ لَهُ: سَهْلُ بْنُ صُقَيْرٍ، عَنِ الدَّرَاوَرْدِيِّ، وَابْنِ عُيَيْنَةَ، وَأَنَسِ بْنِ عِيَاضٍ، عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ عَلْقَمَةَ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ، عَنِ النَّبِيِّ ﷺ.»
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ ... الْحَدِيثَ» (summarized in question #213).
+- **Transmission Terms (`صيغ الأداء`):** `عن` / `عن` / `عن` / `عن` / `عن` / `عن` (summarized defect citation)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_MUH_AMR_ALQAMAH` > `NAR_DARAWARDI` > `NAR_SAHL_SUQAYR` > `COL_DARAQUTNI_ILAL`
+- **Edge-by-Edge Proof:**
+  - `NAR_SAHL_SUQAYR` <- `NAR_DARAWARDI` (`عن`): summarized on `9082:494`.
+  - `NAR_DARAWARDI` <- `NAR_MUH_AMR_ALQAMAH` (`عن`): summarized on `9082:494` (al-Daraqutni flags this link as an error: `ووهم على هؤلاء الثلاثة فيه`).
+  - `NAR_MUH_AMR_ALQAMAH` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): summarized on `9082:494`.
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): summarized on `9082:494`.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): summarized on `9082:494`.
+  - `COMP_UMAR` <- `PROPHET` (`عن`): summarized on `9082:494`.
+- **Notes:**
+  - Al-Daraqutni explicitly identifies a triple teacher swap (`محمد بن عمرو بن علقمة` in place of `يحيى بن سعيد الأنصاري`) committed by `Sahl ibn Suqayr` upon al-Darawardi, Ibn 'Uyaynah (`R162`), and Anas ibn 'Iyad (`R163`). Previously `صقير` appeared only inside `R91` Arabic notes, never as a route.
+
+## R162: 'Ilal al-Daraqutni #213, Sahl ibn Suqayr via Sufyan ibn 'Uyaynah (2/191 to 193)
+- **Provisional Batch ID:** `CAND-B1b`
+- **Collection:** 'Ilal al-Daraqutni (العلل الواردة في الأحاديث النبوية للدارقطني)
+- **Turath Book ID:** `9082`
+- **Page ID:** `494` (continued on `495`)
+- **Turath URL:** https://app.turath.io/book/9082?page=494
+- **Verbatim Arabic Chain:** Same passage as `R161` (`عَنِ الدَّرَاوَرْدِيِّ، وَابْنِ عُيَيْنَةَ، وَأَنَسِ بْنِ عِيَاضٍ، عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ عَلْقَمَةَ...`).
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ ... الْحَدِيثَ» (summarized in question #213).
+- **Transmission Terms (`صيغ الأداء`):** `عن` / `عن` / `عن` / `عن` / `عن` / `عن` (summarized defect citation)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_MUH_AMR_ALQAMAH` > `NAR_SUFYAN_UYAYNAH` > `NAR_SAHL_SUQAYR` > `COL_DARAQUTNI_ILAL`
+- **Edge-by-Edge Proof:**
+  - `NAR_SAHL_SUQAYR` <- `NAR_SUFYAN_UYAYNAH` (`عن`): summarized on `9082:494`.
+  - `NAR_SUFYAN_UYAYNAH` <- `NAR_MUH_AMR_ALQAMAH` (`عن`): summarized on `9082:494` (flagged error per al-Daraqutni).
+  - Upper chain identical to `R161`.
+- **Notes:**
+  - Second branch of `Sahl ibn Suqayr`'s triple attribution error noted by al-Daraqutni on `9082:494` to `495`.
+
+## R163: 'Ilal al-Daraqutni #213, Sahl ibn Suqayr via Anas ibn 'Iyad (2/191 to 193)
+- **Provisional Batch ID:** `CAND-B1c`
+- **Collection:** 'Ilal al-Daraqutni (العلل الواردة في الأحاديث النبوية للدارقطني)
+- **Turath Book ID:** `9082`
+- **Page ID:** `494` (continued on `495`)
+- **Turath URL:** https://app.turath.io/book/9082?page=494
+- **Verbatim Arabic Chain:** Same passage as `R161` (`عَنِ الدَّرَاوَرْدِيِّ، وَابْنِ عُيَيْنَةَ، وَأَنَسِ بْنِ عِيَاضٍ، عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ عَلْقَمَةَ...`).
+- **Verbatim Arabic Matn:** «إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ ... الْحَدِيثَ» (summarized in question #213).
+- **Transmission Terms (`صيغ الأداء`):** `عن` / `عن` / `عن` / `عن` / `عن` / `عن` (summarized defect citation)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_MUH_AMR_ALQAMAH` > `NAR_ANAS_IYAD` > `NAR_SAHL_SUQAYR` > `COL_DARAQUTNI_ILAL`
+- **Edge-by-Edge Proof:**
+  - `NAR_SAHL_SUQAYR` <- `NAR_ANAS_IYAD` (`عن`): summarized on `9082:494`.
+  - `NAR_ANAS_IYAD` <- `NAR_MUH_AMR_ALQAMAH` (`عن`): summarized on `9082:494` (flagged error per al-Daraqutni).
+  - Upper chain identical to `R161`.
+- **Notes:**
+  - Third branch of `Sahl ibn Suqayr`'s triple attribution error noted by al-Daraqutni on `9082:494` to `495`.
+
+## R164: 'Ilal al-Daraqutni #213, Zayd ibn Bakr ibn Khunays via Hajjaj ibn Artah (2/193)
+- **Provisional Batch ID:** `CAND-B2`
+- **Collection:** 'Ilal al-Daraqutni (العلل الواردة في الأحاديث النبوية للدارقطني)
+- **Turath Book ID:** `9082`
+- **Page ID:** `495`
+- **Turath URL:** https://app.turath.io/book/9082?page=495
+- **Verbatim Arabic Chain:** «وَرُوِيَ عَنْ حَجَّاجِ بْنِ أَرْطَاةَ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ، عَنْ عُمَرَ. قَالَ ذَلِكَ زَيْدُ بْنُ بَكْرِ بْنِ خُنَيْسٍ، عَنْ حَجَّاجٍ.»
+- **Verbatim Arabic Matn:** Summarized reference to #213 (`إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ ... الْحَدِيثَ`).
+- **Transmission Terms (`صيغ الأداء`):** `قال ذلك` / `عن` / `عن` / `عن` / `عن` (summarized defect citation)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_UMAR` > `NAR_ALQAMAH_WAQQAS` > `NAR_MUH_IBRAHIM_TAYMI` > `NAR_HAJJAJ_ARTAH` > `NAR_ZAYD_BAKR_KHUNAYS` > `COL_DARAQUTNI_ILAL`
+- **Edge-by-Edge Proof:**
+  - `NAR_ZAYD_BAKR_KHUNAYS` <- `NAR_HAJJAJ_ARTAH` (`عن`): summarized on `9082:495`.
+  - `NAR_HAJJAJ_ARTAH` <- `NAR_MUH_IBRAHIM_TAYMI` (`عن`): bypasses `Yahya ibn Sa'id al-Ansari` (reported on `9082:495`).
+  - `NAR_MUH_IBRAHIM_TAYMI` <- `NAR_ALQAMAH_WAQQAS` (`عن`): summarized on `9082:495`.
+  - `NAR_ALQAMAH_WAQQAS` <- `COMP_UMAR` (`عن`): summarized on `9082:495`.
+- **Notes:**
+  - Do NOT conflate `Zayd ibn Bakr ibn Khunays` (`NAR_ZAYD_BAKR_KHUNAYS`) with his father `Bakr ibn Khunays`. Al-Dhahabi mentions `Zayd` only incidentally as a brother of `'Abd al-Quddus ibn Bakr ibn Khunays` (`12397:6396`, 12/281, `#230`).
+
+## R165: al-Irshad of al-Khalili, Ibrahim ibn 'Atiq via Abu Sa'id al-Khudri (1/166 to 167)
+- **Provisional Batch ID:** `CAND-B3`
+- **Collection:** al-Irshad fi Ma'rifat 'Ulama' al-Hadith of al-Khalili (الإرشاد في معرفة علماء الحديث للخليلي)
+- **Turath Book ID:** `12993`
+- **Page ID:** `14`
+- **Turath URL:** https://app.turath.io/book/12993?page=14
+- **Verbatim Arabic Chain:** «رَوَاهُ عَنْهُ نُوحُ بْنُ أَبِي حَبِيبٍ، وَإِبْرَاهِيمُ بْنُ عَتِيقٍ» (referring back to `'Abd al-Majid ibn 'Abd al-Aziz ibn Abi Rawwad` <- `Malik` <- `Zayd ibn Aslam` <- `'Ata' ibn Yasar` <- `Abu Sa'id al-Khudri` -> Prophet ﷺ).
+- **Verbatim Arabic Matn:** «الأعمال بالنية» (referenced alongside `وَهُوَ غَيْرُ مَحْفُوظٍ مِنْ حَدِيثِ زَيْدِ بْنِ أَسْلَمَ بِوَجْهٍ، فَهَذَا مِمَّا أَخْطَأَ فِيهِ الثِّقَةُ عَنِ الثِّقَةِ`).
+- **Transmission Terms (`صيغ الأداء`):** `عن` (summarized secondary citation)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_ABU_SAID` > `NAR_ATA_YASAR` > `NAR_ZAYD_ASLAM` > `NAR_MALIK` > `NAR_ABD_MAJID_RAWWAD` > `NAR_IBRAHIM_ATIQ` > `COL_IRSHAD_KHALILI`
+- **Edge-by-Edge Proof:**
+  - `NAR_IBRAHIM_ATIQ` <- `NAR_ABD_MAJID_RAWWAD`: named on `12993:14`; corroborated by `Tarikh Baghdad` `736:3614` (`3142 - إبراهيم بن محمد بن مروان بن هشام أبو إسحاق المعروف بالعتيق. حدث عن عبد المجيد بن عبد العزيز بن أبي رواد`).
+  - Upper chain (`'Abd al-Majid` <- `Malik` <- `Zayd ibn Aslam` <- `'Ata'` <- `Abu Sa'id al-Khudri`) summarized on `12993:14` and parallel to `R132` to `R135`.
+- **Notes:**
+  - Adds a second named student of `'Abd al-Majid` on the Abu Sa'id al-Khudri error route alongside `Nuh ibn Habib` (`R132` to `R134`).
+  - Batch 1C identified `Ibrahim ibn 'Atiq` as `Ibrahim ibn Muhammad ibn Marwan al-'Atiq` (d. 263 AH, per `736:3614` and `36357:338`, where al-Daraqutni says `غمزوه`).
+
+## R166: al-Irshad of al-Khalili, 'Amir ibn Khidash via 'Umar ibn Harun al-Balkhi (3/827)
+- **Provisional Batch ID:** `CAND-B4`
+- **Collection:** al-Irshad fi Ma'rifat 'Ulama' al-Hadith of al-Khalili (الإرشاد في معرفة علماء الحديث للخليلي)
+- **Turath Book ID:** `12993`
+- **Page ID:** `1046`
+- **Turath URL:** https://app.turath.io/book/12993?page=1046
+- **Verbatim Arabic Chain:** «عَامِرُ بْنُ خِدَاشٍ النَّيْسَابُورِيُّ صَدُوقٌ، سَمِعَ عُمَرَ بْنَ هَارُونَ، وَقَدْ رَوَى عَنْهُ عَنْ يَحْيَى بْنِ سَعِيدٍ: «الْأَعْمَالُ بِالنِّيَّاتِ».»
+- **Verbatim Arabic Matn:** «الْأَعْمَالُ بِالنِّيَّاتِ» (incipit only; upper chain above Yahya omitted by al-Khalili).
+- **Transmission Terms (`صيغ الأداء`):** `روى عنه` / `عن` (summarized biography citation)
+- **Chain IDs (Yahya upward truncated in source):** `NAR_YAHYA_ANSARI` > `NAR_UMAR_HARUN_BALKHI` > `NAR_AMIR_KHIDASH` > `COL_IRSHAD_KHALILI`
+- **Edge-by-Edge Proof:**
+  - `NAR_AMIR_KHIDASH` <- `NAR_UMAR_HARUN_BALKHI` (`روى عنه`): printed on `12993:1046` and confirmed in al-Mizzi (`3722:11170`, student list of `'Umar ibn Harun`).
+  - `NAR_UMAR_HARUN_BALKHI` <- `NAR_YAHYA_ANSARI` (`عن`): printed on `12993:1046`; Yahya is not listed in the excerpted teacher block of `3722:11168`.
+- **Notes:**
+  - `'Umar ibn Harun al-Balkhi` (d. 194 AH) is graded `متروك وكان حافظا` in *Taqrib* (`8609:343`, `#4979`). Upper chain to the Prophet ﷺ is omitted in this biographical note.
+
+## R167: Lisan al-Mizan #6766, Abu Hurayrah via al-Khasib (7/128)
+- **Provisional Batch ID:** `CAND-B5`
+- **Collection:** Lisan al-Mizan of Ibn Hajar al-'Asqalani (لسان الميزان لابن حجر، ت أبي غدة)
+- **Turath Book ID:** `36357`
+- **Page ID:** `3706`
+- **Turath URL:** https://app.turath.io/book/36357?page=3706
+- **Verbatim Arabic Chain:** «حدثنا حفص بن عمر المِهْرِقاني، حدثنا يزيد بن هارون، أخبرنا شريك، عن ليث، عن طاوس، عن أبي هريرة رفعه: "الأعمالُ بالنيات" الحديث. رواه الحاكم عن أبي بكر بن محمد بن زياد المعدَّل عنه.»
+- **Verbatim Arabic Matn:** «"الأعمالُ بالنيات" الحديث» (incipit reference).
+- **Transmission Terms (`صيغ الأداء`):** `عن` / `عن` / `حدثنا` / `حدثنا` / `أخبرنا` / `عن` / `عن` / `عن` / `رفعه` (collector first)
+- **Chain IDs (PROPHET first):** `PROPHET` > `COMP_ABU_HURAYRAH` > `NAR_TAWUS` > `NAR_LAYTH_ABI_SULAYM` > `NAR_SHARIK` > `NAR_YAZID_HARUN` > `NAR_HAFS_UMAR_MIHRAQANI` > `NAR_MUH_DAWUD_KHASIB` > `NAR_ABU_BAKR_MUH_ZIYAD_MUADDIL` > `NAR_HAKIM`
+- **Edge-by-Edge Proof:**
+  - `NAR_HAKIM` <- `NAR_ABU_BAKR_MUH_ZIYAD_MUADDIL` (`عن`): reported on `36357:3706`.
+  - `NAR_ABU_BAKR_MUH_ZIYAD_MUADDIL` <- `NAR_MUH_DAWUD_KHASIB` (`عنه`): reported on `36357:3706`.
+  - `NAR_MUH_DAWUD_KHASIB` <- `NAR_HAFS_UMAR_MIHRAQANI` (`حدثنا`): reported on `36357:3706`.
+  - `NAR_HAFS_UMAR_MIHRAQANI` <- `NAR_YAZID_HARUN` (`حدثنا`): reported on `36357:3706` (not listed in `3722:3256` partial teacher excerpt).
+  - `NAR_YAZID_HARUN` <- `NAR_SHARIK` (`أخبرنا`): reported on `36357:3706` and confirmed in `3722:6241`.
+  - `NAR_SHARIK` <- `NAR_LAYTH_ABI_SULAYM` (`عن`): reported on `36357:3706` and confirmed in `3722:6239` & `12793`.
+  - `NAR_LAYTH_ABI_SULAYM` <- `NAR_TAWUS` (`عن`): reported on `36357:3706` and confirmed in `3722:6741` & `12792`.
+  - `NAR_TAWUS` <- `COMP_ABU_HURAYRAH` (`عن`): reported on `36357:3706` and confirmed in `3722:6740`.
+- **Notes:**
+  - **Major 5th Attested Companion Finding:** Establishes a full connected chain to **`COMP_ABU_HURAYRAH` (أبو هريرة)**. Ibn Hajar cites this report under `قلت: وأورد له مناكير` (disavowed reports attributed to `Muhammad ibn Dawud ibn Yazid ibn Hazim al-Khasib`, noting al-Hakim said `وفي حديثه غرائب`). Directly supersedes the prior `companion_census` note stating no connected Abu Hurayrah chain with this wording was found. Keep strictly flagged for Stage 2 formal classification (rejected/disavowed tier evidence).
+
+## R168: al-Thiqat of Ibn Hibban, Mansur ibn Abi Nuwayrah via Muhammad ibn Maymun al-Asadi (7/436)
+- **Provisional Batch ID:** `CAND-B6`
+- **Collection:** al-Thiqat of Ibn Hibban (الثقات لابن حبان)
+- **Turath Book ID:** `5816`
+- **Page ID:** `3043`
+- **Turath URL:** https://app.turath.io/book/5816?page=3043
+- **Verbatim Arabic Chain:** «مُحَمَّد بْن مَيْمُون الْأَسدي كُوفِي يروي عَن يحيى بن سعيد الْأنْصَارِيّ الْأَعْمَال بِالنِّيَّةِ روى عَنْهُ مَنْصُور بْن أبي نُوَيْرَة»
+- **Verbatim Arabic Matn:** «الْأَعْمَال بِالنِّيَّةِ» (incipit reference; upper chain above Yahya omitted).
+- **Transmission Terms (`صيغ الأداء`):** `روى عنه` / `يروي عن` (summarized biography citation)
+- **Chain IDs (Yahya upward truncated in source):** `NAR_YAHYA_ANSARI` > `NAR_MUH_MAYMUN_ASADI` > `NAR_MANSUR_ABI_NUWAYRAH` > `COL_THIQAT_IBN_HIBBAN`
+- **Edge-by-Edge Proof:**
+  - `NAR_MANSUR_ABI_NUWAYRAH` <- `NAR_MUH_MAYMUN_ASADI` (`روى عنه`): printed on `5816:3043`.
+  - `NAR_MUH_MAYMUN_ASADI` <- `NAR_YAHYA_ANSARI` (`يروي عن`): printed on `5816:3043`.
+- **Notes:**
+  - Guardrail caveat (*al-Thiqat*): Ibn Hibban includes `mastur`/unknown narrators in *al-Thiqat*; inclusion alone does not certify `tawthiq`.
+  - Full name of `Mansur` confirmed via `5816:3978`, `12579:3908` (`#1879`), and `36357:4353` (`#7940`) as `Mansur ibn Ya'qub ibn Abi Nuwayrah`. Do NOT conflate `Muhammad ibn Maymun al-Asadi` with `al-Sukkari` or `al-Za'farani`.
+
+## R169: Tarikh Baghdad #3143, qila follow-up via Abu al-'Abbas al-Kudaymi (7/84)
+- **Provisional Batch ID:** `CAND-B7a`
+- **Collection:** Tarikh Baghdad of al-Khatib al-Baghdadi (تاريخ بغداد، ت بشار)
+- **Turath Book ID:** `736`
+- **Page ID:** `3616`
+- **Turath URL:** https://app.turath.io/book/736?page=3616
+- **Verbatim Arabic Chain:** «هكذا رواه المسمعي، عن عمرو بن مرزوق، عن شعبة. وقيل: إن أبا العباس الكديمي وجعفر بن محمد الزيادي تابعاه عليه فروياه عن عمرو هكذا، وهو غلط لأن عمرا إنما رواه عن زهير بن معاوية، عن يحيى بن سعيد لا عن شعبة.»
+- **Verbatim Arabic Matn:** Shared reference to `R144` (`إنما الأعمال بالنية وذكر الحديث`).
+- **Transmission Terms (`صيغ الأداء`):** `عن` / `عن` / `عن` (anonymous `وقيل` follow-up)
+- **Chain IDs (Yahya upward truncated in source):** `NAR_YAHYA_ANSARI` > `NAR_SHUBAH` > `NAR_AMR_MARZUQ` > `NAR_KUDAYMI`
+- **Edge-by-Edge Proof:**
+  - `NAR_KUDAYMI` <- `NAR_AMR_MARZUQ` (`عن`, via `وقيل`): printed on `736:3616`.
+  - `NAR_AMR_MARZUQ` <- `NAR_SHUBAH` (`عن`, flagged error by al-Khatib): printed on `736:3616` (`وهو غلط` because `'Amr` narrated it from `Zuhayr ibn Mu'awiyah`, not `Shu'bah`).
+- **Notes:**
+  - Batch 1C confirmed via `736:2322` (4/702, `#1842`) and `8609:441` (`#6419`) that `أبو العباس الكديمي` IS `أبو العباس محمد بن يونس الكديمي` (`NAR_KUDAYMI`, d. 286 AH), the same narrator in `R137`, NOT a different man.
+
+## R170: Tarikh Baghdad #3143, qila follow-up via Ja'far ibn Muhammad al-Ziyadi (7/84)
+- **Provisional Batch ID:** `CAND-B7b`
+- **Collection:** Tarikh Baghdad of al-Khatib al-Baghdadi (تاريخ بغداد، ت بشار)
+- **Turath Book ID:** `736`
+- **Page ID:** `3616`
+- **Turath URL:** https://app.turath.io/book/736?page=3616
+- **Verbatim Arabic Chain:** Same `وقيل` remark as `R169` (`إن أبا العباس الكديمي وجعفر بن محمد الزيادي تابعاه عليه فروياه عن عمرو هكذا، وهو غلط...`).
+- **Verbatim Arabic Matn:** Shared reference to `R144` (`إنما الأعمال بالنية وذكر الحديث`).
+- **Transmission Terms (`صيغ الأداء`):** `عن` / `عن` / `عن` (anonymous `وقيل` follow-up)
+- **Chain IDs (Yahya upward truncated in source):** `NAR_YAHYA_ANSARI` > `NAR_SHUBAH` > `NAR_AMR_MARZUQ` > `NAR_JAFAR_MUH_ZIYADI`
+- **Edge-by-Edge Proof:**
+  - `NAR_JAFAR_MUH_ZIYADI` <- `NAR_AMR_MARZUQ` (`عن`, via `وقيل`): printed on `736:3616`.
+  - `NAR_AMR_MARZUQ` <- `NAR_SHUBAH` (`عن`, flagged error by al-Khatib): printed on `736:3616`.
+- **Notes:**
+  - Candidate biography identified in *Tarikh al-Islam* (`12397:10847`, 22/117, `#141`): `جعفر بن محمد بن الليث، أبو عبد الله الزيادي البصري، بقي إلى قريب الثلاثمائة`. Identity link to `736:3616` remains `[Needs Primary Verification]` because `'Amr ibn Marzuq` is not explicitly listed in that summary.
+
+---
+
+## Unretrieved Secondary Leads (Not Assigned Route IDs)
+- **`CAND-B8` (*al-Tuyuriyyat* `#897`):** Cited in *'Ilal al-Hadith* (`1350:890` fn. 2) for `Nuh ibn Habib` <- `'Abd al-Majid` <- `Malik` <- `Zayd ibn Aslam` <- `'Ata'` <- `Abu Sa'id al-Khudri`. Source not retrieved locally; `[API timeout / pending Layer 2]`.
+- **`Tarikh Dimashq` 62/235:** Cited in `1350:890` fn. 2 (and noted inside `R133`). Not fetched live yet.
+- **`'Ali ibn al-Hasan al-Dhuhli` (`653:20`, Qutb al-Halabi):** Cited in `R135` notes as a third student of `'Abd al-Majid` on the Abu Sa'id route; unverified live.
+- **Editorial references in `1729:696` and `1729:7298`:** `تاريخ بغداد 9/346`, `شرح السنة 1 & 206`, `أخبار أصبهان 2/115` (secondary leads noted by Batch 1A).
+- **Editorial references in `al-Talkhis al-Habir (1/216 to 219)` and `Fath al-Bari (1/11)`:** Needed to check `'Ali ibn Abi Talib` (`Sunan Ibn al-Ash'ath`, `al-Arba'in al-'Alawiyyah`) and `al-Rashid al-'Attar`'s citation of Abu Hurayrah (`[API timeout / pending Layer 2]`).
+
+---
+
+## 'Ilal & Daraqutni Sweep Summary (`1350`, `9082`, `9771`)
+| `book_id` | Book | Pages Scanned | Unique Relevant Hits | Verbatim Extract / Key Finding |
+| :--- | :--- | :--- | :--- | :--- |
+| `1350` | *'Ilal al-Hadith* (Ibn Abi Hatim) | `4011` | `890` (2/264, `#362`) | «٣٦٢ - وسُئِلَ أَبِي عَنْ حديثٍ رَوَاهُ نُوحُ ابن حَبِيبٍ، عن عبد المجيد... عَنْ أَبِي سَعِيدٍ الخُدْريِّ... قَالَ أَبِي: هَذَا حديثٌ باطلٌ ليس له أصلٌ؛ إِنَّمَا هُوَ: مالكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ... عَنْ عُمَرَ.» (https://app.turath.io/book/1350?page=890) |
+| `9082` | *'Ilal al-Daraqutni* | `6688` | `494` to `496` (2/191 to 194, `#213` + `R82`), `3992` (11/253, `#2269`) | Documents `Sahl ibn Suqayr` (`R161` to `R163`), `Zayd ibn Bakr ibn Khunays` (`R164`), `al-Rabi' ibn Ziyad`, and `'Abd al-Majid` -> Abu Sa'id (`#213` & `#2269`: `ولم يتابع عليه`). `9082:496` confirms `R82`. |
+| `9771` | *Sunan al-Daraqutni* | `4543` | `124` (1/76, `#131` = `R16`), `2939` (4/39, `#3059`) | `124` confirms `R16` (co-citing `جعفر بن عون`, wording to Yazid). `2939` corroborates `Ibn Juti` <- `al-Dhimari` for `R62`. |
+
+---
+
+## Companion Status Update
+- **`COMP_UMAR` (عمر بن الخطاب):** Primary trunk Companion, confirmed across `1350:890`, `9082:494` to `496`, `9082:3992`, `9771:124`, and `R155` to `R164`.
+- **`COMP_ABU_SAID` (أبو سعيد الخدري):** `R132` to `R135` plus new `R165` (`Ibrahim ibn 'Atiq` <- `'Abd al-Majid`, `12993:14`).
+- **`COMP_ANAS` (أنس بن مالك):** `R136` (`Tarikh Dimashq` 7/219); no new route found in indexed sweep. `18611:716` live re-check hit `[API timeout / pending Layer 2]`.
+- **`COMP_HAZZAL` (هزال بن يزيد الأسلمي):** `R137`; `0` hits for `هزال` in `1350` and `9082`. `18611:718` live re-check hit `[API timeout / pending Layer 2]`.
+- **`COMP_ABU_HURAYRAH` (أبو هريرة):** **NEW 5th ATTESTED COMPANION via `R167`** (*Lisan al-Mizan* `36357:3706`, 7/128, `#6766`). Stage 2 must update `companion_census` to remove the outdated claim that no connected Abu Hurayrah chain with this wording exists (keep strictly in disavowed/rejected tier evidence).
+- **`'Ali ibn Abi Talib` (علي بن أبي طالب) & meaning-level Companions:** `0` connected verbatim chains in locally editions consulted; *al-Talkhis* (`1/216` to `219`) remains `[API timeout / pending Layer 2]`.
+
+---
+
+## 9 `needs_verification` Routes Primary Evidence Addendum
+- **`R51` (`537:4170`):** Live check confirmed `537:4170` prints `الْقَبَّانِيُّ`. *Tarikh al-Islam* (`12397:11531`, 23/480, `#166`) names `عليّ بن محمد بن العلاء. أبو الحَسَن النَّيْسابوريّ القبابيّ`. Continuation page `12397:11532` timed out (`[API timeout / pending Layer 2]`).
+- **`R62` (`28171:7365`, `7370`, `7371`; `9771:2939`; `36357:726` to `727`):** Live check confirmed `Ibn Juti` is distinct from `Ishaq al-Tabari` per Abu Ghuddah (`36357:727`, `#981`). Ibn Hajar's *Takhrij Ahadith al-Rafi'i* quote remains `[Needs Primary Verification]`.
+- **`R92` & `R93` (`13177:136`):** `[API timeout / pending Layer 2]`. Zero matching bio found in indexed `12397` or `736` for `محمد بن عبد الله أبو بكر بالفسطاط` / `بن زنجويه`.
+- **`R101`, `R102`, `R103` (`21696:15` to `16`):** `[API timeout / pending Layer 2]` for raw Hadith pages. Candidate `محمد بن عمر بن علي بن خلف بن زنبور الوراق` (d. 396 AH) verified in `736:1679` (4/57, `#1228`: `ضعيفا جدا`; al-'Atiqi: `فيه تساهل`) and `1692:2022` (3/671, `#8010`). Identity link to `محمد بن عمرو` in `21696` remains open.
+- **`R114` (`29960:116`, `136`):** `[API timeout / pending Layer 2]` for raw Hadith pages. `أحمد بن محمد بن الحسن، أبو بكر البلخي الذهبي` (d. 314 AH) verified in `1692:134` (1/134, `#540`: `كان مشتهرا بالشرب`).
+- **`R116` (`21664:3`):** `[API timeout / pending Layer 2]`. Zero matching bio found in indexed `12397`, `36357`, or `10906` for `أبو عبد الله محمد بن أحمد بن يوسف البيع`.
+
+---
+
+## 30 `text_stub` Audit & Re-check Status
+- **11 of 30 Live Re-verified (Batch 1A):** `R19` to `R26` (`711:5880`), `R27` and `R28` (`1339:164`), `R150` (`7861:211`). Fixes aligned above on `R26`, `R27`, `R28`, and `R150`.
+- **19 of 30 `[API timeout / pending Layer 2]` (9 pages not yet retrieved):** Batch 1C searched `21618` and `22547` in Turath (app.turath.io); both timed out at `3m0s` on API fallback, so remaining not yet retrieved stub pages (`21618:6927`, `22547:5308`, `13147:447`, `13147:448`, `13177:136`, `13177:576`, `29960:140`, `21494:638`, `29746:3`) remain tagged `[API timeout / pending Layer 2]`:
+  - `R49` (`21618:6927`), `R54` to `R58` & `R60` (`22547:5308`), `R86` to `R88` (`13147:447`), `R90` to `R91` (`13147:448`), `R92` to `R93` (`13177:136`), `R94` (`13177:576`), `R115` (`29960:140`), `R148` (`21494:638`), `R153` to `R154` (`29746:3`).
+
+---
+
+## 24 core Hadith collection Coverage Diff Table (Batch 1A)
+| `book_id` | Collection | Existing Routes | Sweep Result / Batch 1C Final Mapping |
+| ---: | :--- | :--- | :--- |
+| `28107` | *al-Muwatta'* (Yahya) | `0` (`16050` has `R33`) | Confirmed absent (`0` narration hits). |
+| `1456` | *Musnad al-Tayalisi* | `2` (`R31`, `R32`) | Complete. |
+| `84` | *Musannaf 'Abd al-Razzaq* | `0` | Confirmed absent. |
+| `8493` | *Musnad al-Humaydi* | `1` (`R2`) | Complete. |
+| `333` | *Musannaf Ibn Abi Shaybah* | `0` | Confirmed absent (`2` hits are waqf stamps). |
+| `1423` | *Musnad Ishaq (Ibn 'Abbas)* | `0` | Confirmed absent (`0` hits). |
+| `13159` | *Musnad Ishaq ibn Rahawayh* | `0` | Confirmed absent (`0` hits). |
+| `25794` | *Musnad Ahmad* (Risalah) | `2` (`R3`, `R14`) | Complete. |
+| `10631` | *Muntakhab 'Abd ibn Humayd* | `0` | Confirmed absent. |
+| `21795` | *Sunan al-Darimi* | `0` | Confirmed absent. |
+| `735` | *Sahih al-Bukhari* | `7` (`R1, R4, R5, R7, R9, R10, R12`) | Complete. |
+| `1727` | *Sahih Muslim* (+ `711`) | `1` (`R6`) + `8` (`R19` to `R26`) | Complete across `1727` + `711`. |
+| `1194` | *Sunan Ibn Majah* | `2` (`R15`, `R37`) | Complete. |
+| `117359` | *Sunan Abi Dawud* | `1` (`R8`) | Complete. |
+| `1435` | *Jami' al-Tirmidhi* | `1` (`R13`) | Complete. |
+| `1339` | *Sunan al-Nasa'i* | `5` (`R17, R18, R27, R28, R29`) | **+1 added:** `R160` (`#3437` path 2). |
+| `8361` | *al-Sunan al-Kubra* (al-Nasa'i) | `1` (`R30`) | **+5 added:** `R155` to `R159` (`#78`, `#4717`, `#5601`). |
+| `1350` | *'Ilal al-Hadith* (Ibn Abi Hatim) | `0` | Swept (`890`, `#362` documented above). |
+| `1729` | *Sahih Ibn Hibban (al-Ihsan)* | `0` (via `537`: `R50` to `R52`) | Complete edition parity (`0` missing routes). |
+| `13068` | *al-Mu'jam al-Saghir* | `0` | Confirmed absent. |
+| `9082` | *'Ilal al-Daraqutni* | `1` (`R82`) | **+4 added:** `R161` to `R164` (`#213`); `#2269` logged. |
+| `9771` | *Sunan al-Daraqutni* | `1` (`R16`) | Complete; `9771:2939` logged for `R62`. |
+| `1424` | *al-Mustadrak* | `0` | Confirmed absent as narrated entry (commentary/fn only). |
+| `5562` | *al-Mustakhraj* (Abu Nu'aym) | `0` | Confirmed absent (Book of al-Imarah missing from edition). |

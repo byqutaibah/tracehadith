@@ -1,0 +1,6 @@
+# Verification Log: `idha-lam-tastahyi-fasna-ma-shita`
+
+| Date | Auditor Session | Scope Checked | Discrepancies Found | Fixes Applied | Verdict |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-27 | Initial evidence capture (Stage 1 capture and Stage 2 write-up, not an independent audit) | None (no independent re-verification run) | Not audited | None | `UNVERIFIED` |
+| 2026-12-27 | Narrator evidence pass and wording repair (not an independent audit) | `matn_ar` against `01`, and the wording figures | 26 routes had an empty `matn_ar`: 22 whose text is printed in `01` (R19, R20, R21, R23, R24, R25, R27 to R35, R37, R70 to R75) and 4 that only refer back (R22, R26, R36, R76). The wording figures had been computed without the 22 | Copied the 22 texts from `01`, leaving out footnote and page markers; R22, R26, R36, R76 stay empty and their notes say so. `--common-link NAR_RIBI` (39 to 59 texts), intra and cross: tokens 0.717/0.39 to 0.698/0.397, bigrams 0.549/0.184 to 0.509/0.188, phrases 0.517/0.168 to 0.465/0.17. Default run, tokens: 0.741/0.374 to 0.691/0.377. All 74 routes: 0.712/0.411 to 0.693/0.412. Abu Mas'ud alone: 0.85/0.755 to 0.779/0.71. Hudhayfa alone unchanged at 0.444/0.378. Common Link results and conclusions unchanged | `UNVERIFIED` |

@@ -1,0 +1,692 @@
+# Routes Evidence: `da-ma-yaribuka`
+
+Primary pages captured from Turath (app.turath.io). Independent re-verification is tracked in `04-verification-log.md`.
+
+## R1: Musnad al-Tayalisi #1274 (2/499)
+- **Collection:** Musnad Abi Dawud al-Tayalisi (مسند أبي داود الطيالسي)
+- **Turath Book ID:** `1456`
+- **Page ID:** `1389`
+- **Turath URL:** https://app.turath.io/book/1456?page=1389
+- **Verbatim Arabic Chain:** حدثنا أبو داود، قال: حدثنا شعبة، قال: أخبرني بريد بن أبي مريم، قال: سمعت أبا الحوراء، قال: قلت للحسن بن علي ﵄: ما تذكر من النبي ﷺ؟ قال: كان يقول:
+- **Verbatim Arabic Matn:** دع ما يريبك إلى ما لا يريبك، فإن الصدق طمأنينة وإن الكذب ريبة.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرني / سمعت / قلت / كان يقول (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_SHUBAH` > `COL_TAYALISI`
+- **Ending of the matn:** الصدق طمأنينة والكذب ريبة.
+- **Edge-by-Edge Proof:**
+  - `COL_TAYALISI` <- `NAR_SHUBAH` (`حدثنا`): Abu Dawud al-Tayalisi from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_BURAYD_ABI_MARYAM` (`أخبرني`): Shu'bah ibn al-Hajjaj from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`سمعت`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`كان يقول`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The opening "حدثنا أبو داود" is the transmitter of the *Musnad* speaking; Abu Dawud is the collector.
+  - Other editors cite this Hadith as al-Tayalisi #1178 (older numbering). R8 is the same Abu Dawud read through al-Bazzar, with the charity date and the supplication added.
+
+## R2: Musnad Ahmad #1723 (al-Risalah 3/248 to 249)
+- **Collection:** Musnad Ahmad (مسند أحمد)
+- **Turath Book ID:** `25794`
+- **Page ID:** `1253` and `1254`
+- **Turath URL:** https://app.turath.io/book/25794?page=1253 and https://app.turath.io/book/25794?page=1254
+- **Verbatim Arabic Chain:** حدثنا يحيى بن سعيد، عن شعبة، حدثني بريد بن أبي مريم، عن أبي الحوراء السعدي، قال: قلت للحسن بن علي: ما تذكر من رسول الله ﷺ؟ قال: [...] قال: وكان يقول:
+- **Verbatim Arabic Matn:** دع ما يريبك إلى ما لا يريبك، فإن الصدق طمأنينة، وإن الكذب ريبة.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / عن / حدثني / عن / قلت / كان يقول (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_SHUBAH` > `NAR_YAHYA_QATTAN` > `COL_AHMAD`
+- **Ending of the matn:** الصدق طمأنينة والكذب ريبة.
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_YAHYA_QATTAN` (`حدثنا`): Ahmad ibn Hanbal from Yahya ibn Sa'id al-Qattan, page_id 1253.
+  - `NAR_YAHYA_QATTAN` <- `NAR_SHUBAH` (`عن`): Yahya ibn Sa'id al-Qattan from Shu'bah ibn al-Hajjaj, page_id 1253.
+  - `NAR_SHUBAH` <- `NAR_BURAYD_ABI_MARYAM` (`حدثني`): Shu'bah ibn al-Hajjaj from Burayd ibn Abi Maryam, page_id 1253.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, page_id 1253.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, page_id 1254.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`كان يقول`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, page_id 1254.
+- **Notes:**
+  - The omitted words [...] are the story of the charity date: "أذكر أني أخذت تمرة من تمر الصدقة، فألقيتها في في، فانتزعها رسول الله ﷺ بلعابها، فألقاها في التمر. فقال له رجل ما عليك لو أكل هذه التمرة؟ قال: إنا لا نأكل الصدقة". The Qunut supplication "وكان يعلمنا هذا الدعاء: اللهم اهدني فيمن هديت ..." follows the quoted wording.
+  - Editor: "إسناده صحيح" (page_id 1254).
+
+## R3: Musnad Ahmad #1727 (al-Risalah 3/252)
+- **Collection:** Musnad Ahmad (مسند أحمد)
+- **Turath Book ID:** `25794`
+- **Page ID:** `1257`
+- **Turath URL:** https://app.turath.io/book/25794?page=1257
+- **Verbatim Arabic Chain:** حدثنا محمد بن جعفر، حدثنا شعبة، قال: سمعت بريد بن أبي مريم، يحدث عن أبي الحوراء، قال: قلت للحسن بن علي ما تذكر من رسول الله ﷺ؟ قال: [...] قال: وكان يقول:
+- **Verbatim Arabic Matn:** دع ما يريبك، إلى ما لا يريبك، فإن الصدق طمأنينة، وإن الكذب ريبة.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / سمعت / عن / قلت / كان يقول (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_SHUBAH` > `NAR_GHUNDAR` > `COL_AHMAD`
+- **Ending of the matn:** الصدق طمأنينة والكذب ريبة.
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_GHUNDAR` (`حدثنا`): Ahmad ibn Hanbal from Muhammad ibn Ja'far (Ghundar), on the page above.
+  - `NAR_GHUNDAR` <- `NAR_SHUBAH` (`حدثنا`): Muhammad ibn Ja'far (Ghundar) from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_BURAYD_ABI_MARYAM` (`سمعت`): Shu'bah ibn al-Hajjaj from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`كان يقول`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The omitted words [...] are the story of the charity date, with "إنا آل محمد لا تحل لنا الصدقة". The Qunut supplication follows the quoted wording.
+  - Shu'bah's remark "وأظنه قد قال هذه أيضا" concerns only "تباركت ربنا وتعاليت" in the supplication.
+  - Editor: "إسناده صحيح".
+
+## R4: Musnad al-Darimi #2574 (Husayn Asad 3/1648 to 1649)
+- **Collection:** Musnad al-Darimi (مسند الدارمي)
+- **Turath Book ID:** `21795`
+- **Page ID:** `3474`
+- **Turath URL:** https://app.turath.io/book/21795?page=3474
+- **Verbatim Arabic Chain:** أخبرنا سعيد بن عامر، حدثنا شعبة، عن بريد بن أبي مريم، عن أبي الحوراء السعدي، قال: قلت للحسن بن علي: ما تحفظ من رسول الله ﷺ؟، قال: سأله رجل عن مسألة لا أدري ما هي؟ فقال:
+- **Verbatim Arabic Matn:** دع ما يريبك إلى ما لا يريبك.
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / عن / عن / قلت / قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_SHUBAH` > `NAR_SAID_AMIR_DUBAI` > `COL_DARIMI`
+- **Ending of the matn:** none; the closing sentence is absent.
+- **Edge-by-Edge Proof:**
+  - `COL_DARIMI` <- `NAR_SAID_AMIR_DUBAI` (`أخبرنا`): al-Darimi from Sa'id ibn 'Amir al-Duba'i, on the page above.
+  - `NAR_SAID_AMIR_DUBAI` <- `NAR_SHUBAH` (`حدثنا`): Sa'id ibn 'Amir al-Duba'i from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_BURAYD_ABI_MARYAM` (`عن`): Shu'bah ibn al-Hajjaj from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`قال`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Only this route in Group A gives an occasion: a man asked the Prophet ﷺ about a matter al-Hasan did not know.
+  - **Identity:** the page has only سعيد بن عامر. He is al-Duba'i al-Basri: al-Mizzi lists Shu'bah among his teachers (*Tahdhib al-Kamal* 10/510, `3722/5283` to `5284`).
+
+## R5: Jami' al-Tirmidhi #2518, first chain (Shakir 4/668)
+- **Collection:** Jami' al-Tirmidhi (سنن الترمذي)
+- **Turath Book ID:** `1435`
+- **Page ID:** `4334`
+- **Turath URL:** https://app.turath.io/book/1435?page=4334
+- **Verbatim Arabic Chain:** حدثنا أبو موسى الأنصاري قال: حدثنا عبد الله بن إدريس قال: حدثنا شعبة، عن بريد بن أبي مريم، عن أبي الحوراء السعدي، قال: قلت للحسن بن علي: ما حفظت من رسول الله ﷺ؟ قال: حفظت من رسول الله ﷺ:
+- **Verbatim Arabic Matn:** دع ما يريبك إلى ما لا يريبك، فإن الصدق طمأنينة، وإن الكذب ريبة.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / قلت / حفظت من (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_SHUBAH` > `NAR_ABDULLAH_IDRIS` > `NAR_ISHAQ_MUSA_ANSARI` > `COL_TIRMIDHI`
+- **Ending of the matn:** الصدق طمأنينة والكذب ريبة.
+- **Edge-by-Edge Proof:**
+  - `COL_TIRMIDHI` <- `NAR_ISHAQ_MUSA_ANSARI` (`حدثنا`): al-Tirmidhi from Abu Musa al-Ansari (Ishaq ibn Musa), on the page above.
+  - `NAR_ISHAQ_MUSA_ANSARI` <- `NAR_ABDULLAH_IDRIS` (`حدثنا`): Abu Musa al-Ansari (Ishaq ibn Musa) from 'Abd Allah ibn Idris, on the page above.
+  - `NAR_ABDULLAH_IDRIS` <- `NAR_SHUBAH` (`حدثنا`): 'Abd Allah ibn Idris from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_BURAYD_ABI_MARYAM` (`عن`): Shu'bah ibn al-Hajjaj from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`حفظت من`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Al-Tirmidhi: "وفي الحديث قصة. وأبو الحوراء السعدي اسمه: ربيعة بن شيبان. وهذا حديث صحيح" (this print; others quote him with "حسن صحيح", as the al-Nasa'i editor does, `1339/4015`).
+  - **Identity:** Abu Musa al-Ansari is Ishaq ibn Musa ibn 'Abd Allah al-Khatmi (*Taqrib* #386, `8609/29`, kunyah Abu Musa, symbol ت). The al-Nasa'i editor names him in this very chain (`1339/4015`). He is not Abu Musa Muhammad ibn al-Muthanna of R10.
+
+## R6: Jami' al-Tirmidhi #2518, second chain (Shakir 4/668)
+- **Collection:** Jami' al-Tirmidhi (سنن الترمذي)
+- **Turath Book ID:** `1435`
+- **Page ID:** `4334`
+- **Turath URL:** https://app.turath.io/book/1435?page=4334
+- **Verbatim Arabic Chain:** حدثنا بندار قال: حدثنا محمد بن جعفر قال: حدثنا شعبة، عن بريد، فذكر نحوه
+- **Verbatim Arabic Matn:** not quoted by al-Tirmidhi; he refers to the previous wording: فذكر نحوه.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن (بالإحالة) / قلت (بالإحالة) / حفظت من (بالإحالة) (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_SHUBAH` > `NAR_GHUNDAR` > `NAR_BUNDAR` > `COL_TIRMIDHI`
+- **Ending of the matn:** not printed. Do not use this route for matn comparison.
+- **Edge-by-Edge Proof:**
+  - `COL_TIRMIDHI` <- `NAR_BUNDAR` (`حدثنا`): al-Tirmidhi from Bundar (Muhammad ibn Bashshar), on the page above.
+  - `NAR_BUNDAR` <- `NAR_GHUNDAR` (`حدثنا`): Bundar (Muhammad ibn Bashshar) from Muhammad ibn Ja'far (Ghundar), on the page above.
+  - `NAR_GHUNDAR` <- `NAR_SHUBAH` (`حدثنا`): Muhammad ibn Ja'far (Ghundar) from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_BURAYD_ABI_MARYAM` (`عن`): Shu'bah ibn al-Hajjaj from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن (بالإحالة)`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above. By reference to R5.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت (بالإحالة)`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above. By reference to R5.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`حفظت من (بالإحالة)`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above. By reference to R5.
+- **Notes:**
+  - The page stops at Burayd. The links above him are supplied by al-Tirmidhi's reference to R5, not printed again.
+  - Bundar's own wording from the same teacher is printed in R10 (Ibn Khuzaymah), and it has الخير where R3 has الصدق.
+
+## R7: Sunan al-Nasa'i (al-Mujtaba) #5711 (al-Risalah 8/606 to 607)
+- **Collection:** Sunan al-Nasa'i (سنن النسائي)
+- **Turath Book ID:** `1339`
+- **Page ID:** `4014` and `4015`
+- **Turath URL:** https://app.turath.io/book/1339?page=4014 and https://app.turath.io/book/1339?page=4015
+- **Verbatim Arabic Chain:** أخبرنا محمد بن أبان قال: حدثنا عبد الله بن إدريس قال: أخبرنا شعبة، عن بريد بن أبي مريم، عن أبي الحوراء السعدي قال: قلت للحسن بن علي: ما حفظت من رسول الله ﷺ؟ قال: حفظت منه:
+- **Verbatim Arabic Matn:** دع ما يريبك إلى ما لا يريبك.
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / أخبرنا / عن / عن / قلت / حفظت منه (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_SHUBAH` > `NAR_ABDULLAH_IDRIS` > `NAR_MUH_ABAN_BALKHI` > `COL_NASAI`
+- **Ending of the matn:** none; the closing sentence is absent, although R5 has it from the same Ibn Idris.
+- **Edge-by-Edge Proof:**
+  - `COL_NASAI` <- `NAR_MUH_ABAN_BALKHI` (`أخبرنا`): al-Nasa'i from Muhammad ibn Aban al-Balkhi, page_id 4014.
+  - `NAR_MUH_ABAN_BALKHI` <- `NAR_ABDULLAH_IDRIS` (`حدثنا`): Muhammad ibn Aban al-Balkhi from 'Abd Allah ibn Idris, page_id 4014.
+  - `NAR_ABDULLAH_IDRIS` <- `NAR_SHUBAH` (`أخبرنا`): 'Abd Allah ibn Idris from Shu'bah ibn al-Hajjaj, page_id 4014.
+  - `NAR_SHUBAH` <- `NAR_BURAYD_ABI_MARYAM` (`عن`): Shu'bah ibn al-Hajjaj from Burayd ibn Abi Maryam, page_id 4014.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, page_id 4014.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, page_id 4015.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`حفظت منه`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, page_id 4015.
+- **Notes:**
+  - The same Hadith is in al-Nasa'i's *al-Sunan al-Kubra* #5201 (5/117), https://app.turath.io/book/8361?page=7253, with the same chain and matn, except "حدثنا شعبة" for "أخبرنا شعبة". It is not counted as a separate route.
+  - **Identity:** the editor names him "محمد بن أبان: هو ابن وزير البلخي" (page_id 4015), and al-Mizzi lists 'Abd Allah ibn Idris (س) among his teachers (`3722/12807` to `12808`). He is not Muhammad ibn Aban al-Wasiti.
+  - Editor: "إسناده صحيح".
+
+## R8: Musnad al-Bazzar #1336 (4/175)
+- **Collection:** Musnad al-Bazzar (البحر الزخار)
+- **Turath Book ID:** `12981`
+- **Page ID:** `1675`
+- **Turath URL:** https://app.turath.io/book/12981?page=1675
+- **Verbatim Arabic Chain:** حدثنا عمرو بن علي، قال: نا أبو داود، قال: نا شعبة، قال: نا بريد بن أبي مريم، قال: سمعت أبا الحوراء، قال: قلت للحسن بن علي: ما تذكرون من رسول الله ﷺ؟، قال: [...] وكان يقول:
+- **Verbatim Arabic Matn:** دع ما يريبك إلى ما لا يريبك، فإن الصدق طمأنينة، وإن الكذب ريبة.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / نا / نا / نا / سمعت / قلت / كان يقول (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_SHUBAH` > `NAR_ABU_DAWUD_TAYALISI` > `NAR_AMR_ALI_FALLAS` > `COL_BAZZAR`
+- **Ending of the matn:** الصدق طمأنينة والكذب ريبة.
+- **Edge-by-Edge Proof:**
+  - `COL_BAZZAR` <- `NAR_AMR_ALI_FALLAS` (`حدثنا`): al-Bazzar from 'Amr ibn 'Ali al-Fallas, on the page above.
+  - `NAR_AMR_ALI_FALLAS` <- `NAR_ABU_DAWUD_TAYALISI` (`نا`): 'Amr ibn 'Ali al-Fallas from Abu Dawud al-Tayalisi, on the page above.
+  - `NAR_ABU_DAWUD_TAYALISI` <- `NAR_SHUBAH` (`نا`): Abu Dawud al-Tayalisi from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_BURAYD_ABI_MARYAM` (`نا`): Shu'bah ibn al-Hajjaj from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`سمعت`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`كان يقول`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The omitted words [...] are the story of the charity date, with the doubt "إنا آل محمد لا تحل لنا الصدقة، أو قال: لا نأكل الصدقة". The Qunut supplication follows the quoted wording.
+  - This print vowels the verb with damma, يُريبك, twice; the others in Group A, except Ibn Hibban, have fatha. It also vowels "الصَّدَقَ", a misprint for الصِّدْق.
+  - Al-Bazzar: "وهذا الحديث لا نعلم أحدا يرويه، عن النبي ﷺ بهذا اللفظ إلا الحسن بن علي".
+  - **Identity:** Abu Dawud is al-Tayalisi: his own *Musnad* has the same chain and terms (R1). R1 and R8 therefore meet at one man, not two independent students of Shu'bah.
+
+## R9: Musnad Abi Ya'la #6762 (Husayn Asad 12/132)
+- **Collection:** Musnad Abi Ya'la (مسند أبي يعلى)
+- **Turath Book ID:** `12520`
+- **Page ID:** `6779`
+- **Turath URL:** https://app.turath.io/book/12520?page=6779
+- **Verbatim Arabic Chain:** حدثنا موسى بن محمد، حدثنا عبد الملك بن عمرو، حدثنا شعبة، عن بريد بن أبي مريم قال: سمعت أبا الحوراء السعدي قال: سألت الحسن بن علي: سمعت من رسول الله ﷺ قال: [...] وكان يقول:
+- **Verbatim Arabic Matn:** دع ما يريبك إلى ما لا يريبك، فإن الصدق طمأنينة، وإن الكذب ريبة.
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / سمعت / سألت / كان يقول (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_SHUBAH` > `NAR_ABU_AMIR_AQADI` > `NAR_MUSA_MUH_HAYYAN` > `COL_ABU_YALA`
+- **Ending of the matn:** الصدق طمأنينة والكذب ريبة.
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_YALA` <- `NAR_MUSA_MUH_HAYYAN` (`حدثنا`): Abu Ya'la from Musa ibn Muhammad ibn Hayyan al-Basri, on the page above.
+  - `NAR_MUSA_MUH_HAYYAN` <- `NAR_ABU_AMIR_AQADI` (`حدثنا`): Musa ibn Muhammad ibn Hayyan al-Basri from 'Abd al-Malik ibn 'Amr, Abu 'Amir al-'Aqadi, on the page above.
+  - `NAR_ABU_AMIR_AQADI` <- `NAR_SHUBAH` (`حدثنا`): 'Abd al-Malik ibn 'Amr, Abu 'Amir al-'Aqadi from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_BURAYD_ABI_MARYAM` (`عن`): Shu'bah ibn al-Hajjaj from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`سمعت`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`سألت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`كان يقول`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The omitted words [...] are the story of the charity date, with "لأن الصدقة لا تحل لآل محمد". The Qunut supplication follows the quoted wording.
+  - **Identity:** Musa ibn Muhammad is Ibn Hayyan al-Basri, Abu 'Imran. Abu Ya'la prints the same link in full at #4239, "حدثنا موسى بن محمد بن حيان، حدثنا عبد الملك بن عمرو" (https://app.turath.io/book/12520?page=4274), and Ibn Hibban says "حدثنا عنه أبو يعلى ربما خالف مات سنة بضع وثلاثين ومائتين" (*al-Thiqat* 9/161, https://app.turath.io/book/5816?page=3967). No entry found in the Taqrib or Tahdhib al-Kamal; the namesakes Musa ibn Muhammad al-Shami and al-Balqawi are other men.
+  - Editor: "إسناده حسن".
+
+## R10: Sahih Ibn Khuzaymah #2348 (4/59)
+- **Collection:** Sahih Ibn Khuzaymah (صحيح ابن خزيمة)
+- **Turath Book ID:** `1446`
+- **Page ID:** `3883`
+- **Turath URL:** https://app.turath.io/book/1446?page=3883
+- **Verbatim Arabic Chain:** حدثنا بندار، وأبو موسى قالا: حدثنا محمد بن جعفر، حدثنا شعبة قال: سمعت ابن أبي مريم يحدث عن أبي الحوراء قال: قلت للحسن: ما تذكر من رسول الله ﷺ؟ قال: [...] وكان يقول:
+- **Verbatim Arabic Matn:** دع ما يريبك إلى ما لا يريبك؛ فإن الخير طمأنينة، وإن الكذب ريبة. ثم ذكر الحديث
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / سمعت / عن / قلت / كان يقول (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_SHUBAH` > `NAR_GHUNDAR` > `NAR_BUNDAR` > `COL_IBN_KHUZAYMAH`
+- **Ending of the matn:** mixed: الخير طمأنينة والكذب ريبة. It fits neither usual ending.
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_KHUZAYMAH` <- `NAR_BUNDAR` (`حدثنا`): Ibn Khuzaymah from Bundar (Muhammad ibn Bashshar), on the page above.
+  - `NAR_BUNDAR` <- `NAR_GHUNDAR` (`حدثنا`): Bundar (Muhammad ibn Bashshar) from Muhammad ibn Ja'far (Ghundar), on the page above.
+  - `NAR_GHUNDAR` <- `NAR_SHUBAH` (`حدثنا`): Muhammad ibn Ja'far (Ghundar) from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_BURAYD_ABI_MARYAM` (`سمعت`): Shu'bah ibn al-Hajjaj from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`كان يقول`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Paired teachers: `COL_IBN_KHUZAYMAH` <- `NAR_MUH_MUTHANNA` (`حدثنا`) and `NAR_MUH_MUTHANNA` <- `NAR_GHUNDAR` (`حدثنا`) are proved by the same words "حدثنا بندار، وأبو موسى قالا". The main chain goes through Bundar.
+  - The omitted words [...] are the story of the charity date, with "إنا آل محمد لا تحل لنا الصدقة".
+  - The word الخير differs from Ahmad's text (R3) from the same Muhammad ibn Ja'far, who has الصدق. Whether this comes from Bundar and Abu Musa, or from the print, is not settled by these pages [Needs Primary Verification].
+  - The page has only "ابن أبي مريم" and "الحسن"; R3 names both in full in the same chain.
+  - **Identity:** Abu Musa beside Bundar is Muhammad ibn al-Muthanna, not Abu Musa al-Ansari of R5.
+  - Editor (al-A'zami): "إسناده صحيح".
+
+## R11: Sahih Ibn Hibban #722 (al-Ihsan 2/498 to 499)
+- **Collection:** Sahih Ibn Hibban (صحيح ابن حبان)
+- **Turath Book ID:** `1729`
+- **Page ID:** `1152`
+- **Turath URL:** https://app.turath.io/book/1729?page=1152
+- **Verbatim Arabic Chain:** أخبرنا محمد بن أحمد بن أبي عون قال حدثنا أحمد بن الحسن الترمذي قال حدثنا مؤمل بن إسماعيل قال حدثنا شعبة قال حدثنا بريد بن أبي مريم عن أبي الحوراء السعدي قال قلت للحسن بن علي حدثني بشيء حفظته من رسول الله ﷺ لم يحدثك به أحد قال قال سمعت رسول الله ﷺ يقول
+- **Verbatim Arabic Matn:** دع ما يريبك إلى ما لا يريبك. قال: الخير طمأنينة والشر ريبة.
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / حدثنا / حدثنا / عن / قلت / سمعت رسول الله ﷺ يقول (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_SHUBAH` > `NAR_MUAMMAL_ISMAIL` > `NAR_AHMAD_HASAN_TIRMIDHI` > `NAR_MUH_ABI_AWN` > `COL_IBN_HIBBAN`
+- **Ending of the matn:** الخير طمأنينة والشر ريبة. Mu'ammal alone has it among the routes from Shu'bah in Group A.
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_HIBBAN` <- `NAR_MUH_ABI_AWN` (`أخبرنا`): Ibn Hibban from Muhammad ibn Ahmad ibn Abi 'Awn, on the page above.
+  - `NAR_MUH_ABI_AWN` <- `NAR_AHMAD_HASAN_TIRMIDHI` (`حدثنا`): Muhammad ibn Ahmad ibn Abi 'Awn from Ahmad ibn al-Hasan al-Tirmidhi, on the page above.
+  - `NAR_AHMAD_HASAN_TIRMIDHI` <- `NAR_MUAMMAL_ISMAIL` (`حدثنا`): Ahmad ibn al-Hasan al-Tirmidhi from Mu'ammal ibn Isma'il, on the page above.
+  - `NAR_MUAMMAL_ISMAIL` <- `NAR_SHUBAH` (`حدثنا`): Mu'ammal ibn Isma'il from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_BURAYD_ABI_MARYAM` (`حدثنا`): Shu'bah ibn al-Hajjaj from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`سمعت رسول الله ﷺ يقول`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The same Hadith in the original arrangement, *al-Taqasim wa al-Anwa'* #2207 (3/170), https://app.turath.io/book/537?page=2411, has the same chain. There the ending is joined as the Prophet's words: "فإن الخير طمأنينة والشر ريبة", and "يعني عنه" follows "لم يحدثك به أحد". It is not counted as a separate route.
+  - The story of the charity date and the Qunut supplication follow on page_id `1153`, https://app.turath.io/book/1729?page=1153.
+  - Editor (page_id 1153): "حديث صحيح، مؤمل بن إسماعيل وإن كان سيئ الحفظ فقد تابعه غير واحد، وباقي رجاله ثقات". The follow-up covers the Hadith; it does not support his ending, since the other students have الصدق and الكذب, or no ending.
+  - **Identity:** Ahmad ibn al-Hasan al-Tirmidhi is Ibn Junaydib, Abu al-Hasan (*Taqrib* #25, `8609/4`). Muhammad ibn Ahmad ibn Abi 'Awn is Abu Ja'far al-Nasawi al-Rayyani, a regular teacher of Ibn Hibban, d. 313 AH as quoted from al-Dhahabi's *Siyar* 14/433 in `29742/602` (secondary; confirm in the Siyar).
+
+## R12: Mustadrak of al-Hakim #2199, second chain (al-Risalah 3/129 to 130)
+- **Collection:** al-Mustadrak 'ala al-Sahihayn (المستدرك على الصحيحين), Hadith 2199
+- **Turath Book ID:** `1424`
+- **Page ID:** `1837`, `1838`
+- **Turath URL:** https://app.turath.io/book/1424?page=1837 ; https://app.turath.io/book/1424?page=1838
+- **Verbatim Arabic Chain:** وأخبرنا أبو عبد الله محمد بن يعقوب، حدثنا يحيى بن محمد، حدثنا مُسدَّد، حدثنا يزيد بن زُريع، حدثنا شعبة، عن بُرَيد بن أبي مريم، عن أبي الحَوْراء قال: سألتُ الحسنَ بن عليٍّ: ما يَذكُر من رسول الله ﷺ؟ قال: سمعتُه يقول:
+- **Verbatim Arabic Matn:** دَعْ ما يَريبُك إلى ما لا يَريبُك، فإنَّ الخيرَ اطمَأْنينةٌ، وإنَّ الشرَّ رِيبةٌ
+- **Ending:** "الخير طمأنينة والشر ريبة" group (printed اطمأنينة)
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / حدثنا / حدثنا / عن / عن / سألت / سمعت (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_SHUBAH` > `NAR_YAZID_ZURAY` > `NAR_MUSADDAD` > `NAR_YAHYA_MUH_DHUHLI` > `NAR_IBN_AKHRAM` > `COL_HAKIM_MUSTADRAK`
+- **Edge-by-Edge Proof:**
+  - `COL_HAKIM_MUSTADRAK` <- `NAR_IBN_AKHRAM` (`أخبرنا`): the Mustadrak of al-Hakim from Abu 'Abd Allah Muhammad ibn Ya'qub, Ibn al-Akhram, on the pages above.
+  - `NAR_IBN_AKHRAM` <- `NAR_YAHYA_MUH_DHUHLI` (`حدثنا`): Abu 'Abd Allah Muhammad ibn Ya'qub, Ibn al-Akhram from Yahya ibn Muhammad ibn Yahya al-Dhuhli, on the pages above.
+  - `NAR_YAHYA_MUH_DHUHLI` <- `NAR_MUSADDAD` (`حدثنا`): Yahya ibn Muhammad ibn Yahya al-Dhuhli from Musaddad ibn Musarhad, on the pages above.
+  - `NAR_MUSADDAD` <- `NAR_YAZID_ZURAY` (`حدثنا`): Musaddad ibn Musarhad from Yazid ibn Zuray', on the pages above.
+  - `NAR_YAZID_ZURAY` <- `NAR_SHUBAH` (`حدثنا`): Yazid ibn Zuray' from Shu'bah ibn al-Hajjaj, on the pages above.
+  - `NAR_SHUBAH` <- `NAR_BURAYD_ABI_MARYAM` (`عن`): Shu'bah ibn al-Hajjaj from Burayd ibn Abi Maryam, on the pages above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the pages above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`سألت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the pages above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`سمعت`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the pages above.
+- **Notes:**
+  - The chain crosses the page break: page 1837 ends after Musaddad (مُسدَّد، حدثنا) and page 1838 begins with Yazid ibn Zuray'.
+  - First chain of the same entry, not a route: "أخبرنا أحمد بن كامل، حدثنا عبد الملك بن محمد، حدثنا سعيد بن عامر وعفّان، قالا: حدثنا شعبة". Al-Hakim prints one text for both chains, so the wording cannot be assigned to Yazid ibn Zuray' alone.
+  - Identity of يحيى بن محمد: the al-Risalah footnote says "ويحيى بن محمد: هو ابن يحيى القطان". The Tahdhib al-Kamal points to Yahya ibn Muhammad ibn Yahya al-Dhuhli (حيكان), killed in Jumada al-Akhirah 267 AH: it lists "ومسدد بْن مسرهد" among his teachers (https://app.turath.io/book/3722?page=17078), and quotes Abu 'Abd Allah ibn al-Akhram: "مَا رأيت مثل حيكان لا رحم الله قاتله" (https://app.turath.io/book/3722?page=17079 ; https://app.turath.io/book/3722?page=17080). The ID follows this evidence; record the footnote's "القطان" as a disagreement.
+  - محمد بن يعقوب with the agnomen أبو عبد الله is taken as Ibn al-Akhram, not Abu al-'Abbas al-Asamm, who has the same name and father's name. Haykan's praise by Ibn al-Akhram supports this.
+  - Al-Hakim's verdict: "هذا حديث صحيح الإسناد، ولم يُخرجاه".
+
+## R13: Mustadrak of al-Hakim #7223 (al-Risalah 8/35)
+- **Collection:** al-Mustadrak 'ala al-Sahihayn (المستدرك على الصحيحين), Hadith 7223
+- **Turath Book ID:** `1424`
+- **Page ID:** `5452`
+- **Turath URL:** https://app.turath.io/book/1424?page=5452
+- **Verbatim Arabic Chain:** حدثنا أبو بكر أحمد بن كامل بن خلف بن شَجَرة القاضي، حدثنا محمد بن سعد العَوْفي، حدثنا رَوْح بن عُبادة، حدثنا شُعبة، عن بُرَيد بن أبي مريم، عن أبي الحَوْراء، عن الحسن بن علي، قال: سمعتُ رسول الله ﷺ يقول:
+- **Verbatim Arabic Matn:** دَعْ ما يَرِيبُك إلى ما لا يَريبُك، فإنَّ الصدقَ طُمأنينةٌ، وإنَّ الكذبَ رِيبةٌ
+- **Ending:** "الصدق طمأنينة والكذب ريبة" group
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / حدثنا / عن / عن / عن / سمعت (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_SHUBAH` > `NAR_RAWH_UBADAH` > `NAR_MUH_SAD_AWFI` > `NAR_AHMAD_KAMIL` > `COL_HAKIM_MUSTADRAK`
+- **Edge-by-Edge Proof:**
+  - `COL_HAKIM_MUSTADRAK` <- `NAR_AHMAD_KAMIL` (`حدثنا`): the Mustadrak of al-Hakim from Ahmad ibn Kamil al-Qadi, on the page above.
+  - `NAR_AHMAD_KAMIL` <- `NAR_MUH_SAD_AWFI` (`حدثنا`): Ahmad ibn Kamil al-Qadi from Muhammad ibn Sa'd al-'Awfi, on the page above.
+  - `NAR_MUH_SAD_AWFI` <- `NAR_RAWH_UBADAH` (`حدثنا`): Muhammad ibn Sa'd al-'Awfi from Rawh ibn 'Ubadah, on the page above.
+  - `NAR_RAWH_UBADAH` <- `NAR_SHUBAH` (`حدثنا`): Rawh ibn 'Ubadah from Shu'bah ibn al-Hajjaj, on the page above.
+  - `NAR_SHUBAH` <- `NAR_BURAYD_ABI_MARYAM` (`عن`): Shu'bah ibn al-Hajjaj from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`عن`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`سمعت`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Muhammad ibn Sa'd here is al-'Awfi, not the author of the Tabaqat. Al-Dhahabi, Tarikh al-Islam 20/445, lists "ورَوْح بْن عُبَادة" among his teachers and "وأحمد بْن كامل" among his students: https://app.turath.io/book/12397?page=10336
+  - On the same page al-Daraqutni says "لا بأس به", and its editor's note quotes al-Khatib: "وكان ليّنا في الحديث". The al-Mustadrak footnote says he is supported by #2199.
+  - No verdict by al-Hakim follows this entry on the page.
+
+## R14: Tabaqat of Ibn Sa'd 6/365 (al-Khanji)
+- **Collection:** al-Tabaqat al-Kubra (الطبقات الكبرى)
+- **Turath Book ID:** `146`
+- **Page ID:** `2543`
+- **Turath URL:** https://app.turath.io/book/146?page=2543
+- **Verbatim Arabic Chain:** أخبرنا يزيد بن هارون، قال: حدثنا الحسن بن عمارة، قال: حدثنا بُرَيْد بن أَبي مَرْيم، عن أبي الحَوْرَاء، قال: قلت للحسن بن علي: مثل من كنت على عهد رسول الله - ﷺ -[وماذا سمعت منه] قال: سمعته يقول لرجل:
+- **Verbatim Arabic Matn:** دع ما يريبك إلى ما لا يريبك فإن الشر ريبة وإن الخير طمأنينة.
+- **Ending:** "الخير طمأنينة والشر ريبة" group
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / حدثنا / حدثنا / عن / قلت / سمعت (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_HASAN_UMARAH` > `NAR_YAZID_HARUN` > `COL_IBN_SAD`
+- **Edge-by-Edge Proof:**
+  - `COL_IBN_SAD` <- `NAR_YAZID_HARUN` (`أخبرنا`): the Tabaqat of Ibn Sa'd from Yazid ibn Harun, on the page above.
+  - `NAR_YAZID_HARUN` <- `NAR_HASAN_UMARAH` (`حدثنا`): Yazid ibn Harun from al-Hasan ibn 'Umarah, on the page above.
+  - `NAR_HASAN_UMARAH` <- `NAR_BURAYD_ABI_MARYAM` (`حدثنا`): al-Hasan ibn 'Umarah from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`سمعت`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - The page goes on to the charity date, the five prayers and the supplication, which are context here.
+  - [وماذا سمعت منه]: the editor notes "ليس في ث".
+  - Shu'bah support in the same work, not a route: "أخبرنا عمرو بن الهيثم، قال: حدثنا شعبة، عن بُرَيْد بن أبي مريم، عن أَبِي الحَوْرَاء", ending "فإن الصدق طمأنينة وإن الكذب رِيبة" (https://app.turath.io/book/146?page=2543 ; https://app.turath.io/book/146?page=2544).
+
+## R15: Musannaf of 'Abd al-Razzaq #5125 (al-Ta'sil 3/391)
+- **Collection:** al-Musannaf (المصنف), Hadith 5125
+- **Turath Book ID:** `84`
+- **Page ID:** `1489`
+- **Turath URL:** https://app.turath.io/book/84?page=1489
+- **Verbatim Arabic Chain:** عبد الرزاق، عَنِ الْحَسَنِ بْنِ عُمَارَةَ، قَالَ: أَخْبَرَنِي بُرَيْدُ بْنُ أَبِي مَرْيَمَ، عَنْ أَبِي الْحَوْرَاءِ، قَالَ: قُلْتُ لِلْحَسَنِ بْنِ عَلِيٍّ: مِثْلَ مَنْ كُنْتَ يَوْمَ مَاتَ النَّبِيُّ - ﷺ -؟ وَمَا تَعْقِلُ عَنْهُ؟ قَالَ: عَقَلْتُ عَنْهُ أَنَّ رَجُلًا جَاءَهُ يَوْمًا فَسَأَلَهُ عَنْ شَيءٍ، فَقَالَ:
+- **Verbatim Arabic Matn:** دَعْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ؛ فَإِنَّ الشَرَّ يَرِيبُكَ، وإِنَّ الْخَيْرَ اطْمَأْنِينَةٌ
+- **Ending:** "الخير طمأنينة والشر ريبة" group (printed فإن الشر يريبك; the editor notes "كذا في النسخ", with "ريبة" in Ibn Hibban)
+- **Transmission Terms (`صيغ الأداء`):** عن / أخبرني / عن / قلت / عقلت عنه (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_HASAN_UMARAH` > `COL_MUSANNAF_AR`
+- **Edge-by-Edge Proof:**
+  - `COL_MUSANNAF_AR` <- `NAR_HASAN_UMARAH` (`عن`): the Musannaf of 'Abd al-Razzaq from al-Hasan ibn 'Umarah, on the page above.
+  - `NAR_HASAN_UMARAH` <- `NAR_BURAYD_ABI_MARYAM` (`أخبرني`): al-Hasan ibn 'Umarah from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`عقلت عنه`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Name defects noted by the editor: in manuscripts (ن) and (ك) بريد became يزيد, and الحوراء became الجوزاء.
+  - Repeat, not a route: al-Tabarani, al-Kabir #2711, "حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ الدَّبَرِيُّ، عَنْ عَبْدِ الرَّزَّاقِ، عَنِ الْحَسَنِ بْنِ عُمَارَةَ، حَدَّثَنِي بُرَيْدُ بْنُ أَبِي مَرْيَمَ", with "فَإِنَّ الشَّرَّ رِيبَةٌ، وَإِنَّ الْخَيْرَ طُمَأْنِينَةٌ" (https://app.turath.io/book/1733?page=3234).
+
+## R16: al-Tabarani, al-Mu'jam al-Kabir #2708 (3/75)
+- **Collection:** al-Mu'jam al-Kabir (المعجم الكبير), Hadith 2708
+- **Turath Book ID:** `1733`
+- **Page ID:** `3231`
+- **Turath URL:** https://app.turath.io/book/1733?page=3231
+- **Verbatim Arabic Chain:** حَدَّثَنَا هَاشِمُ بْنُ مَرْثَدٍ الطَّبَرَانِيُّ، ثنا أَبُو صَالِحٍ الْفَرَّاءُ، ثنا أَبُو إِسْحَاقَ الْفَزَارِيُّ، عَنِ الْحَسَنِ بْنِ عُبَيْدِ اللهِ، عَنْ بُرَيْدِ بْنِ أَبِي مَرْيَمَ، عَنْ أَبِي الْحَوْرَاءِ، قَالَ: قُلْتُ لِلْحَسَنِ بْنِ عَلِيٍّ ﵄: مِثْلُ مَنْ كُنْتَ فِي عَهْدِ رَسُولِ اللهِ ﷺ؟ وَمَا عَقَلْتَ عَنْهُ؟ قَالَ: عَقَلْتُ عَنْهُ أَنِّي سَمِعْتُهُ يَقُولُ:
+- **Verbatim Arabic Matn:** دَعْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ، فَإِنَّ الشَّرَّ رِيبَةٌ، وَالْخَيْرَ طُمَأْنِينَةٌ
+- **Ending:** "الخير طمأنينة والشر ريبة" group
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / عن / عن / عن / قلت / سمعت (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_HASAN_UBAYDULLAH` > `NAR_ABU_ISHAQ_FAZARI` > `NAR_ABU_SALIH_FARRA` > `NAR_HASHIM_MARTHAD` > `COL_TABARANI_KABIR`
+- **Edge-by-Edge Proof:**
+  - `COL_TABARANI_KABIR` <- `NAR_HASHIM_MARTHAD` (`حدثنا`): al-Mu'jam al-Kabir of al-Tabarani from Hashim ibn Marthad al-Tabarani, on the page above.
+  - `NAR_HASHIM_MARTHAD` <- `NAR_ABU_SALIH_FARRA` (`ثنا`): Hashim ibn Marthad al-Tabarani from Abu Salih al-Farra', Mahbub ibn Musa, on the page above.
+  - `NAR_ABU_SALIH_FARRA` <- `NAR_ABU_ISHAQ_FAZARI` (`ثنا`): Abu Salih al-Farra', Mahbub ibn Musa from Abu Ishaq al-Fazari, on the page above.
+  - `NAR_ABU_ISHAQ_FAZARI` <- `NAR_HASAN_UBAYDULLAH` (`عن`): Abu Ishaq al-Fazari from al-Hasan ibn 'Ubayd Allah al-Nakha'i, on the page above.
+  - `NAR_HASAN_UBAYDULLAH` <- `NAR_BURAYD_ABI_MARYAM` (`عن`): al-Hasan ibn 'Ubayd Allah al-Nakha'i from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`سمعت`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Repeat, not a route: Abu Nu'aym, Hilyah 8/264, from al-Tabarani (سليمان بن أحمد). That print has يزيد for بريد and أبي الجوزاء for أبي الحوراء, and adds "رواه أبو إسحاق السبيعي والعلاء بن صالح وشعبة والحسن بن عمارة في آخرين عن يزيد نحوه" (https://app.turath.io/book/10495?page=2968). It names two more students of Burayd, without a chain on the page.
+  - Another student of Abu Salih, notes only: al-Dulabi, al-Dhurriyyah al-Tahirah #135, from al-Fadl ibn al-'Abbas al-Halabi, same ending (https://app.turath.io/book/13019?page=155).
+  - Ibn al-A'rabi, Mu'jam #2344, from Mahmud ibn Muhammad al-Halabi, has a mixed ending: "فإن الخير عادة والشر لجاجة، وإن الصدق طمأنينة، والكذب ريبة" (https://app.turath.io/book/1212?page=998).
+
+## R17: Mustadrak of al-Hakim #2200 (al-Risalah 3/130)
+- **Collection:** al-Mustadrak 'ala al-Sahihayn (المستدرك على الصحيحين), Hadith 2200
+- **Turath Book ID:** `1424`
+- **Page ID:** `1838`
+- **Turath URL:** https://app.turath.io/book/1424?page=1838
+- **Verbatim Arabic Chain:** حدَّثَناه أبو زكريا العَنْبري وأبو بكر بن جعفر وعلي بن عيسى وعبد الله بن سعد، قالوا: حدثنا محمد بن إبراهيم العَبْدي، حدثنا أبو صالح مَحْبوب بن موسى، حدثنا أبو إسحاق الفَزاري، عن الحسن بن عُبيد الله النَّخَعي، عن بُرَيد بن أبي مريم، عن أبي الحَوْراء، قال: قلتُ للحسن بن علي: مِثلُ مَن كنتَ في عهد رسول الله ﷺ، وماذا عَقَلتَ عنه؟ قال: أتى رجلٌ رسولَ الله ﷺ، فسمعت رسول الله ﷺ يقول:
+- **Verbatim Arabic Matn:** دَع ما يَريبُك إلى ما لا يَريبُك، فإنَّ الشرَّ رِيبةٌ، والخيرَ اطمَأْنينةٌ
+- **Ending:** "الخير طمأنينة والشر ريبة" group (printed اطمأنينة)
+- **Transmission Terms (`صيغ الأداء`):** حدثناه / حدثنا / حدثنا / حدثنا / عن / عن / عن / قلت / سمعت (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_ABU_HAWRA` > `NAR_BURAYD_ABI_MARYAM` > `NAR_HASAN_UBAYDULLAH` > `NAR_ABU_ISHAQ_FAZARI` > `NAR_ABU_SALIH_FARRA` > `NAR_MUH_IBRAHIM_BUSHANJI` > `NAR_ABU_ZAKARIYYA_ANBARI` > `COL_HAKIM_MUSTADRAK`
+- **Edge-by-Edge Proof:**
+  - `COL_HAKIM_MUSTADRAK` <- `NAR_ABU_ZAKARIYYA_ANBARI` (`حدثناه`): the Mustadrak of al-Hakim from Abu Zakariyya al-'Anbari, on the page above.
+  - `NAR_ABU_ZAKARIYYA_ANBARI` <- `NAR_MUH_IBRAHIM_BUSHANJI` (`حدثنا`): Abu Zakariyya al-'Anbari from Muhammad ibn Ibrahim al-'Abdi al-Bushanji, on the page above.
+  - `NAR_MUH_IBRAHIM_BUSHANJI` <- `NAR_ABU_SALIH_FARRA` (`حدثنا`): Muhammad ibn Ibrahim al-'Abdi al-Bushanji from Abu Salih al-Farra', Mahbub ibn Musa, on the page above.
+  - `NAR_ABU_SALIH_FARRA` <- `NAR_ABU_ISHAQ_FAZARI` (`حدثنا`): Abu Salih al-Farra', Mahbub ibn Musa from Abu Ishaq al-Fazari, on the page above.
+  - `NAR_ABU_ISHAQ_FAZARI` <- `NAR_HASAN_UBAYDULLAH` (`عن`): Abu Ishaq al-Fazari from al-Hasan ibn 'Ubayd Allah al-Nakha'i, on the page above.
+  - `NAR_HASAN_UBAYDULLAH` <- `NAR_BURAYD_ABI_MARYAM` (`عن`): al-Hasan ibn 'Ubayd Allah al-Nakha'i from Burayd ibn Abi Maryam, on the page above.
+  - `NAR_BURAYD_ABI_MARYAM` <- `NAR_ABU_HAWRA` (`عن`): Burayd ibn Abi Maryam from Abu al-Hawra' al-Sa'di, on the page above.
+  - `NAR_ABU_HAWRA` <- `COMP_HASAN_ALI` (`قلت`): Abu al-Hawra' al-Sa'di from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`سمعت`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Al-Hakim names four teachers together: أبو زكريا العنبري، أبو بكر بن جعفر، علي بن عيسى، عبد الله بن سعد. Only the first is mapped.
+  - Al-Dhahabi, Tarikh al-Islam (Bashshar) 7/811, lists "ومحمد بن إبراهيم البوشنجي" among the teachers of Abu Zakariyya al-'Anbari, under the deaths of 344 AH: https://app.turath.io/book/35100?page=7804
+  - Al-Bayhaqi, Shu'ab #5363, repeats it, by the footnote of this page from al-Hakim through al-'Anbari alone. The part read runs from Muhammad ibn Ibrahim al-'Abdi, and al-Bayhaqi adds: "ورواه شعبة عن بريد وقال في الحديث: فإن الصدق طمأنينة وإن الكذب ريبة" (https://app.turath.io/book/10660?page=3799). He too ties the two endings to the two branches.
+
+## R18: Abu al-Shaykh, Tabaqat al-Muhaddithin bi-Asbahan 1/193
+- **Collection:** Tabaqat al-Muhaddithin bi-Asbahan (طبقات المحدثين بأصبهان)
+- **Turath Book ID:** `4182`
+- **Page ID:** `44`
+- **Turath URL:** https://app.turath.io/book/4182?page=44
+- **Verbatim Arabic Chain:** وَحَدَّثَنَا مُحَمَّدُ بْنُ إِبْرَاهِيمَ بْنِ عَامِرٍ، قَالَ: ثنا أَبِي، وَعَمِّي، قَالَا: ثنا أَبِي قَالَ: ثنا أَبُو غَالِبٍ النَّضْرُ بْنُ عَبْدِ اللَّهِ الْأَزْدِيُّ، كُوفِيُّ قَدِمَ أَصْبَهَانَ قَالَ: ثنا مُحَمَّدُ بْنُ عَبْدِ الْوَهَّابِ، عَنِ الْحَسَنِ بْنِ عَلِيِّ بْنِ أَبِي طَالِبٍ قَالَ: قَالَ النَّبِيُّ ﷺ:
+- **Verbatim Arabic Matn:** دَعْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ
+- **Ending:** none (this sentence only)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / ثنا / ثنا / عن / قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_HASAN_ALI` > `NAR_MUH_ABD_WAHHAB_UNID` > `NAR_NADR_ABDULLAH_AZDI` > `NAR_AMIR_IBRAHIM` > `NAR_IBRAHIM_AMIR` > `NAR_MUH_IBRAHIM_AMIR` > `COL_ABU_SHAYKH_TABAQAT`
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_SHAYKH_TABAQAT` <- `NAR_MUH_IBRAHIM_AMIR` (`حدثنا`): the Tabaqat of Abu al-Shaykh from Muhammad ibn Ibrahim ibn 'Amir al-Asbahani, on the page above.
+  - `NAR_MUH_IBRAHIM_AMIR` <- `NAR_IBRAHIM_AMIR` (`ثنا`): Muhammad ibn Ibrahim ibn 'Amir al-Asbahani from Ibrahim ibn 'Amir al-Asbahani, on the page above.
+  - `NAR_IBRAHIM_AMIR` <- `NAR_AMIR_IBRAHIM` (`ثنا`): Ibrahim ibn 'Amir al-Asbahani from 'Amir ibn Ibrahim ibn Waqid al-Asbahani, on the page above.
+  - `NAR_AMIR_IBRAHIM` <- `NAR_NADR_ABDULLAH_AZDI` (`ثنا`): 'Amir ibn Ibrahim ibn Waqid al-Asbahani from Abu Ghalib al-Nadr ibn 'Abd Allah al-Azdi, on the page above.
+  - `NAR_NADR_ABDULLAH_AZDI` <- `NAR_MUH_ABD_WAHHAB_UNID` (`ثنا`): Abu Ghalib al-Nadr ibn 'Abd Allah al-Azdi from Muhammad ibn 'Abd al-Wahhab (unidentified), on the page above.
+  - `NAR_MUH_ABD_WAHHAB_UNID` <- `COMP_HASAN_ALI` (`عن`): Muhammad ibn 'Abd al-Wahhab (unidentified) from al-Hasan ibn 'Ali, on the page above.
+  - `COMP_HASAN_ALI` <- `PROPHET` (`قال`): al-Hasan ibn 'Ali from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Muhammad ibn Ibrahim has it from two men together, his father Ibrahim ibn 'Amir and his uncle Muhammad ibn 'Amir, both from their father 'Amir ibn Ibrahim. Only the father is mapped.
+  - The link between محمد بن عبد الوهاب and al-Hasan is not established and is very probably broken. The same book puts al-Hasan's death in 49 AH (https://app.turath.io/book/4182?page=43) and that of 'Amir ibn Ibrahim, two steps below Muhammad, in 201 or 202 AH (https://app.turath.io/book/4182?page=429). The word is عن, with no statement of hearing. No page read says who he is or that he met al-Hasan [Needs Primary Verification].
+  - Do not merge him with `NAR_MUH_ABD_WAHHAB_FARRA` (d. 272), who is far too late.
+  - Abu al-Shaykh on al-Nadr: "لَمْ يُحَدِّثْ عَنْهُ إِلَّا عَامِرُ بْنُ إِبْرَاهِيمَ، وَعِنْدَهُ أَحَادِيثُ غَرَائِبُ" (https://app.turath.io/book/4182?page=427).
+  - Repeat, not a route: Abu Nu'aym, Akhbar Asbahan 1/70, from Abu al-Shaykh himself (عبد الله بن محمد بن جعفر), with "قال رسول الله ﷺ": https://app.turath.io/book/1714?page=127
+  - This chain bypasses Burayd and Abu al-Hawra', but it cannot count as independent support.
+
+## R19: Musnad of Ahmad #12550, on the chain of #12549 (al-Risalah 20/22 to 23)
+- **Collection:** Musnad Ahmad (مسند أحمد), Hadith 12550
+- **Turath Book ID:** `25794`
+- **Page ID:** `9744`, `9745`
+- **Turath URL:** https://app.turath.io/book/25794?page=9744 ; https://app.turath.io/book/25794?page=9745
+- **Verbatim Arabic Chain:** حَدَّثَنَا يَحْيَى بْنُ إِسْحَاقَ، قَالَ: أَخْبَرَنِي يَحْيَى بْنُ أيُّوبَ، قَالَ: أَخْبَرَنِي أَبُو عَبْدِ اللهِ الْأَسَدِيُّ قَالَ: سَمِعْتُ أَنَسَ بْنَ مَالِكٍ يَقُولُ: قَالَ رَسُولُ اللهِ ﷺ [...] وَقَالَ رَسُولُ اللهِ ﷺ:
+- **Verbatim Arabic Matn:** دَعْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ
+- **Ending:** none (this sentence only)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / أخبرني / أخبرني / سمعت / قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_ANAS` > `NAR_ABU_ABDULLAH_ASADI` > `NAR_YAHYA_AYYUB_MISRI` > `NAR_YAHYA_ISHAQ` > `COL_AHMAD`
+- **Edge-by-Edge Proof:**
+  - `COL_AHMAD` <- `NAR_YAHYA_ISHAQ` (`حدثنا`): the Musnad of Ahmad from Yahya ibn Ishaq al-Saylahini, on the pages above.
+  - `NAR_YAHYA_ISHAQ` <- `NAR_YAHYA_AYYUB_MISRI` (`أخبرني`): Yahya ibn Ishaq al-Saylahini from Yahya ibn Ayyub al-Ghafiqi, on the pages above.
+  - `NAR_YAHYA_AYYUB_MISRI` <- `NAR_ABU_ABDULLAH_ASADI` (`أخبرني`): Yahya ibn Ayyub al-Ghafiqi from Abu 'Abd Allah al-Asadi, on the pages above.
+  - `NAR_ABU_ABDULLAH_ASADI` <- `COMP_ANAS` (`سمعت`): Abu 'Abd Allah al-Asadi from Anas ibn Malik, on the pages above.
+  - `COMP_ANAS` <- `PROPHET` (`قال`): Anas ibn Malik from Prophet Muhammad ﷺ, on the pages above.
+- **Notes:**
+  - The chain is printed at #12549 (page 9744), before "اتَّقُوا دَعْوَةَ الْمَظْلُومِ". #12550 (page 9745) has only "وقال رسول الله ﷺ" and continues it; [...] marks the skipped text of #12549.
+  - The editor on #12550: "حديث صحيح، وهذا إسناد ضعيف كسابقه، وقد سلف موقوفًا ضمن حديث مطول برقم (١٢٠٩٩)، وإسناده صحيح". On #12549: "إسناده ضعيف لجهالة أبي عبد الله الأسدي". He also notes that "قال: أخبرني يحيى بن أيوب" is missing from (م).
+  - Identity of أبو عبد الله الأسدي: the editor equates him with أبو عبد الغفار عبد الرحمن بن عيسى. Abu Ahmad al-Hakim lists that man as hearing from Anas, with Yahya ibn Ayyub from him (https://app.turath.io/book/625?page=4162). A modern study quotes Ibn Hajar's Ta'jil for the same identification and Abu Hatim's "مجهول" (https://app.turath.io/book/183?page=687); both originals are [Needs Primary Verification].
+  - Hidden defect to discuss: al-Mukhtar ibn Fulful reports the sentence as Anas's own words (M1), with a sounder chain.
+  - A modern index says Ibn Abi Shaybah also has it from Yahya ibn Ishaq, through al-Matalib al-'Aliyah #3227 (https://app.turath.io/book/17835?page=3420) [Needs Primary Verification]. Searching his Musannaf for "ما يريبك" shows no such entry.
+
+## R20: Ibn 'Adi, al-Kamil 1/334
+- **Collection:** al-Kamil fi Du'afa' al-Rijal (الكامل في ضعفاء الرجال), entry 48, Ahmad ibn Harun
+- **Turath Book ID:** `12579`
+- **Page ID:** `256`
+- **Turath URL:** https://app.turath.io/book/12579?page=256
+- **Verbatim Arabic Chain:** حَدَّثَنَا أَحْمَدُ بْنُ هَارُونَ، حَدَّثَنا حَدَقَةُ بْنُ دَاوُدَ بْنِ حَدَقَةَ الْحَرَّانِيُّ، حَدَّثَنا أَبُو قَتَادَةَ، حَدَّثَنا مَعَانُ بْنُ رِفَاعَةَ، عَنْ عَبد الْوَهَّابِ بْنُ بَخْتٍ، عَن أَنَس بْنِ مَالِكٍ، قَال: قَال النَّبِيُّ ﷺ:
+- **Verbatim Arabic Matn:** دَعْ مَا يَرِيبُكَ إِلَى مَا لا يَرِيبُكَ.
+- **Ending:** none (this sentence only)
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / حدثنا / عن / عن / قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_ANAS` > `NAR_ABD_WAHHAB_BUKHT` > `NAR_MUAN_RIFAAH` > `NAR_ABU_QATADAH_HARRANI` > `NAR_SADAQAH_DAWUD` > `NAR_AHMAD_HARUN_BALADI` > `COL_KAMIL_IBN_ADI`
+- **Edge-by-Edge Proof:**
+  - `COL_KAMIL_IBN_ADI` <- `NAR_AHMAD_HARUN_BALADI` (`حدثنا`): al-Kamil of Ibn 'Adi from Ahmad ibn Harun al-Baladi, on the page above.
+  - `NAR_AHMAD_HARUN_BALADI` <- `NAR_SADAQAH_DAWUD` (`حدثنا`): Ahmad ibn Harun al-Baladi from Sadaqah ibn Dawud al-Harrani, on the page above.
+  - `NAR_SADAQAH_DAWUD` <- `NAR_ABU_QATADAH_HARRANI` (`حدثنا`): Sadaqah ibn Dawud al-Harrani from Abu Qatadah al-Harrani, on the page above.
+  - `NAR_ABU_QATADAH_HARRANI` <- `NAR_MUAN_RIFAAH` (`حدثنا`): Abu Qatadah al-Harrani from Mu'an ibn Rifa'ah al-Salami, on the page above.
+  - `NAR_MUAN_RIFAAH` <- `NAR_ABD_WAHHAB_BUKHT` (`عن`): Mu'an ibn Rifa'ah al-Salami from 'Abd al-Wahhab ibn Bukht, on the page above.
+  - `NAR_ABD_WAHHAB_BUKHT` <- `COMP_ANAS` (`عن`): 'Abd al-Wahhab ibn Bukht from Anas ibn Malik, on the page above.
+  - `COMP_ANAS` <- `PROPHET` (`قال`): Anas ibn Malik from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Ibn 'Adi counts it among fabricated reports, on this page: "وَهَذِهِ الأَحَادِيثُ الَّتِي ذَكَرْتُهَا مَعَ أَحَادِيثَ أُخْرَى لَهُ وَنُسَخٍ مَوْضُوعَةٌ لَمْ أَذْكُرْهَا لِكَثْرَتِهَا عِنْدِي، وَهو بَيِّنُ الأَمْرِ فِي الضَّعْفِ". Never use it as support for R19.
+  - The page before names the copies of 'Abd al-Wahhab ibn Bukht among "نسخ موضوعة مناكير ليس عند أحد منها شيء، كنا نتهمه بوضعها", and quotes Abu 'Arubah: "يتهم هذا الرجل بوضع هذه النسخ وكان يضعفه" (https://app.turath.io/book/12579?page=255).
+  - This print has حدقة twice; a modern index citing Ibn 'Adi prints صدقة بن داود بن صدقة (https://app.turath.io/book/17835?page=3420). No biography of him was found [Needs Primary Verification].
+  - أبو قتادة is taken as 'Abd Allah ibn Waqid al-Harrani, by agnomen, city and period (https://app.turath.io/book/3722?page=8253). The page does not name him, and the Tahdhib al-Kamal does not list him among the students of Mu'an (https://app.turath.io/book/3722?page=15134) [Needs Primary Verification]. He is not the Companion Abu Qatadah.
+  - The Tahdhib al-Kamal confirms Mu'an ibn Rifa'ah al-Salami as a student of 'Abd al-Wahhab ibn Bukht: https://app.turath.io/book/3722?page=9523
+
+## R21: al-Tabarani, al-Mu'jam al-Saghir #284 (1/180)
+- **Collection:** al-Tabarani's al-Mu'jam al-Saghir (المعجم الصغير للطبراني)
+- **Turath Book ID:** `13068`
+- **Page ID:** `291`
+- **Turath URL:** https://app.turath.io/book/13068?page=291
+- **Verbatim Arabic Chain:** حدثنا إسحاق بن إبراهيم المنجنيقي البغدادي، بمصر، حدثنا عبد الله بن أبي رومان الإسكندراني، حدثنا عبد الله بن وهب، حدثنا مالك بن أنس، عن نافع، عن ابن عمر قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** دع ما يريبك إلى ما لا يريبك
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / حدثنا / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_TABARANI_SAGHIR` <- `NAR_ISHAQ_MANJANIQI` (`حدثنا`): al-Tabarani's al-Mu'jam al-Saghir from Ishaq ibn Ibrahim al-Manjaniqi, on the page above.
+  - `NAR_ISHAQ_MANJANIQI` <- `NAR_IBN_ABI_RUMAN` (`حدثنا`): Ishaq ibn Ibrahim al-Manjaniqi from 'Abd Allah ibn Abi Ruman al-Iskandarani, on the page above.
+  - `NAR_IBN_ABI_RUMAN` <- `NAR_IBN_WAHB` (`حدثنا`): 'Abd Allah ibn Abi Ruman al-Iskandarani from 'Abd Allah ibn Wahb, on the page above.
+  - `NAR_IBN_WAHB` <- `NAR_MALIK` (`حدثنا`): 'Abd Allah ibn Wahb from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_NAFI_MAWLA_IBN_UMAR` (`عن`): Malik ibn Anas from Nafi', client of Ibn 'Umar, on the page above.
+  - `NAR_NAFI_MAWLA_IBN_UMAR` <- `COMP_IBN_UMAR` (`عن`): Nafi', client of Ibn 'Umar from 'Abd Allah ibn 'Umar, on the page above.
+  - `COMP_IBN_UMAR` <- `PROPHET` (`قال`): 'Abd Allah ibn 'Umar from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - No ending in this wording. The other sources of the same chain add: "فإنك لن تجد فقد شيء تركته لله".
+  - Collector's comment on the page: "لم يروه عن مالك إلا ابن وهب تفرد به عبد الله بن رومان" (printed without "أبي"; al-Khatib quotes the same comment as "تفرد به ابن أبي رومان", https://app.turath.io/book/736?page=3951).
+  - This is a single strand from Ibn 'Umar down to Ibn Abi Ruman. Defects: see `## Hidden Defects`, part A.
+  - The lineage of Ibn Abi Ruman differs between sources: "عبد الله بن عبد الملك بن أبي رومان" (al-Khatib, https://app.turath.io/book/736?page=914) and "عبد الله بن محمد بن أبي رومان" (al-Daraqutni, https://app.turath.io/book/9082?page=4911). All name the same Alexandrian narrator from Ibn Wahb.
+
+## R22: al-Khatib al-Baghdadi, Tarikh Baghdad (ed. Bashshar 3/673)
+- **Collection:** al-Khatib's Tarikh Baghdad (تاريخ بغداد للخطيب البغدادي)
+- **Turath Book ID:** `736`
+- **Page ID:** `1587`
+- **Turath URL:** https://app.turath.io/book/736?page=1587
+- **Verbatim Arabic Chain:** أخبرنا محمد بن الحسين بن الفضل القطان، قال: أخبرنا أحمد بن عمر بن العباس القزويني، قدم علينا، قال: حدثنا محمد بن عبد بن عامر، قال: حدثنا قتيبة، قال: حدثنا مالك بن أنس، عن نافع، عن ابن عمر قال: قال رسول الله ﷺ
+- **Verbatim Arabic Matn:** دع ما يريبك إلى ما لا يريبك، فإنك لن تجد فقد شيء تركته لله ﷿.
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أخبرنا / حدثنا / حدثنا / حدثنا / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_TARIKH_BAGHDAD` <- `NAR_MUH_HUSAYN_QATTAN` (`أخبرنا`): al-Khatib's Tarikh Baghdad from Muhammad ibn al-Husayn ibn al-Fadl al-Qattan, on the page above.
+  - `NAR_MUH_HUSAYN_QATTAN` <- `NAR_AHMAD_UMAR_QAZWINI` (`أخبرنا`): Muhammad ibn al-Husayn ibn al-Fadl al-Qattan from Ahmad ibn 'Umar ibn al-'Abbas al-Qazwini, on the page above.
+  - `NAR_AHMAD_UMAR_QAZWINI` <- `NAR_MUH_ABD_AMIR` (`حدثنا`): Ahmad ibn 'Umar ibn al-'Abbas al-Qazwini from Muhammad ibn 'Abd ibn 'Amir al-Samarqandi, on the page above.
+  - `NAR_MUH_ABD_AMIR` <- `NAR_QUTAYBAH` (`حدثنا`): Muhammad ibn 'Abd ibn 'Amir al-Samarqandi from Qutaybah ibn Sa'id, on the page above.
+  - `NAR_QUTAYBAH` <- `NAR_MALIK` (`حدثنا`): Qutaybah ibn Sa'id from Malik ibn Anas, on the page above.
+  - `NAR_MALIK` <- `NAR_NAFI_MAWLA_IBN_UMAR` (`عن`): Malik ibn Anas from Nafi', client of Ibn 'Umar, on the page above.
+  - `NAR_NAFI_MAWLA_IBN_UMAR` <- `COMP_IBN_UMAR` (`عن`): Nafi', client of Ibn 'Umar from 'Abd Allah ibn 'Umar, on the page above.
+  - `COMP_IBN_UMAR` <- `PROPHET` (`قال`): 'Abd Allah ibn 'Umar from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - **False route, recorded only to show the defect. It is not a real second branch of Malik.** The edge from Muhammad ibn 'Abd ibn 'Amir to Qutaybah is claimed in the text but rejected by al-Khatib himself.
+  - Al-Khatib, same page and next page (https://app.turath.io/book/736?page=1588): "وهذا الحديث باطل عن قتيبة، عن مالك، وإنما يحفظ من حديث عبد الله بن أبي رومان الإسكندراني، عن ابن وهب، عن مالك، تفرد واشتهر به ابن أبي رومان، وكان ضعيفا. والصواب عن مالك من قوله، قد سرقه محمد بن عبد بن عامر من ابن أبي رومان، فرواه عن قتيبة كما ذكرنا."
+  - On the page before (https://app.turath.io/book/736?page=1586) al-Khatib says of this narrator's reports from Qutaybah and others: "أحاديث منكرة وباطلة".
+
+## R23: al-Tabarani, al-Mu'jam al-Saghir #32 (1/41)
+- **Collection:** al-Tabarani's al-Mu'jam al-Saghir (المعجم الصغير للطبراني)
+- **Turath Book ID:** `13068`
+- **Page ID:** `35`
+- **Turath URL:** https://app.turath.io/book/13068?page=35
+- **Verbatim Arabic Chain:** حدثنا أحمد بن محمد الشافعي المكي ابن بنت محمد بن إدريس الشافعي، حدثنا عمي إبراهيم بن محمد الشافعي، حدثنا عبد الله بن رجاء المكي، عن عبيد الله بن عمر، عن نافع، عن ابن عمر عن النبي ﷺ قال
+- **Verbatim Arabic Matn:** الحلال بين، والحرام بين، فدع ما يريبك إلى ما لا يريبك
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / عن / عن (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_TABARANI_SAGHIR` <- `NAR_AHMAD_MUH_SHAFII` (`حدثنا`): al-Tabarani's al-Mu'jam al-Saghir from Ahmad ibn Muhammad al-Shafi'i, grandson of Imam al-Shafi'i through his daughter, on the page above.
+  - `NAR_AHMAD_MUH_SHAFII` <- `NAR_IBRAHIM_MUH_SHAFII` (`حدثنا`): Ahmad ibn Muhammad al-Shafi'i, grandson of Imam al-Shafi'i through his daughter from Ibrahim ibn Muhammad al-Shafi'i, on the page above.
+  - `NAR_IBRAHIM_MUH_SHAFII` <- `NAR_ABDULLAH_RAJA_MAKKI` (`حدثنا`): Ibrahim ibn Muhammad al-Shafi'i from 'Abd Allah ibn Raja' al-Makki, on the page above.
+  - `NAR_ABDULLAH_RAJA_MAKKI` <- `NAR_UBAYDULLAH_UMARI` (`عن`): 'Abd Allah ibn Raja' al-Makki from 'Ubayd Allah ibn 'Umar al-'Umari, on the page above.
+  - `NAR_UBAYDULLAH_UMARI` <- `NAR_NAFI_MAWLA_IBN_UMAR` (`عن`): 'Ubayd Allah ibn 'Umar al-'Umari from Nafi', client of Ibn 'Umar, on the page above.
+  - `NAR_NAFI_MAWLA_IBN_UMAR` <- `COMP_IBN_UMAR` (`عن`): Nafi', client of Ibn 'Umar from 'Abd Allah ibn 'Umar, on the page above.
+  - `COMP_IBN_UMAR` <- `PROPHET` (`عن`): 'Abd Allah ibn 'Umar from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Opening clause "الحلال بين، والحرام بين" joined to this Hadith's wording. No ending.
+  - Collector's comment on the page: "لم يروه عن عبيد الله بن عمر إلا عبد الله بن رجاء، وقد رواه أيضا عبد الله بن رجاء، عن عبد الله بن عمر". The last name is al-'Umari, the brother (R24), not the Companion.
+  - The critics prefer R24's reading and Ahmad called this one rejected: see `## Hidden Defects`, part B.
+  - Al-Haythami, Majma' al-Zawa'id #6307, https://app.turath.io/book/61?page=1043: "وإسناد الصغير حسن". This later grade must be shown beside the earlier critics.
+
+## R24: al-Bayhaqi, al-Zuhd al-Kabir #865, second chain (1/320 to 321)
+- **Collection:** al-Bayhaqi's al-Zuhd al-Kabir (الزهد الكبير للبيهقي)
+- **Turath Book ID:** `13025`
+- **Page ID:** `880`
+- **Turath URL:** https://app.turath.io/book/13025?page=880
+- **Verbatim Arabic Chain:** وأخبرنا أبو علي الروذباري، أنبأنا الحسين بن الحسن بن أيوب، أنبأنا أبو حاتم الرازي، ثنا الشافعي وهو إبراهيم بن محمد، وأحمد بن شبيب بن سعيد قالا: ثنا عبد الله بن رجاء، عن عبد الله بن عمر، عن نافع، عن ابن عمر ﵄ قال: قال النبي ﷺ
+- **Verbatim Arabic Matn:** الحلال بين والحرام بين، وبين ذلك مشتبهات، فدع ما يريبك إلى ما لا يريبك
+- **Transmission Terms (`صيغ الأداء`):** أخبرنا / أنبأنا / أنبأنا / ثنا / ثنا / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_BAYHAQI_ZUHD` <- `NAR_ABU_ALI_RUDHBARI` (`أخبرنا`): al-Bayhaqi's al-Zuhd al-Kabir from Abu 'Ali al-Rudhbari, on the page above.
+  - `NAR_ABU_ALI_RUDHBARI` <- `NAR_HUSAYN_HASAN_AYYUB` (`أنبأنا`): Abu 'Ali al-Rudhbari from al-Husayn ibn al-Hasan ibn Ayyub, on the page above.
+  - `NAR_HUSAYN_HASAN_AYYUB` <- `NAR_ABU_HATIM_RAZI` (`أنبأنا`): al-Husayn ibn al-Hasan ibn Ayyub from Abu Hatim al-Razi, on the page above.
+  - `NAR_ABU_HATIM_RAZI` <- `NAR_IBRAHIM_MUH_SHAFII` (`ثنا`): Abu Hatim al-Razi from Ibrahim ibn Muhammad al-Shafi'i, on the page above.
+  - `NAR_IBRAHIM_MUH_SHAFII` <- `NAR_ABDULLAH_RAJA_MAKKI` (`ثنا`): Ibrahim ibn Muhammad al-Shafi'i from 'Abd Allah ibn Raja' al-Makki, on the page above.
+  - `NAR_ABDULLAH_RAJA_MAKKI` <- `NAR_ABDULLAH_UMARI` (`عن`): 'Abd Allah ibn Raja' al-Makki from 'Abd Allah ibn 'Umar al-'Umari, on the page above.
+  - `NAR_ABDULLAH_UMARI` <- `NAR_NAFI_MAWLA_IBN_UMAR` (`عن`): 'Abd Allah ibn 'Umar al-'Umari from Nafi', client of Ibn 'Umar, on the page above.
+  - `NAR_NAFI_MAWLA_IBN_UMAR` <- `COMP_IBN_UMAR` (`عن`): Nafi', client of Ibn 'Umar from 'Abd Allah ibn 'Umar, on the page above.
+  - `COMP_IBN_UMAR` <- `PROPHET` (`قال`): 'Abd Allah ibn 'Umar from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Joined chain (مقرون): Abu Hatim hears it from Ibrahim al-Shafi'i and Ahmad ibn Shabib ibn Sa'id (أحمد بن شبيب بن سعيد) together. The linear chain follows Ibrahim, whom the text names first; Ahmad ibn Shabib is recorded here in the note, without an ID.
+  - First chain on the same page, same reading (عن عبد الله بن عمر): "أخبرنا علي بن أحمد بن عبدان، أنبأنا أحمد بن عبيد، ثنا عبيد بن شريك، ثنا إبراهيم بن محمد الشافعي، ثنا عبد الله بن رجاء، عن عبد الله بن عمر، ح". The wording is given once, after the second chain.
+  - "عبد الله بن عمر" before Nafi' is al-'Umari, not the Companion: the note of the editor of al-'Ilal says "يعني: العمري" (https://app.turath.io/book/1350?page=2872).
+  - The next Hadith, #866 (https://app.turath.io/book/13025?page=881), has Ahmad ibn Shabib through Muhammad ibn Ghalib with "عن عبيد الله بن عمر" and without "دع ما يريبك". Al-Bayhaqi concludes: "تفرد به عبد الله بن رجاء المكي يشبه أن تكون رواية أبي حاتم عنهما عن ابن رجاء عن عبد الله بن عمر أصح من رواية من قال: عبيد الله".
+
+## R25: al-Tabarani, al-Mu'jam al-Kabir 22/78 #193
+- **Collection:** al-Tabarani's al-Mu'jam al-Kabir (المعجم الكبير للطبراني)
+- **Turath Book ID:** `1733`
+- **Page ID:** `22189`
+- **Turath URL:** https://app.turath.io/book/1733?page=22189
+- **Verbatim Arabic Chain:** حدثنا جعفر بن أحمد بن سنان الواسطي، ثنا أحمد بن المقدام أبو الأشعث، حدثنا عبيد بن القاسم، ثنا العلاء بن ثعلبة، عن أبي المليح الهذلي، عن واثلة بن الأسقع قال
+- **Verbatim Arabic Matn:** تراءيت للنبي ﷺ بمسجد الخيف فقال لي أصحابه: إليك يا واثلة، أي تنح عن وجه النبي ﷺ فقال النبي ﷺ: «دعوه فإنما جاء ليسأل» فدنوت، فقلت: بأبي أنت وأمي يا رسول الله، أفتنا عن أمر نأخذه عنك من بعدك، قال: «لتعنك نفسك» فقال " كيف لي بذلك؟ فقال: «تدع ما يريبك إلى ما لا يريبك وإن أفتاك المفتون» فقلت: وكيف لي بعلم ذلك؟ قال: «تضع يدك على فؤادك، فإن القلب يسكن للحلال، ولا يسكن للحرام، وإن ورع المسلم يدع الصغير مخافة أن يقع في الكبير» [excerpt; the page continues with questions on partisanship, greed, scrupulousness, the believer, the Muslim and the best jihad]
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / حدثنا / ثنا / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_TABARANI_KABIR` <- `NAR_JAFAR_AHMAD_SINAN` (`حدثنا`): al-Tabarani's al-Mu'jam al-Kabir from Ja'far ibn Ahmad ibn Sinan al-Wasiti, on the page above.
+  - `NAR_JAFAR_AHMAD_SINAN` <- `NAR_ABU_ASHATH_IJLI` (`ثنا`): Ja'far ibn Ahmad ibn Sinan al-Wasiti from Abu al-Ash'ath Ahmad ibn al-Miqdam al-'Ijli, on the page above.
+  - `NAR_ABU_ASHATH_IJLI` <- `NAR_UBAYD_QASIM` (`حدثنا`): Abu al-Ash'ath Ahmad ibn al-Miqdam al-'Ijli from 'Ubayd ibn al-Qasim al-Asadi, on the page above.
+  - `NAR_UBAYD_QASIM` <- `NAR_ALA_THALABAH` (`ثنا`): 'Ubayd ibn al-Qasim al-Asadi from al-'Ala' ibn Tha'labah, on the page above.
+  - `NAR_ALA_THALABAH` <- `NAR_ABU_MALIH` (`عن`): al-'Ala' ibn Tha'labah from Abu al-Malih al-Hudhali, on the page above.
+  - `NAR_ABU_MALIH` <- `COMP_WATHILAH` (`عن`): Abu al-Malih al-Hudhali from Wathilah ibn al-Asqa', on the page above.
+  - `COMP_WATHILAH` <- `PROPHET` (`قال`): Wathilah ibn al-Asqa' from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Wording here is "تدع ما يريبك", and "لتعنك نفسك" where Abu Ya'la (R26) prints "لتفتك نفسك". Printed text kept as it stands. No "الصدق" or "الخير" ending; the closing idea is "القلب يسكن للحلال".
+  - Al-Haythami #18115, https://app.turath.io/book/61?page=3356: "رواه أبو يعلى والطبراني، وفيه عبيد بن القاسم، وهو متروك".
+  - A second student of 'Ubayd ibn al-Qasim, not used as a route: al-Khattab ibn 'Uthman al-Fawzi, in Ibn Abi al-Dunya, al-Wara', https://app.turath.io/book/13078?page=39 ("حدثني القاسم بن هاشم قال: عن الخطاب بن عثمان الفوزي ... قال: حدثنا عبيد بن القاسم الأسدي، عن العلاء بن ثعلبة الأسدي"), also with "تدع". All chains found of this version meet in 'Ubayd.
+
+## R26: Abu Ya'la al-Mawsili, Musnad #7492 (13/476 to 478)
+- **Collection:** Musnad Abu Ya'la (مسند أبي يعلى الموصلي)
+- **Turath Book ID:** `12520`
+- **Page ID:** `7577`
+- **Turath URL:** https://app.turath.io/book/12520?page=7577
+- **Verbatim Arabic Chain:** حدثنا أبو الأشعث أحمد بن المقدام العجلي، حدثنا عبيد بن القاسم، حدثنا العلاء بن ثعلبة، عن أبي المليح الهذلي، عن واثلة بن الأسقع، قال
+- **Verbatim Arabic Matn:** تدانيت النبي ﷺ بمسجد الخيف، فقال لي أصحابه: إليك يا واثلة، أي تنح عن وجه النبي ﷺ، فقال النبي ﷺ: «دعوه، إنما جاء يسأل» قال: فدنوت، فقلت: بأبي أنت وأمي يا رسول الله، لتفتنا عن أمر نأخذه عنك من بعدك، قال: «لتفتك نفسك» قال: قلت: وكيف لي بذلك؟ قال: «دع ما يريبك إلى ما لا يريبك، وإن أفتاك المفتون» قلت: وكيف لي بعلم ذلك؟ قال: «تضع يدك على فؤادك، فإن القلب يسكن للحلال، ولا يسكن للحرام، وإن الورع المسلم يدع الصغير مخافة أن يقع في الكبير» [excerpt; the page continues with the same further questions as R25]
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / حدثنا / حدثنا / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_ABU_YALA` <- `NAR_ABU_ASHATH_IJLI` (`حدثنا`): Musnad Abu Ya'la from Abu al-Ash'ath Ahmad ibn al-Miqdam al-'Ijli, on the page above.
+  - `NAR_ABU_ASHATH_IJLI` <- `NAR_UBAYD_QASIM` (`حدثنا`): Abu al-Ash'ath Ahmad ibn al-Miqdam al-'Ijli from 'Ubayd ibn al-Qasim al-Asadi, on the page above.
+  - `NAR_UBAYD_QASIM` <- `NAR_ALA_THALABAH` (`حدثنا`): 'Ubayd ibn al-Qasim al-Asadi from al-'Ala' ibn Tha'labah, on the page above.
+  - `NAR_ALA_THALABAH` <- `NAR_ABU_MALIH` (`عن`): al-'Ala' ibn Tha'labah from Abu al-Malih al-Hudhali, on the page above.
+  - `NAR_ABU_MALIH` <- `COMP_WATHILAH` (`عن`): Abu al-Malih al-Hudhali from Wathilah ibn al-Asqa', on the page above.
+  - `COMP_WATHILAH` <- `PROPHET` (`قال`): Wathilah ibn al-Asqa' from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Page opened in full (the plan had only a snippet). Same chain as R25 from Abu al-Ash'ath upward, but with "دع" instead of "تدع".
+  - Editor's grade on the page: "إسناده ضعيف جدا". Al-Haythami: as in R25.
+  - Same chain, shorter wording with "دع": Abu al-Shaykh, Amthal al-Hadith #37, https://app.turath.io/book/13082?page=47, from Ibrahim ibn Muhammad ibn al-Hasan, from Abu al-Ash'ath.
+
+## R27: al-Tabarani, al-Mu'jam al-Kabir 22/81 #197
+- **Collection:** al-Tabarani's al-Mu'jam al-Kabir (المعجم الكبير للطبراني)
+- **Turath Book ID:** `1733`
+- **Page ID:** `22196`
+- **Turath URL:** https://app.turath.io/book/1733?page=22196
+- **Verbatim Arabic Chain:** حدثنا أحمد بن المعلى الدمشقي، ثنا هشام بن عمار، ثنا بقية بن الوليد، حدثني إسماعيل بن عبد الله الكندي، عن طاوس، عن واثلة قال
+- **Verbatim Arabic Matn:** قلت: يا نبي الله، نبئني قال: «إن شئت أنبأتك بما جئت تسأل عنه، وإن شئت فسل» قال: قلت: بل نبئني يا رسول الله، فإنه أطيب لنفسي. قال: «جئت تسأل عن اليقين والشك» قال: قلت: هو ذاك يا رسول الله قال: «فإن اليقين ما استقر في الصدر واطمأن إليه القلب وإن أفتاك المفتون، دع ما يريبك إلى ما لا يريبك، فإن الخير طمأنينة، والشك ريبة، وإذا شككت فدع ما يريبك إلى ما لا يريبك» [excerpt; the page continues on partisanship, scrupulousness, greed and sin]
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / حدثني / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_TABARANI_KABIR` <- `NAR_AHMAD_MUALLA` (`حدثنا`): al-Tabarani's al-Mu'jam al-Kabir from Ahmad ibn al-Mu'alla al-Dimashqi, on the page above.
+  - `NAR_AHMAD_MUALLA` <- `NAR_HISHAM_AMMAR` (`ثنا`): Ahmad ibn al-Mu'alla al-Dimashqi from Hisham ibn 'Ammar, on the page above.
+  - `NAR_HISHAM_AMMAR` <- `NAR_BAQIYYAH_WALID` (`ثنا`): Hisham ibn 'Ammar from Baqiyyah ibn al-Walid, on the page above.
+  - `NAR_BAQIYYAH_WALID` <- `NAR_ISMAIL_ABDULLAH_KINDI` (`حدثني`): Baqiyyah ibn al-Walid from Isma'il ibn 'Abd Allah al-Kindi, on the page above.
+  - `NAR_ISMAIL_ABDULLAH_KINDI` <- `NAR_TAWUS` (`عن`): Isma'il ibn 'Abd Allah al-Kindi from Tawus, on the page above.
+  - `NAR_TAWUS` <- `COMP_WATHILAH` (`عن`): Tawus from Wathilah ibn al-Asqa', on the page above.
+  - `COMP_WATHILAH` <- `PROPHET` (`قال`): Wathilah ibn al-Asqa' from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Ending here is "فإن الخير طمأنينة، والشك ريبة": close to the "الخير طمأنينة والشر ريبة" form, with "الشك" in place of "الشر".
+  - Baqiyyah states direct hearing ("حدثني") from al-Kindi. The link from al-Kindi to Tawus is only "عن".
+  - Al-Haythami #18116, https://app.turath.io/book/61?page=3356: "رواه الطبراني، وفيه إسماعيل بن عبد الله الكندي، وهو ضعيف".
+
+## R28: al-Tabarani, Musnad al-Shamiyyin #180 (1/117)
+- **Collection:** al-Tabarani's Musnad al-Shamiyyin (مسند الشاميين للطبراني)
+- **Turath Book ID:** `13162`
+- **Page ID:** `239`
+- **Turath URL:** https://app.turath.io/book/13162?page=239
+- **Verbatim Arabic Chain:** حدثنا إبراهيم بن الحسين بن أبي العلاء الهمداني، ثنا محمد بن عبيد الهمداني، ثنا القاسم بن الحسن المعري، ثنا شعيب بن ميمون، عن ابن ثوبان، عن أبيه، عن مكحول، عن واثلة بن الأسقع، قال
+- **Verbatim Arabic Matn:** أتيت رسول الله ﷺ وهو جالس في نفر من أصحابه فجلست وسط الحلقة فقال بعضهم: يا واثلة قم من هذا المجلس فإنا قد نهينا عنه، فقال رسول الله ﷺ: «دعوا واثلة فإني أعلم بالذي أخرجه من منزله». قلت: يا رسول الله وما الذي أخرجني من منزلي؟ قال: «خرجت تسأل عن البر من الشك» قلت: والذي بعثك بالحق ما أخرجني غيره، قال: «فإن البر ما استقر في النفس، واطمأن في القلب، والشك ما لم يستقر في النفس ولم يطمئن إليه القلب فدع ما يريبك إلى ما لا يريبك، وإن أفتاك المفتون»
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / ثنا / عن / عن / عن / عن / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_TABARANI_SHAMIYYIN` <- `NAR_IBRAHIM_HUSAYN_HAMDANI` (`حدثنا`): al-Tabarani's Musnad al-Shamiyyin from Ibrahim ibn al-Husayn ibn Abi al-'Ala' al-Hamdani, on the page above.
+  - `NAR_IBRAHIM_HUSAYN_HAMDANI` <- `NAR_MUH_UBAYD_HAMDANI` (`ثنا`): Ibrahim ibn al-Husayn ibn Abi al-'Ala' al-Hamdani from Muhammad ibn 'Ubayd al-Hamdani, on the page above.
+  - `NAR_MUH_UBAYD_HAMDANI` <- `NAR_QASIM_HAKAM_URANI` (`ثنا`): Muhammad ibn 'Ubayd al-Hamdani from al-Qasim ibn al-Hasan al-Ma'arri, on the page above.
+  - `NAR_QASIM_HAKAM_URANI` <- `NAR_SHUAYB_MAYMUN` (`ثنا`): al-Qasim ibn al-Hasan al-Ma'arri from Shu'ayb ibn Maymun, on the page above.
+  - `NAR_SHUAYB_MAYMUN` <- `NAR_IBN_THAWBAN` (`عن`): Shu'ayb ibn Maymun from 'Abd al-Rahman ibn Thabit ibn Thawban, on the page above.
+  - `NAR_IBN_THAWBAN` <- `NAR_THABIT_THAWBAN` (`عن`): 'Abd al-Rahman ibn Thabit ibn Thawban from Thabit ibn Thawban, on the page above.
+  - `NAR_THABIT_THAWBAN` <- `NAR_MAKHUL` (`عن`): Thabit ibn Thawban from Makhul, on the page above.
+  - `NAR_MAKHUL` <- `COMP_WATHILAH` (`عن`): Makhul from Wathilah ibn al-Asqa', on the page above.
+  - `COMP_WATHILAH` <- `PROPHET` (`قال`): Wathilah ibn al-Asqa' from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - No separate ending. "ابن ثوبان عن أبيه" is 'Abd al-Rahman ibn Thabit ibn Thawban from his father (#179 on the previous page gives his full name).
+  - The identities of Shu'ayb ibn Maymun, al-Qasim ibn al-Hasan al-Ma'arri (nisbah printed "المعري") and Muhammad ibn 'Ubayd al-Hamdani are not settled by this page. [Needs Primary Verification]
+
+## R29: al-Tabarani, al-Mu'jam al-Kabir 22/147 #399
+- **Collection:** al-Tabarani's al-Mu'jam al-Kabir (المعجم الكبير للطبراني)
+- **Turath Book ID:** `1733`
+- **Page ID:** `22468`
+- **Turath URL:** https://app.turath.io/book/1733?page=22468
+- **Verbatim Arabic Chain:** حدثنا الحسين بن إسحاق التستري، ثنا إبراهيم بن محمد المقدمي، ثنا عبد الله بن عثمان بن عطاء الخراساني، ثنا طلحة بن زيد، عن راشد بن أبي راشد قال: سمعت وابصة بن معبد يقول
+- **Verbatim Arabic Matn:** سألت رسول الله ﷺ، عن كل شيء حتى سألته، عن الوسخ الذي يكون في الأظفار فقال: «دع ما يريبك إلى ما لا يريبك»
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / ثنا / ثنا / عن / سمعت / قال (collector first)
+- **Edge-by-Edge Proof:**
+  - `COL_TABARANI_KABIR` <- `NAR_HUSAYN_ISHAQ_TUSTARI` (`حدثنا`): al-Tabarani's al-Mu'jam al-Kabir from al-Husayn ibn Ishaq al-Tustari, on the page above.
+  - `NAR_HUSAYN_ISHAQ_TUSTARI` <- `NAR_IBRAHIM_FIRYABI` (`ثنا`): al-Husayn ibn Ishaq al-Tustari from Ibrahim ibn Muhammad al-Muqaddami, on the page above.
+  - `NAR_IBRAHIM_FIRYABI` <- `NAR_ABDULLAH_UTHMAN_ATA` (`ثنا`): Ibrahim ibn Muhammad al-Muqaddami from 'Abd Allah ibn 'Uthman ibn 'Ata' al-Khurasani, on the page above.
+  - `NAR_ABDULLAH_UTHMAN_ATA` <- `NAR_TALHAH_ZAYD` (`ثنا`): 'Abd Allah ibn 'Uthman ibn 'Ata' al-Khurasani from Talhah ibn Zayd, on the page above.
+  - `NAR_TALHAH_ZAYD` <- `NAR_RASHID_ABI_RASHID` (`عن`): Talhah ibn Zayd from Rashid ibn Abi Rashid, on the page above.
+  - `NAR_RASHID_ABI_RASHID` <- `COMP_WABISAH` (`سمعت`): Rashid ibn Abi Rashid from Wabisah ibn Ma'bad, on the page above.
+  - `COMP_WABISAH` <- `PROPHET` (`قال`): Wabisah ibn Ma'bad from Prophet Muhammad ﷺ, on the page above.
+- **Notes:**
+  - Setting is dirt under the fingernails, not lawful and unlawful wealth. No ending.
+  - This is not the well known Wabisah Hadith on righteousness and sin ("البر ما اطمأنت إليه النفس", al-Haythami #18117, https://app.turath.io/book/61?page=3356), which does not carry the wording of this Hadith on that page.
+  - A search of al-Mu'jam al-Kabir for "ما يريبك" shows this as the only Wabisah page with the wording, so it stays a single strand.
+  - Not found in the pages opened: a critic's verdict on this exact chain. Grades of Talhah ibn Zayd and Rashid belong to the narrator stage. [Needs Primary Verification]
+
+## R30: al-Tabarani, Musnad al-Shamiyyin #2324, on the chain of #2315 (3/298 to 300)
+- **Collection:** Musnad al-Shamiyyin (مسند الشاميين), Hadith 2324, section "عطاء الخراساني عن أنس بن مالك"
+- **Turath Book ID:** `13162`
+- **Page ID:** `3137`, `3128`
+- **Turath URL:** https://app.turath.io/book/13162?page=3137 ; https://app.turath.io/book/13162?page=3128
+- **Verbatim Arabic Chain:** [٢٣١٥] حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ عَمْرِو بْنِ مُصْعَبٍ الْكِنْدِيُّ الْمَرْوَزِيُّ، ثَنَا عَمِّي، عَنْ جَدِّي عَمْرُو بْنُ مُصْعَبٍ، ثَنَا الْحَارِثُ بْنُ النُّعْمَانِ أَبُو النَّضْرِ، ثَنَا عُثْمَانُ بْنُ عَطَاءٍ الْخُرَاسَانِيُّ، عَنْ أَبِيهِ، عَنْ أَنَسِ بْنِ مَالِكٍ [...] [٢٣٢٤] وَعَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: أَتَى رَجُلٌ النَّبِيَّ ﷺ فَقَالَ: يَا رَسُولَ اللَّهِ أَفْتِنَا فِي أَشْيَاءَ إِنِ ابْتُلِينَا بِالْبَقَاءِ بَعْدَكَ، قَالَ: «لِتَعْزِلَ نَفْسَكَ» قَالَ: فَكَيْفَ لِي بِأَنْ يَعْنِينِي نَفْسِي؟ قَالَ:
+- **Verbatim Arabic Matn:** «دَعْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ» قَالَ: وَكَيْفَ لِي بِأَنْ أَعْلَمَ ذَلِكَ؟ قَالَ: «إِذَا هَمَمْتَ بِأَمْرٍ فَضَعْ يَدَكَ عَلَى صَدْرِكَ فَإِنَّ الصَّدْرَ يَضْرِبُ لِلْحَرَامٍ، وَإِنَّ الْمَرْءَ إِذَا كَانَ وَرِعًا مُسْلِمًا يَتْرُكُ الصَّغِيرَةَ خَشْيَةَ أَنْ يَقَعَ فِي الْكَبِيرَةِ»
+- **Ending:** none; followed by advice about the hand on the chest, close to the Wathilah wording
+- **Transmission Terms (`صيغ الأداء`):** حدثنا / ثنا / عن / ثنا / ثنا / عن / عن / قال (collector first)
+- **Chain IDs (Prophet first):** `PROPHET` > `COMP_ANAS` > `NAR_ATA_KHURASANI` > `NAR_UTHMAN_ATA` > `NAR_HARITH_NUMAN` > `NAR_AMR_MUSAB_MARWAZI` > `NAR_UNCLE_ABU_BISHR` > `NAR_ABU_BISHR_MARWAZI` > `COL_TABARANI_SHAMIYYIN`
+- **Edge-by-Edge Proof:**
+  - `COL_TABARANI_SHAMIYYIN` <- `NAR_ABU_BISHR_MARWAZI` (`حدثنا`): Musnad al-Shamiyyin of al-Tabarani from Abu Bishr Ahmad ibn Muhammad ibn 'Amr ibn Mus'ab al-Marwazi, on the pages above.
+  - `NAR_ABU_BISHR_MARWAZI` <- `NAR_UNCLE_ABU_BISHR` (`ثنا`): Abu Bishr Ahmad ibn Muhammad ibn 'Amr ibn Mus'ab al-Marwazi from the unnamed paternal uncle of Abu Bishr, on the pages above.
+  - `NAR_UNCLE_ABU_BISHR` <- `NAR_AMR_MUSAB_MARWAZI` (`عن`): the unnamed paternal uncle of Abu Bishr from 'Amr ibn Mus'ab al-Marwazi, on the pages above.
+  - `NAR_AMR_MUSAB_MARWAZI` <- `NAR_HARITH_NUMAN` (`ثنا`): 'Amr ibn Mus'ab al-Marwazi from al-Harith ibn al-Nu'man, Abu al-Nadr, on the pages above.
+  - `NAR_HARITH_NUMAN` <- `NAR_UTHMAN_ATA` (`ثنا`): al-Harith ibn al-Nu'man, Abu al-Nadr from 'Uthman ibn 'Ata' al-Khurasani, on the pages above.
+  - `NAR_UTHMAN_ATA` <- `NAR_ATA_KHURASANI` (`عن`): 'Uthman ibn 'Ata' al-Khurasani from 'Ata' al-Khurasani, on the pages above.
+  - `NAR_ATA_KHURASANI` <- `COMP_ANAS` (`عن`): 'Ata' al-Khurasani from Anas ibn Malik, on the pages above.
+  - `COMP_ANAS` <- `PROPHET` (`قال`): Anas ibn Malik from Prophet Muhammad ﷺ, on the pages above.
+- **Notes:**
+  - The chain is suspended, not printed at #2324. It stands on #2315 (page 3128). Numbers 2316 to 2323 (pages 3129 to 3136) each open only "وعن رسول الله ﷺ", 2324 to 2326 open "وعن أنس", and a new full chain begins at #2327 (page 3140). No other chain comes between.
+  - Outside confirmation of the reading: al-Zayla'i, Takhrij Ahadith al-Kashshaf 1/320, quotes #2322 ("إن الله جميل يحب الجمال"), which also opens only "وعن رسول الله ﷺ", with this full chain (https://app.turath.io/book/8636?page=296). A modern index of extra reports gives #2324 itself with the same chain, and calls it "إسناد ضعيف جدًا" (https://app.turath.io/book/36552?page=542).
+  - Very weak at its base. Al-Daraqutni on the teacher of al-Tabarani: "أحمد بن محمد بن عمرو بن مصعب بن بشر أبو بشر المروزي يضع الحديث عن أبيه عن جده" (https://app.turath.io/book/10802?page=8). Ibn 'Adi and Ibn Hibban also accuse him, as quoted in a modern collection (https://app.turath.io/book/10438?page=629).
+  - Broken at the top: the Tahdhib al-Kamal says of 'Ata' al-Khurasani "رَوَى عَن: أنس بن مالك (ق) مرسل", and its note cites Abu Zur'ah al-Razi: "لم يسمع من أنس بن مالك" (https://app.turath.io/book/3722?page=10238). His son's hearing from him is listed at https://app.turath.io/book/3722?page=10017.
+  - The uncle is not named on the page. The grandfather is printed عَنْ جَدِّي عَمْرُو بْنُ مُصْعَبٍ. Neither has a biography in the pages read [Needs Primary Verification].
+  - الحارث بن النعمان أبو النضر is al-Akfani al-Bazzaz (https://app.turath.io/book/3722?page=2370), not his teacher and namesake al-Harith ibn al-Nu'man al-Laythi, who narrates from Anas (https://app.turath.io/book/3722?page=2369). Never merge the two.
+  - Never use it as support for R19. The same questions appear in the Wathilah reports (Group C).

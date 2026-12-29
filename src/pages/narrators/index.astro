@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NarratorsDirectory from '../../components/NarratorsDirectory.astro';
+import { getDirectoryNarrators } from '../../lib/narrators';
+
+const total = getDirectoryNarrators({ includeCompilers: false }).length;
+---
+
+<BaseLayout
+  lang="en"
+  title="Companions & Narrators"
+  description={`Browse ${total} Companions and Hadith narrators indexed in Trace Hadith with unified reliability grades, generation layers, death dates, and attributed classical verdicts.`}
+  canonicalPath="/narrators/"
+  altPath="/ar/narrators/"
+>
+  <NarratorsDirectory lang="en" />
+</BaseLayout>

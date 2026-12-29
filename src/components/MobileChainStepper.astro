@@ -1,0 +1,765 @@
+---
+import type { NormalizedHadithBundle } from '../lib/hadiths';
+import { formatNumeral, getGradeMeta } from '../lib/hadiths';
+import {
+  countRouteStatuses,
+  describeUncounted,
+  formatArabicCountedRoutes,
+  formatArabicRoutes,
+  formatArabicUncountedRoutes,
+  getClassicalRouteStatus,
+  getClassicalStatusMeta,
+  getIcmaRoleMeta,
+  getIcmaRouteRole,
+  getLensLabels,
+  getRouteStatus,
+  getRouteStatusMeta,
+} from '../lib/routeStatus';
+import type { TreeLayoutResult } from '../lib/treeLayout';
+import type { HadithBundle, NarratorReliabilityGrade } from '../types/hadith';
+
+export interface Props {
+  hadith: NormalizedHadithBundle | HadithBundle;
+  layout: TreeLayoutResult;
+  lang: 'en' | 'ar';
+}
+
+const { hadith, layout, lang } = Astro.props;
+const isRtl = lang === 'ar';
+
+const routes = (hadith.routes ?? []).map((route, idx) => {
+  const r = route as unknown as {
+    id?: string;
+    route_id?: string;
+    collection_en?: string;
+    collection_ar?: string;
+    source_book_en?: string;
+    source_book_ar?: string;
+    citation?: string;
+    chain?: string[];
+    transmission_terms?: string[];
+  };
+  const routeId = r.route_id ?? r.id ?? `R${idx + 1}`;
+  const norm = layout.normalizedRoutes[routeId] ?? layout.normalizedRoutes[r.id ?? ''];
+  const chain = norm ? norm.chain : Array.isArray(r.chain) ? r.chain : [];
+  const terms = norm
+    ? norm.terms
+    : Array.isArray(r.transmission_terms)
+      ? r.transmission_terms
+      : [];
+  const collection = isRtl
+    ? r.collection_ar || r.source_book_ar || r.citation || routeId
+    : r.collection_en || r.source_book_en || r.citation || routeId;
+  const sourceDetail = isRtl
+    ? r.source_book_ar || r.citation || collection
+    : r.source_book_en || r.citation || collection;
+  return {
+    routeId,
+    status: getRouteStatus(route),
+    classicalStatus: getClassicalRouteStatus(route),
+    icmaRole: getIcmaRouteRole(route),
+    summary: (isRtl ? route.grade?.summary_ar : route.grade?.summary_en) ?? '',
+    collection,
+    sourceDetail,
+    chain,
+    terms,
+  };
+});
+
+const lensLabels = getLensLabels(lang);
+
+const statusCounts = countRouteStatuses(hadith.routes);
+const hasUncounted = statusCounts.uncounted > 0 && statusCounts.counted > 0;
+const uncountedWord = describeUncounted(statusCounts, lang);
+const firstOpenIdx = Math.max(0, routes.findIndex((route) => route.status === 'counted'));
+
+const routeCountLabel = hasUncounted
+  ? isRtl
+    ? `${formatArabicCountedRoutes(statusCounts.counted)}، و${formatArabicUncountedRoutes(statusCounts, 'nom')}`
+    : `${statusCounts.counted} counted routes, ${statusCounts.uncounted} ${uncountedWord}`
+  : isRtl
+  ? `${formatArabicRoutes(routes.length)}`
+  : `${routes.length} ${routes.length === 1 ? 'route' : 'routes'}`;
+
+function getDeathLabel(
+  deathAh: number | null | undefined,
+  grade: NarratorReliabilityGrade,
+): string {
+  if (typeof deathAh === 'number' && Number.isFinite(deathAh)) {
+    return isRtl ? `ت ${formatNumeral(deathAh, 'ar')} هـ` : `d. ${deathAh} AH`;
+  }
+  if (grade === 'prophet') {
+    return isRtl ? 'ت 11 هـ' : 'd. 11 AH';
+  }
+  return isRtl ? 'تاريخ غير موثّق' : 'Death unrecorded';
+}
+
+function getRoleBadge(role: string): string {
+  if (role === 'common_link') {
+    return isRtl ? 'المدار' : 'CL';
+  }
+  if (role === 'partial_common_link') {
+    return isRtl ? 'مدار فرعي' : 'PCL';
+  }
+  return '';
+}
+
+function getRouteSummaryCount(stepCount: number): string {
+  if (!isRtl) return `${stepCount} ${stepCount === 1 ? 'link' : 'links'}`;
+  if (stepCount === 1) return 'راوٍ واحد';
+  if (stepCount === 2) return 'راويان';
+  const mod100 = stepCount % 100;
+  if (mod100 >= 3 && mod100 <= 10) return `${formatNumeral(stepCount, 'ar')} رواة`;
+  return `${formatNumeral(stepCount, 'ar')} راويا`;
+}
+---
+
+<section
+  class="mobile-chain-stepper"
+  dir={isRtl ? 'rtl' : 'ltr'}
+  aria-label={isRtl ? 'عرض الأسانيد المتتابع للجوال' : 'Vertical transmission chain stepper'}
+  data-mobile-stepper
+>
+  <div class="stepper-topbar">
+    <span class="stepper-count">{routeCountLabel}</span>
+    <button
+      type="button"
+      class="stepper-fullscreen-btn"
+      data-open-fullscreen-canvas
+    >
+      <svg
+        width="14"
+        height="14"
+        viewBox="0 0 16 16"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" />
+      </svg>
+      <span>{isRtl ? 'عرض الشجرة كاملة' : 'View Wide Diagram'}</span>
+    </button>
+  </div>
+
+  {hasUncounted && (
+    <button type="button" class="stepper-uncounted-btn" data-toggle-uncounted aria-pressed="false">
+      {isRtl
+        ? `إظهار ${formatArabicUncountedRoutes(statusCounts, 'acc')}`
+        : `Show ${statusCounts.uncounted} ${uncountedWord} ${statusCounts.uncounted === 1 ? 'route' : 'routes'}`}
+    </button>
+  )}
+
+  <div
+    class="stepper-pill-strip"
+    role="tablist"
+    aria-label={isRtl ? 'اختيار طريق الإسناد' : 'Select transmission route'}
+  >
+    {routes.map((route, idx) => (
+      <button
+        type="button"
+        class={`stepper-route-pill${idx === firstOpenIdx ? ' is-active' : ''}${route.status === 'counted' ? '' : ' is-uncounted'}`}
+        role="tab"
+        aria-selected={idx === firstOpenIdx ? 'true' : 'false'}
+        aria-controls={`stepper-panel-${route.routeId}`}
+        data-stepper-route-btn={route.routeId}
+        data-status={route.status}
+        data-classical-status={route.classicalStatus}
+        data-icma-role={route.icmaRole}
+      >
+        <span class="stepper-pill-id">{route.routeId}</span>
+        {route.status !== 'counted' && (
+          <span
+            class="classical-status-badge"
+            data-classical-status={route.classicalStatus}
+            title={`${lensLabels.classical}: ${getClassicalStatusMeta(route.classicalStatus, lang).tooltip}`}
+          >
+            {`${getClassicalStatusMeta(route.classicalStatus, lang).mark} ${getClassicalStatusMeta(route.classicalStatus, lang).label}`}
+          </span>
+        )}
+        <span class="stepper-pill-col">{route.collection}</span>
+      </button>
+    ))}
+  </div>
+
+  <div class="stepper-panels">
+    {routes.map((route, idx) => (
+      <details
+        id={`stepper-panel-${route.routeId}`}
+        class={`stepper-route-panel${route.status === 'counted' ? '' : ' is-uncounted'}`}
+        data-stepper-route-panel={route.routeId}
+        open={idx === firstOpenIdx}
+      >
+        <summary class="stepper-panel-summary">
+          <span class="stepper-summary-id">{route.routeId}</span>
+          <span class="stepper-summary-title">{route.sourceDetail}</span>
+          <span class="stepper-summary-count">
+            {getRouteSummaryCount(route.chain.length)}
+          </span>
+        </summary>
+
+        <div class="dual-lens-badge-row stepper-dual-badges">
+          <span
+            class="classical-status-badge"
+            data-classical-status={route.classicalStatus}
+            title={`${lensLabels.classical}: ${getClassicalStatusMeta(route.classicalStatus, lang).tooltip}`}
+          >
+            {`${getClassicalStatusMeta(route.classicalStatus, lang).mark} ${getClassicalStatusMeta(route.classicalStatus, lang).label}`}
+          </span>
+          <span
+            class="icma-role-badge"
+            data-icma-role={route.icmaRole}
+            title={`${lensLabels.icma}: ${getIcmaRoleMeta(route.icmaRole, lang).tooltip}`}
+          >
+            {`${getIcmaRoleMeta(route.icmaRole, lang).mark} ${getIcmaRoleMeta(route.icmaRole, lang).label}`}
+          </span>
+        </div>
+
+        {route.status !== 'counted' && (
+          <p class="route-status-flag" data-status={route.status}>
+            <strong>{`${getRouteStatusMeta(route.status, lang).label}. `}</strong>
+            {route.summary}
+          </p>
+        )}
+
+        <ol class="stepper-spine" role="list">
+          {route.chain.map((nid, stepIdx) => {
+            const node = layout.nodeMap[nid];
+            const narrator = node?.narrator ?? hadith.narrators[nid];
+            const gradeKey: NarratorReliabilityGrade = (narrator?.grade ?? 'unknown') as NarratorReliabilityGrade;
+            const gradeMeta = getGradeMeta(gradeKey, lang);
+            const role = node?.role ?? 'transmitter';
+            const roleBadge = getRoleBadge(role);
+            const primaryName = isRtl
+              ? narrator?.name_ar || nid
+              : narrator?.name_en || nid;
+            const secondaryName = isRtl
+              ? narrator?.name_en || ''
+              : narrator?.name_ar || '';
+            const deathLabel = getDeathLabel(narrator?.death_ah, gradeKey);
+
+            const nextId = stepIdx < route.chain.length - 1 ? route.chain[stepIdx + 1] : null;
+            const edgeKey = nextId ? `${nid}->${nextId}` : '';
+            const rawTerm = (route.terms[stepIdx] ?? '').trim();
+            const isBroken = edgeKey ? Boolean(layout.edgeBroken[edgeKey]) : false;
+            const isTadlis = edgeKey ? Boolean(layout.edgeTadlis[edgeKey]) : false;
+            const isProphet = gradeKey === 'prophet';
+            const isCl = role === 'common_link';
+            const isPcl = role === 'partial_common_link';
+
+            return (
+              <li class="stepper-step">
+                <button
+                  type="button"
+                  class={`stepper-node-card${isProphet ? ' is-origin' : ''}${isCl ? ' is-cl' : ''}${isPcl ? ' is-pcl' : ''}`}
+                  data-node-id={nid}
+                  data-grade={gradeKey}
+                  data-role={role}
+                >
+                  <span
+                    class="stepper-node-rail"
+                    aria-hidden="true"
+                  />
+                  <span class="stepper-node-body">
+                    <span class="stepper-node-top">
+                      <span class="stepper-grade-chip" data-grade={gradeKey}>
+                        <svg
+                          class="grade-icon"
+                          width="12"
+                          height="12"
+                          viewBox="0 0 12 12"
+                          aria-hidden="true"
+                          focusable="false"
+                        >
+                          <use href={`#th-ico-${gradeKey}`} />
+                        </svg>
+                        <span>{gradeMeta.shortLabel}</span>
+                      </span>
+                      {roleBadge && (
+                        <span class={`stepper-role-badge${isCl ? ' is-cl' : ' is-pcl'}`}>
+                          {roleBadge}
+                        </span>
+                      )}
+                      <span class="stepper-death">{deathLabel}</span>
+                    </span>
+                    <span class="stepper-name-primary">{primaryName}</span>
+                    {secondaryName && secondaryName !== primaryName && (
+                      <span
+                        class="stepper-name-secondary"
+                        dir={isRtl ? 'ltr' : 'rtl'}
+                      >
+                        {secondaryName}
+                      </span>
+                    )}
+                  </span>
+                </button>
+
+                {nextId && (
+                  <div
+                    class={`stepper-link${isBroken ? ' is-broken' : ''}${isTadlis ? ' is-tadlis' : ''}`}
+                  >
+                    <span class="stepper-link-line" aria-hidden="true" />
+                    <span class="stepper-term-pill">
+                      {isBroken ? (
+                        <Fragment>
+                          <span class="stepper-gap-mark" aria-hidden="true">//</span>
+                          <span>{isRtl ? 'انقطاع' : 'Gap'}</span>
+                        </Fragment>
+                      ) : isTadlis ? (
+                        <Fragment>
+                          <span class="stepper-tadlis-dot" aria-hidden="true">◆</span>
+                          <span dir="rtl">{rawTerm || 'عن'}</span>
+                          <span class="stepper-tadlis-tag">
+                            {isRtl ? 'فحص تدليس' : 'Concealed'}
+                          </span>
+                        </Fragment>
+                      ) : (
+                        <span dir="rtl">{rawTerm || (isRtl ? 'عن' : 'from')}</span>
+                      )}
+                    </span>
+                  </div>
+                )}
+              </li>
+            );
+          })}
+        </ol>
+      </details>
+    ))}
+  </div>
+</section>
+
+<style>
+  .mobile-chain-stepper {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    font-family: var(--font-ui-en);
+    color: var(--ink-dark);
+  }
+
+  .mobile-chain-stepper[dir='rtl'] {
+    font-family: var(--font-ui-ar);
+  }
+
+  @media (min-width: 768px) {
+    .mobile-chain-stepper {
+      display: none;
+    }
+  }
+
+  .stepper-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.625rem 0.75rem;
+    background: var(--paper-card);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+  }
+
+  .stepper-count {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--ink-soft);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stepper-fullscreen-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.45rem 0.75rem;
+    font: inherit;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--accent-text);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    cursor: pointer;
+    min-height: 36px;
+  }
+
+  .stepper-uncounted-btn {
+    align-self: flex-start;
+    min-height: 36px;
+    padding: 0.45rem 0.75rem;
+    font: inherit;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--ink-dark);
+    background: var(--paper-card);
+    border: 1px dashed var(--rule-strong);
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .stepper-pill-strip {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    overflow-x: auto;
+    padding-block: 0.125rem 0.375rem;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .stepper-route-pill {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.45rem 0.7rem;
+    font: inherit;
+    font-size: 0.8125rem;
+    color: var(--ink-dark);
+    background: var(--paper-card);
+    border: 1px solid var(--rule-strong);
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+    min-height: 38px;
+  }
+
+  .stepper-route-pill.is-active,
+  .stepper-route-pill[aria-selected='true'] {
+    color: var(--accent-text);
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    font-weight: 600;
+  }
+
+  .stepper-pill-id {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stepper-pill-col {
+    color: var(--ink-soft);
+    font-weight: 400;
+  }
+
+  .stepper-route-pill.is-active .stepper-pill-col,
+  .stepper-route-pill[aria-selected='true'] .stepper-pill-col {
+    color: var(--accent-text);
+  }
+
+  .stepper-panels {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+  }
+
+  .stepper-route-panel {
+    background: var(--paper-card);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  .stepper-route-panel[open] {
+    border-color: var(--rule-strong);
+  }
+
+  .stepper-panel-summary {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.65rem 0.85rem;
+    background: var(--paper-deep);
+    color: var(--ink-dark);
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    border-bottom: 1px solid transparent;
+  }
+
+  .stepper-panel-summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .stepper-route-panel[open] .stepper-panel-summary {
+    border-bottom-color: var(--rule);
+  }
+
+  .stepper-summary-id {
+    color: var(--accent-text);
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+  }
+
+  .stepper-summary-title {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .stepper-summary-count {
+    flex-shrink: 0;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stepper-dual-badges {
+    padding: 0.5rem 0.75rem 0;
+  }
+
+  .stepper-spine {
+    list-style: none;
+    margin: 0;
+    padding: 0.85rem 0.75rem 0.95rem;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .stepper-step {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .stepper-node-card {
+    --node-tone: var(--grade-unknown);
+    --node-wash: var(--grade-unknown-wash);
+    position: relative;
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    min-height: 56px;
+    padding: 0;
+    text-align: start;
+    font: inherit;
+    color: var(--ink-dark);
+    background: var(--paper-base);
+    border: 1.2px solid var(--edge-rest);
+    border-radius: 5px;
+    overflow: hidden;
+    cursor: pointer;
+  }
+
+  .stepper-node-card[data-grade='prophet'] {
+    --node-tone: var(--grade-prophet);
+    --node-wash: var(--grade-prophet-wash);
+  }
+
+  .stepper-node-card[data-grade='companion'] {
+    --node-tone: var(--grade-companion);
+    --node-wash: var(--grade-companion-wash);
+  }
+
+  .stepper-node-card[data-grade='thiqah'] {
+    --node-tone: var(--grade-thiqah);
+    --node-wash: var(--grade-thiqah-wash);
+  }
+
+  .stepper-node-card[data-grade='saduq'] {
+    --node-tone: var(--grade-saduq);
+    --node-wash: var(--grade-saduq-wash);
+  }
+
+  .stepper-node-card[data-grade='maqbul'] {
+    --node-tone: var(--grade-maqbul);
+    --node-wash: var(--grade-maqbul-wash);
+  }
+
+  .stepper-node-card[data-grade='weak'] {
+    --node-tone: var(--grade-weak);
+    --node-wash: var(--grade-weak-wash);
+    border-style: dashed;
+  }
+
+  .stepper-node-card[data-grade='matruk'] {
+    --node-tone: var(--grade-matruk);
+    --node-wash: var(--grade-matruk-wash);
+    border-style: double;
+    border-width: 2px;
+  }
+
+  .stepper-node-card[data-grade='accused_fabricator'] {
+    --node-tone: var(--grade-accused-fabricator);
+    --node-wash: var(--grade-accused-fabricator-wash);
+    border-style: double;
+    border-width: 2.5px;
+  }
+
+  .stepper-node-card[data-grade='collector'] {
+    --node-tone: var(--grade-collector);
+    --node-wash: var(--grade-collector-wash);
+    border-width: 1.5px;
+  }
+
+  .stepper-node-card[data-grade='unknown'] {
+    --node-tone: var(--grade-unknown);
+    --node-wash: var(--grade-unknown-wash);
+    border-style: dashed;
+  }
+
+  .stepper-node-card.is-origin {
+    background: var(--node-wash);
+    border-width: 2px;
+    border-style: double;
+    border-color: var(--grade-prophet);
+  }
+
+  .stepper-node-card.is-cl {
+    border-width: 2px;
+    border-style: double;
+    border-color: var(--accent);
+  }
+
+  .stepper-node-card.is-pcl {
+    outline: 1.2px dashed var(--accent);
+    outline-offset: 2px;
+  }
+
+  .stepper-node-rail {
+    flex: 0 0 4px;
+    background: var(--node-tone);
+  }
+
+  .stepper-node-body {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 0.5rem 0.65rem;
+  }
+
+  .stepper-node-top {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.5rem;
+    font-size: 0.72rem;
+    line-height: 1.2;
+  }
+
+  .stepper-grade-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.1rem 0.4rem;
+    color: var(--node-tone);
+    background: var(--node-wash);
+    border-radius: 3px;
+    font-weight: 600;
+  }
+
+  .grade-icon {
+    flex-shrink: 0;
+    color: currentColor;
+    fill: currentColor;
+  }
+
+  .stepper-role-badge {
+    padding: 0.08rem 0.35rem;
+    border-radius: 3px;
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: var(--accent-text);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+  }
+
+  .stepper-death {
+    margin-inline-start: auto;
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stepper-name-primary {
+    font-size: 0.92rem;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--ink-dark);
+  }
+
+  .stepper-name-secondary {
+    font-family: var(--font-ar-prose);
+    font-size: 0.85rem;
+    line-height: 1.3;
+    color: var(--ink-soft);
+  }
+
+  .mobile-chain-stepper[dir='rtl'] .stepper-name-secondary {
+    font-family: var(--font-ui-en);
+    font-size: 0.78rem;
+  }
+
+  .stepper-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-block: 0.4rem;
+    padding-inline-start: 1.25rem;
+  }
+
+  .stepper-link-line {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 0.65rem;
+    width: 0;
+    border-inline-start: 1.5px solid var(--edge-rest);
+  }
+
+  .stepper-link.is-tadlis .stepper-link-line {
+    border-inline-start-style: dashed;
+    border-inline-start-color: var(--edge-tadlis);
+  }
+
+  .stepper-link.is-broken .stepper-link-line {
+    border-inline-start-style: dotted;
+    border-inline-start-color: var(--grade-weak);
+  }
+
+  .stepper-term-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.16rem 0.55rem;
+    font-size: 0.78rem;
+    line-height: 1.25;
+    color: var(--ink-soft);
+    background: var(--paper-card);
+    border: 1px solid var(--rule-strong);
+    border-radius: 999px;
+  }
+
+  .stepper-link.is-tadlis .stepper-term-pill {
+    color: var(--edge-tadlis);
+    background: var(--grade-weak-wash);
+    border-style: dashed;
+    border-color: var(--edge-tadlis);
+    font-weight: 600;
+  }
+
+  .stepper-link.is-broken .stepper-term-pill {
+    color: var(--grade-matruk);
+    background: var(--grade-matruk-wash);
+    border-style: dashed;
+    border-color: var(--grade-matruk);
+    font-weight: 600;
+  }
+
+  .stepper-gap-mark {
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+
+  .stepper-tadlis-dot {
+    font-size: 0.65rem;
+  }
+
+  .stepper-tadlis-tag {
+    font-size: 0.68rem;
+    font-weight: 600;
+    text-transform: none;
+  }
+</style>

@@ -1,0 +1,1733 @@
+---
+import { formatInlineBidi } from '../lib/bidi';
+import type { NormalizedHadithBundle } from '../lib/hadiths';
+import {
+  formatNumeral,
+  getGradeMeta,
+  getIcmaCorrelationMeta,
+  getIcmaOutcomeMeta,
+  getSampleScopeLabels,
+  type CensusTier,
+} from '../lib/hadiths';
+import {
+  CLASSICAL_ROUTE_STATUS_ORDER,
+  ICMA_ROUTE_ROLE_ORDER,
+  countRouteStatuses,
+  describeUncounted,
+  formatArabicCountedRoutes,
+  formatArabicRoutes,
+  formatArabicUncountedRoutes,
+  getClassicalRouteStatus,
+  getClassicalStatusMeta,
+  getIcmaRoleMeta,
+  getIcmaRouteRole,
+  getLensLabels,
+  getRouteStatus,
+  getRouteStatusMeta,
+} from '../lib/routeStatus';
+import type { TreeLayoutResult } from '../lib/treeLayout';
+
+export interface Props {
+  hadith: NormalizedHadithBundle;
+  layout: TreeLayoutResult;
+  lang: 'en' | 'ar';
+}
+
+const { hadith, layout, lang } = Astro.props;
+const isRtl = lang === 'ar';
+const scopeLabels = getSampleScopeLabels(hadith, lang);
+const isPartialSample = hadith.sample_scope === 'preliminary_partial';
+const routeCount = hadith.routes.length;
+
+function formatArabicCountedIssues(count: number): string {
+  if (count === 1) return 'قضية واحدة';
+  if (count === 2) return 'قضيتان';
+  if (count === 0 || (count >= 3 && count <= 10)) return `${formatNumeral(count, 'ar')} قضايا`;
+  return `${formatNumeral(count, 'ar')} قضية`;
+}
+
+function formatArabicNarratorsRegister(count: number): string {
+  if (count === 1) return 'راوٍ واحد ومصنِّف';
+  if (count === 2) return 'راويان ومصنِّفان';
+  if (count === 0 || (count >= 3 && count <= 10)) {
+    return `${formatNumeral(count, 'ar')} من الرواة والمصنِّفين`;
+  }
+  return `${formatNumeral(count, 'ar')} راويا ومصنِّفا`;
+}
+
+function formatArabicNarratorsGen(count: number): string {
+  if (count === 1) return 'راوٍ واحد';
+  if (count === 2) return 'راويين';
+  if (count === 0 || (count >= 3 && count <= 10)) return `${formatNumeral(count, 'ar')} رواة`;
+  return `${formatNumeral(count, 'ar')} راويا`;
+}
+
+function formatArabicCompanionsGen(count: number): string {
+  if (count === 1) return 'صحابي واحد';
+  if (count === 2) return 'صحابيين';
+  if (count === 0 || (count >= 3 && count <= 10)) return `${formatNumeral(count, 'ar')} صحابة`;
+  return `${formatNumeral(count, 'ar')} صحابيا`;
+}
+
+function formatArabicPartialRoutesGen(count: number): string {
+  if (count === 1) return 'طريق واحد موثق';
+  if (count === 2) return 'طريقين موثقين';
+  if (count === 0 || (count >= 3 && count <= 10)) return `${formatNumeral(count, 'ar')} طرق موثقة`;
+  return `${formatNumeral(count, 'ar')} طريقا موثقا`;
+}
+
+function wrapGuillemets(text: string): string {
+  const trimmed = text.trim();
+  if (!trimmed) return '';
+  if (trimmed.startsWith('«') && trimmed.endsWith('»')) return trimmed;
+  return `«${trimmed.replace(/^«+|»+$/g, '')}»`;
+}
+
+// Derive ordered unique collection filters from routes
+interface CollectionFilter {
+  id: string;
+  label: string;
+  count: number;
+}
+
+const collectionMap = new Map<string, CollectionFilter>();
+for (const route of hadith.routes) {
+  const cid = route.collection_id || 'other';
+  const label = isRtl ? route.collection_ar : route.collection_en;
+  const existing = collectionMap.get(cid);
+  if (existing) {
+    existing.count += 1;
+  } else {
+    collectionMap.set(cid, { id: cid, label, count: 1 });
+  }
+}
+const statusCounts = countRouteStatuses(hadith.routes);
+const hasUncounted = statusCounts.uncounted > 0;
+const uncountedWord = describeUncounted(statusCounts, lang);
+const uncountedTitle = uncountedWord.replace(
+  /\b(rejected|corroborative|only|needs|verification)\b/g,
+  (w) => w[0].toUpperCase() + w.slice(1),
+);
+const lensLabels = getLensLabels(lang);
+const classicalLegendItems = CLASSICAL_ROUTE_STATUS_ORDER.map((s) =>
+  getClassicalStatusMeta(s, lang),
+);
+const icmaLegendItems = ICMA_ROUTE_ROLE_ORDER.map((r) => getIcmaRoleMeta(r, lang));
+const presentClassicalStatuses = CLASSICAL_ROUTE_STATUS_ORDER.filter(
+  (s) => statusCounts[s] > 0,
+);
+const presentIcmaRoles = ICMA_ROUTE_ROLE_ORDER.filter(
+  (r) => statusCounts.icma[r] > 0,
+);
+const hasMultipleClassicalStatuses = presentClassicalStatuses.length > 1;
+const hasMultipleIcmaRoles = presentIcmaRoles.length > 1;
+
+const collectionFilters = Array.from(collectionMap.values());
+
+function routeHasConcealedLink(routeId: string): boolean {
+  const chain = layout.normalizedRoutes[routeId]?.chain ?? [];
+  for (let i = 0; i < chain.length - 1; i += 1) {
+    const key = `${chain[i]}->${chain[i + 1]}`;
+    if (layout.edgeTadlis[key]) return true;
+  }
+  return false;
+}
+
+// Companion Census computations
+const census = hadith.companion_census;
+const mappedCompanions = census?.mapped_companions ?? [];
+const remainingCompanions = census?.remaining_companions ?? [];
+const mappedCount = census?.mapped_count ?? mappedCompanions.length;
+const auditedTotal = census?.audited_sahih_hasan_total ?? mappedCount;
+const reportedTotal = census?.total_reported ?? (mappedCompanions.length + remainingCompanions.length);
+
+const auditedPct = auditedTotal > 0 ? ((mappedCount / auditedTotal) * 100).toFixed(1) : '0.0';
+const reportedPct = reportedTotal > 0 ? ((mappedCount / reportedTotal) * 100).toFixed(1) : '0.0';
+
+type CensusCardItem = {
+  id: string | null;
+  nameEn: string;
+  nameAr: string;
+  status: 'mapped' | 'remaining';
+  tier: CensusTier;
+  routeIds: string[];
+  sourceHint: string;
+};
+
+const allCensusItems: CensusCardItem[] = [
+  ...mappedCompanions.map((c) => ({
+    id: c.id,
+    nameEn: c.name_en,
+    nameAr: c.name_ar,
+    status: 'mapped' as const,
+    tier: c.tier,
+    routeIds: c.route_ids,
+    sourceHint:
+      c.tier === 'rejected'
+        ? isRtl
+          ? 'نسبة مردودة؛ مخفية في الشجرة حتى تطلب إظهارها'
+          : 'Rejected attribution; hidden in the tree until you show it'
+        : isRtl
+          ? 'مرسوم في شجرة الإسناد'
+          : 'Mapped in chain tree',
+  })),
+  ...remainingCompanions.map((c) => ({
+    id: null,
+    nameEn: c.name_en,
+    nameAr: c.name_ar,
+    status: 'remaining' as const,
+    tier: c.tier,
+    routeIds: [],
+    sourceHint: isRtl ? c.source_hint_ar : c.source_hint_en,
+  })),
+];
+
+const countAll = allCensusItems.length;
+const countMapped = mappedCompanions.length;
+const countRemaining = remainingCompanions.length;
+const countAuthentic = allCensusItems.filter((c) => c.tier === 'sahih').length;
+const countSound = allCensusItems.filter((c) => c.tier === 'hasan').length;
+const countReported = allCensusItems.filter((c) => c.tier === 'reported').length;
+const countRejected = allCensusItems.filter((c) => c.tier === 'rejected').length;
+
+function getTierLabel(tier: CensusTier): string {
+  if (tier === 'rejected') return isRtl ? 'مردود' : 'Rejected';
+  if (tier === 'sahih') return isRtl ? 'صحيح' : 'Authentic';
+  if (tier === 'hasan') return isRtl ? 'حسن' : 'Sound';
+  return isRtl ? 'مروي' : 'Reported';
+}
+
+// Narrator register grades present
+const registerGrades = Array.from(
+  new Set(layout.nodes.map((n) => n.narrator.grade ?? 'unknown')),
+);
+
+const commonLinkId = hadith.icma_lens?.common_link_id;
+const isMultiCompanionDispersion = commonLinkId === null;
+const commonLinkNode =
+  typeof commonLinkId === 'string' && commonLinkId
+    ? layout.nodeMap[commonLinkId]
+    : null;
+
+const countedCompanionIds = new Set<string>();
+for (const route of hadith.routes) {
+  if (getRouteStatus(route) !== 'counted') continue;
+  for (const nid of route.chain) {
+    const nar = layout.nodeMap[nid]?.narrator ?? hadith.narrators[nid];
+    if (nar?.grade === 'companion') countedCompanionIds.add(nid);
+  }
+}
+const isMutawatir = hadith.grade?.level === 'mutawatir';
+const transmissionHeading = isMutawatir
+  ? isRtl
+    ? 'تتبع التواتر عند الحفاظ'
+    : 'Mass-Transmission Audit'
+  : countedCompanionIds.size >= 2
+    ? isRtl
+      ? 'تتبع الرواية وتعدد الصحابة'
+      : 'Multi-Companion Transmission Audit'
+    : isRtl
+      ? 'تتبع الإسناد والانتشار'
+      : 'Single-Companion Transmission Audit';
+
+const auditedSourceLabel = isRtl
+  ? census?.audited_source_ar?.trim()
+  : census?.audited_source_en?.trim();
+const reportedSourceLabel = isRtl
+  ? census?.reported_source_ar?.trim()
+  : census?.reported_source_en?.trim();
+const auditedBarLabel = isRtl
+  ? auditedSourceLabel
+    ? `المرسوم في الشجرة مقابل الصحابة المثبتين (صحيح أو حسن، ${auditedSourceLabel})`
+    : 'المرسوم في الشجرة مقابل الصحابة المثبتين (صحيح أو حسن)'
+  : auditedSourceLabel
+    ? `Mapped vs. Confirmed Authentic or Sound Strands (${auditedSourceLabel})`
+    : 'Mapped vs. Confirmed Authentic or Sound Strands';
+const reportedBarLabel = isRtl
+  ? reportedSourceLabel
+    ? `المرسوم في الشجرة مقابل مجموع الصحابة المسمين لهذا اللفظ (${reportedSourceLabel})`
+    : 'المرسوم في الشجرة مقابل مجموع الصحابة المسمين في المصادر المقروءة'
+  : reportedSourceLabel
+    ? `Mapped vs. Total Named Companions for This Wording (${reportedSourceLabel})`
+    : 'Mapped vs. Total Named Companions in Sources Consulted';
+
+const similarityScopeNote =
+  (isRtl ? hadith.icma_lens?.similarity_scope_ar : hadith.icma_lens?.similarity_scope_en) ||
+  (isMultiCompanionDispersion
+    ? isRtl
+      ? 'مقياس عينة فرعية (لا يمثل مدارا واحدا للحديث كله)'
+      : 'Sub-sample metric (no single whole-Hadith Common Link)'
+    : '');
+
+const icmaResult = hadith.icma_lens?.result;
+const icmaOutcomeMeta = icmaResult
+  ? getIcmaOutcomeMeta(icmaResult.outcome, lang)
+  : null;
+const icmaCorrelationMeta = icmaResult
+  ? getIcmaCorrelationMeta(icmaResult.correlation_status, lang)
+  : null;
+---
+
+<div class="study-sections" data-pagefind-body data-pagefind-filter={`lang:${lang}`}>
+  <nav
+    class="dual-lens-tabs study-jump-nav"
+    data-pagefind-ignore="all"
+    data-md-ignore
+    aria-label={isRtl ? 'أقسام الدراسة العلمية' : 'Study sections navigation'}
+  >
+    <a href="#mapped-routes" class="dual-lens-tab is-active">
+      {isRtl ? 'الطرق المرسومة' : 'Mapped Routes'}
+    </a>
+    {hadith.classical_lens && (
+      <a href="#classical-science" class="dual-lens-tab">
+        {isRtl ? 'التخريج وعلم الرجال وعلم العلل' : 'Classical Hadith Science'}
+      </a>
+    )}
+    {census && (
+      <a href="#companion-census" class="dual-lens-tab">
+        {isRtl ? 'إحصاء الصحابة' : 'Companion Census'}
+      </a>
+    )}
+    {hadith.icma_lens && (
+      <a href="#icma-analysis" class="dual-lens-tab">
+        {isRtl ? 'تحليل الإسناد والمتن' : 'ICMA Analysis'}
+      </a>
+    )}
+    {hadith.synthesis && (
+      <a href="#dual-synthesis" class="dual-lens-tab">
+        {isRtl ? 'المقارنة بين المنهجين' : 'Synthesis'}
+      </a>
+    )}
+  </nav>
+
+  <!-- 1. Mapped Canonical Routes -->
+  <section id="mapped-routes" class="routes-section study-prose">
+    <h2>
+      {hasUncounted
+        ? isRtl
+          ? `الطرق المرسومة (${formatArabicCountedRoutes(statusCounts.counted)}، و${formatArabicUncountedRoutes(statusCounts, 'nom')})`
+          : `Mapped Routes (${statusCounts.counted} Counted, ${statusCounts.uncounted} ${uncountedTitle})`
+        : isRtl
+        ? `الطرق المرسومة (${formatArabicRoutes(hadith.routes.length)})`
+        : `Mapped Routes (${hadith.routes.length} Canonical Strands)`}
+    </h2>
+    <p class="study-intro-note" data-md-ignore>
+      {isRtl
+        ? 'اختر مصنفا لتصفية الطرق، أو انقر على أي راوٍ لفتح ترجمته، أو تتبع مسارا كاملا في شجرة الإسناد.'
+        : 'Filter routes by canonical collection, click any narrator to inspect their biography, or isolate a full strand on the interactive chain tree.'}
+    </p>
+
+    <div class="census-filters" data-pagefind-ignore="all" data-md-ignore role="group" aria-label={isRtl ? 'تصفية الطرق حسب المصنف والعدستين' : 'Filter routes by collection and dual-lens classification'}>
+      <button
+        type="button"
+        class="census-filter-btn is-active"
+        data-route-filter="all"
+        aria-pressed="true"
+      >
+        {isRtl
+          ? `الكل (${formatNumeral(hadith.routes.length, 'ar')})`
+          : `All (${hadith.routes.length})`}
+      </button>
+      {hasMultipleClassicalStatuses && presentClassicalStatuses.map((statusKey) => {
+        const cMeta = getClassicalStatusMeta(statusKey, lang);
+        return (
+          <button
+            type="button"
+            class="census-filter-btn filter-btn-classical"
+            data-route-filter={`classical:${statusKey}`}
+            data-classical-status={statusKey}
+            title={`${lensLabels.classical}: ${cMeta.tooltip}`}
+            aria-pressed="false"
+          >
+            {`${cMeta.mark} ${cMeta.label} (${formatNumeral(statusCounts[statusKey], lang)})`}
+          </button>
+        );
+      })}
+      {hasMultipleIcmaRoles && presentIcmaRoles.map((roleKey) => {
+        const rMeta = getIcmaRoleMeta(roleKey, lang);
+        return (
+          <button
+            type="button"
+            class="census-filter-btn filter-btn-icma"
+            data-route-filter={`icma:${roleKey}`}
+            data-icma-role={roleKey}
+            title={`${lensLabels.icma}: ${rMeta.tooltip}`}
+            aria-pressed="false"
+          >
+            {`${rMeta.mark} ${rMeta.label} (${formatNumeral(statusCounts.icma[roleKey], lang)})`}
+          </button>
+        );
+      })}
+      {collectionFilters.map((col) => (
+        <button
+          type="button"
+          class="census-filter-btn"
+          data-route-filter={col.id}
+          aria-pressed="false"
+        >
+          {`${col.label} (${formatNumeral(col.count, lang)})`}
+        </button>
+      ))}
+    </div>
+
+    <details class="dual-lens-legend" data-pagefind-ignore="all" data-md-ignore>
+      <summary>
+        {isRtl
+          ? `دليل التصنيف المزدوج: ${lensLabels.classical} مقابل ${lensLabels.icma}`
+          : `Dual-lens key: ${lensLabels.classical} vs. ${lensLabels.icma}`}
+      </summary>
+      <div class="dual-lens-legend-grid">
+        <div>
+          <p class="dual-lens-legend-heading">{lensLabels.classical}</p>
+          <ul class="dual-lens-legend-list">
+            {classicalLegendItems.map((item) => (
+              <li>
+                <span class="classical-status-badge" data-classical-status={item.status} title={item.tooltip}>
+                  {`${item.mark} ${item.label}`}
+                </span>
+                <span class="dual-lens-legend-desc">{item.tooltip}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <p class="dual-lens-legend-heading">{lensLabels.icma}</p>
+          <ul class="dual-lens-legend-list">
+            {icmaLegendItems.map((item) => (
+              <li>
+                <span class="icma-role-badge" data-icma-role={item.role} title={item.tooltip}>
+                  {`${item.mark} ${item.label}`}
+                </span>
+                <span class="dual-lens-legend-desc">{item.tooltip}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <p class="dual-lens-legend-note">{lensLabels.nonConflationNote}</p>
+    </details>
+
+    <p id="routes-count-readout" class="study-count-readout" data-pagefind-ignore="all" data-md-ignore>
+      {isRtl
+        ? `عرض ${formatNumeral(hadith.routes.length, 'ar')} من ${formatArabicRoutes(hadith.routes.length, 'gen')}`
+        : `Showing ${hadith.routes.length} of ${hadith.routes.length} routes`}
+    </p>
+
+    <div class="routes-grid">
+      {hadith.routes.map((route) => {
+        const norm = layout.normalizedRoutes[route.route_id];
+        const chain = norm ? norm.chain : route.chain;
+        const terms = norm ? norm.terms : route.transmission_terms;
+        const displayChain = [...chain].reverse();
+        const displayTerms = [...terms].reverse();
+        const hasTadlis = routeHasConcealedLink(route.route_id);
+        const classicalStatus = getClassicalRouteStatus(route);
+        const classicalMeta = getClassicalStatusMeta(classicalStatus, lang);
+        const icmaRole = getIcmaRouteRole(route);
+        const icmaMeta = getIcmaRoleMeta(icmaRole, lang);
+        const status = getRouteStatus(route);
+        const statusMeta = getRouteStatusMeta(status, lang);
+        const statusSummary = isRtl ? route.grade?.summary_ar : route.grade?.summary_en;
+        const statusCritics = (isRtl ? route.grade?.scholars_ar : route.grade?.scholars_en) ?? [];
+        const colName = isRtl ? route.collection_ar : route.collection_en;
+        const citationText = isRtl
+          ? route.source_book_ar || route.citation
+          : route.source_book_en || route.citation;
+        const noteText = isRtl
+          ? route.distinctive_note_ar || route.notes_ar
+          : route.distinctive_note_en || route.notes_en;
+
+        return (
+          <article
+            id={`route-${route.route_id}`}
+            class={`route-card${status === 'counted' ? '' : ' is-uncounted'}`}
+            data-status={status}
+            data-classical-status={classicalStatus}
+            data-icma-role={icmaRole}
+            data-route-card={route.route_id}
+            data-collection-id={route.collection_id || 'other'}
+          >
+            <div class="route-card-header">
+              <h3 class="route-card-title">
+                <span class="route-id-tag">{route.route_id}</span>
+                <span>{colName}</span>
+              </h3>
+              <span class="route-citation">{citationText}</span>
+            </div>
+
+            <div class="dual-lens-badge-row" aria-label={isRtl ? 'التصنيف المزدوج للطريق' : 'Dual-lens route classification'}>
+              <span class="lens-badge-group">
+                <span class="lens-badge-caption">{lensLabels.classical}</span>
+                <span
+                  class="classical-status-badge"
+                  data-classical-status={classicalStatus}
+                  title={classicalMeta.tooltip}
+                >
+                  {`${classicalMeta.mark} ${classicalMeta.label}`}
+                </span>
+              </span>
+              <span class="lens-badge-group">
+                <span class="lens-badge-caption">{lensLabels.icma}</span>
+                <span
+                  class="icma-role-badge"
+                  data-icma-role={icmaRole}
+                  title={icmaMeta.tooltip}
+                >
+                  {`${icmaMeta.mark} ${icmaMeta.label}`}
+                </span>
+              </span>
+            </div>
+
+            {status !== 'counted' && (
+              <p class="route-status-flag" data-status={status}>
+                <strong>{`${statusMeta.label}. `}</strong>
+                {statusSummary}
+                {statusCritics.length > 0 && ` ${isRtl ? 'النقاد:' : 'Critics:'} ${statusCritics.join(isRtl ? '، ' : ', ')}.`}
+              </p>
+            )}
+
+            {hasTadlis && (
+              <p
+                class="route-tadlis-flag"
+                set:html={formatInlineBidi(
+                  isRtl
+                    ? 'تنبيه: يتطلب هذا الطريق فحص التدليس وصيغ الأداء'
+                    : 'Note: Includes concealed-transmission audition check (تدليس)',
+                  isRtl
+                )}
+              />
+            )}
+
+            {route.matn_ar && (
+              <p class="hadith-matn-arabic route-matn-ar" dir="rtl" lang="ar">
+                {wrapGuillemets(route.matn_ar)}
+              </p>
+            )}
+
+            {route.matn_en && (
+              <p class="route-matn-en" dir="ltr" lang="en">{wrapGuillemets(route.matn_en)}</p>
+            )}
+
+            <div class="route-chain-strip" aria-label={isRtl ? 'سلسلة الإسناد' : 'Transmission chain'}>
+              {displayChain.map((nid, idx) => {
+                const nar = layout.nodeMap[nid]?.narrator ?? hadith.narrators[nid];
+                const narName = nar
+                  ? isRtl
+                    ? nar.short_ar || nar.name_ar
+                    : nar.short_en || nar.name_en
+                  : nid;
+                const grade = nar?.grade ?? 'unknown';
+                const nextNid = idx < displayChain.length - 1 ? displayChain[idx + 1] : null;
+                const edgeKey = nextNid ? `${nextNid}->${nid}` : '';
+                const isConcealed = edgeKey ? Boolean(layout.edgeTadlis[edgeKey]) : false;
+                const term = idx < displayTerms.length ? displayTerms[idx] : '';
+
+                return (
+                  <>
+                    <button
+                      type="button"
+                      class="route-node-chip"
+                      data-grade={grade}
+                      data-select-narrator={nid}
+                    >
+                      {narName}
+                    </button>
+                    {idx < displayChain.length - 1 && (
+                      <span
+                        class={`route-term-sep${isConcealed ? ' is-concealed' : ''}`}
+                      >
+                        {term ? (
+                          <>
+                            <span>{isRtl ? '←' : '→'}</span>{' '}
+                            <bdi dir="rtl" lang="ar">{term}</bdi>{' '}
+                            <span>{isRtl ? '←' : '→'}</span>
+                          </>
+                        ) : (
+                          isRtl ? '←' : '→'
+                        )}
+                      </span>
+                    )}
+                  </>
+                );
+              })}
+            </div>
+
+            {noteText && <p class="route-note-text" set:html={formatInlineBidi(noteText, isRtl)} />}
+
+            <div class="route-card-actions" data-pagefind-ignore="all" data-md-ignore>
+              <button
+                type="button"
+                class="action-btn action-btn-accent"
+                data-trace-route={route.route_id}
+              >
+                {isRtl ? 'تتبع الطريق على الشجرة' : 'Trace Route on Tree'}
+              </button>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+
+  <!-- 2. Classical Hadith Science -->
+  {hadith.classical_lens && (
+    <section id="classical-science" class="study-prose">
+      <h2>
+        {isRtl
+          ? 'التخريج وعلم الرجال وعلم العلل'
+          : 'Classical Hadith Science (التخريج وعلم الرجال وعلم العلل)'}
+      </h2>
+
+      <div class="disclosure-plate">
+        <p>
+          <strong>{isRtl ? 'الحكم على الحديث: ' : 'Overall Ruling: '}</strong>
+          <Fragment
+            set:html={formatInlineBidi(
+              isRtl
+                ? hadith.classical_lens.ruling_summary_ar
+                : hadith.classical_lens.ruling_summary_en,
+              isRtl
+            )}
+          />
+        </p>
+      </div>
+
+      <h3>
+        {transmissionHeading}
+      </h3>
+      <p>
+        {isRtl
+          ? hadith.classical_lens.mass_transmission_ar
+          : hadith.classical_lens.mass_transmission_en}
+      </p>
+
+      <h3>
+        {isRtl
+          ? `فحص العلل والأسانيد (${formatArabicCountedIssues(hadith.classical_lens.hidden_defects.length)})`
+          : `Hidden-Defect Audits (${hadith.classical_lens.hidden_defects.length} Findings)`}
+      </h3>
+      <div class="defects-list">
+        {hadith.classical_lens.hidden_defects.map((defect) => (
+          <article class="defect-card">
+            <h4>{isRtl ? defect.title_ar : defect.title_en}</h4>
+            <p>{isRtl ? defect.detail_ar : defect.detail_en}</p>
+            {defect.routes && defect.routes.length > 0 && (
+              <div class="defect-routes" data-pagefind-ignore="all">
+                <span class="defect-routes-label">
+                  {isRtl ? 'الطرق المعنية: ' : 'Related routes: '}
+                </span>
+                {defect.routes.map((rid) => (
+                  <button
+                    type="button"
+                    class="atlas-btn"
+                    data-trace-route={rid}
+                  >
+                    {rid}
+                  </button>
+                ))}
+              </div>
+            )}
+          </article>
+        ))}
+      </div>
+
+      <h3>
+        {isRtl
+          ? `ثبت الرواة (${formatArabicNarratorsRegister(layout.nodes.length)})`
+          : `Narrator Register (${layout.nodes.length} Nodes)`}
+      </h3>
+      <p data-md-ignore>
+        {isRtl
+          ? 'انقر على أي راوٍ في الجدول لفتح ترجمته التفصيلية وتحديد موقعه في الشجرة.'
+          : 'Click any narrator row below to open their full classical biography and trace their position in the tree.'}
+      </p>
+
+      <div class="register-controls" data-pagefind-ignore="all" data-md-ignore>
+        <input
+          type="search"
+          id="narrator-register-search"
+          class="study-filter-input"
+          placeholder={isRtl
+            ? 'ابحث باسم الراوي أو البلد...'
+            : 'Search narrator by name or region...'}
+          aria-label={isRtl ? 'البحث في ثبت الرواة' : 'Search narrator register'}
+        />
+        <select
+          id="narrator-register-grade"
+          class="study-filter-select"
+          aria-label={isRtl ? 'تصفية حسب الدرجة' : 'Filter by reliability grade'}
+        >
+          <option value="all">
+            {isRtl ? 'كل الدرجات' : 'All Grades'}
+          </option>
+          {registerGrades.map((g) => (
+            <option value={g}>{getGradeMeta(g, lang).shortLabel}</option>
+          ))}
+        </select>
+      </div>
+
+      <p id="register-count-readout" class="study-count-readout" data-pagefind-ignore="all" data-md-ignore>
+        {isRtl
+          ? `عرض ${formatNumeral(layout.nodes.length, 'ar')} من ${formatArabicNarratorsGen(layout.nodes.length)}`
+          : `Showing ${layout.nodes.length} of ${layout.nodes.length} nodes`}
+      </p>
+
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>{isRtl ? 'الراوي' : 'Narrator'}</th>
+              <th>{isRtl ? 'الدرجة' : 'Grade'}</th>
+              <th>{isRtl ? 'الوفاة' : 'Death'}</th>
+              <th>{isRtl ? 'البلد' : 'Region'}</th>
+              <th>{isRtl ? 'الطرق' : 'Routes'}</th>
+            </tr>
+          </thead>
+          <tbody id="narrator-register-body">
+            {layout.nodes.map((node) => {
+              const n = node.narrator;
+              const grade = n.grade ?? 'unknown';
+              const gMeta = getGradeMeta(grade, lang);
+              const deathStr =
+                typeof n.death_ah === 'number'
+                  ? isRtl
+                    ? `ت ${formatNumeral(n.death_ah, 'ar')} هـ`
+                    : `d. ${n.death_ah} AH`
+                  : grade === 'prophet'
+                    ? isRtl
+                      ? 'ت 11 هـ'
+                      : 'd. 11 AH'
+                    : isRtl
+                      ? '[بحاجة إلى تحقيق من المصدر]'
+                      : '[Needs Primary Verification]';
+              const regionStr = isRtl
+                ? n.region_ar || 'غير محدد'
+                : n.region_en || 'Not recorded';
+              const searchKey = [
+                n.name_en,
+                n.name_ar,
+                n.region_en ?? '',
+                n.region_ar ?? '',
+                node.routeIds.join(' '),
+              ]
+                .join(' ')
+                .toLowerCase();
+
+              return (
+                <tr
+                  data-register-row
+                  data-grade={grade}
+                  data-search={searchKey}
+                >
+                  <td>
+                    <button
+                      type="button"
+                      class="register-name-btn"
+                      data-select-narrator={node.id}
+                    >
+                      <span class="register-name-primary">
+                        {isRtl ? n.name_ar : n.name_en}
+                      </span>
+                      <span
+                        class="register-name-secondary"
+                        dir={isRtl ? 'ltr' : 'rtl'}
+                        lang={isRtl ? 'en' : 'ar'}
+                      >
+                        {isRtl ? n.name_en : n.name_ar}
+                      </span>
+                    </button>
+                  </td>
+                  <td>
+                    <span class="grade-badge" data-grade={grade}>
+                      {gMeta.shortLabel}
+                    </span>
+                  </td>
+                  <td>{deathStr}</td>
+                  <td>{regionStr}</td>
+                  <td class="register-routes-cell">
+                    {node.routeIds.join(', ')}
+                    {node.status !== 'counted' && (
+                      <span class="route-status-tag" data-status={node.status}>
+                        {getRouteStatusMeta(node.status, lang).tag}
+                      </span>
+                    )}
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )}
+
+  <!-- 3. Companion Census -->
+  {census && (
+    <section id="companion-census" class="census-section study-prose">
+      <h2>
+        {isRtl
+          ? `إحصاء الصحابة (${formatArabicCompanionsGen(reportedTotal)} لهذا اللفظ)`
+          : `Companion Census (${reportedTotal} Reported Companions)`}
+      </h2>
+
+      <div class="census-progress-card">
+        <div class="census-progress-meta">
+          <span>
+            {auditedBarLabel}
+          </span>
+          <strong>
+            {`${mappedCount} / ${auditedTotal} (${auditedPct}%)`}
+          </strong>
+        </div>
+        <div class="census-bar-track" role="progressbar" aria-valuenow={mappedCount} aria-valuemin={0} aria-valuemax={auditedTotal}>
+          <div class="census-bar-fill" style={`width: ${auditedPct}%`}></div>
+        </div>
+      </div>
+
+      <div class="census-progress-card">
+        <div class="census-progress-meta">
+          <span>
+            {reportedBarLabel}
+          </span>
+          <strong>
+            {`${mappedCount} / ${reportedTotal} (${reportedPct}%)`}
+          </strong>
+        </div>
+        <div class="census-bar-track" role="progressbar" aria-valuenow={mappedCount} aria-valuemin={0} aria-valuemax={reportedTotal}>
+          <div class="census-bar-fill" style={`width: ${reportedPct}%`}></div>
+        </div>
+      </div>
+
+      {(census.wider_note_en || census.wider_note_ar) && (
+        <p>{isRtl ? census.wider_note_ar : census.wider_note_en}</p>
+      )}
+      {(census.source_citation_en || census.source_citation_ar) && (
+        <p class="census-source-cite">
+          <strong>{isRtl ? 'المصادر: ' : 'Sources: '}</strong>
+          {isRtl ? census.source_citation_ar : census.source_citation_en}
+        </p>
+      )}
+
+      <div class="census-controls" data-pagefind-ignore="all" data-md-ignore>
+        <div class="census-filters" role="group" aria-label={isRtl ? 'تصفية الصحابة' : 'Filter Companions'}>
+          <button type="button" class="census-filter-btn is-active" data-census-filter="all" aria-pressed="true">
+            {isRtl ? `الكل (${formatNumeral(countAll, 'ar')})` : `All (${countAll})`}
+          </button>
+          <button type="button" class="census-filter-btn" data-census-filter="mapped" aria-pressed="false">
+            {isRtl ? `مرسوم (${formatNumeral(countMapped, 'ar')})` : `Mapped (${countMapped})`}
+          </button>
+          <button type="button" class="census-filter-btn" data-census-filter="remaining" aria-pressed="false">
+            {isRtl ? `غير مرسوم (${formatNumeral(countRemaining, 'ar')})` : `Remaining (${countRemaining})`}
+          </button>
+          <button type="button" class="census-filter-btn" data-census-filter="sahih" aria-pressed="false">
+            {isRtl ? `صحيح (${formatNumeral(countAuthentic, 'ar')})` : `Authentic (${countAuthentic})`}
+          </button>
+          <button type="button" class="census-filter-btn" data-census-filter="hasan" aria-pressed="false">
+            {isRtl ? `حسن (${formatNumeral(countSound, 'ar')})` : `Sound (${countSound})`}
+          </button>
+          <button type="button" class="census-filter-btn" data-census-filter="reported" aria-pressed="false">
+            {isRtl ? `مروي (${formatNumeral(countReported, 'ar')})` : `Reported (${countReported})`}
+          </button>
+          {countRejected > 0 && (
+            <button type="button" class="census-filter-btn" data-census-filter="rejected" aria-pressed="false">
+              {isRtl ? `مردود (${countRejected})` : `Rejected (${countRejected})`}
+            </button>
+          )}
+        </div>
+
+        <input
+          type="search"
+          id="census-search-input"
+          class="study-filter-input"
+          placeholder={isRtl ? 'ابحث باسم الصحابي أو المصدر...' : 'Search Companion by name or source...'}
+          aria-label={isRtl ? 'البحث في إحصاء الصحابة' : 'Search Companion census'}
+        />
+      </div>
+
+      <p id="census-count-readout" class="study-count-readout" data-pagefind-ignore="all" data-md-ignore>
+        {isRtl
+          ? `عرض ${formatNumeral(countAll, 'ar')} من ${formatArabicCompanionsGen(countAll)}`
+          : `Showing ${countAll} of ${countAll} Companions`}
+      </p>
+
+      <div class="census-grid" id="census-grid">
+        {allCensusItems.map((comp) => {
+          const searchStr = [comp.nameEn, comp.nameAr, comp.sourceHint]
+            .join(' ')
+            .toLowerCase();
+          return (
+            <article
+              class="census-card"
+              data-census-card
+              data-status={comp.status}
+              data-tier={comp.tier}
+              data-search={searchStr}
+            >
+              <h3 class="census-card-name">
+                {comp.id ? (
+                  <button
+                    type="button"
+                    class="census-name-btn"
+                    data-select-narrator={comp.id}
+                  >
+                    {isRtl ? comp.nameAr : comp.nameEn}
+                  </button>
+                ) : (
+                  <span>{isRtl ? comp.nameAr : comp.nameEn}</span>
+                )}
+              </h3>
+              <p
+                class="census-card-meta"
+                dir={isRtl ? 'ltr' : 'rtl'}
+                lang={isRtl ? 'en' : 'ar'}
+              >
+                {isRtl ? comp.nameEn : comp.nameAr}
+              </p>
+              <p class="census-card-meta">{comp.sourceHint}</p>
+              <div class="census-card-badges">
+                <span
+                  class="census-status"
+                  data-status={comp.status === 'mapped' && comp.tier !== 'rejected' ? 'verified' : 'pending'}
+                >
+                  {comp.status === 'mapped'
+                    ? comp.tier === 'rejected'
+                      ? isRtl
+                        ? 'مرسوم غير معتبر'
+                        : 'Drawn, not counted'
+                      : isRtl
+                      ? 'مرسوم'
+                      : 'Mapped'
+                    : isRtl
+                      ? 'غير مرسوم'
+                      : 'Remaining'}
+                </span>
+                <span class="census-status" data-tier={comp.tier}>{getTierLabel(comp.tier)}</span>
+              </div>
+              {comp.routeIds.length > 0 && (
+                <div class="census-card-routes" data-pagefind-ignore="all">
+                  {comp.routeIds.map((rid) => (
+                    <button
+                      type="button"
+                      class="atlas-btn atlas-btn-mini"
+                      data-trace-route={rid}
+                    >
+                      {rid}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </article>
+          );
+        })}
+      </div>
+    </section>
+  )}
+
+  <!-- 4. Separated ICMA Lens -->
+  {hadith.icma_lens && (
+    <section id="icma-analysis" class="study-prose">
+      <h2>
+        {isRtl
+          ? 'منهج تحليل الإسناد والمتن (ICMA)'
+          : 'Historical Chain-and-Text Analysis (ICMA)'}
+      </h2>
+
+      {icmaResult && icmaOutcomeMeta && icmaCorrelationMeta && (
+        <div
+          class="icma-result-plate"
+          data-icma-outcome={icmaOutcomeMeta.dataOutcome}
+        >
+          <div class="icma-result-head">
+            <h3 class="icma-result-title">
+              {isPartialSample
+                ? isRtl
+                  ? 'نتيجة أولية لتحليل الإسناد والمتن (عينة جزئية)'
+                  : 'Preliminary ICMA Result (Partial Sample)'
+                : isRtl
+                  ? 'نتيجة تحليل الإسناد والمتن'
+                  : 'ICMA Result'}
+            </h3>
+            <div class="icma-result-badges">
+              <span
+                class="icma-status-badge"
+                data-icma-outcome={icmaOutcomeMeta.dataOutcome}
+                title={icmaOutcomeMeta.tooltip}
+              >
+                {`${icmaOutcomeMeta.mark} ${icmaOutcomeMeta.label}`}
+              </span>
+              <span
+                class="grade-badge"
+                data-grade={scopeLabels.isComprehensive ? 'thiqah' : 'saduq'}
+              >
+                {scopeLabels.badge}
+              </span>
+            </div>
+          </div>
+
+          {isPartialSample && (
+            <p class="icma-preliminary-lead">
+              {isRtl
+                ? `استنادا إلى ${formatArabicPartialRoutesGen(routeCount)} حاليا (عينة جزئية بانتظار المسح الشامل للمصادر)، يشير التحليل الحالي إلى ${icmaOutcomeMeta.label}:`
+                : `Based on the current ${routeCount} mapped routes (partial sample, awaiting a comprehensive multi-corpus scan), the current indication is ${icmaOutcomeMeta.label}:`}
+            </p>
+          )}
+
+          <p class="icma-result-verdict">
+            {isRtl ? icmaResult.verdict_ar : icmaResult.verdict_en}
+          </p>
+
+          <dl class="icma-result-grid">
+            <div class="icma-result-cell">
+              <dt class="icma-result-cell-label">
+                {isRtl ? 'أقدم تاريخ موثّق' : 'Dating Floor'}
+              </dt>
+              <dd class="icma-result-cell-value">
+                {isRtl ? icmaResult.dating_floor_ar : icmaResult.dating_floor_en}
+              </dd>
+            </div>
+
+            <div class="icma-result-cell">
+              <dt class="icma-result-cell-label">
+                {isRtl ? 'توافق الإسناد والمتن' : 'Chain-to-Text Correlation'}
+              </dt>
+              <dd class="icma-result-cell-value">
+                <span
+                  class="icma-status-badge"
+                  data-correlation-status={icmaCorrelationMeta.dataStatus}
+                  title={icmaCorrelationMeta.tooltip}
+                >
+                  {`${icmaCorrelationMeta.mark} ${icmaCorrelationMeta.label}`}
+                </span>
+                <span class="icma-result-cell-sub">
+                  {isRtl
+                    ? icmaResult.correlation_summary_ar
+                    : icmaResult.correlation_summary_en}
+                </span>
+              </dd>
+            </div>
+
+            <div class="icma-result-cell">
+              <dt class="icma-result-cell-label">
+                {isRtl ? 'الانتشار الجغرافي' : 'Regional Provenance'}
+              </dt>
+              <dd class="icma-result-cell-value">
+                {isRtl ? icmaResult.provenance_ar : icmaResult.provenance_en}
+              </dd>
+            </div>
+
+            <div class="icma-result-cell">
+              <dt class="icma-result-cell-label">
+                {isRtl ? 'الصياغة الأساسية' : 'Core Wording'}
+              </dt>
+              <dd class="icma-result-cell-value">
+                {isRtl ? icmaResult.core_wording_ar : icmaResult.core_wording_en}
+              </dd>
+            </div>
+          </dl>
+
+          {isPartialSample && (
+            <p class="icma-preliminary-note">
+              {isRtl
+                ? 'ملاحظة: نظرا لأن هذا المسح لا يزال جزئيا، فقد تتغير النتيجة وأقدم تاريخ موثّق ومستوى التوافق بين الإسناد والمتن بعد إتمام مسح شامل للمصادر.'
+                : 'Note: Because this scan is still partial, the outcome, dating floor, and wording correlation may change once a comprehensive multi-corpus scan is completed.'}
+            </p>
+          )}
+        </div>
+      )}
+
+      <div class="icma-badge-plate icma-horizon-plate">
+        <div class="icma-horizon-head">
+          <strong class="icma-horizon-label">
+            {isRtl ? 'نطاق العينة' : 'Sample Horizon'}
+          </strong>
+          {!icmaResult && (
+            <span
+              class="grade-badge"
+              data-grade={scopeLabels.isComprehensive ? 'thiqah' : 'saduq'}
+            >
+              {scopeLabels.badge}
+            </span>
+          )}
+        </div>
+        <p class="icma-horizon-text">
+          {isRtl ? hadith.icma_lens.horizon_ar : hadith.icma_lens.horizon_en}
+        </p>
+      </div>
+
+      <div class="icma-metrics-grid">
+        <div class="icma-metric-card">
+          <span class="icma-metric-label">
+            {isMultiCompanionDispersion
+              ? isRtl
+                ? 'نمط المدار في العينة'
+                : 'Sample Common Link Mode'
+              : isRtl
+                ? 'أقدم مدار في العينة'
+                : 'Earliest Common Link in Sample'}
+          </span>
+          {commonLinkNode ? (
+            <button
+              type="button"
+              class="icma-metric-btn"
+              data-select-narrator={commonLinkNode.id}
+            >
+              {isRtl
+                ? commonLinkNode.narrator.name_ar
+                : commonLinkNode.narrator.name_en}
+            </button>
+          ) : isMultiCompanionDispersion ? (
+            <strong class="icma-metric-value icma-metric-value-sm">
+              {isRtl
+                ? 'لا يوجد مدار واحد (تعدد طرق الصحابة)'
+                : 'No Single CL (Multi-Companion Dispersion)'}
+            </strong>
+          ) : (
+            <strong class="icma-metric-value">
+              {hadith.icma_lens.common_link_id || (isRtl ? 'غير محدد' : 'None')}
+            </strong>
+          )}
+          {icmaOutcomeMeta && (
+            <span class="icma-metric-note">{icmaOutcomeMeta.label}</span>
+          )}
+        </div>
+
+        <div class="icma-metric-card">
+          <span class="icma-metric-label">
+            {isRtl
+              ? 'تشابه الألفاظ داخل الفرع الواحد'
+              : 'Intra-Branch Wording Similarity'}
+          </span>
+          <strong class="icma-metric-value">
+            {formatNumeral(hadith.icma_lens.intra_branch_similarity.toFixed(3), lang)}
+          </strong>
+          {icmaCorrelationMeta && (
+            <span
+              class="icma-status-badge icma-metric-corr"
+              data-correlation-status={icmaCorrelationMeta.dataStatus}
+              title={icmaCorrelationMeta.tooltip}
+            >
+              {`${icmaCorrelationMeta.mark} ${icmaCorrelationMeta.shortLabel}`}
+            </span>
+          )}
+          {similarityScopeNote && (
+            <span class="icma-metric-note">{similarityScopeNote}</span>
+          )}
+        </div>
+
+        <div class="icma-metric-card">
+          <span class="icma-metric-label">
+            {isRtl
+              ? 'تشابه الألفاظ بين الفروع المستقلة'
+              : 'Cross-Branch Wording Similarity'}
+          </span>
+          <strong class="icma-metric-value">
+            {formatNumeral(hadith.icma_lens.cross_branch_similarity.toFixed(3), lang)}
+          </strong>
+          {icmaCorrelationMeta && (
+            <span
+              class="icma-status-badge icma-metric-corr"
+              data-correlation-status={icmaCorrelationMeta.dataStatus}
+              title={icmaCorrelationMeta.tooltip}
+            >
+              {`${icmaCorrelationMeta.mark} ${icmaCorrelationMeta.shortLabel}`}
+            </span>
+          )}
+          {similarityScopeNote && (
+            <span class="icma-metric-note">{similarityScopeNote}</span>
+          )}
+        </div>
+      </div>
+
+      <h3>{isRtl ? 'نتائج فحص الأسانيد والمتون' : 'Structural and Wording Findings'}</h3>
+      <ul>
+        {(isRtl
+          ? hadith.icma_lens.structural_findings_ar
+          : hadith.icma_lens.structural_findings_en
+        ).map((item) => (
+          <li set:html={formatInlineBidi(item, isRtl)} />
+        ))}
+      </ul>
+
+      <h3>{isRtl ? 'النقاش الأكاديمي' : 'Scholarly Debate'}</h3>
+      <p>
+        {isRtl ? hadith.icma_lens.academic_debate_ar : hadith.icma_lens.academic_debate_en}
+      </p>
+
+      <div class="disclosure-plate">
+        <p>
+          <strong>{isRtl ? 'حدود التحليل ونطاق العينة: ' : 'Methodological Limits Disclosure: '}</strong>
+          {isRtl
+            ? hadith.icma_lens.limits_disclosure_ar
+            : hadith.icma_lens.limits_disclosure_en}
+        </p>
+      </div>
+    </section>
+  )}
+
+  <!-- 5. Dual-Lens Synthesis -->
+  {hadith.synthesis && (
+    <section id="dual-synthesis" class="study-prose">
+      <h2>{isRtl ? 'المقارنة بين المنهجين' : 'Dual-Lens Synthesis'}</h2>
+
+      <h3>{isRtl ? 'مواطن الاتفاق' : 'Points of Convergence'}</h3>
+      <ul>
+        {(isRtl ? hadith.synthesis.convergence_ar : hadith.synthesis.convergence_en).map(
+          (item) => (
+            <li>{item}</li>
+          ),
+        )}
+      </ul>
+
+      <h3>{isRtl ? 'مواطن الاختلاف المنهجي' : 'Points of Methodological Divergence'}</h3>
+      <ul>
+        {(isRtl ? hadith.synthesis.divergence_ar : hadith.synthesis.divergence_en).map(
+          (item) => (
+            <li>{item}</li>
+          ),
+        )}
+      </ul>
+
+      <div class="hadith-matn-plate">
+        <p class="synthesis-bottom-kicker">
+          {isRtl ? 'الخلاصة' : 'Bottom Line'}
+        </p>
+        <p class="synthesis-bottom-text">
+          {isRtl ? hadith.synthesis.bottom_line_ar : hadith.synthesis.bottom_line_en}
+        </p>
+      </div>
+    </section>
+  )}
+</div>
+
+<script>
+  function fmtNum(val: number, _isRtl: boolean): string {
+    return String(val);
+  }
+
+  function initStudySections(): void {
+    const isRtl = document.documentElement.lang === 'ar';
+
+    // Dispatch custom events to ChainAtlas
+    document.addEventListener('click', (e) => {
+      const target = e.target as HTMLElement | null;
+      if (!target) return;
+
+      const routeBtn = target.closest<HTMLElement>('[data-trace-route]');
+      if (routeBtn) {
+        const routeId = routeBtn.dataset.traceRoute;
+        if (routeId) {
+          window.dispatchEvent(
+            new CustomEvent('tracehadith:select-route', {
+              detail: { routeId, scroll: true },
+            }),
+          );
+        }
+        return;
+      }
+
+      const narBtn = target.closest<HTMLElement>('[data-select-narrator]');
+      if (narBtn) {
+        const nodeId = narBtn.dataset.selectNarrator;
+        if (nodeId) {
+          window.dispatchEvent(
+            new CustomEvent('tracehadith:select-narrator', {
+              detail: { nodeId, openDrawer: true, scroll: true },
+            }),
+          );
+        }
+      }
+    });
+
+    // Jump nav active link indicator
+    const jumpLinks = Array.from(
+      document.querySelectorAll<HTMLAnchorElement>('.study-jump-nav .dual-lens-tab'),
+    );
+    for (const link of jumpLinks) {
+      link.addEventListener('click', () => {
+        for (const other of jumpLinks) {
+          other.classList.toggle('is-active', other === link);
+        }
+      });
+    }
+
+    // Routes collection filtering
+    const routeFilterBtns = Array.from(
+      document.querySelectorAll<HTMLButtonElement>('[data-route-filter]'),
+    );
+    const routeCards = Array.from(
+      document.querySelectorAll<HTMLElement>('[data-route-card]'),
+    );
+    const routesReadout = document.getElementById('routes-count-readout');
+
+    function applyRouteFilter(colId: string): void {
+      let visible = 0;
+      for (const card of routeCards) {
+        const isCounted = card.dataset.status === 'counted';
+        const matches =
+          colId === 'all' ||
+          (colId === 'status:counted' && isCounted) ||
+          (colId === 'status:uncounted' && !isCounted) ||
+          (colId.startsWith('classical:') && card.dataset.classicalStatus === colId.slice(10)) ||
+          (colId.startsWith('icma:') && card.dataset.icmaRole === colId.slice(5)) ||
+          card.dataset.collectionId === colId;
+        card.hidden = !matches;
+        if (matches) visible += 1;
+      }
+      if (routesReadout) {
+        const total = routeCards.length;
+        const routePhrase =
+          total === 1
+            ? 'طريق واحد'
+            : total === 2
+              ? 'طريقين'
+              : total === 0 || (total >= 3 && total <= 10)
+                ? `${fmtNum(total, true)} طرق`
+                : `${fmtNum(total, true)} طريقا`;
+        routesReadout.textContent = isRtl
+          ? `عرض ${fmtNum(visible, true)} من ${routePhrase}`
+          : `Showing ${visible} of ${total} routes`;
+      }
+    }
+
+    for (const btn of routeFilterBtns) {
+      btn.addEventListener('click', () => {
+        const colId = btn.dataset.routeFilter || 'all';
+        for (const other of routeFilterBtns) {
+          const active = other === btn;
+          other.classList.toggle('is-active', active);
+          other.setAttribute('aria-pressed', active ? 'true' : 'false');
+        }
+        applyRouteFilter(colId);
+      });
+    }
+
+    // Narrator Register search + grade filter
+    const regSearch = document.getElementById('narrator-register-search') as HTMLInputElement | null;
+    const regGrade = document.getElementById('narrator-register-grade') as HTMLSelectElement | null;
+    const regRows = Array.from(
+      document.querySelectorAll<HTMLTableRowElement>('[data-register-row]'),
+    );
+    const regReadout = document.getElementById('register-count-readout');
+
+    function applyRegisterFilter(): void {
+      const q = (regSearch?.value || '').trim().toLowerCase();
+      const grade = regGrade?.value || 'all';
+      let visible = 0;
+      for (const row of regRows) {
+        const rowGrade = row.dataset.grade || 'unknown';
+        const rowText = row.dataset.search || '';
+        const matchesGrade = grade === 'all' || rowGrade === grade;
+        const matchesSearch = !q || rowText.includes(q);
+        const show = matchesGrade && matchesSearch;
+        row.hidden = !show;
+        if (show) visible += 1;
+      }
+      if (regReadout) {
+        const total = regRows.length;
+        const narPhrase =
+          total === 1
+            ? 'راوٍ واحد'
+            : total === 2
+              ? 'راويين'
+              : total === 0 || (total >= 3 && total <= 10)
+                ? `${fmtNum(total, true)} رواة`
+                : `${fmtNum(total, true)} راويا`;
+        regReadout.textContent = isRtl
+          ? `عرض ${fmtNum(visible, true)} من ${narPhrase}`
+          : `Showing ${visible} of ${total} nodes`;
+      }
+    }
+
+    regSearch?.addEventListener('input', applyRegisterFilter);
+    regGrade?.addEventListener('change', applyRegisterFilter);
+
+    // Companion Census filters + live search
+    const censusBtns = Array.from(
+      document.querySelectorAll<HTMLButtonElement>('[data-census-filter]'),
+    );
+    const censusSearch = document.getElementById('census-search-input') as HTMLInputElement | null;
+    const censusCards = Array.from(
+      document.querySelectorAll<HTMLElement>('[data-census-card]'),
+    );
+    const censusReadout = document.getElementById('census-count-readout');
+    let activeCensusFilter = 'all';
+
+    function applyCensusFilter(): void {
+      const q = (censusSearch?.value || '').trim().toLowerCase();
+      let visible = 0;
+      for (const card of censusCards) {
+        const status = card.dataset.status || '';
+        const tier = card.dataset.tier || '';
+        const text = card.dataset.search || '';
+
+        let matchesFilter = true;
+        if (activeCensusFilter === 'mapped' || activeCensusFilter === 'remaining') {
+          matchesFilter = status === activeCensusFilter;
+        } else if (
+          activeCensusFilter === 'sahih' ||
+          activeCensusFilter === 'hasan' ||
+          activeCensusFilter === 'reported' ||
+          activeCensusFilter === 'rejected'
+        ) {
+          matchesFilter = tier === activeCensusFilter;
+        }
+
+        const matchesSearch = !q || text.includes(q);
+        const show = matchesFilter && matchesSearch;
+        card.hidden = !show;
+        if (show) visible += 1;
+      }
+      if (censusReadout) {
+        const total = censusCards.length;
+        const compPhrase =
+          total === 1
+            ? 'صحابي واحد'
+            : total === 2
+              ? 'صحابيين'
+              : total === 0 || (total >= 3 && total <= 10)
+                ? `${fmtNum(total, true)} صحابة`
+                : `${fmtNum(total, true)} صحابيا`;
+        censusReadout.textContent = isRtl
+          ? `عرض ${fmtNum(visible, true)} من ${compPhrase}`
+          : `Showing ${visible} of ${total} Companions`;
+      }
+    }
+
+    for (const btn of censusBtns) {
+      btn.addEventListener('click', () => {
+        activeCensusFilter = btn.dataset.censusFilter || 'all';
+        for (const other of censusBtns) {
+          const active = other === btn;
+          other.classList.toggle('is-active', active);
+          other.setAttribute('aria-pressed', active ? 'true' : 'false');
+        }
+        applyCensusFilter();
+      });
+    }
+
+    censusSearch?.addEventListener('input', applyCensusFilter);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initStudySections);
+  } else {
+    initStudySections();
+  }
+</script>
+
+<style>
+  .study-sections {
+    max-width: 96ch;
+    margin: 2.5rem auto 0;
+  }
+
+  .study-jump-nav {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background-color: var(--paper-base);
+    padding-top: 0.65rem;
+  }
+
+  .study-jump-nav .dual-lens-tab {
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .study-intro-note {
+    color: var(--ink-soft);
+    font-size: 0.96rem;
+  }
+
+  .study-count-readout {
+    margin: 0.4rem 0 0.85rem;
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+  }
+
+  .route-id-tag {
+    display: inline-block;
+    margin-inline-end: 0.45rem;
+    padding: 0.08rem 0.45rem;
+    border: 1px solid var(--accent);
+    background-color: var(--accent-soft);
+    color: var(--accent-hover);
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: 3px;
+    vertical-align: baseline;
+  }
+
+  .route-tadlis-flag {
+    margin: 0.25rem 0 0.65rem;
+    padding: 0.35rem 0.65rem;
+    border-inline-start: 3px solid var(--grade-weak);
+    background-color: var(--grade-weak-wash);
+    color: var(--grade-weak);
+    font-size: 0.86rem;
+    font-weight: 600;
+    border-radius: 3px;
+  }
+
+  .route-matn-ar {
+    font-size: 1.18rem;
+    line-height: 1.95;
+    padding-inline-start: 0;
+    margin: 0.45rem 0 0.45rem;
+  }
+
+  .route-matn-en {
+    margin: 0 0 0.6rem;
+    font-size: 0.98rem;
+    color: var(--ink-dark);
+  }
+
+  .route-note-text {
+    margin: 0.55rem 0 0.75rem;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+  }
+
+  .route-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .route-card[hidden],
+  .census-card[hidden],
+  tr[hidden] {
+    display: none;
+  }
+
+  .defects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin: 1rem 0 1.75rem;
+  }
+
+  .defect-card {
+    background-color: var(--paper-card);
+    border: 1px solid var(--rule);
+    border-inline-start: 3px solid var(--accent);
+    border-radius: 3px;
+    padding: 0.95rem 1.15rem;
+  }
+
+  .defect-card h4 {
+    margin: 0 0 0.35rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--ink-dark);
+  }
+
+  .defect-card p {
+    margin: 0 0 0.55rem;
+    font-size: 0.94rem;
+  }
+
+  .defect-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  .defect-routes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+    margin-top: 0.5rem;
+  }
+
+  .defect-routes-label {
+    font-size: 0.84rem;
+    color: var(--ink-soft);
+  }
+
+  .register-controls,
+  .census-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    align-items: center;
+    margin: 0.85rem 0 0.45rem;
+  }
+
+  .study-filter-input,
+  .study-filter-select {
+    appearance: none;
+    border: 1px solid var(--rule);
+    background-color: var(--paper-card);
+    color: var(--ink-dark);
+    font-family: inherit;
+    font-size: 0.9rem;
+    padding: 0.42rem 0.72rem;
+    border-radius: 3px;
+  }
+
+  .study-filter-input {
+    flex: 1 1 14rem;
+    min-width: 0;
+  }
+
+  .study-filter-input:focus,
+  .study-filter-select:focus {
+    outline: 1px solid var(--accent);
+    border-color: var(--accent);
+  }
+
+  .register-name-btn,
+  .census-name-btn {
+    appearance: none;
+    background: none;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    font-family: inherit;
+    font-size: inherit;
+    color: var(--ink-dark);
+    text-align: start;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+
+  .register-name-btn:hover .register-name-primary,
+  .census-name-btn:hover {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .register-name-primary {
+    font-weight: 600;
+  }
+
+  .register-name-secondary {
+    font-size: 0.82rem;
+    color: var(--ink-soft);
+  }
+
+  .register-routes-cell {
+    font-size: 0.82rem;
+    color: var(--ink-soft);
+  }
+
+  .census-source-cite {
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+  }
+
+  .census-card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-top: 0.45rem;
+  }
+
+  .census-card-routes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-top: 0.55rem;
+  }
+
+  .atlas-btn-mini {
+    padding: 0.14rem 0.45rem;
+    font-size: 0.76rem;
+  }
+
+  .icma-badge-plate {
+    background-color: var(--paper-card);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    padding: 0.95rem 1.15rem;
+    margin: 1rem 0 1.25rem;
+  }
+
+  .icma-horizon-text {
+    margin: 0.55rem 0 0;
+    font-size: 0.95rem;
+  }
+
+  .icma-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr));
+    gap: 0.8rem;
+    margin: 1.1rem 0 1.4rem;
+  }
+
+  .icma-metric-card {
+    background-color: var(--paper-card);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    padding: 0.8rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .icma-metric-label {
+    font-size: 0.82rem;
+    color: var(--ink-soft);
+  }
+
+  .icma-metric-value {
+    font-family: var(--font-en-display);
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.2;
+  }
+
+  .icma-metric-value-sm {
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .icma-metric-note {
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+    line-height: 1.35;
+  }
+
+  .icma-metric-btn {
+    appearance: none;
+    background: none;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    text-align: start;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--accent);
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .icma-metric-btn:hover {
+    color: var(--ink-dark);
+  }
+
+  .synthesis-bottom-kicker {
+    margin: 0 0 0.35rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  html[lang="ar"] .synthesis-bottom-kicker {
+    text-transform: none;
+    font-size: 0.92rem;
+  }
+
+  .synthesis-bottom-text {
+    margin: 0;
+  }
+</style>

@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HadithFolioPage from '../../../components/HadithFolioPage.astro';
+import { SITE_URL } from '../../../config/site';
+import { getAllHadiths, type NormalizedHadithBundle } from '../../../lib/hadiths';
+import { buildHadithJsonLd, buildHadithMetaDescription } from '../../../lib/seo';
+
+export function getStaticPaths() {
+  return getAllHadiths().map((hadith) => ({
+    params: { slug: hadith.slug },
+    props: { hadith },
+  }));
+}
+
+const { hadith } = Astro.props as { hadith: NormalizedHadithBundle };
+const canonicalPath = `/ar/hadith/${hadith.slug}/`;
+const ogImage = `/og/${hadith.hadith_id}-ar.png`;
+const description = buildHadithMetaDescription(hadith, 'ar');
+const jsonLd = buildHadithJsonLd(
+  hadith,
+  'ar',
+  description,
+  new URL(canonicalPath, SITE_URL).toString(),
+  new URL(ogImage, SITE_URL).toString(),
+);
+---
+
+<BaseLayout
+  lang="ar"
+  title={hadith.title_ar}
+  description={description}
+  canonicalPath={canonicalPath}
+  altPath={`/hadith/${hadith.slug}/`}
+  ogImage={ogImage}
+  ogType="article"
+  jsonLd={jsonLd}
+>
+  <HadithFolioPage hadith={hadith} lang="ar" />
+</BaseLayout>

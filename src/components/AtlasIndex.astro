@@ -1,0 +1,599 @@
+---
+import {
+  countRouteStatuses,
+  formatArabicCompanionWord,
+  formatArabicRoutes,
+} from '../lib/routeStatus';
+import { SITE_NAME_EN, SITE_NAME_AR } from '../config/site';
+import {
+  getAllHadiths,
+  getHadithRulingMeta,
+  getIcmaOutcomeMeta,
+  getSampleScopeLabels,
+  type NormalizedHadithBundle,
+} from '../lib/hadiths';
+import {
+  SHOWCASE_COLLECTIONS,
+  getFolioCollectionBadges,
+  getFolioCollectionKeys,
+  type ShowcaseCollectionKey,
+} from '../lib/collections';
+import { getArchiveStats } from '../lib/archiveStats';
+import SearchBox from './SearchBox.astro';
+import ChainShowcase from './ChainShowcase.astro';
+import ArchiveLedger from './ArchiveLedger.astro';
+import RoadmapStrip from './RoadmapStrip.astro';
+
+export interface Props {
+  lang: 'en' | 'ar';
+}
+
+const { lang } = Astro.props;
+const isRtl = lang === 'ar';
+const PAGE_SIZE = 9;
+
+const stats = getArchiveStats();
+
+const hadiths = [...getAllHadiths()].sort((a, b) => {
+  const numA = Number.parseInt(String(a.folio_number ?? ''), 10);
+  const numB = Number.parseInt(String(b.folio_number ?? ''), 10);
+  const hasA = Number.isFinite(numA);
+  const hasB = Number.isFinite(numB);
+  if (hasA && hasB && numA !== numB) return numA - numB;
+  if (hasA && !hasB) return -1;
+  if (!hasA && hasB) return 1;
+  return a.slug.localeCompare(b.slug, 'en');
+});
+
+const collectionCounts: Record<ShowcaseCollectionKey, number> = {
+  all: 0,
+  'nawawi-40': 0,
+  bukhari: 0,
+  muslim: 0,
+  ahmad: 0,
+};
+
+const enriched = hadiths.map((hadith, idx) => {
+  const keys = getFolioCollectionKeys(hadith);
+  for (const key of keys) {
+    collectionCounts[key] += 1;
+  }
+  return {
+    hadith,
+    idx,
+    keys,
+    badges: getFolioCollectionBadges(hadith, lang),
+  };
+});
+
+function formatFolioCode(raw?: string | number, fallbackIdx = 0): string {
+  const parsed = Number.parseInt(String(raw ?? ''), 10);
+  if (Number.isFinite(parsed) && parsed > 0) {
+    return String(parsed).padStart(2, '0');
+  }
+  return String(fallbackIdx + 1).padStart(2, '0');
+}
+
+function getVerdictBadge(hadith: NormalizedHadithBundle): {
+  text: string;
+  title: string;
+  dataGrade: string;
+} {
+  const rulingMeta = getHadithRulingMeta(hadith.grade?.level, lang);
+  const fullLabel = (isRtl ? hadith.grade?.label_ar : hadith.grade?.label_en) || rulingMeta.shortLabel;
+  return {
+    text: rulingMeta.shortLabel,
+    title: fullLabel,
+    dataGrade: rulingMeta.dataGrade,
+  };
+}
+
+function getCompactMeta(hadith: NormalizedHadithBundle): string {
+  const routesCount = hadith.routes.length;
+  const statusCounts = countRouteStatuses(hadith.routes);
+  const census = hadith.companion_census;
+  const mappedCount =
+    typeof census?.mapped_count === 'number'
+      ? census.mapped_count
+      : typeof census?.documented_count === 'number'
+        ? census.documented_count
+        : null;
+  const auditedTotal =
+    typeof census?.audited_sahih_hasan_total === 'number'
+      ? census.audited_sahih_hasan_total
+      : null;
+
+  const parts: string[] = [];
+
+  if (isRtl) {
+    parts.push(formatArabicRoutes(routesCount));
+    if (mappedCount !== null) {
+      if (auditedTotal !== null && auditedTotal > 0) {
+        parts.push(`${mappedCount} من ${auditedTotal} ${formatArabicCompanionWord(auditedTotal)}`);
+      } else {
+        parts.push(`${mappedCount} ${mappedCount === 1 ? 'صحابي' : 'صحابة'}`);
+      }
+    } else if (statusCounts.uncounted > 0) {
+      const c = statusCounts.counted;
+      parts.push(
+        c === 1
+          ? 'طريق معتبر واحد'
+          : c === 2
+            ? 'طريقان معتبران'
+            : c === 0 || (c >= 3 && c <= 10)
+              ? `${c} طرق معتبرة`
+              : `${c} طريقا معتبرا`,
+      );
+    }
+  } else {
+    parts.push(`${routesCount} ${routesCount === 1 ? 'route' : 'routes'}`);
+    if (mappedCount !== null) {
+      if (auditedTotal !== null && auditedTotal > 0) {
+        parts.push(`${mappedCount}/${auditedTotal} ${auditedTotal === 1 ? 'Companion' : 'Companions'}`);
+      } else {
+        parts.push(`${mappedCount} ${mappedCount === 1 ? 'Companion' : 'Companions'}`);
+      }
+    } else if (statusCounts.uncounted > 0) {
+      parts.push(`${statusCounts.counted} standalone`);
+    }
+  }
+
+  return parts.join(' · ');
+}
+
+function formatArabicStudiesGen(count: number): string {
+  if (count === 1) return 'دراسة واحدة';
+  if (count === 2) return 'دراستين';
+  if (count === 0 || (count >= 3 && count <= 10)) return `${count} دراسات`;
+  return `${count} دراسة`;
+}
+
+const totalFolios = hadiths.length;
+const initialEnd = Math.min(PAGE_SIZE, totalFolios);
+const totalPages = Math.max(1, Math.ceil(totalFolios / PAGE_SIZE));
+const initialRangeText = isRtl
+  ? `عرض 1 إلى ${initialEnd} من ${formatArabicStudiesGen(totalFolios)}`
+  : `Showing 1 to ${initialEnd} of ${totalFolios} folios`;
+
+const narratorsHref = isRtl ? '/ar/narrators/' : '/narrators/';
+const narratorRecordsPhraseAr =
+  stats.narratorRecords === 1
+    ? 'راوٍ واحد'
+    : stats.narratorRecords === 2
+      ? 'راويين'
+      : stats.narratorRecords === 0 || (stats.narratorRecords >= 3 && stats.narratorRecords <= 10)
+        ? `${stats.narratorRecords} رواة`
+        : `${stats.narratorRecords} راويا`;
+const spotlightText = isRtl
+  ? `تصفح ${stats.companionRecords} من الصحابة و${narratorRecordsPhraseAr} مع أقوال الأئمة الموثقة ←`
+  : `Browse ${stats.companionRecords} Companions and ${stats.narratorRecords} narrators with attributed imam verdicts →`;
+---
+
+<div class="library-shell" dir={isRtl ? 'rtl' : 'ltr'}>
+  <section class="library-masthead">
+    <p class="masthead-kicker">
+      {isRtl
+        ? 'أطلس أسانيد الحديث النبوي'
+        : 'Bilingual Hadith Chain Atlas'}
+    </p>
+    <h1 class="masthead-title">
+      {isRtl ? SITE_NAME_AR : SITE_NAME_EN}
+    </h1>
+    <p class="masthead-subtitle">
+      {isRtl
+        ? 'أسانيد تفاعلية وتراجم الرواة (علم الرجال) من المصادر الأصيلة.'
+        : 'Interactive chains of transmission (الإسناد) and classical narrator evaluations (علم الرجال).'}
+    </p>
+
+    <div class="masthead-divider" aria-hidden="true">
+      <img src="/visual-kit/svg/hairline-divider.svg" alt="" width="600" height="24" />
+    </div>
+
+    <SearchBox lang={lang} />
+  </section>
+
+  <ChainShowcase lang={lang} />
+
+  <section
+    class="catalog-wrap"
+    aria-labelledby="published-folios-heading"
+    data-atlas-catalog
+    data-lang={lang}
+    data-page-size={String(PAGE_SIZE)}
+  >
+    <header class="catalog-group-head">
+      <h2 id="published-folios-heading">
+        {isRtl ? 'الدراسات المنشورة' : 'Published Folios'}
+      </h2>
+      <p>
+        {isRtl
+          ? 'دراسات موثقة متعددة الأسانيد مع شجرة إسناد تفاعلية، وثبت للرواة، ومقارنة واضحة بين المنهجين.'
+          : 'Verified multi-chain studies with an interactive diagram, narrator register, and dual-lens audit.'}
+      </p>
+    </header>
+
+    <div class="catalog-controls">
+      <div
+        class="collection-tabs"
+        role="tablist"
+        aria-label={isRtl ? 'تصفية حسب المصدر' : 'Filter folios by collection'}
+      >
+        {SHOWCASE_COLLECTIONS.map((col, idx) => (
+          <button
+            type="button"
+            class:list={['collection-tab', { 'is-active': idx === 0 }]}
+            role="tab"
+            aria-selected={idx === 0 ? 'true' : 'false'}
+            data-collection-tab={col.key}
+          >
+            <span>{isRtl ? col.label_ar : col.label_en}</span>
+            <span class="collection-tab-count" dir="ltr">
+              {collectionCounts[col.key]}
+            </span>
+          </button>
+        ))}
+      </div>
+
+      <div class="catalog-bar">
+        <p class="catalog-range" data-catalog-range aria-live="polite">
+          {initialRangeText}
+        </p>
+
+        <div class="catalog-sort-wrap">
+          <label class="catalog-sort-label" for="catalog-sort-select">
+            {isRtl ? 'الترتيب:' : 'Sort:'}
+          </label>
+          <select id="catalog-sort-select" class="catalog-sort-select" data-catalog-sort>
+            <option value="folio">{isRtl ? 'رقم الدراسة' : 'Folio #'}</option>
+            <option value="routes">{isRtl ? 'الأكثر طرقا' : 'Most Routes'}</option>
+            <option value="updated">{isRtl ? 'الأحدث تحديثا' : 'Recently Updated'}</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <ol class="folio-grid" data-folio-grid>
+      {enriched.map(({ hadith, idx, keys, badges }) => {
+        const folioCode = formatFolioCode(hadith.folio_number, idx);
+        const folioNum = Number.parseInt(String(hadith.folio_number ?? idx + 1), 10) || idx + 1;
+        const folioHref = isRtl ? `/ar/hadith/${hadith.slug}/` : `/hadith/${hadith.slug}/`;
+        const verdict = getVerdictBadge(hadith);
+        const scope = getSampleScopeLabels(hadith, lang);
+        const icmaResult =
+          hadith.sample_scope === 'exhaustive_bundle'
+            ? hadith.icma_lens?.result
+            : undefined;
+        const icmaMeta = icmaResult
+          ? getIcmaOutcomeMeta(icmaResult.outcome, lang)
+          : null;
+        const metaSummary = getCompactMeta(hadith);
+        const updatedDate =
+          typeof hadith.updated_at === 'string' && hadith.updated_at.trim()
+            ? hadith.updated_at.trim().slice(0, 10)
+            : '';
+        const previewText =
+          (isRtl ? hadith.subtitle_ar : hadith.subtitle_en) ||
+          (isRtl ? hadith.matn_ar : hadith.matn_en) ||
+          '';
+
+        return (
+          <li
+            class="folio-card"
+            data-folio-card
+            data-collections={keys.join('|')}
+            data-folio={String(folioNum)}
+            data-routes={String(hadith.routes.length)}
+            data-updated={updatedDate}
+            hidden={idx >= PAGE_SIZE}
+          >
+            <div class="folio-card-top">
+              <span class="folio-card-code" dir="ltr">
+                {isRtl ? `الدراسة ${folioCode}` : `F${folioCode}`}
+              </span>
+              <span class="folio-scope-badge" data-grade={verdict.dataGrade} title={verdict.title}>
+                {verdict.text}
+              </span>
+              {icmaResult && icmaMeta && (
+                <span
+                  class="icma-card-badge"
+                  data-icma-outcome={icmaResult.outcome}
+                  title={isRtl ? icmaResult.verdict_ar : icmaResult.verdict_en}
+                >
+                  {isRtl ? icmaMeta.shortLabel : `ICMA: ${icmaMeta.shortLabel}`}
+                </span>
+              )}
+              {!icmaResult && (
+                <span class={scope.isComprehensive ? 'scope-chip scope-chip--comprehensive' : 'scope-chip'}>
+                  {scope.chip}
+                </span>
+              )}
+            </div>
+
+            <h3 class="folio-card-title">
+              <a href={folioHref}>
+                {isRtl ? hadith.title_ar : hadith.title_en}
+              </a>
+            </h3>
+
+            {previewText && (
+              <p class="folio-card-sub">{previewText}</p>
+            )}
+
+            <div class="folio-card-bottom">
+              <p class="folio-card-meta">{metaSummary}</p>
+
+              {badges.length > 0 && (
+                <ul class="folio-collection-pills" aria-label={isRtl ? 'المصادر' : 'Collections'}>
+                  {badges.map((badge) => (
+                    <li class="folio-collection-pill" data-collection={badge.key}>
+                      {badge.label}
+                    </li>
+                  ))}
+                </ul>
+              )}
+
+              <div class="folio-card-foot">
+                {updatedDate ? (
+                  <time class="folio-card-date" datetime={updatedDate} dir="ltr">
+                    {updatedDate}
+                  </time>
+                ) : (
+                  <span />
+                )}
+                <a href={folioHref} class="folio-card-link">
+                  {isRtl ? 'تصفح الدراسة ←' : 'Open folio →'}
+                </a>
+              </div>
+            </div>
+          </li>
+        );
+      })}
+    </ol>
+
+    <nav
+      class="catalog-pagination"
+      data-catalog-pagination
+      aria-label={isRtl ? 'ترقيم صفحات الدراسات' : 'Folio pages'}
+      hidden={totalPages <= 1}
+    >
+      <button
+        type="button"
+        class="page-btn page-btn--nav"
+        data-page-prev
+        disabled
+      >
+        {isRtl ? 'السابق' : 'Prev'}
+      </button>
+
+      <div class="page-numbers" data-page-numbers>
+        {Array.from({ length: totalPages }, (_, i) => i + 1).map((num) => (
+          <button
+            type="button"
+            class:list={['page-btn', { 'is-active': num === 1 }]}
+            data-page-num={num}
+            aria-current={num === 1 ? 'page' : undefined}
+          >
+            {num}
+          </button>
+        ))}
+      </div>
+
+      <button
+        type="button"
+        class="page-btn page-btn--nav"
+        data-page-next
+        disabled={totalPages <= 1}
+      >
+        {isRtl ? 'التالي' : 'Next'}
+      </button>
+    </nav>
+
+    <aside
+      class="narrators-spotlight"
+      aria-label={isRtl ? 'دليل الصحابة والرواة' : 'Companions and Narrators directory'}
+    >
+      <a href={narratorsHref} class="narrators-spotlight-link">
+        {spotlightText}
+      </a>
+    </aside>
+  </section>
+
+  <ArchiveLedger lang={lang} />
+
+  <RoadmapStrip lang={lang} />
+</div>
+
+<script>
+  const VALID_COLLECTIONS = new Set(['all', 'nawawi-40', 'bukhari', 'muslim', 'ahmad']);
+  const VALID_SORTS = new Set(['folio', 'routes', 'updated']);
+
+  document.querySelectorAll<HTMLElement>('[data-atlas-catalog]').forEach((root) => {
+    const isAr = root.dataset.lang === 'ar';
+    const pageSize = Math.max(1, Number(root.dataset.pageSize || '9'));
+    const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-collection-tab]'));
+    const sortSelect = root.querySelector<HTMLSelectElement>('[data-catalog-sort]');
+    const rangeEl = root.querySelector<HTMLElement>('[data-catalog-range]');
+    const gridEl = root.querySelector<HTMLElement>('[data-folio-grid]');
+    const cards = Array.from(root.querySelectorAll<HTMLLIElement>('[data-folio-card]'));
+    const paginationEl = root.querySelector<HTMLElement>('[data-catalog-pagination]');
+    const prevBtn = root.querySelector<HTMLButtonElement>('[data-page-prev]');
+    const nextBtn = root.querySelector<HTMLButtonElement>('[data-page-next]');
+    const numbersEl = root.querySelector<HTMLElement>('[data-page-numbers]');
+
+    let activeCollection = 'all';
+    let activeSort = 'folio';
+    let currentPage = 1;
+
+    const readParams = () => {
+      const params = new URLSearchParams(window.location.search);
+      const col = params.get('collection') || 'all';
+      activeCollection = VALID_COLLECTIONS.has(col) ? col : 'all';
+
+      const sort = params.get('sort') || 'folio';
+      activeSort = VALID_SORTS.has(sort) ? sort : 'folio';
+
+      const parsedPage = Number.parseInt(params.get('page') || '1', 10);
+      currentPage = Number.isFinite(parsedPage) && parsedPage > 0 ? parsedPage : 1;
+    };
+
+    const syncUrl = () => {
+      const next = new URLSearchParams(window.location.search);
+      if (activeCollection === 'all') next.delete('collection');
+      else next.set('collection', activeCollection);
+
+      if (activeSort === 'folio') next.delete('sort');
+      else next.set('sort', activeSort);
+
+      if (currentPage <= 1) next.delete('page');
+      else next.set('page', String(currentPage));
+
+      const query = next.toString();
+      const target = query ? `${window.location.pathname}?${query}` : window.location.pathname;
+      window.history.replaceState(null, '', target);
+    };
+
+    const syncControls = () => {
+      tabs.forEach((tab) => {
+        const selected = tab.dataset.collectionTab === activeCollection;
+        tab.classList.toggle('is-active', selected);
+        tab.setAttribute('aria-selected', selected ? 'true' : 'false');
+      });
+      if (sortSelect) {
+        sortSelect.value = activeSort;
+      }
+    };
+
+    const renderPageButtons = (totalPages: number) => {
+      if (!numbersEl) return;
+      numbersEl.textContent = '';
+      for (let i = 1; i <= totalPages; i += 1) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = i === currentPage ? 'page-btn is-active' : 'page-btn';
+        btn.dataset.pageNum = String(i);
+        btn.textContent = String(i);
+        if (i === currentPage) {
+          btn.setAttribute('aria-current', 'page');
+        }
+        btn.addEventListener('click', () => {
+          if (currentPage === i) return;
+          currentPage = i;
+          render();
+          syncUrl();
+          root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        numbersEl.appendChild(btn);
+      }
+    };
+
+    const render = () => {
+      const sorted = cards.slice().sort((a, b) => {
+        if (activeSort === 'routes') {
+          const diff = Number(b.dataset.routes || '0') - Number(a.dataset.routes || '0');
+          if (diff !== 0) return diff;
+        } else if (activeSort === 'updated') {
+          const ua = a.dataset.updated || '';
+          const ub = b.dataset.updated || '';
+          if (ua !== ub) return ub.localeCompare(ua, 'en');
+        }
+        return Number(a.dataset.folio || '0') - Number(b.dataset.folio || '0');
+      });
+
+      const matching: HTMLLIElement[] = [];
+      for (const card of sorted) {
+        const colTokens = (card.dataset.collections || '').split('|');
+        const matches = activeCollection === 'all' || colTokens.includes(activeCollection);
+        if (matches) matching.push(card);
+      }
+
+      const totalMatching = matching.length;
+      const totalPages = Math.max(1, Math.ceil(totalMatching / pageSize));
+      if (currentPage > totalPages) currentPage = totalPages;
+      if (currentPage < 1) currentPage = 1;
+
+      const startIdx = (currentPage - 1) * pageSize;
+      const endIdx = Math.min(startIdx + pageSize, totalMatching);
+      const visibleSet = new Set(matching.slice(startIdx, endIdx));
+
+      const frag = document.createDocumentFragment();
+      for (const card of sorted) {
+        card.hidden = !visibleSet.has(card);
+        frag.appendChild(card);
+      }
+      gridEl?.appendChild(frag);
+
+      if (rangeEl) {
+        if (totalMatching === 0) {
+          rangeEl.textContent = isAr ? 'لا توجد دراسات مطابقة.' : 'No matching folios.';
+        } else {
+          const studyPhrase =
+            totalMatching === 1
+              ? 'دراسة واحدة'
+              : totalMatching === 2
+                ? 'دراستين'
+                : totalMatching >= 3 && totalMatching <= 10
+                  ? `${totalMatching} دراسات`
+                  : `${totalMatching} دراسة`;
+          rangeEl.textContent = isAr
+            ? `عرض ${startIdx + 1} إلى ${endIdx} من ${studyPhrase}`
+            : `Showing ${startIdx + 1} to ${endIdx} of ${totalMatching} folios`;
+        }
+      }
+
+      if (paginationEl) {
+        paginationEl.hidden = totalPages <= 1;
+      }
+      if (prevBtn) {
+        prevBtn.disabled = currentPage <= 1;
+      }
+      if (nextBtn) {
+        nextBtn.disabled = currentPage >= totalPages;
+      }
+      renderPageButtons(totalPages);
+      syncControls();
+    };
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const key = tab.dataset.collectionTab || 'all';
+        if (!VALID_COLLECTIONS.has(key) || key === activeCollection) return;
+        activeCollection = key;
+        currentPage = 1;
+        render();
+        syncUrl();
+      });
+    });
+
+    sortSelect?.addEventListener('change', () => {
+      const val = sortSelect.value;
+      if (!VALID_SORTS.has(val)) return;
+      activeSort = val;
+      currentPage = 1;
+      render();
+      syncUrl();
+    });
+
+    prevBtn?.addEventListener('click', () => {
+      if (currentPage <= 1) return;
+      currentPage -= 1;
+      render();
+      syncUrl();
+      root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    nextBtn?.addEventListener('click', () => {
+      currentPage += 1;
+      render();
+      syncUrl();
+      root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    window.addEventListener('popstate', () => {
+      readParams();
+      render();
+    });
+
+    readParams();
+    render();
+  });
+</script>
