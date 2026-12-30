@@ -126,6 +126,7 @@ export interface NarratorVerification {
 export interface CanonicalNarratorProfile {
   id: string;
   slug: string;
+  rijal_db_id?: number | null;
   former_slugs: string[];
   legacy_ids: string[];
   group: NarratorGroup;
