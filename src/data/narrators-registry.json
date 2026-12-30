@@ -24584,7 +24584,8 @@
           "https://app.turath.io/book/25864?page=107",
           "https://app.turath.io/book/96955?page=256",
           "https://app.turath.io/book/127715?page=379",
-          "https://app.turath.io/book/151099?page=150"
+          "https://app.turath.io/book/151099?page=150",
+          "https://app.turath.io/book/3722?page=9308"
         ]
       },
       "verdicts": [
@@ -24676,6 +24677,21 @@
           "source_en": "al-Irshad of al-Khalili 1/233",
           "source_ar": "الإرشاد للخليلي 1/233",
           "turath_url": "https://app.turath.io/book/12993?page=97",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v7",
+          "imam_en": "Yahya ibn Ma'in (and Tahrir Taqrib al-Tahdhib)",
+          "imam_ar": "يحيى بن معين (وتحرير تقريب التهذيب)",
+          "imam_death_ah": 233,
+          "stance": "conditional",
+          "quote_ar": "قال يحيى: كان عالما بابن جريج",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability: Yahya ibn Ma'in highlighted his expertise specifically in Ibn Jurayj (Tahdhib al-Kamal, 18/274), and Tahrir Taqrib al-Tahdhib (#4160, 2/379) describes him as among the very firmest authorities in Ibn Jurayj, attributing harsher criticism largely to his Irja' views.",
+          "summary_ar": "الأثبتية النسبية: نص يحيى بن معين على أنه كان عالما بابن جريج (تهذيب الكمال، 18/274)، ووصفه مؤلفا تحرير تقريب التهذيب (رقم 4160، 2/379) بأنه من أثبت الناس في ابن جريج، وأن تضعيفه إنما نشأ غالبا من جهة الإرجاء.",
+          "source_en": "Tahdhib al-Kamal (18/274); Tahrir Taqrib al-Tahdhib #4160 (2/379)",
+          "source_ar": "تهذيب الكمال (18/274)؛ تحرير تقريب التهذيب رقم 4160 (2/379)",
+          "turath_url": "https://app.turath.io/book/3722?page=9308",
           "verification_status": "verified"
         }
       ],
@@ -25587,9 +25603,9 @@
       "notes_en": "Son of the Companion; trustworthy but heard only a little from his father, and critics discussed his narration from him because of his youth. This is the main question mark on the five Simak routes (R31, R32, R36, R37, R39). Not to be confused with al-Mas'udi. Route numbers are those of the Hadith \"Whoever Deliberately Lies Against Me\".",
       "notes_ar": "ابن الصحابي، ثقة سمع من أبيه شيئا يسيرا، وتكلموا في روايته عنه لصغره، وهذه علة طرق سماك الخمسة (R31 وR32 وR36 وR37 وR39). ولا يخلط بالمسعودي. أرقام الطرق هي أرقام حديث «من كذب علي متعمدا فليتبوأ مقعده من النار».",
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Listed by Ibn Hajar in Tier 3 of Tabaqat al-Mudallisin (#79, p. 40). Critics debated the extent of his direct audition from his father 'Abd Allah ibn Mas'ud; most of his reports from him appear without explicit hearing.",
+        "tadlis_note_ar": "أورده ابن حجر في المرتبة الثالثة من طبقات المدلسين (رقم 79، ص 40). اختلف النقاد في مقدار سماعه المباشر من أبيه عبد الله بن مسعود، ومعظم رواياته عنه بالعنعنة.",
         "ikhtilat": false,
         "ikhtilat_note_en": null,
         "ikhtilat_note_ar": null,
@@ -25616,7 +25632,8 @@
           "https://app.turath.io/book/3722?page=239",
           "https://app.turath.io/book/8609?page=344",
           "https://app.turath.io/book/25864?page=223",
-          "https://app.turath.io/book/127715?page=332"
+          "https://app.turath.io/book/127715?page=332",
+          "https://app.turath.io/book/1186?page=38"
         ]
       },
       "verdicts": [
@@ -26330,9 +26347,9 @@
       "notes_en": "Trustworthy memoriser and author of the Musannaf, who went blind late in life and then changed. He gives Ahmad a Sufyan chain from Suhayl by referral to the wording of #16940 (R11). He narrated from both Sufyans, so this Sufyan is taken as al-Thawri only on the Risalah editors' note [Needs Primary Verification]. Route numbers are those of the Hadith \"Religion Is Sincere Goodwill\".",
       "notes_ar": "ثقة حافظ صاحب المصنف، عمي في آخر عمره فتغير. روى لأحمد إسنادا عن سفيان عن سهيل بالإحالة على لفظ الحديث 16940 (R11). وقد روى عن السفيانين، فحمل سفيان هنا على الثوري مبني على تعليق محققي الرسالة وحده [بحاجة إلى تحقيق من المصدر]. أرقام الطرق هي أرقام حديث «الدين النصيحة».",
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Listed by Ibn Hajar in Tier 2 of Tabaqat al-Mudallisin (#58, p. 34), whose concealment is rare and tolerated by the Imams. Ibn Hajar also records that 'Abd al-Razzaq disavowed frequent concealment, noting he may have meant denying excess like Baqiyyah ibn al-Walid.",
+        "tadlis_note_ar": "أورده ابن حجر في المرتبة الثانية من طبقات المدلسين (رقم 58، ص 34)، ممن احتمل الأئمة تدليسه لقلته. وذكر ابن حجر عنه التبري من التدليس، واحتمل أنه أراد نفي الإكثار منه بقرينة ذكر بقية بن الوليد.",
         "ikhtilat": true,
         "ikhtilat_note_en": "Taqrib: he went blind late in life and then changed (عمي في آخر عمره فتغير). When Ahmad heard from him was not checked in a primary source [Needs Primary Verification].",
         "ikhtilat_note_ar": "التقريب: عمي في آخر عمره فتغير. ولم يراجع في مصدر أصلي وقت سماع أحمد منه [بحاجة إلى تحقيق من المصدر].",
@@ -26371,7 +26388,8 @@
           "https://app.turath.io/book/12579?page=538",
           "https://app.turath.io/book/36515?page=266",
           "https://app.turath.io/book/96955?page=248",
-          "https://app.turath.io/book/127715?page=360"
+          "https://app.turath.io/book/127715?page=360",
+          "https://app.turath.io/book/1186?page=31"
         ]
       },
       "verdicts": [
@@ -28853,7 +28871,8 @@
           "https://app.turath.io/book/8609?page=624",
           "https://app.turath.io/book/8682?page=289",
           "https://app.turath.io/book/96955?page=454",
-          "https://app.turath.io/book/127715?page=160"
+          "https://app.turath.io/book/127715?page=160",
+          "https://app.turath.io/book/3722?page=17805"
         ]
       },
       "verdicts": [
@@ -28885,6 +28904,21 @@
           "source_en": "Mizan al-I'tidal #10016 (4/499)",
           "source_ar": "ميزان الاعتدال رقم 10016 (4/499)",
           "turath_url": "https://app.turath.io/book/1692?page=2529",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v3",
+          "imam_en": "Muhammad ibn 'Abd Allah ibn Numayr",
+          "imam_ar": "محمد بن عبد الله بن نمير",
+          "imam_death_ah": 234,
+          "stance": "conditional",
+          "quote_ar": "سمعت محمد بن عبد الله بن نمير يضعف أبا بكر بن عياش في الحديث. قلت: كيف حاله في الأعمش؟ قال: هو ضعيف في الأعمش وغيره",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability: Asked by 'Uthman ibn Sa'id al-Darimi specifically about Abu Bakr ibn 'Ayyash in al-A'mash, Ibn Numayr graded him weak in al-A'mash and others.",
+          "summary_ar": "الأثبتية النسبية: سأل عثمان بن سعيد الدارمي محمد بن عبد الله بن نمير عن حال أبي بكر بن عياش في الأعمش فقال: هو ضعيف في الأعمش وغيره.",
+          "source_en": "Tahdhib al-Kamal (33/132 to 133)",
+          "source_ar": "تهذيب الكمال (33/132 إلى 133)",
+          "turath_url": "https://app.turath.io/book/3722?page=17805",
           "verification_status": "verified"
         }
       ],
@@ -37490,9 +37524,9 @@
       "notes_en": "Truthful, and al-A'mash's source for Jabir (R25, R26). Ibn 'Uyaynah and Shu'bah say what he has from Jabir is a written sheet, and Shu'bah counts only four Hadiths heard directly; against that he says he lived beside Jabir in Makkah for six months. Route numbers are those of the Hadith \"I Have Been Commanded to Fight the People Until They Testify\".",
       "notes_ar": "صدوق، وهو شيخ الأعمش عن جابر (R25 وR26). قال ابن عيينة وشعبة: حديثه عن جابر صحيفة، وقال شعبة لم يسمع منه إلا أربعة أحاديث، ويقابله قوله: جاورت جابرا بمكة ستة أشهر. أرقام الطرق هي أرقام حديث «أمرت أن أقاتل الناس حتى يشهدوا».",
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Listed by Ibn Hajar in Tier 3 of Tabaqat al-Mudallisin (#75, p. 39), described as known for concealment by al-Daraqutni and others. Shu'bah counted only four reports he heard directly from Jabir ibn 'Abd Allah.",
+        "tadlis_note_ar": "أورده ابن حجر في المرتبة الثالثة من طبقات المدلسين (رقم 75، ص 39)، ووصفه الدارقطني وغيره بالتدليس. وقد حصر شعبة سماعه المباشر من جابر بن عبد الله في أربعة أحاديث.",
         "ikhtilat": false,
         "ikhtilat_note_en": null,
         "ikhtilat_note_ar": null,
@@ -37527,7 +37561,8 @@
           "https://app.turath.io/book/25864?page=107",
           "https://app.turath.io/book/25864?page=202",
           "https://app.turath.io/book/36515?page=85",
-          "https://app.turath.io/book/127715?page=160"
+          "https://app.turath.io/book/127715?page=160",
+          "https://app.turath.io/book/1186?page=37"
         ]
       },
       "verdicts": [
@@ -52925,7 +52960,8 @@
           "https://app.turath.io/book/8609?page=285",
           "https://app.turath.io/book/11083?page=147",
           "https://app.turath.io/book/36515?page=100",
-          "https://app.turath.io/book/127715?page=165"
+          "https://app.turath.io/book/127715?page=165",
+          "https://app.turath.io/book/1278?page=4551"
         ]
       },
       "verdicts": [
@@ -52957,6 +52993,21 @@
           "source_en": "Mizan al-I'tidal #4068 (2/357)",
           "source_ar": "ميزان الاعتدال رقم 4068 (2/357)",
           "turath_url": "https://app.turath.io/book/1692?page=1024",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v3",
+          "imam_en": "Ibn Qani' (citing Hammad ibn Salamah)",
+          "imam_ar": "ابن قانع عن حماد بن سلمة",
+          "imam_death_ah": 351,
+          "stance": "conditional",
+          "quote_ar": "وقال ابن قانع: قال حماد بن سلمة: خلط عاصم في آخر عمره",
+          "is_verbatim_quote": true,
+          "summary_en": "An isolated report of late-life memory change is cited via Ibn Qani' (Tahdhib al-Tahdhib, 6/274) and listed in the modern editor's appendix of al-Kawakib al-Nayyirat (p. 473, not Ibn al-Kayyal's core text). However, Mughaltay's printed edition (Ikmal Tahdhib al-Kamal, 7/100) corrupts the verb to say Hammad himself became confused, and both Taqrib and Tahrir (2/165) omit any late-life confusion claim. Therefore no unqualified confusion flag is set.",
+          "summary_ar": "نقل عن ابن قانع قوله عن حماد بن سلمة إن عاصما خلط في آخر عمره (تهذيب التهذيب، 6/274)، وأدرجه محقق الكواكب النيرات في الملحق الأول (ص 473) لا في أصل الكتاب. غير أن طبعة مغلطاي (إكمال تهذيب الكمال، 7/100) تصحف فيها اللفظ إلى «كان حماد بن سلمة خلط»، ولم يذكره ابن حجر في التقريب ولا مؤلفا التحرير (2/165)، لذلك لم يفعل وسم الاختلاط المطلق.",
+          "source_en": "Tahdhib al-Tahdhib (6/274); al-Kawakib al-Nayyirat appendix (p. 473); Ikmal Tahdhib al-Kamal (7/100); Tahrir Taqrib al-Tahdhib (2/165)",
+          "source_ar": "تهذيب التهذيب (6/274)؛ ملحق الكواكب النيرات (ص 473)؛ إكمال تهذيب الكمال (7/100)؛ تحرير تقريب التهذيب (2/165)",
+          "turath_url": "https://app.turath.io/book/1278?page=4551",
           "verification_status": "verified"
         }
       ],
@@ -59460,7 +59511,8 @@
           "https://app.turath.io/book/8609?page=178",
           "https://app.turath.io/book/12579?page=35",
           "https://app.turath.io/book/13056?page=590",
-          "https://app.turath.io/book/127715?page=318"
+          "https://app.turath.io/book/127715?page=318",
+          "https://app.turath.io/book/127715?page=313"
         ]
       },
       "verdicts": [
@@ -59522,6 +59574,21 @@
           "source_en": "Mizan al-I'tidal 1/590",
           "source_ar": "ميزان الاعتدال 1/590",
           "turath_url": "https://app.turath.io/book/1692?page=590",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v5",
+          "imam_en": "Ibn Hajar al-Asqalani",
+          "imam_ar": "ابن حجر العسقلاني",
+          "imam_death_ah": 852,
+          "stance": "conditional",
+          "quote_ar": "ثقة عابد أثبت الناس في ثابت، وتغير حفظه بأخرة",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability: Ranked the very firmest authority in Thabit al-Bunani, with the caveat that his memory changed late in life.",
+          "summary_ar": "الأثبتية النسبية: يعد أثبت الناس في ثابت البناني، مع التنبيه على تغير حفظه في آخر عمره.",
+          "source_en": "Tahrir Taqrib al-Tahdhib #1499 (1/318)",
+          "source_ar": "تحرير تقريب التهذيب رقم 1499 (1/318)",
+          "turath_url": "https://app.turath.io/book/127715?page=313",
           "verification_status": "verified"
         }
       ],
@@ -66617,7 +66684,8 @@
           "https://app.turath.io/book/3722?page=16339",
           "https://app.turath.io/book/1692?page=2336",
           "https://app.turath.io/book/3722?page=272",
-          "https://app.turath.io/book/36515?page=156"
+          "https://app.turath.io/book/36515?page=156",
+          "https://app.turath.io/book/3722?page=16349"
         ]
       },
       "verdicts": [
@@ -66634,6 +66702,21 @@
           "source_en": "Taqrib al-Tahdhib #7312 (1/574)",
           "source_ar": "تقريب التهذيب رقم 7312 (1/574)",
           "turath_url": "https://app.turath.io/book/8609?page=500",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v2",
+          "imam_en": "Ahmad ibn Hanbal (and 'Abd al-Rahman ibn Mahdi)",
+          "imam_ar": "أحمد بن حنبل وعبد الرحمن بن مهدي",
+          "imam_death_ah": 241,
+          "stance": "conditional",
+          "quote_ar": "أثبت الناس في حصين... ليس أحد أصح حديثا عن حصين من هشيم",
+          "is_verbatim_quote": false,
+          "summary_en": "Relative reliability: Ranked the firmest authority in Husayn ibn 'Abd al-Rahman (preferred by Ibn Mahdi over al-Thawri and Shu'bah individually, and affirmed by Ahmad ibn Hanbal).",
+          "summary_ar": "الأثبتية النسبية: يعد أثبت الناس في حصين بن عبد الرحمن؛ قدمه ابن مهدي فيه على الثوري وشعبة منفردين، وأكده أحمد بن حنبل.",
+          "source_en": "Tahdhib al-Kamal (30/282)",
+          "source_ar": "تهذيب الكمال (30/282)",
+          "turath_url": "https://app.turath.io/book/3722?page=16349",
           "verification_status": "verified"
         }
       ],
@@ -71491,7 +71574,9 @@
           "https://app.turath.io/book/13056?page=1099",
           "https://app.turath.io/book/13056?page=1111",
           "https://app.turath.io/book/36515?page=319",
-          "https://app.turath.io/book/127715?page=385"
+          "https://app.turath.io/book/127715?page=385",
+          "https://app.turath.io/book/3722?page=9382",
+          "https://app.turath.io/book/736?page=6683"
         ]
       },
       "verdicts": [
@@ -71538,6 +71623,36 @@
           "source_en": "Tahdhib al-Kamal #3539 (18/338 to 18/354)",
           "source_ar": "تهذيب الكمال رقم 3539 (18/338 إلى 18/354)",
           "turath_url": "https://app.turath.io/book/3722?page=9388",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v4",
+          "imam_en": "Ahmad ibn Hanbal",
+          "imam_ar": "أحمد بن حنبل",
+          "imam_death_ah": 241,
+          "stance": "conditional",
+          "quote_ar": "عمرو بن دينار وابن جريج أثبت الناس في عطاء",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability (strong in 'Ata'): Ahmad ibn Hanbal ranked Ibn Jurayj alongside 'Amr ibn Dinar as the very firmest authorities in 'Ata' ibn Abi Rabah (and Yahya al-Qattan preferred him over Malik in Nafi').",
+          "summary_ar": "الأثبتية النسبية (في عطاء): جعله أحمد بن حنبل مع عمرو بن دينار أثبت الناس في عطاء بن أبي رباح، كما فضله يحيى القطان على مالك في نافع.",
+          "source_en": "Tahdhib al-Kamal (18/348)",
+          "source_ar": "تهذيب الكمال (18/348)",
+          "turath_url": "https://app.turath.io/book/3722?page=9382",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v5",
+          "imam_en": "Yahya ibn Ma'in",
+          "imam_ar": "يحيى بن معين",
+          "imam_death_ah": 233,
+          "stance": "conditional",
+          "quote_ar": "قلت ليحيى بن معين: فابن جريج؟ قال: ليس بشيء في الزهري",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability (weak in al-Zuhri): When asked by 'Uthman ibn Sa'id al-Darimi specifically about Ibn Jurayj's narrations from al-Zuhri, Ibn Ma'in dismissed them, contrasting sharply with his top standing in 'Ata'.",
+          "summary_ar": "الأثبتية النسبية (في الزهري): سأل عثمان بن سعيد الدارمي يحيى بن معين عن ابن جريج في الزهري فقال: ليس بشيء في الزهري، بخلاف مكانته العالية في عطاء.",
+          "source_en": "Tarikh Baghdad (12/152)",
+          "source_ar": "تاريخ بغداد (12/152)",
+          "turath_url": "https://app.turath.io/book/736?page=6683",
           "verification_status": "verified"
         }
       ],
@@ -72454,9 +72569,9 @@
       "notes_en": "Judge of Egypt whose memory became confused after his books burned; only the narrations of Ibn al-Mubarak and Ibn Wahb from him are rated sounder. His student in R25 is neither of the two. Route numbers are those of the Hadith \"Whoever Deliberately Lies Against Me\".",
       "notes_ar": "قاضي مصر، خلط بعد احتراق كتبه، ورواية ابن المبارك وابن وهب عنه أعدل من غيرهما، وتلميذه في R25 ليس أحدهما. أرقام الطرق هي أرقام حديث «من كذب علي متعمدا فليتبوأ مقعده من النار».",
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Listed by Ibn Hajar in Tier 5 of Tabaqat al-Mudallisin (#140, p. 54). Ibn Hibban noted he was righteous yet concealed weak teachers in his transmission, alongside his late-life memory confusion after his books burned.",
+        "tadlis_note_ar": "أورده ابن حجر في المرتبة الخامسة من طبقات المدلسين (رقم 140، ص 54). وقال ابن حبان: كان صالحا، ولكنه كان يدلس عن الضعفاء، مع اختلاطه في آخر عمره بعد احتراق كتبه.",
         "ikhtilat": true,
         "ikhtilat_note_en": "Confused after his books burned (خلط بعد احتراق كتبه).",
         "ikhtilat_note_ar": "خلط بعد احتراق كتبه.",
@@ -72483,7 +72598,8 @@
           "https://app.turath.io/book/7271?page=370",
           "https://app.turath.io/book/8632?page=80",
           "https://app.turath.io/book/12698?page=384",
-          "https://app.turath.io/book/151099?page=504"
+          "https://app.turath.io/book/151099?page=504",
+          "https://app.turath.io/book/1186?page=52"
         ]
       },
       "verdicts": [
@@ -75724,9 +75840,9 @@
       "notes_en": "In the Hadith \"I Have Been Commanded to Fight the People Until They Testify\": Trustworthy memoriser and jurist of Egypt. He appears in two strands: al-Zuhri's report through Yunus (R11) and the Anas report through Yahya ibn Ayyub (R21). Ibn Ma'in's reservation is about his Hadith from Ibn Jurayj, who is not his source here. In the Hadith \"Actions Are Only by Intentions\": Trustworthy Egyptian jurist and memorizer. He carries the reports of Malik (R46 to R48, R53, R90, R103, R106, R115, R148), 'Amr ibn al-Harith (R69, R101, R105), and al-Layth (R102, R107). An editor's note in Tahdhib al-Kamal quotes Ibn Sa'd that he practised concealed transmission (التدليس); his link to Malik is (عن) in R46 to R48, and he states hearing or direct report in the other routes. In the Hadith \"Whoever Deliberately Lies Against Me\": Trustworthy Egyptian jurist and memoriser; links Harun ibn Ma'ruf to 'Amr ibn al-Harith in R77 and R78.",
       "notes_ar": "في حديث «أمرت أن أقاتل الناس حتى يشهدوا»: ثقة حافظ فقيه من مصر. يقع في فرعين: حديث الزهري عن يونس (R11)، وحديث أنس عن يحيى بن أيوب (R21). وتحفظ ابن معين إنما هو في روايته عن ابن جريج، وليس شيخه هنا. في حديث «إنما الأعمال بالنيات»: فقيه مصري ثقة حافظ، حمل رواية مالك (R46 إلى R48 وR53 وR90 وR103 وR106 وR115 وR148) وعمرو بن الحارث (R69 وR101 وR105) والليث (R102 وR107). ونقل محقق تهذيب الكمال عن ابن سعد أنه كان يدلس، وقد عنعن عن مالك في R46 إلى R48، وصرح بالسماع أو الإخبار في سائر الطرق عنه. في حديث «من كذب علي متعمدا فليتبوأ مقعده من النار»: فقيه مصري ثقة حافظ عابد، وهو بين هارون بن معروف وعمرو بن الحارث في R77 وR78.",
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Listed by Ibn Hajar in Tier 1 of Tabaqat al-Mudallisin (p. 22), described as rare concealment tolerated by the Imams, citing Muhammad ibn Sa'd (al-Tabaqat al-Kubra, 7/396): trustworthy in what he explicitly stated as directly heard (حدثنا), and he practiced concealment (تدليس).",
+        "tadlis_note_ar": "أورده ابن حجر في المرتبة الأولى من طبقات المدلسين (ص 22) ممن يندر تدليسه، نقلا عن محمد بن سعد (الطبقات الكبرى، 7/396): كان كثير العلم، ثقة فيما قال: حدثنا، وكان يدلس.",
         "ikhtilat": false,
         "ikhtilat_note_en": null,
         "ikhtilat_note_ar": null,
@@ -75761,7 +75877,10 @@
           "https://app.turath.io/book/11686?page=142",
           "https://app.turath.io/book/12579?page=336",
           "https://app.turath.io/book/30743?page=293",
-          "https://app.turath.io/book/127715?page=284"
+          "https://app.turath.io/book/127715?page=284",
+          "https://app.turath.io/book/1186?page=18",
+          "https://app.turath.io/book/1278?page=5507",
+          "https://app.turath.io/book/1692?page=1189"
         ]
       },
       "verdicts": [
@@ -75793,6 +75912,21 @@
           "source_en": "Mizan al-I'tidal 2/521",
           "source_ar": "ميزان الاعتدال 2/521",
           "turath_url": "https://app.turath.io/book/1692?page=1188",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v3",
+          "imam_en": "Yahya ibn Ma'in",
+          "imam_ar": "يحيى بن معين",
+          "imam_death_ah": 233,
+          "stance": "conditional",
+          "quote_ar": "ابن وهب ليس بذاك في ابن جريج، كان يستصغر",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability: Despite his broad trustworthiness, Ibn Ma'in noted that Ibn Wahb was not at his strongest in narrations from Ibn Jurayj because he was considered young when receiving from him.",
+          "summary_ar": "الأثبتية النسبية: مع جلالته وتوثيقه، نبه يحيى بن معين على أن ابن وهب ليس بذاك في حديث ابن جريج لأنه كان يستصغر حين أخذ عنه.",
+          "source_en": "Mizan al-I'tidal (2/522)",
+          "source_ar": "ميزان الاعتدال (2/522)",
+          "turath_url": "https://app.turath.io/book/1692?page=1189",
           "verification_status": "verified"
         }
       ],
@@ -82810,9 +82944,9 @@
         "tadlis": false,
         "tadlis_note_en": null,
         "tadlis_note_ar": null,
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
+        "ikhtilat": true,
+        "ikhtilat_note_en": "Listed by Ibn al-Kayyal in al-Kawakib al-Nayyirat (#12, p. 120). Critics noted late-life memory slips when narrating from memory without his accurate written books (see Ibn Mahdi's remark cited in al-Kawakib, p. 316).",
+        "ikhtilat_note_ar": "أورده ابن الكيال في الكواكب النيرات (رقم 12، ص 120). وقد أخذ عليه بعض النقاد أوهاما في آخر عمره إذا حدث من حفظه دون كتبه المتقنة (انظر قول ابن مهدي في الكواكب، ص 316).",
         "sight_loss": false,
         "sight_loss_note_en": null,
         "sight_loss_note_ar": null,
@@ -82841,7 +82975,9 @@
           "https://app.turath.io/book/5825?page=267",
           "https://app.turath.io/book/7340?page=492",
           "https://app.turath.io/book/8682?page=289",
-          "https://app.turath.io/book/36515?page=187"
+          "https://app.turath.io/book/36515?page=187",
+          "https://app.turath.io/book/309?page=69",
+          "https://app.turath.io/book/309?page=271"
         ]
       },
       "verdicts": [
@@ -83271,12 +83407,12 @@
       "notes_en": "Trustworthy Basran; he became confused before death but did not narrate in that state. States hearing from 'Asim in R33. Distinct from his paternal uncle Jarir ibn Zayd. Route numbers are those of the Hadith \"Whoever Deliberately Lies Against Me\".",
       "notes_ar": "بصري ثقة، اختلط قبل موته لكنه لم يحدث في حال اختلاطه، وصرح بالسماع من عاصم في R33. ويميز عن عمه جرير بن زيد. أرقام الطرق هي أرقام حديث «من كذب علي متعمدا فليتبوأ مقعده من النار».",
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Listed by Ibn Hajar in Tier 1 of Tabaqat al-Mudallisin (p. 20) based on a single case cited by Yahya al-Himmani. Counterbalanced by Sulayman ibn Harb's report (al-Dhahabi, Tadhkirat al-Huffaz, 1/148) that Jarir personally condemned concealment (تدليس).",
+        "tadlis_note_ar": "أورده ابن حجر في المرتبة الأولى من طبقات المدلسين (ص 20) لوصف يحيى الحماني له بذلك في حديث واحد. ويقابل ذلك ما رواه سليمان بن حرب (تذكرة الحفاظ للذهبي، 1/148) أن جريرا ذكر التدليس فعابه.",
+        "ikhtilat": true,
+        "ikhtilat_note_en": "Memory changed before his death in 170 AH, but his confusion did not impair his Hadith because he was shielded and did not narrate in that state (Taqrib #911, p. 138; al-Kawakib #11, pp. 111, 317).",
+        "ikhtilat_note_ar": "تغير حفظه قبل موته سنة 170 هـ، غير أن تغيره لم يضر حديثه لأنه حجب ولم يحدث في حال اختلاطه (تقريب التهذيب، رقم 911، ص 138؛ الكواكب النيرات، رقم 11، ص 111 وص 317).",
         "sight_loss": false,
         "sight_loss_note_en": null,
         "sight_loss_note_ar": null,
@@ -83307,7 +83443,11 @@
           "https://app.turath.io/book/8682?page=384",
           "https://app.turath.io/book/13056?page=1087",
           "https://app.turath.io/book/96955?page=61",
-          "https://app.turath.io/book/127715?page=212"
+          "https://app.turath.io/book/127715?page=212",
+          "https://app.turath.io/book/1186?page=16",
+          "https://app.turath.io/book/1583?page=143",
+          "https://app.turath.io/book/309?page=60",
+          "https://app.turath.io/book/309?page=272"
         ]
       },
       "verdicts": [
@@ -87441,7 +87581,8 @@
           "https://app.turath.io/book/8682?page=278",
           "https://app.turath.io/book/11083?page=106",
           "https://app.turath.io/book/36515?page=373",
-          "https://app.turath.io/book/127715?page=420"
+          "https://app.turath.io/book/127715?page=420",
+          "https://app.turath.io/book/3722?page=15076"
         ]
       },
       "verdicts": [
@@ -87459,6 +87600,21 @@
           "source_ar": "تقريب التهذيب رقم 6908 (ص 547)",
           "turath_url": null,
           "verification_status": "preliminary"
+        },
+        {
+          "id": "v2",
+          "imam_en": "Early Hadith Critics (cited in Tahdhib al-Kamal)",
+          "imam_ar": "نقاد الحديث (في تهذيب الكمال)",
+          "imam_death_ah": null,
+          "stance": "conditional",
+          "quote_ar": "أثبت الناس في إبراهيم منصور",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability: Recorded as the very firmest authority in the transmissions of Ibrahim al-Nakha'i.",
+          "summary_ar": "الأثبتية النسبية: نص النقاد على أن منصورا أثبت الناس في إبراهيم النخعي.",
+          "source_en": "Tahdhib al-Kamal (28/100)",
+          "source_ar": "تهذيب الكمال (28/100)",
+          "turath_url": "https://app.turath.io/book/3722?page=15076",
+          "verification_status": "verified"
         }
       ],
       "disagreement": {
@@ -110293,9 +110449,9 @@
       "notes_en": "In the Hadith \"What I Have Forbidden You, Avoid\": Gives the shortest text from al-A'mash (R16), without what you are able and without the reason. The entries read do not say whether Ibn Abi Shaybah heard him before or after his memory changed. In the Hadith \"Whoever Deliberately Lies Against Me\": Truthful judge whose memory weakened after he took the judgeship of Kufah; the al-Shathri editor grades R39 good (حسن) because Sharik and Simak are both truthful. He carries R36 and R39 to Ibn Abi Shaybah.",
       "notes_ar": "في حديث «ما نهيتكم عنه فاجتنبوه»: روى أقصر الألفاظ عن الأعمش (R16)، دون: ما استطعتم، ودون التعليل. ولم تنص التراجم المقروءة على سماع ابن أبي شيبة منه أقبل تغير حفظه أم بعده. في حديث «من كذب علي متعمدا فليتبوأ مقعده من النار»: قاض صدوق يخطئ كثيرا وتغير حفظه منذ ولي قضاء الكوفة، وحسن محقق المصنف R39 لأن شريكا وسماكا صدوقان. روى R36 وR39 لابن أبي شيبة.",
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Listed by Ibn Hajar in Tier 2 of Tabaqat al-Mudallisin (p. 33), whose concealment is rare and tolerated. Attributed to him by al-Daraqutni, 'Abd al-Haqq al-Ishbili, and Ibn al-Qattan (while al-'Ala'i noted his concealment was not frequent, and Sharik himself disavowed it).",
+        "tadlis_note_ar": "أورده ابن حجر في المرتبة الثانية من طبقات المدلسين (ص 33) ممن احتمل الأئمة تدليسه لقلته. نسبه إليه الدارقطني وعبد الحق الإشبيلي وابن القطان، مع أن شريكا كان يتبرأ من التدليس، وقال العلائي: وليس تدليسه بالكثير.",
         "ikhtilat": true,
         "ikhtilat_note_en": "His memory changed after he became judge of Kufah; Yahya al-Qattan held that the confusion was not only late.",
         "ikhtilat_note_ar": "تغير حفظه منذ ولي القضاء بالكوفة، وقال يحيى القطان: ما زال مخلطا.",
@@ -110323,7 +110479,10 @@
           "https://app.turath.io/book/3722?page=462",
           "https://app.turath.io/book/7340?page=482",
           "https://app.turath.io/book/8682?page=288",
-          "https://app.turath.io/book/96955?page=187"
+          "https://app.turath.io/book/96955?page=187",
+          "https://app.turath.io/book/1186?page=30",
+          "https://app.turath.io/book/1278?page=4169",
+          "https://app.turath.io/book/25864?page=112"
         ]
       },
       "verdicts": [
@@ -112688,7 +112847,8 @@
           "https://app.turath.io/book/8682?page=287",
           "https://app.turath.io/book/25864?page=106",
           "https://app.turath.io/book/36515?page=387",
-          "https://app.turath.io/book/127715?page=50"
+          "https://app.turath.io/book/127715?page=50",
+          "https://app.turath.io/book/36515?page=1968"
         ]
       },
       "verdicts": [
@@ -112705,6 +112865,21 @@
           "source_en": "Taqrib al-Tahdhib #2445 (1/244)",
           "source_ar": "تقريب التهذيب رقم 2445 (1/244)",
           "turath_url": "https://app.turath.io/book/8609?page=170",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v2",
+          "imam_en": "al-Lalaka'i",
+          "imam_ar": "اللالكائي",
+          "imam_death_ah": 418,
+          "stance": "conditional",
+          "quote_ar": "أجمع الحفاظ إن أثبت الناس في ابن إسحاق ومنصور والأعمش سفيان",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability: Al-Lalaka'i states a consensus of Hadith masters that Sufyan al-Thawri is the firmest authority in Muhammad ibn Ishaq, Mansur ibn al-Mu'tamir, and al-A'mash.",
+          "summary_ar": "الأثبتية النسبية: نقل اللالكائي إجماع الحفاظ على أن سفيان الثوري أثبت الناس في ابن إسحاق ومنصور والأعمش.",
+          "source_en": "Ikmal Tahdhib al-Kamal (5/396)",
+          "source_ar": "إكمال تهذيب الكمال (5/396)",
+          "turath_url": "https://app.turath.io/book/36515?page=1968",
           "verification_status": "verified"
         }
       ],
@@ -113449,6 +113624,21 @@
           "source_en": "Tahdhib al-Kamal 11/189 (#2413)",
           "source_ar": "تهذيب الكمال 11/189 (2413)",
           "turath_url": "https://app.turath.io/book/3722?page=5510",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v4",
+          "imam_en": "Ibn Hajar al-Asqalani",
+          "imam_ar": "ابن حجر العسقلاني",
+          "imam_death_ah": 852,
+          "stance": "conditional",
+          "quote_ar": "وكان أثبت الناس في عمرو بن دينار",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability: Explicitly ranked as the very firmest authority in 'Amr ibn Dinar.",
+          "summary_ar": "الأثبتية النسبية: نص ابن حجر على أنه كان أثبت الناس في عمرو بن دينار.",
+          "source_en": "Taqrib al-Tahdhib #2451 (1/245)",
+          "source_ar": "تقريب التهذيب رقم 2451 (1/245)",
+          "turath_url": "https://app.turath.io/book/8609?page=171",
           "verification_status": "verified"
         }
       ],
@@ -116256,9 +116446,9 @@
         "tadlis": true,
         "tadlis_note_en": "Abu Hatim: truthful but conceals his source often (صدوق كثير التدليس). In R25 he says (حدثنا). Route numbers are those of the Hadith \"I Have Been Commanded to Fight the People Until They Testify\".",
         "tadlis_note_ar": "قال أبو حاتم: صدوق كثير التدليس. وفي R25 قال: حدثنا. أرقام الطرق هي أرقام حديث «أمرت أن أقاتل الناس حتى يشهدوا».",
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
+        "ikhtilat": true,
+        "ikhtilat_note_en": "Listed in al-Kawakib al-Nayyirat (#15, p. 470). After losing his sight late in life, he accepted prompting (تلقين); earlier narrations heard while sighted are sounder.",
+        "ikhtilat_note_ar": "أورده ابن الكيال في الكواكب النيرات (رقم 15، ص 470). عمي في آخر عمره فتلقن ما ليس من حديثه، فسماعه القديم قبل العمى أصح.",
         "sight_loss": true,
         "sight_loss_note_en": "In the Hadith \"I Have Been Commanded to Fight the People Until They Testify\": Lost his sight and then accepted prompting (عمي فصار يتلقن ما ليس من حديثه). In the Hadith \"Whoever Deliberately Lies Against Me\": Became blind and accepted prompting (عمي فصار يتلقن).",
         "sight_loss_note_ar": "عمي فصار يتلقن ما ليس من حديثه.",
@@ -116297,7 +116487,8 @@
           "https://app.turath.io/book/36515?page=167",
           "https://app.turath.io/book/96955?page=182",
           "https://app.turath.io/book/127715?page=94",
-          "https://app.turath.io/book/151099?page=447"
+          "https://app.turath.io/book/151099?page=447",
+          "https://app.turath.io/book/309?page=452"
         ]
       },
       "verdicts": [
@@ -120685,9 +120876,9 @@
       "notes_en": "Truthful in himself but narrated much from weak and unknown men, so he was weakened for it; Ibn Ma'in called him trustworthy and Ibn Numayr went as far as calling him a liar. In R24 he names his teacher Ibn Thawban, so no link is hidden at his level; the dropped link in R24 is above, between 'Amr ibn Dinar and Ibn 'Abbas. Route numbers are those of the Hadith \"Religion Is Sincere Goodwill\".",
       "notes_ar": "صدوق في نفسه لكنه أكثر الرواية عن الضعفاء والمجاهيل فضعف بسبب ذلك، ووثقه ابن معين، ونسبه ابن نمير إلى الكذب. وقد سمى شيخه ابن ثوبان في R24، فلا سقط عنده، وإنما السقط فوق ذلك بين عمرو بن دينار وابن عباس. أرقام الطرق هي أرقام حديث «الدين النصيحة».",
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Listed by Ibn Hajar in Tier 5 of Tabaqat al-Mudallisin (#146, p. 56). Ibn Hibban stated that he narrated from weak transmitters and concealed them.",
+        "tadlis_note_ar": "أورده ابن حجر في المرتبة الخامسة من طبقات المدلسين (رقم 146، ص 56). وقال ابن حبان: روى عن قوم ضعاف أشياء فدلسها عنهم.",
         "ikhtilat": false,
         "ikhtilat_note_en": null,
         "ikhtilat_note_ar": null,
@@ -120718,7 +120909,8 @@
           "https://app.turath.io/book/8609?page=385",
           "https://app.turath.io/book/36515?page=165",
           "https://app.turath.io/book/96955?page=271",
-          "https://app.turath.io/book/127715?page=441"
+          "https://app.turath.io/book/127715?page=441",
+          "https://app.turath.io/book/1186?page=54"
         ]
       },
       "verdicts": [
@@ -128446,9 +128638,9 @@
       "notes_en": "Firm, trustworthy and scrupulous Basran, among the best in al-Hasan. Ibn Majah writes only Yunus in R18; his student Abu Ja'far al-Razi settles that he is not Yunus ibn Yazid. A man of the same name in Mizan is a different person. Route numbers are those of the Hadith \"I Have Been Commanded to Fight the People Until They Testify\".",
       "notes_ar": "بصري ثقة ثبت ورع من أثبت الناس في الحسن. قال ابن ماجه في R18: يونس فقط، وتعين بتلميذه أبي جعفر الرازي أنه ليس يونس بن يزيد. وسميه في الميزان رجل آخر. أرقام الطرق هي أرقام حديث «أمرت أن أقاتل الناس حتى يشهدوا».",
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Listed by Ibn Hajar in Tier 2 of Tabaqat al-Mudallisin (p. 36), whose concealment is tolerated by the Imams. Described as practicing concealment by al-Nasa'i and al-Daraqutni (via al-Sulami), and noted by al-'Ala'i (Jami' al-Tahsil, 1/112, 1/305) as not having heard directly from Nafi' or 'Ata' ibn Abi Rabah.",
+        "tadlis_note_ar": "أورده ابن حجر في المرتبة الثانية من طبقات المدلسين (ص 36) ممن احتمل الأئمة تدليسه. وصفه بذلك النسائي والدارقطني (من طريق السلمي)، ونص العلائي (جامع التحصيل، 1/112 و1/305) على أنه لم يسمع من نافع شيئا ولا من عطاء بن أبي رباح.",
         "ikhtilat": false,
         "ikhtilat_note_en": null,
         "ikhtilat_note_ar": null,
@@ -128476,7 +128668,10 @@
           "https://app.turath.io/book/8609?page=613",
           "https://app.turath.io/book/8682?page=375",
           "https://app.turath.io/book/25864?page=112",
-          "https://app.turath.io/book/25864?page=305"
+          "https://app.turath.io/book/25864?page=305",
+          "https://app.turath.io/book/1186?page=33",
+          "https://app.turath.io/book/25864?page=153",
+          "https://app.turath.io/book/25864?page=1105"
         ]
       },
       "verdicts": [
@@ -136142,9 +136337,9 @@
       "notes_en": "Ibn Hajar grades him weak Rafidi (ضعيف رافضي, Taqrib #878). Earlier authorities reject him harshly: al-Nasa'i calls him abandoned (متروك), Ibn Ma'in calls him a liar and nothing (كذاب ليس بشيء), Abu Hanifah, Za'idah, and al-Juzajani call him a liar (كذاب), and Yahya al-Qattan and Ibn Mahdi abandoned him (Mizan 1/380 to 381). Shu'bah trusted him only when stating explicit hearing (أخبرنا، حدثنا، سمعت), yet R22 uses (عن).",
       "notes_ar": "وصفه ابن حجر بضعيف رافضي (التقريب 878). وتشدد المتقدمون فيه: قال النسائي متروك، وابن معين كذاب ليس بشيء، وأبو حنيفة وزائدة والجوزجاني كذاب، وتركه القطان وابن مهدي (الميزان 1/380 إلى 381). ولم يوثقه شعبة إلا إذا صرح بالسماع، وفي R22 روى بالعنعنة (عن).",
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Ibn Sa'd explicitly stated that Jabir al-Ju'fi practiced concealment (تدليس) and was very weak in both opinion and narration (Ikmal Tahdhib al-Kamal, 3/139). Already graded abandoned (متروك).",
+        "tadlis_note_ar": "نص ابن سعد على أنه كان يدلس، وكان ضعيفا جدا في رأيه وروايته (إكمال تهذيب الكمال، 3/139)، وهو مجروح أصلا بكونه متروكا.",
         "ikhtilat": false,
         "ikhtilat_note_en": null,
         "ikhtilat_note_ar": null,
@@ -136178,7 +136373,8 @@
           "https://app.turath.io/book/25864?page=105",
           "https://app.turath.io/book/36515?page=139",
           "https://app.turath.io/book/96955?page=59",
-          "https://app.turath.io/book/151099?page=245"
+          "https://app.turath.io/book/151099?page=245",
+          "https://app.turath.io/book/36515?page=944"
         ]
       },
       "verdicts": [
@@ -143618,103 +143814,6 @@
       "rijal_db_id": 17768
     },
     {
-      "id": "N_HAJJAJ_MUH_MISSISI",
-      "slug": "hajjaj-muh-missisi-d206",
-      "former_slugs": [],
-      "legacy_ids": [],
-      "group": "narrator",
-      "name_en": "Hajjaj ibn Muhammad al-Missisi al-A'war",
-      "name_ar": "حجاج بن محمد المصيصي الأعور",
-      "short_en": "Hajjaj ibn Muhammad al-Missisi al-A'war",
-      "short_ar": "حجاج بن محمد المصيصي الأعور",
-      "full_lineage_en": "Hajjaj ibn Muhammad al-Missisi al-A'war",
-      "full_lineage_ar": "حجاج بن محمد المصيصي الأعور",
-      "kunya": null,
-      "laqab": null,
-      "aliases_en": [],
-      "aliases_ar": [],
-      "chain_depth": 4,
-      "ibn_hajar_tabaqah": 9,
-      "taqrib_rank": null,
-      "death": {
-        "year_ah": 206,
-        "precision": "exact",
-        "alternatives_ah": [],
-        "note_en": "d. 206 AH",
-        "note_ar": "توفي سنة 206 هـ",
-        "verification_status": "verified"
-      },
-      "regions": [],
-      "regions_ar": [],
-      "region_en": "Multiple / Classical",
-      "region_ar": "متعددة",
-      "grade": "thiqah",
-      "verdict_ar": "1135- حجاج ابن محمد المصيصي الأعور أبو محمد ترمذي الأصل نزل بغداد ثم المصيصة ثقة ثبت لكنه اختلط في آخر عمره لما قدم بغداد قبل موته من التاسعة مات ببغداد سنة ست ومائتين ع",
-      "notes_en": "Memory confusion flag (الاختلاط): Stage 2 should check whether Ahmad ibn Hanbal heard from him before or after his late-life change.",
-      "notes_ar": "Taqrib al-Tahdhib (ج 1 ص 153)؛ Tahdhib al-Kamal fi Asma' al-Rijal (ج 5 ص 451)؛ Mizan al-I'tidal (ج 1 ص 464)",
-      "references": {
-        "turath_urls": [
-          "https://app.turath.io/book/8609?page=79",
-          "https://app.turath.io/book/3722?page=2529",
-          "https://app.turath.io/book/1692?page=464",
-          "https://app.turath.io/book/309?page=456",
-          "https://app.turath.io/book/736?page=142",
-          "https://app.turath.io/book/1583?page=252",
-          "https://app.turath.io/book/3508?page=224",
-          "https://app.turath.io/book/3508?page=375",
-          "https://app.turath.io/book/3722?page=451",
-          "https://app.turath.io/book/7271?page=52",
-          "https://app.turath.io/book/8609?page=153",
-          "https://app.turath.io/book/36515?page=401",
-          "https://app.turath.io/book/127715?page=253"
-        ],
-        "isabah_ref": null,
-        "kashif_ref": null,
-        "mizan_ref": null,
-        "tahdhib_kamal_ref": null,
-        "taqrib_number": null,
-        "taqrib_page": null,
-        "other_refs": []
-      },
-      "verdicts": [],
-      "teachers": [],
-      "students": [],
-      "verification": {
-        "status": "verified",
-        "sources_checked": [
-          "https://app.turath.io/book/8609?page=79",
-          "https://app.turath.io/book/3722?page=2529",
-          "https://app.turath.io/book/1692?page=464"
-        ],
-        "missing_fields": [],
-        "last_verified_at": "2026-12-26",
-        "notes_en": "",
-        "notes_ar": ""
-      },
-      "disagreement": {
-        "has_disagreement": false,
-        "tadil_verdict_ids": [],
-        "jarh_verdict_ids": [],
-        "reconciliation_en": "",
-        "reconciliation_ar": ""
-      },
-      "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
-        "sight_loss": false,
-        "sight_loss_note_en": null,
-        "sight_loss_note_ar": null,
-        "doctrinal_note_en": null,
-        "doctrinal_note_ar": null,
-        "sunni_companion_consensus": false
-      },
-      "rijal_db_id": 1134
-    },
-    {
       "id": "N_HAKAM_MUSA",
       "slug": "hakam-musa-d232",
       "former_slugs": [],
@@ -143942,7 +144041,8 @@
           "https://app.turath.io/book/13041?page=301",
           "https://app.turath.io/book/36515?page=149",
           "https://app.turath.io/book/96955?page=102",
-          "https://app.turath.io/book/127715?page=319"
+          "https://app.turath.io/book/127715?page=319",
+          "https://app.turath.io/book/146?page=3808"
         ],
         "isabah_ref": null,
         "kashif_ref": null,
@@ -143952,7 +144052,23 @@
         "taqrib_page": null,
         "other_refs": []
       },
-      "verdicts": [],
+      "verdicts": [
+        {
+          "id": "v1",
+          "imam_en": "Ibn Sa'd",
+          "imam_ar": "ابن سعد",
+          "imam_death_ah": 230,
+          "stance": "conditional",
+          "quote_ar": "قالوا: وكان حماد ضعيفا في الحديث فاختلط في آخر أمره، وكان مرجيا، وكان كثير الحديث",
+          "is_verbatim_quote": true,
+          "summary_en": "Ibn Sa'd (al-Tabaqat al-Kubra, 8/452) reports a late-life confusion claim alongside weakness in Hadith. However, both Taqrib and Tahrir Taqrib al-Tahdhib (1/319) omit any chronological confusion claim, emphasizing instead his preoccupation with jurisprudence and occasional errors. Therefore no unqualified confusion flag is set.",
+          "summary_ar": "نقل ابن سعد (الطبقات الكبرى، 8/452) أنه اختلط في آخر أمره مع ضعفه في الحديث. غير أن التقريب وتحرير تقريب التهذيب (1/319) لم يذكرا الاختلاط الزمني، بل أشارا إلى انصرافه إلى الفقه وبعض أوهامه، ولذلك لم يفعل وسم الاختلاط المطلق.",
+          "source_en": "al-Tabaqat al-Kubra (8/452); Tahrir Taqrib al-Tahdhib (1/319)",
+          "source_ar": "الطبقات الكبرى لابن سعد (8/452)؛ تحرير تقريب التهذيب (1/319)",
+          "turath_url": "https://app.turath.io/book/146?page=3808",
+          "verification_status": "verified"
+        }
+      ],
       "teachers": [],
       "students": [],
       "verification": {
@@ -144864,109 +144980,6 @@
         "doctrinal_note_ar": null,
         "sunni_companion_consensus": false
       }
-    },
-    {
-      "id": "N_IBRAHIM_TAHMAN",
-      "slug": "ibrahim-tahman-d168",
-      "former_slugs": [],
-      "legacy_ids": [],
-      "group": "narrator",
-      "name_en": "Ibrahim ibn Tahman al-Khurasani",
-      "name_ar": "إبراهيم بن طهمان الخراساني",
-      "short_en": "Ibrahim ibn Tahman al-Khurasani",
-      "short_ar": "إبراهيم بن طهمان الخراساني",
-      "full_lineage_en": "Ibrahim ibn Tahman al-Khurasani",
-      "full_lineage_ar": "إبراهيم بن طهمان الخراساني",
-      "kunya": null,
-      "laqab": null,
-      "aliases_en": [],
-      "aliases_ar": [],
-      "chain_depth": 4,
-      "ibn_hajar_tabaqah": 7,
-      "taqrib_rank": null,
-      "death": {
-        "year_ah": 168,
-        "precision": "exact",
-        "alternatives_ah": [],
-        "note_en": "d. 168 AH (disputed: 163 AH)",
-        "note_ar": "توفي سنة 168 هـ (وقيل 163 هـ)",
-        "verification_status": "verified"
-      },
-      "regions": [],
-      "regions_ar": [],
-      "region_en": "Multiple / Classical",
-      "region_ar": "متعددة",
-      "grade": "thiqah",
-      "verdict_ar": "189- إبراهيم ابن طهمان الخراساني أبو سعيد سكن نيسابور ثم مكة ثقة يغرب وتكلم فيه للإرجاء ويقال رجع عنه من السابعة مات سنة ثمان وستين ع",
-      "notes_en": "Verified across 8609, 3722, 1692, and 2171. Note death date discrepancy: manifest hint gave 163 AH while Taqrib gives 168 AH and Kashif gives 160s AH.",
-      "notes_ar": "Taqrib al-Tahdhib (1/90)؛ Tahdhib al-Kamal fi Asma' al-Rijal (2/110-111)؛ Mizan al-I'tidal (1/38)",
-      "references": {
-        "turath_urls": [
-          "https://app.turath.io/book/8609?page=16",
-          "https://app.turath.io/book/3722?page=592",
-          "https://app.turath.io/book/1692?page=38",
-          "https://app.turath.io/book/2171?page=207",
-          "https://app.turath.io/book/736?page=13",
-          "https://app.turath.io/book/1583?page=157",
-          "https://app.turath.io/book/1680?page=91",
-          "https://app.turath.io/book/3508?page=354",
-          "https://app.turath.io/book/3722?page=108",
-          "https://app.turath.io/book/5818?page=32",
-          "https://app.turath.io/book/7271?page=268",
-          "https://app.turath.io/book/7340?page=358",
-          "https://app.turath.io/book/8609?page=90",
-          "https://app.turath.io/book/8682?page=599",
-          "https://app.turath.io/book/11083?page=49",
-          "https://app.turath.io/book/25803?page=356",
-          "https://app.turath.io/book/96955?page=17",
-          "https://app.turath.io/book/127715?page=89"
-        ],
-        "isabah_ref": null,
-        "kashif_ref": null,
-        "mizan_ref": null,
-        "tahdhib_kamal_ref": null,
-        "taqrib_number": null,
-        "taqrib_page": null,
-        "other_refs": []
-      },
-      "verdicts": [],
-      "teachers": [],
-      "students": [],
-      "verification": {
-        "status": "verified",
-        "sources_checked": [
-          "https://app.turath.io/book/8609?page=16",
-          "https://app.turath.io/book/3722?page=592",
-          "https://app.turath.io/book/1692?page=38",
-          "https://app.turath.io/book/2171?page=207"
-        ],
-        "missing_fields": [],
-        "last_verified_at": "2026-12-26",
-        "notes_en": "",
-        "notes_ar": ""
-      },
-      "disagreement": {
-        "has_disagreement": false,
-        "tadil_verdict_ids": [],
-        "jarh_verdict_ids": [],
-        "reconciliation_en": "",
-        "reconciliation_ar": ""
-      },
-      "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
-        "sight_loss": false,
-        "sight_loss_note_en": null,
-        "sight_loss_note_ar": null,
-        "doctrinal_note_en": null,
-        "doctrinal_note_ar": null,
-        "sunni_companion_consensus": false
-      },
-      "rijal_db_id": 189
     },
     {
       "id": "N_ISAM_YAZID_JABR",
@@ -149093,7 +149106,8 @@
           "https://app.turath.io/book/25803?page=114",
           "https://app.turath.io/book/25864?page=105",
           "https://app.turath.io/book/36515?page=51",
-          "https://app.turath.io/book/96955?page=55"
+          "https://app.turath.io/book/96955?page=55",
+          "https://app.turath.io/book/1186?page=50"
         ],
         "isabah_ref": null,
         "kashif_ref": null,
@@ -149126,9 +149140,9 @@
         "reconciliation_ar": ""
       },
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Listed by Ibn Hajar in Tier 5 of Tabaqat al-Mudallisin (#132, p. 52). Ahmad ibn Hanbal, al-'Ijli, and al-Daraqutni all stated that he practiced concealment (تدليس).",
+        "tadlis_note_ar": "أورده ابن حجر في المرتبة الخامسة من طبقات المدلسين (رقم 132، ص 52). ونص أحمد بن حنبل والعجلي والدارقطني على أنه يدلس.",
         "ikhtilat": false,
         "ikhtilat_note_en": null,
         "ikhtilat_note_ar": null,
@@ -149580,10 +149594,10 @@
       ],
       "teachers": [
         {
-          "id": "N_IBRAHIM_TAHMAN",
-          "slug": "ibrahim-tahman-d168",
-          "name_en": "Ibrahim ibn Tahman al-Khurasani",
-          "name_ar": "إبراهيم بن طهمان الخراساني",
+          "id": "NAR_IBRAHIM_TAHMAN",
+          "slug": "ibrahim-ibn-tahman-d168",
+          "name_en": "Ibrahim ibn Tahman",
+          "name_ar": "إبراهيم بن طهمان",
           "source": "chain",
           "published": true,
           "route_ids": [
@@ -149814,102 +149828,6 @@
         "sunni_companion_consensus": false
       },
       "rijal_db_id": 17829
-    },
-    {
-      "id": "N_URWAH_ZUBAYR",
-      "slug": "urwah-zubayr-d94",
-      "former_slugs": [],
-      "legacy_ids": [],
-      "group": "narrator",
-      "name_en": "'Urwah ibn al-Zubayr",
-      "name_ar": "عروة بن الزبير",
-      "short_en": "'Urwah ibn al-Zubayr",
-      "short_ar": "عروة بن الزبير",
-      "full_lineage_en": "'Urwah ibn al-Zubayr",
-      "full_lineage_ar": "عروة بن الزبير",
-      "kunya": null,
-      "laqab": null,
-      "aliases_en": [],
-      "aliases_ar": [],
-      "chain_depth": 4,
-      "ibn_hajar_tabaqah": 3,
-      "taqrib_rank": null,
-      "death": {
-        "year_ah": 94,
-        "precision": "exact",
-        "alternatives_ah": [],
-        "note_en": "d. 94 AH",
-        "note_ar": "توفي سنة 94 هـ",
-        "verification_status": "verified"
-      },
-      "regions": [],
-      "regions_ar": [],
-      "region_en": "Multiple / Classical",
-      "region_ar": "متعددة",
-      "grade": "thiqah",
-      "verdict_ar": "4561- عروة ابن الزبير ابن العوام ابن خويلد الأسدي أبو عبد الله المدني ثقة فقيه مشهور من الثالثة مات [قبل المائة] سنة أربع وتسعين على الصحيح ومولده في أوائل خلافة عثمان ع",
-      "notes_en": "Son of Companion al-Zubayr ibn al-'Awwam; Abu 'Abd Allah al-Asadi al-Madani. No concealed transmission (التدليس) or memory confusion (الاختلاط) flag. False-positive Mizan hits (#5606, #5612) excluded.",
-      "notes_ar": "Taqrib al-Tahdhib (ج 1 ص 389 (#4561))؛ Tahdhib al-Kamal (ج 20 ص 11 (#3905))",
-      "references": {
-        "turath_urls": [
-          "https://app.turath.io/book/8609?page=315",
-          "https://app.turath.io/book/3722?page=10142",
-          "https://app.turath.io/book/113?page=61",
-          "https://app.turath.io/book/1583?page=50",
-          "https://app.turath.io/book/3722?page=11",
-          "https://app.turath.io/book/5825?page=133",
-          "https://app.turath.io/book/6046?page=149",
-          "https://app.turath.io/book/7340?page=474",
-          "https://app.turath.io/book/8609?page=389",
-          "https://app.turath.io/book/11686?page=147",
-          "https://app.turath.io/book/25864?page=236",
-          "https://app.turath.io/book/36515?page=224",
-          "https://app.turath.io/book/127715?page=9"
-        ],
-        "isabah_ref": null,
-        "kashif_ref": null,
-        "mizan_ref": null,
-        "tahdhib_kamal_ref": null,
-        "taqrib_number": null,
-        "taqrib_page": null,
-        "other_refs": []
-      },
-      "verdicts": [],
-      "teachers": [],
-      "students": [],
-      "verification": {
-        "status": "verified",
-        "sources_checked": [
-          "https://app.turath.io/book/8609?page=315",
-          "https://app.turath.io/book/3722?page=10142"
-        ],
-        "missing_fields": [],
-        "last_verified_at": "2026-12-26",
-        "notes_en": "",
-        "notes_ar": ""
-      },
-      "disagreement": {
-        "has_disagreement": false,
-        "tadil_verdict_ids": [],
-        "jarh_verdict_ids": [],
-        "reconciliation_en": "",
-        "reconciliation_ar": ""
-      },
-      "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
-        "sight_loss": false,
-        "sight_loss_note_en": null,
-        "sight_loss_note_ar": null,
-        "doctrinal_note_en": null,
-        "doctrinal_note_ar": null,
-        "sunni_companion_consensus": false
-      },
-      "rijal_db_id": 4559
     },
     {
       "id": "N_USAYD_ZAYD_JAMMAL",
@@ -184519,8 +184437,12 @@
       "full_lineage_ar": "حجاج بن محمد المصيصي الأعور",
       "kunya": null,
       "laqab": null,
-      "aliases_en": [],
-      "aliases_ar": [],
+      "aliases_en": [
+        "Hajjaj ibn Muhammad al-Missisi al-A'war"
+      ],
+      "aliases_ar": [
+        "حجاج بن محمد المصيصي الأعور"
+      ],
       "chain_depth": 4,
       "ibn_hajar_tabaqah": 9,
       "taqrib_rank": null,
@@ -184550,9 +184472,9 @@
         "tadlis": false,
         "tadlis_note_en": null,
         "tadlis_note_ar": null,
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
+        "ikhtilat": true,
+        "ikhtilat_note_en": "Trustworthy and firm authority; Ibn Sa'd states he experienced memory change late in life upon returning to Baghdad before his death in 206 AH (al-Kawakib al-Nayyirat #4, p. 456).",
+        "ikhtilat_note_ar": "ثقة ثبت، قال ابن سعد: كان ثقة صدوقا إن شاء الله، وكان قد تغير في آخر عمره لما قدم بغداد قبل وفاته سنة 206 هـ (الكواكب النيرات، رقم 4، ص 456).",
         "sight_loss": false,
         "sight_loss_note_en": null,
         "sight_loss_note_ar": null,
@@ -184581,7 +184503,8 @@
           "https://app.turath.io/book/7271?page=52",
           "https://app.turath.io/book/8609?page=153",
           "https://app.turath.io/book/36515?page=401",
-          "https://app.turath.io/book/127715?page=253"
+          "https://app.turath.io/book/127715?page=253",
+          "https://app.turath.io/book/309?page=431"
         ]
       },
       "verdicts": [
@@ -185568,7 +185491,9 @@
           "https://app.turath.io/book/8609?page=128",
           "https://app.turath.io/book/12317?page=378",
           "https://app.turath.io/book/36515?page=35",
-          "https://app.turath.io/book/127715?page=185"
+          "https://app.turath.io/book/127715?page=185",
+          "https://app.turath.io/book/36515?page=1322",
+          "https://app.turath.io/book/36515?page=847"
         ]
       },
       "verdicts": [
@@ -185615,6 +185540,21 @@
           "source_en": "Tahdhib al-Kamal 4/258",
           "source_ar": "تهذيب الكمال 4/258",
           "turath_url": "https://app.turath.io/book/3722?page=1773",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v4",
+          "imam_en": "Ahmad ibn Salih al-Misri",
+          "imam_ar": "أحمد بن صالح المصري",
+          "imam_death_ah": 248,
+          "stance": "conditional",
+          "quote_ar": "أثبت الناس في حماد عفان وبهز وحبان بن هلال",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability: Ranked among the very firmest authorities in Hammad ibn Salamah (alongside 'Affan and Habban ibn Hilal). Confirmed via Ikmal Tahdhib al-Kamal 4/144, correcting the print corruption (بكير) appearing in 3/35.",
+          "summary_ar": "الأثبتية النسبية: عده أحمد بن صالح المصري من أثبت الناس في حماد بن سلمة (مع عفان وحبان بن هلال)، وقد أكد ذلك الموضع الصحيح في إكمال تهذيب الكمال (4/144) الذي يجلو تصحيف «بكير» الواقع في (3/35).",
+          "source_en": "Ikmal Tahdhib al-Kamal (4/144; cross-check 3/35)",
+          "source_ar": "إكمال تهذيب الكمال (4/144؛ ومراجعة 3/35)",
+          "turath_url": "https://app.turath.io/book/36515?page=1322",
           "verification_status": "verified"
         }
       ],
@@ -189066,9 +189006,9 @@
         "tadlis": true,
         "tadlis_note_en": "Third level (read in a secondary work, 794); al-'Ijli says he heard only four Hadith from al-Harith.",
         "tadlis_note_ar": null,
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
+        "ikhtilat": true,
+        "ikhtilat_note_en": "Ibn Hajar states in Taqrib al-Tahdhib that he suffered confusion late in life (اختلط بأخرة). However, Tahrir Taqrib al-Tahdhib (3/99) objects, quoting al-Dhahabi that he did not suffer true confusion but simply grew very old and forgetful (شاخ ونسي).",
+        "ikhtilat_note_ar": "قال ابن حجر في تقريب التهذيب: اختلط بأخرة. وتعقبه مؤلفا تحرير تقريب التهذيب (3/99) نقلا عن الذهبي بأنه لم يختلط اختلاطا حقيقيا، وإنما شاخ ونسي.",
         "sight_loss": false,
         "sight_loss_note_en": null,
         "sight_loss_note_ar": null,
@@ -189093,7 +189033,8 @@
           "https://app.turath.io/book/3722?page=102",
           "https://app.turath.io/book/8609?page=423",
           "https://app.turath.io/book/36515?page=203",
-          "https://app.turath.io/book/127715?page=99"
+          "https://app.turath.io/book/127715?page=99",
+          "https://app.turath.io/book/127715?page=975"
         ]
       },
       "verdicts": [
@@ -192660,8 +192601,12 @@
       "full_lineage_ar": "إبراهيم بن طهمان الخراساني",
       "kunya": null,
       "laqab": null,
-      "aliases_en": [],
-      "aliases_ar": [],
+      "aliases_en": [
+        "Ibrahim ibn Tahman al-Khurasani"
+      ],
+      "aliases_ar": [
+        "إبراهيم بن طهمان الخراساني"
+      ],
       "chain_depth": 5,
       "ibn_hajar_tabaqah": 7,
       "taqrib_rank": null,
@@ -192726,7 +192671,9 @@
           "https://app.turath.io/book/11083?page=49",
           "https://app.turath.io/book/25803?page=356",
           "https://app.turath.io/book/96955?page=17",
-          "https://app.turath.io/book/127715?page=89"
+          "https://app.turath.io/book/127715?page=89",
+          "https://app.turath.io/book/3722?page=592",
+          "https://app.turath.io/book/2171?page=207"
         ]
       },
       "verdicts": [
@@ -192856,6 +192803,17 @@
           "published": true,
           "route_ids": [
             "R87"
+          ]
+        },
+        {
+          "id": "N_UMAR_IBN_TALL_FATHER_R208",
+          "slug": "umar-ibn-tall-father-r208",
+          "name_en": "Muhammad ibn al-Hasan ibn al-Zubayr al-Asadi (al-Tall)",
+          "name_ar": "محمد بن الحسن بن الزبير الأسدي (التل)",
+          "source": "chain",
+          "published": true,
+          "route_ids": [
+            "R208"
           ]
         }
       ],
@@ -194845,6 +194803,21 @@
           "source_en": "Tahdhib al-Kamal 11/9",
           "source_ar": "تهذيب الكمال 11/9",
           "turath_url": "https://app.turath.io/book/3722?page=5330",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v3",
+          "imam_en": "Ibn Hajar al-Asqalani",
+          "imam_ar": "ابن حجر العسقلاني",
+          "imam_death_ah": 852,
+          "stance": "conditional",
+          "quote_ar": "وكان من أثبت الناس في قتادة",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability: Ranked among the very firmest authorities specifically in Qatadah ibn Di'amah (prior to his late-life confusion).",
+          "summary_ar": "الأثبتية النسبية: يعد من أثبت الناس في قتادة بن دعامة خاصة (قبل اختلاطه في آخر عمره).",
+          "source_en": "Taqrib al-Tahdhib #2365 (1/239)",
+          "source_ar": "تقريب التهذيب رقم 2365 (1/239)",
+          "turath_url": "https://app.turath.io/book/8609?page=165",
           "verification_status": "verified"
         }
       ],
@@ -206481,7 +206454,8 @@
           "https://app.turath.io/book/11686?page=147",
           "https://app.turath.io/book/25864?page=236",
           "https://app.turath.io/book/36515?page=224",
-          "https://app.turath.io/book/127715?page=9"
+          "https://app.turath.io/book/127715?page=9",
+          "https://app.turath.io/book/3722?page=12320"
         ]
       },
       "verdicts": [
@@ -206498,6 +206472,21 @@
           "source_en": "Taqrib al-Tahdhib 1/389",
           "source_ar": "تقريب التهذيب 1/389",
           "turath_url": "https://app.turath.io/book/8609?page=315",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v2",
+          "imam_en": "Sufyan ibn 'Uyaynah",
+          "imam_ar": "سفيان بن عيينة",
+          "imam_death_ah": 198,
+          "stance": "conditional",
+          "quote_ar": "كان أعلم الناس بحديث عائشة ثلاثة: القاسم بن محمد، وعروة بن الزبير، وعمرة بنت عبد الرحمن",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability: Ranked by Sufyan ibn 'Uyaynah as one of the three most knowledgeable authorities in the Hadith of 'A'ishah, alongside al-Qasim ibn Muhammad and 'Amrah bint 'Abd al-Rahman.",
+          "summary_ar": "الأثبتية النسبية: عده سفيان بن عيينة أحد الثلاثة الذين هم أعلم الناس بحديث عائشة، مع القاسم بن محمد وعمرة بنت عبد الرحمن.",
+          "source_en": "Tahdhib al-Kamal (23/432)",
+          "source_ar": "تهذيب الكمال (23/432)",
+          "turath_url": "https://app.turath.io/book/3722?page=12320",
           "verification_status": "verified"
         }
       ],
@@ -213419,9 +213408,9 @@
         "tadlis": false,
         "tadlis_note_en": null,
         "tadlis_note_ar": null,
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
+        "ikhtilat": true,
+        "ikhtilat_note_en": "Ibn Hajar notes in Taqrib al-Tahdhib (#1680, p. 191) that Hammad ibn Zayd indicated Khalid's memory changed after returning from al-Sham.",
+        "ikhtilat_note_ar": "ذكر ابن حجر في تقريب التهذيب (رقم 1680، ص 191) أن حماد بن زيد أشار إلى أن حفظه تغير لما قدم من الشام.",
         "sight_loss": false,
         "sight_loss_note_en": null,
         "sight_loss_note_ar": null,
@@ -226115,7 +226104,8 @@
           "https://app.turath.io/book/8609?page=132",
           "https://app.turath.io/book/8682?page=366",
           "https://app.turath.io/book/36515?page=63",
-          "https://app.turath.io/book/127715?page=195"
+          "https://app.turath.io/book/127715?page=195",
+          "https://app.turath.io/book/36515?page=875"
         ]
       },
       "verdicts": [
@@ -226132,6 +226122,21 @@
           "source_en": "Taqrib al-Tahdhib 1/132",
           "source_ar": "تقريب التهذيب 1/132",
           "turath_url": "https://app.turath.io/book/8609?page=58",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v2",
+          "imam_en": "Yahya ibn Sa'id al-Qattan",
+          "imam_ar": "يحيى بن سعيد القطان",
+          "imam_death_ah": 198,
+          "stance": "conditional",
+          "quote_ar": "قال يحيى بن سعيد القطان ثابت اختلط، وحميد أثبت في أنس منه",
+          "is_verbatim_quote": true,
+          "summary_en": "An isolated report transmitted via Ahmad ibn Hanbal (Ikmal Tahdhib al-Kamal, 3/66; Tahdhib al-Tahdhib, 2/421) attributes confusion to Thabit and prefers Humayd in Anas. Absent from Tahdhib al-Kamal, Taqrib, and al-Kawakib al-Nayyirat; al-Bardiji also notes Thabit's narrations via Shu'bah, Hammad ibn Zayd, Hammad ibn Salamah, and Sulayman ibn al-Mughirah remain sound when undisturbed. Therefore no unqualified confusion flag is set.",
+          "summary_ar": "رواية منفردة عن يحيى بن سعيد القطان (إكمال تهذيب الكمال، 3/66؛ تهذيب التهذيب، 2/421) تذكر أن ثابتا اختلط وأن حميدا أثبت منه في أنس، ولم ترد في تهذيب الكمال ولا التقريب ولا الكواكب النيرات. ونقل عن البرديجي أن رواية شعبة والحمادين وسليمان بن المغيرة عنه مستقيمة ما لم تضطرب، لذلك لم يفعل وسم الاختلاط المطلق.",
+          "source_en": "Ikmal Tahdhib al-Kamal (3/66); Tahdhib al-Tahdhib (2/421)",
+          "source_ar": "إكمال تهذيب الكمال (3/66)؛ تهذيب التهذيب (2/421)",
+          "turath_url": "https://app.turath.io/book/36515?page=875",
           "verification_status": "verified"
         }
       ],
@@ -228354,9 +228359,9 @@
       "notes_en": "Reliable, but narrates mursal and conceals.",
       "notes_ar": "يرسل ويدلس.",
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Ibn Hajar notes in Taqrib al-Tahdhib (#269, p. 95) that Ibrahim al-Taymi is trustworthy except that he narrates disconnected reports (إرسال) and practices concealment (تدليس).",
+        "tadlis_note_ar": "قال ابن حجر في تقريب التهذيب (رقم 269، ص 95): ثقة إلا أنه يرسل ويدلس.",
         "ikhtilat": false,
         "ikhtilat_note_en": null,
         "ikhtilat_note_ar": null,
@@ -233523,9 +233528,9 @@
         "tadlis": false,
         "tadlis_note_en": null,
         "tadlis_note_ar": null,
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
+        "ikhtilat": true,
+        "ikhtilat_note_en": "Preserve Ibn Hajar's exact qualification (Taqrib al-Tahdhib #4591, p. 391): it was said (قيل) that he changed slightly late in life, and that did not happen frequently from him (ولم يكثر ذلك منه).",
+        "ikhtilat_note_ar": "ينقل بقيد ابن حجر الدقيق في تقريب التهذيب (رقم 4591، ص 391): وقيل إنه تغير بأخرة ولم يكثر ذلك منه.",
         "sight_loss": false,
         "sight_loss_note_en": null,
         "sight_loss_note_ar": null,
@@ -234654,7 +234659,8 @@
           "https://app.turath.io/book/5836?page=17",
           "https://app.turath.io/book/8609?page=90",
           "https://app.turath.io/book/36515?page=229",
-          "https://app.turath.io/book/127715?page=90"
+          "https://app.turath.io/book/127715?page=90",
+          "https://app.turath.io/book/3722?page=603"
         ]
       },
       "verdicts": [
@@ -234686,6 +234692,21 @@
           "source_en": "Mizan al-I'tidal 1/43",
           "source_ar": "ميزان الاعتدال 1/43",
           "turath_url": "https://app.turath.io/book/1692?page=43",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v3",
+          "imam_en": "Yahya ibn Ma'in",
+          "imam_ar": "يحيى بن معين",
+          "imam_death_ah": 233,
+          "stance": "conditional",
+          "quote_ar": "سمعت رجلا قال ليحيى بن معين: عن من يكتب حديث هشيم؟ قال: عن إبراهيم الهروي",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability: When asked from whom the Hadith of Hushaym should be written, Ibn Ma'in specifically named Ibrahim al-Harawi (alongside Surayj).",
+          "summary_ar": "الأثبتية النسبية: لما سئل يحيى بن معين عمن يكتب حديث هشيم، نص على إبراهيم الهروي (ومعه سريج).",
+          "source_en": "Tahdhib al-Kamal (2/121)",
+          "source_ar": "تهذيب الكمال (2/121)",
+          "turath_url": "https://app.turath.io/book/3722?page=603",
           "verification_status": "verified"
         }
       ],
@@ -236221,9 +236242,9 @@
         "tadlis": true,
         "tadlis_note_en": "Third tier of Ibn Hajar's concealers.",
         "tadlis_note_ar": null,
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
+        "ikhtilat": true,
+        "ikhtilat_note_en": "Listed in al-Kawakib al-Nayyirat (#28, p. 486). Trustworthy Kufan whose memory declined late in life before his death.",
+        "ikhtilat_note_ar": "أورده في الكواكب النيرات (رقم 28، ص 486). ثقة كوفي تغير حفظه في آخر عمره قبل وفاته.",
         "sight_loss": false,
         "sight_loss_note_en": null,
         "sight_loss_note_ar": null,
@@ -236252,7 +236273,8 @@
           "https://app.turath.io/book/3508?page=519",
           "https://app.turath.io/book/3722?page=370",
           "https://app.turath.io/book/8609?page=364",
-          "https://app.turath.io/book/127715?page=386"
+          "https://app.turath.io/book/127715?page=386",
+          "https://app.turath.io/book/309?page=477"
         ]
       },
       "verdicts": [
@@ -248670,9 +248692,9 @@
         "tadlis": false,
         "tadlis_note_en": null,
         "tadlis_note_ar": null,
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
+        "ikhtilat": true,
+        "ikhtilat_note_en": "Listed in al-Kawakib al-Nayyirat (#33, p. 492). Al-Bayhaqi states his memory deteriorated and he suffered confusion late in life, transmitting reports not corroborated by others.",
+        "ikhtilat_note_ar": "أورده في الكواكب النيرات (رقم 33، ص 492). قال البيهقي: اختلط في آخر عمره وساء حفظه فروى ما لم يتابع عليه.",
         "sight_loss": false,
         "sight_loss_note_en": null,
         "sight_loss_note_ar": null,
@@ -248705,7 +248727,8 @@
           "https://app.turath.io/book/12579?page=157",
           "https://app.turath.io/book/96955?page=328",
           "https://app.turath.io/book/127715?page=186",
-          "https://app.turath.io/book/151099?page=220"
+          "https://app.turath.io/book/151099?page=220",
+          "https://app.turath.io/book/309?page=487"
         ]
       },
       "verdicts": [
@@ -279659,9 +279682,9 @@
         "tadlis": false,
         "tadlis_note_en": null,
         "tadlis_note_ar": null,
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
+        "ikhtilat": true,
+        "ikhtilat_note_en": "Well-known case of late-life memory confusion (Tahdhib al-Kamal, 20/91). Ibn Ma'in stated earlier hearing is sound, while later hearing such as Jarir's and his peers' is not sound; Abu 'Awanah heard both before and after confusion. Earlier students include Sufyan al-Thawri and Shu'bah; later students include Hushaym, Khalid ibn 'Abd Allah al-Wasiti, and Hammad ibn Salamah.",
+        "ikhtilat_note_ar": "من أشهر المختلطين (تهذيب الكمال، 20/91). قال يحيى بن معين: اختلط فمن سمع منه قديما فهو صحيح، وما سمع منه جرير وذووه ليس من صحيح حديث عطاء، وسمع أبو عوانة في الصحة والاختلاط جميعا. فممن سمع قديما الثوري وشعبة، وممن سمع بعد الاختلاط هشيم وخالد بن عبد الله الواسطي وحماد بن سلمة.",
         "sight_loss": false,
         "sight_loss_note_en": null,
         "sight_loss_note_ar": null,
@@ -279685,7 +279708,8 @@
           "https://app.turath.io/book/3722?page=86",
           "https://app.turath.io/book/7271?page=254",
           "https://app.turath.io/book/8682?page=278",
-          "https://app.turath.io/book/36515?page=245"
+          "https://app.turath.io/book/36515?page=245",
+          "https://app.turath.io/book/3722?page=10222"
         ]
       },
       "verdicts": [
@@ -281947,8 +281971,8 @@
       "region_ar": "البصرة",
       "grade": "thiqah",
       "verdict_ar": "ثقة فاضل من التاسعة مات سنة ست عشرة أو سبع عشرة",
-      "notes_en": "Prominent trustworthy (ثقة فاضل) Basran transmitter of all Six Books from the 9th generation layer (طبقة); died 216 or 217 AH. Distinct from Hajjaj ibn Muhammad al-Missisi (N_HAJJAJ_MUH_MISSISI).",
-      "notes_ar": "ثقة فاضل من التاسعة، بصري، من رجال الكتب الستة، توفي سنة 216 أو 217 هـ. يُفرّق بينه وبين حجاج بن محمد المصيصي (N_HAJJAJ_MUH_MISSISI).",
+      "notes_en": "Prominent trustworthy (ثقة فاضل) Basran transmitter of all Six Books from the 9th generation layer (طبقة); died 216 or 217 AH. Distinct from Hajjaj ibn Muhammad al-Missisi (NAR_HAJJAJ_MUHAMMAD).",
+      "notes_ar": "ثقة فاضل من التاسعة، بصري، من رجال الكتب الستة، توفي سنة 216 أو 217 هـ. يُفرّق بينه وبين حجاج بن محمد المصيصي (NAR_HAJJAJ_MUHAMMAD).",
       "flags": {
         "tadlis": false,
         "tadlis_note_en": null,
@@ -283090,9 +283114,9 @@
       "notes_en": "Eminent Basran transmitter of all Six Books from the 6th generation layer (طبقة), died 147 or 148 AH. Ranked among the very firmest authorities on Muhammad ibn Sirin (matching R282 and R446 directly). Ibn Hajar notes discussion on his reports from al-Hasan al-Basri and 'Ata' due to possible disconnected sending (إرسال).",
       "notes_ar": "إمام بصري ثقة من السادسة، من أثبت الناس في محمد بن سيرين (مطابق للسندين R282 وR446)، توفي سنة 147 أو 148 هـ. وفي روايته عن الحسن وعطاء مقال لقيل إنه كان يرسل عنهما.",
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Listed by Ibn Hajar in Tier 3 of Tabaqat al-Mudallisin (#110, p. 47) on the attribution of 'Ali ibn al-Madini and Abu Hatim. Critics tied this specifically to his reports from al-Hasan al-Basri (believed to be via Hawshab), whereas he is among the very firmest authorities on Muhammad ibn Sirin.",
+        "tadlis_note_ar": "أورده ابن حجر في المرتبة الثالثة من طبقات المدلسين (رقم 110، ص 47)، ووصفه بذلك علي بن المديني وأبو حاتم. وقيد النقاد ذلك بروايته عن الحسن البصري (ويرون أنه أرسلها عن حوشب)، بينما يعد من أثبت الناس في محمد بن سيرين.",
         "ikhtilat": false,
         "ikhtilat_note_en": null,
         "ikhtilat_note_ar": null,
@@ -283127,7 +283151,8 @@
           "https://app.turath.io/book/12317?page=368",
           "https://app.turath.io/book/25864?page=293",
           "https://app.turath.io/book/36515?page=138",
-          "https://app.turath.io/book/127715?page=38"
+          "https://app.turath.io/book/127715?page=38",
+          "https://app.turath.io/book/1186?page=45"
         ]
       },
       "verdicts": [
@@ -283174,6 +283199,21 @@
           "source_en": "Mizan al-I'tidal: al-Dhahabi (d. 748 AH), ج 4 ص 295 (#9220)",
           "source_ar": "Mizan al-I'tidal: al-Dhahabi (d. 748 AH), ج 4 ص 295 (#9220)",
           "turath_url": "https://app.turath.io/book/1692?page=2325",
+          "verification_status": "verified"
+        },
+        {
+          "id": "v4",
+          "imam_en": "'Ali ibn al-Madini (via Ibn Hajar)",
+          "imam_ar": "علي بن المديني (نقل ابن حجر)",
+          "imam_death_ah": 234,
+          "stance": "conditional",
+          "quote_ar": "كان أصحابنا يثبتون حديثه ويحيى بن سعيد يضعفه ويرون أنه أرسل حديث الحسن عن حوشب",
+          "is_verbatim_quote": true,
+          "summary_en": "Relative reliability: Criticism by Yahya ibn Sa'id al-Qattan concerns his reports from al-Hasan al-Basri (believed to be sent indirectly via Hawshab), whereas his colleagues affirmed his Hadith, especially his preeminent standing in Muhammad ibn Sirin.",
+          "summary_ar": "الأثبتية النسبية: تضعيف يحيى بن سعيد القطان محصور في روايته عن الحسن البصري (ويرون أنه أرسلها عن حوشب)، بينما كان أصحاب ابن المديني يثبتون حديثه ولا سيما في محمد بن سيرين.",
+          "source_en": "Tabaqat al-Mudallisin #110 (p. 47)",
+          "source_ar": "طبقات المدلسين رقم 110 (ص 47)",
+          "turath_url": "https://app.turath.io/book/1186?page=45",
           "verification_status": "verified"
         }
       ],
@@ -287882,9 +287922,9 @@
         "tadlis": false,
         "tadlis_note_en": null,
         "tadlis_note_ar": null,
-        "ikhtilat": false,
-        "ikhtilat_note_en": null,
-        "ikhtilat_note_ar": null,
+        "ikhtilat": true,
+        "ikhtilat_note_en": "Ibn Hajar cites Abu Nu'aym in Lisan al-Mizan (#6964, 7/226) stating he suffered confusion one year before dying in 301 AH. The editor's footnote clarifies that Abu Nu'aym and Abu al-Shaykh actually state he stopped narrating in 296 AH due to confusion.",
+        "ikhtilat_note_ar": "نقل ابن حجر في لسان الميزان (رقم 6964، 7/226) عن أبي نعيم أنه اختلط قبل موته بسنة، وتوفي سنة 301 هـ. وبين المحقق في الحاشية أن عبارة أبي نعيم وأبي الشيخ تفيد أنه قطع عن التحديث سنة 296 هـ لاختلاطه.",
         "sight_loss": false,
         "sight_loss_note_en": null,
         "sight_loss_note_ar": null,
@@ -292569,9 +292609,9 @@
       "notes_en": "Judge of Marw known as Nuh al-Jami' for his breadth in sciences; Tahdhib al-Kamal #6495 confirms both Isma'il ibn 'Abd al-Rahman al-Suddi as teacher and Nu'aym ibn Hammad as student (matching R461). Declared a fabricator in Hadith.",
       "notes_ar": "قاضي مرو ويعرف بنوح الجامع؛ أكد المزي في تهذيب الكمال رقم 6495 روايته عن السدي ورواية نعيم بن حماد عنه (مطابقة لإسناد R461). كذبوه في الحديث وقال ابن المبارك كان يضع.",
       "flags": {
-        "tadlis": false,
-        "tadlis_note_en": null,
-        "tadlis_note_ar": null,
+        "tadlis": true,
+        "tadlis_note_en": "Ibn 'Adi records in al-Kamil (#1975, 8/292) that Nuh ibn Abi Maryam met al-Zuhri and Ibn Abi Mulaykah and concealed his sources when narrating from them (وكان يدلس عنهما). Already graded accused of fabrication.",
+        "tadlis_note_ar": "ذكر ابن عدي في الكامل في ضعفاء الرجال (رقم 1975، 8/292) أنه أدرك الزهري وابن أبي مليكة وكان يدلس عنهما، وهو متهم أصلا بالوضع.",
         "ikhtilat": false,
         "ikhtilat_note_en": null,
         "ikhtilat_note_ar": null,
@@ -292603,7 +292643,8 @@
           "https://app.turath.io/book/13056?page=737",
           "https://app.turath.io/book/96955?page=414",
           "https://app.turath.io/book/96955?page=464",
-          "https://app.turath.io/book/127715?page=27"
+          "https://app.turath.io/book/127715?page=27",
+          "https://app.turath.io/book/12579?page=4069"
         ]
       },
       "verdicts": [

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "narrators": {
     "COL_ABD_HUMAYD": {
       "id": "COL_ABD_HUMAYD",
@@ -29480,7 +29480,8 @@
       "death_ah": 206,
       "folios": [
         "la-yuminu-hatta-yuhibba-li-akhihi",
-        "fal-yaqul-khayran-aw-li-yasmut"
+        "fal-yaqul-khayran-aw-li-yasmut",
+        "man-kadhaba-alayya"
       ],
       "sources": [
         {
@@ -29509,24 +29510,34 @@
           "ref": "",
           "quote_ar": "",
           "verified_at": "2026-12-26"
-        }
-      ],
-      "verification_status": "partial"
-    },
-    "NAR_HAJJAJ_MUH_MISSISI": {
-      "id": "NAR_HAJJAJ_MUH_MISSISI",
-      "slug": "hajjaj-ibn-muhammad-al-missisi-al-awar",
-      "legacy_ids": [
-        "N_HAJJAJ_MUH_MISSISI"
-      ],
-      "name_ar": "حجاج بن محمد المصيصي الأعور",
-      "name_en": "Hajjaj ibn Muhammad al-Missisi al-A'war",
-      "group": "narrator",
-      "death_ah": 206,
-      "folios": [
-        "man-kadhaba-alayya"
-      ],
-      "sources": [
+        },
+        {
+          "book_id": 8609,
+          "page_id": 79,
+          "url": "https://app.turath.io/book/8609?page=79",
+          "work": "Taqrib al-Tahdhib",
+          "ref": "Ibn Hajar al-'Asqalani (852 AH), ج 1 ص 153",
+          "quote_ar": "١١٣٥- حجاج ابن محمد المصيصي الأعور أبو محمد ترمذي الأصل نزل بغداد ثم المصيصة ثقة ثبت لكنه اختلط في آخر عمره لما قدم بغداد قبل موته من التاسعة مات ببغداد سنة ست ومائتين ع",
+          "verified_at": "2026-12-26"
+        },
+        {
+          "book_id": 3722,
+          "page_id": 2529,
+          "url": "https://app.turath.io/book/3722?page=2529",
+          "work": "Tahdhib al-Kamal fi Asma' al-Rijal",
+          "ref": "al-Mizzi (742 AH), ج 5 ص 451",
+          "quote_ar": "١١٢٧ ع: حجاج بن محمد المصيصي (٦)، أبو محمد [page_id 2530] الأَعور مولى سُلَيْمان بْن مجالد مولى أبي جعفر المنصور، ترمذي الأصل، سكن بغداد ثم تحول إلى المصيصة. رَوَى عَن: إسرائيل بْن يونس (سي)، وحريز بْن عثمان الرحبي (د س)، وحمزة بْن حبيب الزيات القارئ (س)، وأبي خيثمة زهير بْن معاوية، وشَرِيك بْن عَبد اللَّهِ النخعي (س)، وشعبة بْن الحجاج (خ س)، وعبد الرحمن بْن أَبي الزناد (د)، وعبد الرحمن بْن عَبد اللَّهِ المسعودي، وعبد الملك بن عبد العزيز ابن جُرَيْج (ع)، و...",
+          "verified_at": "2026-12-26"
+        },
+        {
+          "book_id": 1692,
+          "page_id": 464,
+          "url": "https://app.turath.io/book/1692?page=464",
+          "work": "Mizan al-I'tidal",
+          "ref": "al-Dhahabi (748 AH), ج 1 ص 464",
+          "quote_ar": "١٧٤٦ - حجاج (١) بن محمد المصيصى (٢) الأعور، أحد الثقات: روى عن ابن جريج وشعبة. وعنه أحمد، وابن معين، والذهلي. روى الاثرم، عن أحمد، قال: كان أحفظ، وأصح حديثًا، وأشد تعاهدا للحروف، ورفع أمره جدا. وروى إبراهيم الحربى، أخبرني صديق لى، قال: لما قدم حجاج بغداد آخر مرة خلط، فرآه ابن معين يخلط، فقال لابنه: لا يدخل عليه أحد. توفي سنة ست ومائتين.",
+          "verified_at": "2026-12-26"
+        },
         {
           "book_id": 8609,
           "page_id": 79,
@@ -29554,7 +29565,8 @@
           "quote_ar": "١٧٤٦ - حجاج (١) بن محمد المصيصى (٢) الأعور، أحد الثقات: روى عن ابن جريج وشعبة. وعنه أحمد، وابن معين، والذهلي. روى الاثرم، عن أحمد، قال: كان أحفظ، وأصح حديثًا، وأشد تعاهدا للحروف، ورفع أمره جدا. وروى إبراهيم الحربى، أخبرني صديق لى، قال: لما قدم حجاج بغداد آخر مرة خلط، فرآه ابن معين يخلط، فقال لابنه: لا يدخل عليه أحد. توفي سنة ست ومائتين.",
           "verified_at": "2026-12-26"
         }
-      ]
+      ],
+      "verification_status": "partial"
     },
     "NAR_HAKAM_MUSA": {
       "id": "NAR_HAKAM_MUSA",
@@ -38432,12 +38444,10 @@
     },
     "NAR_IBRAHIM_TAHMAN": {
       "id": "NAR_IBRAHIM_TAHMAN",
-      "slug": "ibrahim-ibn-tahman-al-khurasani",
-      "legacy_ids": [
-        "N_IBRAHIM_TAHMAN"
-      ],
-      "name_ar": "إبراهيم بن طهمان الخراساني",
-      "name_en": "Ibrahim ibn Tahman al-Khurasani",
+      "slug": "ibrahim-ibn-tahman-d168",
+      "legacy_ids": [],
+      "name_ar": "إبراهيم بن طهمان",
+      "name_en": "Ibrahim ibn Tahman",
       "group": "narrator",
       "death_ah": 168,
       "folios": [
@@ -38507,6 +38517,42 @@
           "work": "Mizan al-I'tidal",
           "ref": "#116, 1/38",
           "quote_ar": "",
+          "verified_at": "2026-12-26"
+        },
+        {
+          "book_id": 8609,
+          "page_id": 16,
+          "url": "https://app.turath.io/book/8609?page=16",
+          "work": "Taqrib al-Tahdhib",
+          "ref": "Ibn Hajar al-'Asqalani (d. 852 AH), 1/90",
+          "quote_ar": "١٨٩- إبراهيم ابن طهمان الخراساني أبو سعيد سكن نيسابور ثم مكة ثقة يغرب وتكلم فيه للإرجاء ويقال رجع عنه من السابعة مات سنة ثمان وستين ع",
+          "verified_at": "2026-12-26"
+        },
+        {
+          "book_id": 3722,
+          "page_id": 592,
+          "url": "https://app.turath.io/book/3722?page=592",
+          "work": "Tahdhib al-Kamal fi Asma' al-Rijal",
+          "ref": "Jamal al-Din al-Mizzi (d. 742 AH), 2/110-111",
+          "quote_ar": "رَوَى عَنه: ... ومحمد بْن الحسن بْن الزبير الأسدي (خ) ... [593] وَقَال عَبد اللَّهِ بْن أَحْمَد بْن حنبل عَن أبيه وأبو حاتم: ثقة. وَقَال عَبد الله بْن أحمد عَن يحيى بْن مَعِين: لا بأس به. وكذلك قال العجلي. ... وَقَال إسحاق بْن راهويه: كان صحيح الحديث ... وهو ثقة.",
+          "verified_at": "2026-12-26"
+        },
+        {
+          "book_id": 1692,
+          "page_id": 38,
+          "url": "https://app.turath.io/book/1692?page=38",
+          "work": "Mizan al-I'tidal",
+          "ref": "Shams al-Din al-Dhahabi (d. 748 AH), 1/38",
+          "quote_ar": "١١٦ - إبراهيم بن طهمان [صح، ع]. ثقة من علماء خراسان ... ضعفه محمد بن عبد الله بن عمار الموصلي وحده ... وقال الدارقطني: ثقة، إنما تكلموا فيه للإرجاء",
+          "verified_at": "2026-12-26"
+        },
+        {
+          "book_id": 2171,
+          "page_id": 207,
+          "url": "https://app.turath.io/book/2171?page=207",
+          "work": "al-Kashif",
+          "ref": "Shams al-Din al-Dhahabi (d. 748 AH), 1/214",
+          "quote_ar": "١٤٨- إبراهيم بن طهمان أبو سعيد الخراساني من أئمة الاسلام وفيه إرجاء ... وثقه أحمد وأبو حاتم مات سنة بضع وستين ومائة ع",
           "verified_at": "2026-12-26"
         }
       ],
@@ -59335,7 +59381,8 @@
       "death_ah": 94,
       "folios": [
         "la-taghdab",
-        "qul-amantu-billahi-thumma-istaqim"
+        "qul-amantu-billahi-thumma-istaqim",
+        "man-kadhaba-alayya"
       ],
       "sources": [
         {
@@ -59355,24 +59402,25 @@
           "ref": "20/11",
           "quote_ar": "",
           "verified_at": "2026-12-26"
-        }
-      ],
-      "verification_status": "verified"
-    },
-    "NAR_URWAH_ZUBAYR": {
-      "id": "NAR_URWAH_ZUBAYR",
-      "slug": "urwah-ibn-al-zubayr",
-      "legacy_ids": [
-        "N_URWAH_ZUBAYR"
-      ],
-      "name_ar": "عروة بن الزبير",
-      "name_en": "'Urwah ibn al-Zubayr",
-      "group": "narrator",
-      "death_ah": 94,
-      "folios": [
-        "man-kadhaba-alayya"
-      ],
-      "sources": [
+        },
+        {
+          "book_id": 8609,
+          "page_id": 315,
+          "url": "https://app.turath.io/book/8609?page=315",
+          "work": "Taqrib al-Tahdhib",
+          "ref": "Ibn Hajar al-'Asqalani (d. 852 AH), ج 1 ص 389 (#٤٥٦١)",
+          "quote_ar": "٤٥٦١- عروة ابن الزبير ابن العوام ابن خويلد الأسدي أبو عبد الله المدني ثقة فقيه مشهور من الثالثة مات [قبل المائة] سنة أربع وتسعين على الصحيح ومولده في أوائل خلافة عثمان ع",
+          "verified_at": "2026-12-26"
+        },
+        {
+          "book_id": 3722,
+          "page_id": 10142,
+          "url": "https://app.turath.io/book/3722?page=10142",
+          "work": "Tahdhib al-Kamal",
+          "ref": "al-Mizzi (d. 742 AH), ج 20 ص 11 (#٣٩٠٥)",
+          "quote_ar": "٣٩٠٥ - ع: عروة بن الزبير بن العوام بن خويلد بن أسد (٥) بْن [page_id 10143] عَبْد العزى بن قصي الْقُرَشِي الأسدي، أبو عبد الله المدني. رَوَى عَن: أسامة بْن زيد بن حارثة الكلبي (ع)، وبشير بن سعد (س) والد النعمان بن بشير إن كان محفوظا، وبشير بن أَبي مسعود الأَنْصارِيّ (خ م د س ق)، وجابر بن عبد الله (د س)، وجمهان مولى الأَسلميّين، وحجاج بن حجاج الأَسلميّ (د ت س)، والحسن والحسين ابني علي بن أَبي طالب، وحكيم بن حزام (خ م ت س) وحمران بن أبان (م س) مولى عثمان بن ع...",
+          "verified_at": "2026-12-26"
+        },
         {
           "book_id": 8609,
           "page_id": 315,
@@ -59391,7 +59439,8 @@
           "quote_ar": "٣٩٠٥ - ع: عروة بن الزبير بن العوام بن خويلد بن أسد (٥) بْن [page_id 10143] عَبْد العزى بن قصي الْقُرَشِي الأسدي، أبو عبد الله المدني. رَوَى عَن: أسامة بْن زيد بن حارثة الكلبي (ع)، وبشير بن سعد (س) والد النعمان بن بشير إن كان محفوظا، وبشير بن أَبي مسعود الأَنْصارِيّ (خ م د س ق)، وجابر بن عبد الله (د س)، وجمهان مولى الأَسلميّين، وحجاج بن حجاج الأَسلميّ (د ت س)، والحسن والحسين ابني علي بن أَبي طالب، وحكيم بن حزام (خ م ت س) وحمران بن أبان (م س) مولى عثمان بن ع...",
           "verified_at": "2026-12-26"
         }
-      ]
+      ],
+      "verification_status": "verified"
     },
     "NAR_USAYD_ZAYD_JAMMAL": {
       "id": "NAR_USAYD_ZAYD_JAMMAL",
@@ -66707,48 +66756,6 @@
       ],
       "verification_status": "partial"
     },
-    "N_HAJJAJ_MUH_MISSISI": {
-      "id": "N_HAJJAJ_MUH_MISSISI",
-      "slug": "hajjaj-muh-missisi-d206",
-      "legacy_ids": [],
-      "name_ar": "حجاج بن محمد المصيصي الأعور",
-      "name_en": "Hajjaj ibn Muhammad al-Missisi al-A'war",
-      "group": "narrator",
-      "death_ah": 206,
-      "folios": [
-        "man-kadhaba-alayya"
-      ],
-      "sources": [
-        {
-          "book_id": 8609,
-          "page_id": 79,
-          "url": "https://app.turath.io/book/8609?page=79",
-          "work": "Taqrib al-Tahdhib",
-          "ref": "Ibn Hajar al-'Asqalani (852 AH), ج 1 ص 153",
-          "quote_ar": "١١٣٥- حجاج ابن محمد المصيصي الأعور أبو محمد ترمذي الأصل نزل بغداد ثم المصيصة ثقة ثبت لكنه اختلط في آخر عمره لما قدم بغداد قبل موته من التاسعة مات ببغداد سنة ست ومائتين ع",
-          "verified_at": "2026-12-26"
-        },
-        {
-          "book_id": 3722,
-          "page_id": 2529,
-          "url": "https://app.turath.io/book/3722?page=2529",
-          "work": "Tahdhib al-Kamal fi Asma' al-Rijal",
-          "ref": "al-Mizzi (742 AH), ج 5 ص 451",
-          "quote_ar": "١١٢٧ ع: حجاج بن محمد المصيصي (٦)، أبو محمد [page_id 2530] الأَعور مولى سُلَيْمان بْن مجالد مولى أبي جعفر المنصور، ترمذي الأصل، سكن بغداد ثم تحول إلى المصيصة. رَوَى عَن: إسرائيل بْن يونس (سي)، وحريز بْن عثمان الرحبي (د س)، وحمزة بْن حبيب الزيات القارئ (س)، وأبي خيثمة زهير بْن معاوية، وشَرِيك بْن عَبد اللَّهِ النخعي (س)، وشعبة بْن الحجاج (خ س)، وعبد الرحمن بْن أَبي الزناد (د)، وعبد الرحمن بْن عَبد اللَّهِ المسعودي، وعبد الملك بن عبد العزيز ابن جُرَيْج (ع)، و...",
-          "verified_at": "2026-12-26"
-        },
-        {
-          "book_id": 1692,
-          "page_id": 464,
-          "url": "https://app.turath.io/book/1692?page=464",
-          "work": "Mizan al-I'tidal",
-          "ref": "al-Dhahabi (748 AH), ج 1 ص 464",
-          "quote_ar": "١٧٤٦ - حجاج (١) بن محمد المصيصى (٢) الأعور، أحد الثقات: روى عن ابن جريج وشعبة. وعنه أحمد، وابن معين، والذهلي. روى الاثرم، عن أحمد، قال: كان أحفظ، وأصح حديثًا، وأشد تعاهدا للحروف، ورفع أمره جدا. وروى إبراهيم الحربى، أخبرني صديق لى، قال: لما قدم حجاج بغداد آخر مرة خلط، فرآه ابن معين يخلط، فقال لابنه: لا يدخل عليه أحد. توفي سنة ست ومائتين.",
-          "verified_at": "2026-12-26"
-        }
-      ],
-      "verification_status": "verified"
-    },
     "N_HAKAM_MUSA": {
       "id": "N_HAKAM_MUSA",
       "slug": "hakam-musa-d232",
@@ -67189,57 +67196,6 @@
           "work": "ميزان الاعتدال",
           "ref": "الذهبي, ج 1 ص 36",
           "quote_ar": "١٠٤ - إبراهيم بن سليمان [ق]، أبو إسماعيل المؤدب، وهو مشهور بكنيته. ضعفه يحيى بن معين مرة. وقال أخرى: ليس بذاك. وقال: هو وأحمد ليس به بأس. روى عن عاصم بن بهدلة ونحوه، ووثقه الدارقطني.",
-          "verified_at": "2026-12-26"
-        }
-      ],
-      "verification_status": "verified"
-    },
-    "N_IBRAHIM_TAHMAN": {
-      "id": "N_IBRAHIM_TAHMAN",
-      "slug": "ibrahim-tahman-d168",
-      "legacy_ids": [],
-      "name_ar": "إبراهيم بن طهمان الخراساني",
-      "name_en": "Ibrahim ibn Tahman al-Khurasani",
-      "group": "narrator",
-      "death_ah": 168,
-      "folios": [
-        "man-kadhaba-alayya"
-      ],
-      "sources": [
-        {
-          "book_id": 8609,
-          "page_id": 16,
-          "url": "https://app.turath.io/book/8609?page=16",
-          "work": "Taqrib al-Tahdhib",
-          "ref": "Ibn Hajar al-'Asqalani (d. 852 AH), 1/90",
-          "quote_ar": "١٨٩- إبراهيم ابن طهمان الخراساني أبو سعيد سكن نيسابور ثم مكة ثقة يغرب وتكلم فيه للإرجاء ويقال رجع عنه من السابعة مات سنة ثمان وستين ع",
-          "verified_at": "2026-12-26"
-        },
-        {
-          "book_id": 3722,
-          "page_id": 592,
-          "url": "https://app.turath.io/book/3722?page=592",
-          "work": "Tahdhib al-Kamal fi Asma' al-Rijal",
-          "ref": "Jamal al-Din al-Mizzi (d. 742 AH), 2/110-111",
-          "quote_ar": "رَوَى عَنه: ... ومحمد بْن الحسن بْن الزبير الأسدي (خ) ... [593] وَقَال عَبد اللَّهِ بْن أَحْمَد بْن حنبل عَن أبيه وأبو حاتم: ثقة. وَقَال عَبد الله بْن أحمد عَن يحيى بْن مَعِين: لا بأس به. وكذلك قال العجلي. ... وَقَال إسحاق بْن راهويه: كان صحيح الحديث ... وهو ثقة.",
-          "verified_at": "2026-12-26"
-        },
-        {
-          "book_id": 1692,
-          "page_id": 38,
-          "url": "https://app.turath.io/book/1692?page=38",
-          "work": "Mizan al-I'tidal",
-          "ref": "Shams al-Din al-Dhahabi (d. 748 AH), 1/38",
-          "quote_ar": "١١٦ - إبراهيم بن طهمان [صح، ع]. ثقة من علماء خراسان ... ضعفه محمد بن عبد الله بن عمار الموصلي وحده ... وقال الدارقطني: ثقة، إنما تكلموا فيه للإرجاء",
-          "verified_at": "2026-12-26"
-        },
-        {
-          "book_id": 2171,
-          "page_id": 207,
-          "url": "https://app.turath.io/book/2171?page=207",
-          "work": "al-Kashif",
-          "ref": "Shams al-Din al-Dhahabi (d. 748 AH), 1/214",
-          "quote_ar": "١٤٨- إبراهيم بن طهمان أبو سعيد الخراساني من أئمة الاسلام وفيه إرجاء ... وثقه أحمد وأبو حاتم مات سنة بضع وستين ومائة ع",
           "verified_at": "2026-12-26"
         }
       ],
@@ -69238,39 +69194,6 @@
       ],
       "sources": [],
       "verification_status": "mubham_unnamed_node"
-    },
-    "N_URWAH_ZUBAYR": {
-      "id": "N_URWAH_ZUBAYR",
-      "slug": "urwah-zubayr-d94",
-      "legacy_ids": [],
-      "name_ar": "عروة بن الزبير",
-      "name_en": "'Urwah ibn al-Zubayr",
-      "group": "narrator",
-      "death_ah": 94,
-      "folios": [
-        "man-kadhaba-alayya"
-      ],
-      "sources": [
-        {
-          "book_id": 8609,
-          "page_id": 315,
-          "url": "https://app.turath.io/book/8609?page=315",
-          "work": "Taqrib al-Tahdhib",
-          "ref": "Ibn Hajar al-'Asqalani (d. 852 AH), ج 1 ص 389 (#٤٥٦١)",
-          "quote_ar": "٤٥٦١- عروة ابن الزبير ابن العوام ابن خويلد الأسدي أبو عبد الله المدني ثقة فقيه مشهور من الثالثة مات [قبل المائة] سنة أربع وتسعين على الصحيح ومولده في أوائل خلافة عثمان ع",
-          "verified_at": "2026-12-26"
-        },
-        {
-          "book_id": 3722,
-          "page_id": 10142,
-          "url": "https://app.turath.io/book/3722?page=10142",
-          "work": "Tahdhib al-Kamal",
-          "ref": "al-Mizzi (d. 742 AH), ج 20 ص 11 (#٣٩٠٥)",
-          "quote_ar": "٣٩٠٥ - ع: عروة بن الزبير بن العوام بن خويلد بن أسد (٥) بْن [page_id 10143] عَبْد العزى بن قصي الْقُرَشِي الأسدي، أبو عبد الله المدني. رَوَى عَن: أسامة بْن زيد بن حارثة الكلبي (ع)، وبشير بن سعد (س) والد النعمان بن بشير إن كان محفوظا، وبشير بن أَبي مسعود الأَنْصارِيّ (خ م د س ق)، وجابر بن عبد الله (د س)، وجمهان مولى الأَسلميّين، وحجاج بن حجاج الأَسلميّ (د ت س)، والحسن والحسين ابني علي بن أَبي طالب، وحكيم بن حزام (خ م ت س) وحمران بن أبان (م س) مولى عثمان بن ع...",
-          "verified_at": "2026-12-26"
-        }
-      ],
-      "verification_status": "verified"
     },
     "N_USAYD_ZAYD_JAMMAL": {
       "id": "N_USAYD_ZAYD_JAMMAL",

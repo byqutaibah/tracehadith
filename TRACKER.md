@@ -20,7 +20,7 @@ This tracker is auto-generated from the structured JSON bundles in `src/data/had
 
 | # | Hadith | Coverage | Routes | Narrators | Audits | Status | Last Updated | Links |
 | ---: | :--- | :--- | ---: | ---: | ---: | :--- | :--- | :--- |
-| 01 | Whoever Deliberately Lies Against Me | Comprehensive | 470 | 767 | 2 | `UNVERIFIED` | 2026-12-29 | [Read](https://tracehadith.com/hadith/man-kadhaba-alayya/) · [Audit Log](research/hadiths/man-kadhaba-alayya/04-verification-log.md) |
+| 01 | Whoever Deliberately Lies Against Me | Comprehensive | 470 | 767 | 2 | `UNVERIFIED` | 2026-12-30 | [Read](https://tracehadith.com/hadith/man-kadhaba-alayya/) · [Audit Log](research/hadiths/man-kadhaba-alayya/04-verification-log.md) |
 | 02 | Actions Are Only by Intentions | Comprehensive | 167 | 322 | 2 | `PASS` | 2026-12-28 | [Read](https://tracehadith.com/hadith/innama-al-amal-bi-l-niyyat/) · [Audit Log](research/hadiths/innama-al-amal-bi-l-niyyat/04-verification-log.md) |
 | 03 | The Hadith of Jibril: Islam, Iman, Ihsan, and the Hour | Partial sample | 20 | 50 | 1 | `PASS` | 2026-12-24 | [Read](https://tracehadith.com/hadith/hadith-jibril/) · [Audit Log](research/hadiths/hadith-jibril/04-verification-log.md) |
 | 04 | Islam Is Built Upon Five | Comprehensive | 23 | 66 | 3 | `PASS` | 2026-12-25 | [Read](https://tracehadith.com/hadith/buniya-al-islam-ala-khams/) · [Audit Log](research/hadiths/buniya-al-islam-ala-khams/04-verification-log.md) |
@@ -47,6 +47,7 @@ This tracker is auto-generated from the structured JSON bundles in `src/data/had
 
 | Date | Hadiths | Routes | Narrators | Audits | Summary |
 | :--- | ---: | ---: | ---: | ---: | :--- |
+| 2026-12-30 | 22 | 1,459 | 1,865 (-3) | 15 | Apply verified ilal flags/verdicts and merge 3 duplicate narrator IDs |
 | 2026-12-29 | 22 | 1,459 (+264) | 1,868 (+238) | 15 | Expanded Folio 01 man-kadhaba-alayya from 206 to 470 routes (33 collections, 52 direct Companion branches, 32/33 Ibn Hajar sahih/hasan mapped, 767 narrators) using 13 extended hadith sources |
 | 2026-12-28 | 22 (+13) | 1,195 (+632) | 1,630 (+761) | 15 | Publish Folios 10 to 22 (Nawawi #9 to #21) as UNVERIFIED |
 | 2026-12-26 | 9 | 563 (+147) | 869 (+194) | 15 (+2) | Completed comprehensive expansions and Layer 2 audits on Folios 01 (206 routes) and 02 (167 routes). |

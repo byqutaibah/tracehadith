@@ -86,5 +86,16 @@
     "verified_hadiths": 8,
     "total_audits": 15,
     "note": "Expanded Folio 01 man-kadhaba-alayya from 206 to 470 routes (33 collections, 52 direct Companion branches, 32/33 Ibn Hajar sahih/hasan mapped, 767 narrators) using 13 extended hadith sources"
+  },
+  {
+    "date": "2026-12-30",
+    "hadiths": 22,
+    "comprehensive": 4,
+    "partial": 18,
+    "routes": 1459,
+    "narrators": 1865,
+    "verified_hadiths": 8,
+    "total_audits": 15,
+    "note": "Apply verified ilal flags/verdicts and merge 3 duplicate narrator IDs"
   }
 ]

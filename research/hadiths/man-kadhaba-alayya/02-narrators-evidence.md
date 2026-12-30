@@ -3182,8 +3182,8 @@ Every *Taqrib al-Tahdhib* (`book_id: 8609`) `page_id` and verbatim Arabic entry 
 - **Homonym / Identity Disambiguation:** Disambiguated from Companion Jabir ibn 'Abd Allah al-Sulami (Taqrib #871, candidate 2) and Sufi author Muhammad ibn al-Husayn al-Sulami al-Naysaburi d. 412 AH (Mizan #7419, false positive discarded).
 - **Notes:** Mizan lookup returned false-positive Sufi author Muhammad ibn al-Husayn al-Sulami (#7419, d. 412 AH); excluded. Exact death year in Taqrib is 'after 70 AH' (بعد السبعين); manifest lists d. 74 AH.
 
-## N_URWAH_ZUBAYR (`urwah-ibn-al-zubayr`)
-- **Canonical Registry ID:** `NAR_URWAH_ZUBAYR`
+## NAR_URWAH_IBN_ZUBAYR (`urwah-ibn-al-zubayr`)
+- **Canonical Registry ID:** `NAR_URWAH_IBN_ZUBAYR`
 - **Chunk Source:** `RIJAL_CHUNK_2` | **Tier Status:** `verified`
 - **Name (AR / EN):** عروة بن الزبير / 'Urwah ibn al-Zubayr
 - **Role Hint:** `narrator (Tabi'i, 3rd tabaqah, Madinah, jurist)`
@@ -4165,7 +4165,7 @@ Every *Taqrib al-Tahdhib* (`book_id: 8609`) `page_id` and verbatim Arabic entry 
 - **Homonym / Identity Disambiguation:** Distinct from al-Qasim ibn 'Ubayd Allah ibn 'Abd Allah ibn 'Umar (8609 #5474, reliable / ثقة).
 - **Notes:** Verified across all three Tier 1 works plus 9082 #44d.
 
-## N_IBRAHIM_TAHMAN (`ibrahim-ibn-tahman-al-khurasani`)
+## NAR_IBRAHIM_TAHMAN (`ibrahim-ibn-tahman-al-khurasani`)
 - **Canonical Registry ID:** `NAR_IBRAHIM_TAHMAN`
 - **Chunk Source:** `RIJAL_CHUNK_3` | **Tier Status:** `verified`
 - **Name (AR / EN):** إبراهيم بن طهمان الخراساني / Ibrahim ibn Tahman al-Khurasani
@@ -4496,8 +4496,8 @@ Every *Taqrib al-Tahdhib* (`book_id: 8609`) `page_id` and verbatim Arabic entry 
 - **Homonym / Identity Disambiguation:** Distinct from Sulayman ibn Dawud al-Khawlani al-Dimashqi (Taqrib #2555) and Sulayman ibn Dawud al-Zahrani (Taqrib #2556, #27 in this chunk). Also represented as collection node COL_TAYALISI in existing Folio 01.
 - **Notes:** Verified across all 3 Tier 1 works. Mizan entry #3450 parsed death year incorrectly as '4' inside lookup tool; actual death year is 204 AH.
 
-## N_HAJJAJ_MUH_MISSISI (`hajjaj-ibn-muhammad-al-missisi-al-awar`)
-- **Canonical Registry ID:** `NAR_HAJJAJ_MUH_MISSISI`
+## NAR_HAJJAJ_MUHAMMAD (`hajjaj-ibn-muhammad-al-missisi-al-awar`)
+- **Canonical Registry ID:** `NAR_HAJJAJ_MUHAMMAD`
 - **Chunk Source:** `RIJAL_CHUNK_4` | **Tier Status:** `verified`
 - **Name (AR / EN):** حجاج بن محمد المصيصي الأعور / Hajjaj ibn Muhammad al-Missisi al-A'war
 - **Role Hint:** `3rd c. AH (9th layer, d. 206 AH, client of Sulayman ibn Mujalid, settled in al-Missisah)`
@@ -8501,7 +8501,7 @@ All citations and Arabic quotations below are drawn directly from classical biog
   - *Tahdhib al-Kamal* (`book_id: 3722`, `page_id: 2535`, al-Mizzi (d. 742 AH), ج 5 ص 457 (#1128)): https://app.turath.io/book/3722?page=2535
 - **Verbatim Arabic Rijal Quote:** *Taqrib al-Tahdhib*: ١١٣٧- حجاج ابن المنهال الأنماطي أبو محمد السلمي مولاهم البصري ثقة فاضل من التاسعة مات سنة ست عشرة أو سبع عشرة ع | *Tahdhib al-Kamal*: ١١٢٨ ع: حجاج بن المنهال الأنماطي أَبُو مُحَمَّد السلمي وقيل: البرساني، مولاهم، البَصْرِيّ.
 - **Death Year Evidence:** d. 216 or 217 AH (توفي سنة 216 أو 217 هـ).
-- **Tadlis / Ikhtilat / Notes:** Distinct from N_HAJJAJ_MUH_MISSISI. No concealed transmission (التدليس) flag recorded.
+- **Tadlis / Ikhtilat / Notes:** Distinct from NAR_HAJJAJ_MUHAMMAD. No concealed transmission (التدليس) flag recorded.
 - **Preliminary Grade (Chunk 3):** `thiqah` (Taqrib al-Tahdhib #1137 (1/153); Tahdhib al-Kamal #1128 (5/457 to 458))
 - **Teacher and Student Confirmation:** Teachers: Mu'tamir ibn Sulayman (visible at Tahdhib al-Kamal page 2536); Students: 'Ali ibn 'Abd al-'Aziz al-Baghawi (confirmed in Tahdhib al-Kamal #1128).
 

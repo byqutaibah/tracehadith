@@ -2,7 +2,7 @@
   "hadith_id": "man-kadhaba-alayya",
   "folio_number": 1,
   "published_at": "2026-12-18",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "collection_group": {
     "id": "flagship",
     "en": "Flagship Mass-Transmitted Study",
@@ -6828,7 +6828,7 @@
       "notes_ar": "al-Musnad al-Mustakhraj (المسند المستخرج على صحيح مسلم لأبي نعيم) (ج 1 ص 49)",
       "tadlis_flag": false
     },
-    "N_HAJJAJ_MUH_MISSISI": {
+    "NAR_HAJJAJ_MUHAMMAD": {
       "name_en": "Hajjaj ibn Muhammad al-Missisi al-A'war",
       "name_ar": "حجاج بن محمد المصيصي الأعور",
       "short_en": "Hajjaj ibn Muhammad al-Missisi al-A'war",
@@ -7303,7 +7303,7 @@
       "notes_ar": "عدلت درجته من ثقة إلى صدوق بعد المراجعة المستقلة للطبقة الثانية: قال ابن حجر في التقريب (#181، 1/90): صدوق يغرب، من التاسعة.",
       "tadlis_flag": false
     },
-    "N_IBRAHIM_TAHMAN": {
+    "NAR_IBRAHIM_TAHMAN": {
       "name_en": "Ibrahim ibn Tahman al-Khurasani",
       "name_ar": "إبراهيم بن طهمان الخراساني",
       "short_en": "Ibrahim ibn Tahman al-Khurasani",
@@ -8709,7 +8709,7 @@
       "notes_ar": "رجل غير مسمى بين معمر وسعيد بن جبير في مصنف عبد الرزاق #21569 (R91).",
       "tadlis_flag": false
     },
-    "N_URWAH_ZUBAYR": {
+    "NAR_URWAH_IBN_ZUBAYR": {
       "name_en": "'Urwah ibn al-Zubayr",
       "name_ar": "عروة بن الزبير",
       "short_en": "'Urwah ibn al-Zubayr",
@@ -13816,8 +13816,8 @@
       "grade_source_en": "Taqrib al-Tahdhib #1137 (1/153); Tahdhib al-Kamal #1128 (5/457 to 458)",
       "grade_source_ar": "تقريب التهذيب رقم 1137 (1/153)؛ تهذيب الكمال رقم 1128 (5/457 إلى 458)",
       "verdict_ar": "ثقة فاضل من التاسعة مات سنة ست عشرة أو سبع عشرة",
-      "notes_en": "Prominent trustworthy (ثقة فاضل) Basran transmitter of all Six Books from the 9th generation layer (طبقة); died 216 or 217 AH. Distinct from Hajjaj ibn Muhammad al-Missisi (N_HAJJAJ_MUH_MISSISI).",
-      "notes_ar": "ثقة فاضل من التاسعة، بصري، من رجال الكتب الستة، توفي سنة 216 أو 217 هـ. يُفرّق بينه وبين حجاج بن محمد المصيصي (N_HAJJAJ_MUH_MISSISI).",
+      "notes_en": "Prominent trustworthy (ثقة فاضل) Basran transmitter of all Six Books from the 9th generation layer (طبقة); died 216 or 217 AH. Distinct from Hajjaj ibn Muhammad al-Missisi (NAR_HAJJAJ_MUHAMMAD).",
+      "notes_ar": "ثقة فاضل من التاسعة، بصري، من رجال الكتب الستة، توفي سنة 216 أو 217 هـ. يُفرّق بينه وبين حجاج بن محمد المصيصي (NAR_HAJJAJ_MUHAMMAD).",
       "tadlis_flag": false
     },
     "N_HASAN_ABI_JAFAR": {
@@ -22229,7 +22229,7 @@
         "C_ANAS",
         "N_ATTAB",
         "N_SHUBAH",
-        "N_HAJJAJ_MUH_MISSISI",
+        "NAR_HAJJAJ_MUHAMMAD",
         "COL_AHMAD"
       ],
       "transmission_terms": [
@@ -23686,7 +23686,7 @@
         "P",
         "C_ZUBAYR",
         "C_IBN_ZUBAYR",
-        "N_URWAH_ZUBAYR",
+        "NAR_URWAH_IBN_ZUBAYR",
         "N_HISHAM_URWAH",
         "N_ZUBAYR_KHUBAYB",
         "N_YAQUB_SUDAYQ",
@@ -24106,7 +24106,7 @@
         "P",
         "C_ZUBAYR",
         "C_IBN_ZUBAYR",
-        "N_URWAH_ZUBAYR",
+        "NAR_URWAH_IBN_ZUBAYR",
         "N_HISHAM_URWAH",
         "N_ZUBAYR_KHUBAYB",
         "N_YAQUB_SUDAYQ",
@@ -24458,7 +24458,7 @@
         "C_JABIR",
         "N_IBN_MUNKADIR",
         "N_MALIK",
-        "N_IBRAHIM_TAHMAN",
+        "NAR_IBRAHIM_TAHMAN",
         "N_UMAR_IBN_TALL_FATHER_R208",
         "N_UMAR_IBN_TALL",
         "N_HASAN_UTHMAN_TUSTARI",
