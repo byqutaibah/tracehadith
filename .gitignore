@@ -6,3 +6,8 @@ dist/
 npm-debug.log*
 __pycache__/
 *.pyc
+
+# Environment
+.env
+.env.*
+!.env.example
